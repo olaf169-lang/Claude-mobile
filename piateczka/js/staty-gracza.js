@@ -116,13 +116,13 @@ function liczbyTrybu(d, tryb) {
   return `<div class="grupa-st-gora">${gora.join('')}</div>
     ${grupa('🏸', 'Mecze', [
       kafel({ v: `${r.meczeW}:${r.meczeP}`, l: 'wygrane : przegrane', h: `${r.mecze} rozegranych${r.meczeR ? `, ${r.meczeR} rem.` : ''}`, klasa: klasaW(r.meczeW, r.meczeP) }),
-      kafel({ v: `${pr(r.meczeW, r.mecze)}%`, l: 'skuteczność', pasek: pr(r.meczeW, r.mecze) }),
+      kafel({ v: `${pr(r.meczeW, r.mecze)}%`, l: 'wygranych meczów', h: `${r.meczeW} z ${r.mecze}`, pasek: pr(r.meczeW, r.mecze) }),
       kafel({ v: kolejno((m) => m.wygrany && !m.trzySety), l: 'bez straty seta', h: 'wygrane do zera' }),
       kafel({ v: trzyW + trzyP ? `${trzyW}:${trzyP}` : '0', l: 'trzysetówki', h: 'W:P w meczach na 3 sety', klasa: klasaW(trzyW, trzyP) }),
     ])}
     ${grupa('🎯', 'Sety', [
       kafel({ v: `${r.setyW}:${r.setyP}`, l: 'wygrane : przegrane', h: `${sety} setów`, klasa: klasaW(r.setyW, r.setyP) }),
-      kafel({ v: `${pr(r.setyW, sety)}%`, l: 'skuteczność', pasek: pr(r.setyW, sety) }),
+      kafel({ v: `${pr(r.setyW, sety)}%`, l: 'wygranych setów', h: `${r.setyW} z ${sety}`, pasek: pr(r.setyW, sety) }),
       kafel({ v: r.setyPrzewagaW, l: 'na przewagę', h: 'wygrane po grze na przewagi' }),
       kafel({ v: doOsmiu, l: 'rywal do 8 pkt', h: 'wygrane sety, rywal max 8' }),
     ])}

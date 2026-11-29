@@ -1,6 +1,9 @@
 /* ==========================================================================
    Podsumowanie gracza: 3 mocne strony i 1-2 rzeczy do poprawy.
 
+   Pisane w TRZECIEJ osobie, bez „Ty”: panel ogląda każdy, także cudzy
+   (prośba użytkownika 2026-11-29). Imiona tylko w mianowniku.
+
    Prośba użytkownika 2026-11-29: na górze panelu statystyk ma być krótkie
    podsumowanie z liczb, które apka i tak liczy. ZAWSZE trzy pozytywy (ich ma
    być więcej niż uwag), do tego jedna albo dwie konkretne wskazówki, co
@@ -57,9 +60,9 @@ export function podsumowanieGracza(id, wieczory) {
 
   // ------------------------------------------------ skuteczność i miejsca
   const skut = proc(r.meczeW, r.mecze);
-  if (skut >= 50) plus(skut, `Wygrywasz ${skut}% meczów`, `${r.meczeW} z ${r.mecze} w sezonie.`);
+  if (skut >= 50) plus(skut, `Wygrywa ${skut}% meczów`, `${r.meczeW} z ${r.mecze} w sezonie.`);
   if (skut < 40 && r.mecze >= 6) {
-    minus(45, `${skut}% wygranych meczów`, 'Najszybciej podniesie to pewny serwis i odbiór: mniej prezentów dla rywala.');
+    minus(45, `${skut}% wygranych meczów`, 'Najszybciej pomoże pewny serwis i odbiór: mniej prezentów dla rywala.');
   }
 
   for (const t of ['debel', 'singiel']) {
@@ -69,7 +72,7 @@ export function podsumowanieGracza(id, wieczory) {
 
     const elo = tryby[t]?.mecze ? ranking(sez, t).find((x) => x.id === id) : null;
     if (elo && elo.zmiana >= 5) plus(52 + elo.zmiana, `Forma w górę ${W_TRYBIE[t]}`, `+${elo.zmiana} po ostatnim graniu, teraz ${elo.rating}.`);
-    if (elo && elo.zmiana <= -12) minus(35, `Forma w dół ${W_TRYBIE[t]}`, `${elo.zmiana} po ostatnim graniu. Następny wieczór zacznij od prostych, pewnych zagrań.`);
+    if (elo && elo.zmiana <= -12) minus(35, `Forma w dół ${W_TRYBIE[t]}`, `${elo.zmiana} po ostatnim graniu. Na następny wieczór: proste, pewne zagrania na start.`);
   }
 
   // Różnica między trybami: wyraźnie słabszy tryb to konkretna wskazówka.
@@ -80,15 +83,15 @@ export function podsumowanieGracza(id, wieczory) {
     const mocniejszy = slabszy === 'debel' ? 'singiel' : 'debel';
     plus(Math.max(sd, ss) - 4, `Mocny ${mocniejszy}`, `${Math.max(sd, ss)}% wygranych ${W_TRYBIE[mocniejszy]}.`);
     minus(50, `Słabszy ${slabszy}`, slabszy === 'debel'
-      ? `${sd}% w deblu przy ${ss}% w singlu. Ustalcie z partnerem, kto bierze środek i krótkie piłki przy siatce.`
-      : `${ss}% w singlu przy ${sd}% w deblu. W singlu graj więcej długich lobów w tył kortu, niech rywal biega.`);
+      ? `${sd}% w deblu przy ${ss}% w singlu. Warto ustalić z partnerem, kto bierze środek i krótkie piłki przy siatce.`
+      : `${ss}% w singlu przy ${sd}% w deblu. W singlu więcej długich lobów w tył kortu, niech rywal biega.`);
   }
 
   // ------------------------------------------------------------- serie
-  if (r.seria >= 2) plus(58 + r.seria * 5, `${r.seria} ${liczba(r.seria, 'wygrana', 'wygrane', 'wygranych')} z rzędu`, 'Seria trwa, licząc debel i singiel razem.');
-  if (r.najdluzszaSeria >= 3) plus(38 + r.najdluzszaSeria * 4, `Rekord: ${r.najdluzszaSeria} wygranych z rzędu`, 'Najdłuższa Twoja seria w tym sezonie.');
+  if (r.seria >= 2) plus(58 + r.seria * 5, `${r.seria} ${liczba(r.seria, 'wygrana', 'wygrane', 'wygranych')} z rzędu`, 'Seria trwa, debel i singiel razem.');
+  if (r.najdluzszaSeria >= 3) plus(38 + r.najdluzszaSeria * 4, `Rekord: ${r.najdluzszaSeria} wygranych z rzędu`, 'Najdłuższa seria w tym sezonie.');
   if (r.przegraneZRzedu >= 2) {
-    minus(38 + r.przegraneZRzedu * 5, `Porażki z rzędu: ${r.przegraneZRzedu}`, 'Następny mecz zacznij od pewnych zagrań, bez ryzyka na pierwszych punktach.');
+    minus(38 + r.przegraneZRzedu * 5, `Porażki z rzędu: ${r.przegraneZRzedu}`, 'Na kolejny mecz: pewne zagrania od pierwszego punktu, bez ryzyka.');
   }
 
   // ------------------------------------------------------ końcówki i sety
@@ -99,11 +102,11 @@ export function podsumowanieGracza(id, wieczory) {
     minus(55 + (trzyP - trzyW) * 3, 'Decydujące sety uciekają', `${trzyW}:${trzyP} w meczach na trzy sety. W trzecim secie mniej ryzyka, więcej pewnych zagrań na środek.`);
   }
   const pW = r.setyPrzewagaW, pP = r.setyPrzewagaP ?? 0;
-  if (pW >= 1 && pW >= pP) plus(48 + pW * 5, 'Wygrywasz nerwówki', `${pW} ${liczba(pW, 'set wygrany', 'sety wygrane', 'setów wygranych')} na przewagi${pP ? `, przegranych ${pP}` : ''}.`);
-  if (pP >= 2 && pP > pW) minus(52, 'Końcówki setów', `Na przewagi ${pW}:${pP}. Przy wyrównanym wyniku graj z marginesem od linii, bez zagrań na ślepo.`);
+  if (pW >= 1 && pW >= pP) plus(48 + pW * 5, 'Wygrywa nerwówki', `${pW} ${liczba(pW, 'set wygrany', 'sety wygrane', 'setów wygranych')} na przewagi${pP ? `, przegranych ${pP}` : ''}.`);
+  if (pP >= 2 && pP > pW) minus(52, 'Końcówki setów', `Na przewagi ${pW}:${pP}. Przy wyrównanym wyniku zagrania z marginesem od linii, bez ryzyka.`);
 
   const doOsmiu = r.meczeKolejno.reduce((s, m) => s + (m.setyDoOsmiu ?? 0), 0);
-  if (doOsmiu >= 2) plus(44 + doOsmiu * 3, 'Potrafisz rozjechać rywala', `${doOsmiu} ${liczba(doOsmiu, 'set', 'sety', 'setów')}, w których rywal zrobił najwyżej 8 pkt.`);
+  if (doOsmiu >= 2) plus(44 + doOsmiu * 3, 'Potrafi rozjechać rywala', `${doOsmiu} ${liczba(doOsmiu, 'set', 'sety', 'setów')}, w których rywal zrobił najwyżej 8 pkt.`);
   const doZera = kolejno((m) => m.wygrany && !m.trzySety);
   if (doZera >= 2) plus(42 + doZera * 2, `${doZera} ${liczba(doZera, 'mecz wygrany', 'mecze wygrane', 'meczów wygranych')} bez straty seta`, 'Pewne zwycięstwa, bez nerwów.');
 
@@ -116,21 +119,21 @@ export function podsumowanieGracza(id, wieczory) {
   if (moje <= srednia - 0.5) minus(50, 'Mało punktów w secie', `Średnio ${z1(moje)} pkt na set, średnia ligi ${z1(srednia)}. Dłuższe wymiany i mniej łatwych błędów dadzą najwięcej.`);
   if (r.roznica > 0) plus(38 + Math.min(20, r.roznica / 5), `Na plusie w punktach: +${r.roznica}`, `${r.zdobyte} zdobytych, ${r.stracone} straconych.`);
   if (r.najgorszyPrzegranySet !== null && r.najgorszyPrzegranySet >= 9) {
-    plus(40, 'Nie oddajesz setów za darmo', `Nawet w najsłabszym secie zrobiłeś ${r.najgorszyPrzegranySet} pkt.`);
+    plus(40, 'Nie oddaje setów za darmo', `Nawet w najsłabszym secie ${r.najgorszyPrzegranySet} pkt.`);
   }
   if (r.najgorszyPrzegranySet !== null && r.najgorszyPrzegranySet <= 5) {
-    minus(34, 'Zdarzają się oddane sety', `Najsłabszy set: ${r.najgorszyPrzegranySet} pkt. Po trzech straconych punktach z rzędu weź oddech i zmień rytm.`);
+    minus(34, 'Zdarzają się oddane sety', `Najsłabszy set: ${r.najgorszyPrzegranySet} pkt. Po trzech straconych punktach z rzędu: oddech i zmiana rytmu.`);
   }
 
   // ------------------------------------------------------ krzywa wieczoru
   const k = krzywaWieczoru(sez, id);
   if (k && k.wcz.ile + k.poz.ile >= 8) {
     if (k.roznica >= 10) {
-      plus(50, 'Rozkręcasz się w trakcie wieczoru', `${k.wcz.proc}% na początku, ${k.poz.proc}% pod koniec.`);
-      minus(58, 'Wolny start', `Na początku wieczoru ${k.wcz.proc}%, pod koniec ${k.poz.proc}%. Rozgrzej się przed pierwszym meczem i skup od pierwszej wymiany.`);
+      plus(50, 'Rozkręca się w trakcie wieczoru', `${k.wcz.proc}% na początku, ${k.poz.proc}% pod koniec.`);
+      minus(58, 'Wolny start', `Na początku wieczoru ${k.wcz.proc}%, pod koniec ${k.poz.proc}%. Pomoże porządna rozgrzewka przed pierwszym meczem i skupienie od pierwszej wymiany.`);
     } else if (k.roznica <= -10) {
       plus(46, 'Mocny start', `${k.wcz.proc}% wygranych w pierwszej połowie wieczoru.`);
-      minus(58, 'Siadasz pod koniec wieczoru', `${k.wcz.proc}% na początku, ${k.poz.proc}% pod koniec. Woda między meczami i pewniejsze, krótsze wymiany w ostatnich meczach.`);
+      minus(58, 'Siada pod koniec wieczoru', `${k.wcz.proc}% na początku, ${k.poz.proc}% pod koniec. Woda między meczami i krótsze, pewniejsze wymiany w ostatnich meczach.`);
     } else if (Math.min(k.wcz.proc, k.poz.proc) >= 50) {
       plus(44, 'Równa forma przez cały wieczór', `${k.wcz.proc}% na początku i ${k.poz.proc}% pod koniec.`);
     }
@@ -140,17 +143,17 @@ export function podsumowanieGracza(id, wieczory) {
   const imie = (pid) => gracz(pid).imie;
   const partnerzy = Object.entries(tryby.debel?.partnerzy ?? {});
   const najPartner = partnerzy.filter(([, b]) => b.w >= 2 && b.w > b.p).sort((a, b) => (b[1].w - b[1].p) - (a[1].w - a[1].p))[0];
-  if (najPartner) plus(48 + (najPartner[1].w - najPartner[1].p) * 4, `Zgrana para: Ty i ${imie(najPartner[0])}`, `${najPartner[1].w}:${najPartner[1].p} razem w deblu.`);
+  if (najPartner) plus(48 + (najPartner[1].w - najPartner[1].p) * 4, `Zgrana para: ${imie(id)} i ${imie(najPartner[0])}`, `${najPartner[1].w}:${najPartner[1].p} razem w deblu.`);
   const slabyPartner = partnerzy.filter(([, b]) => b.p - b.w >= 2).sort((a, b) => (b[1].p - b[1].w) - (a[1].p - a[1].w))[0];
   if (slabyPartner) {
-    minus(44 + (slabyPartner[1].p - slabyPartner[1].w) * 3, `Para Ty i ${imie(slabyPartner[0])} się nie klei`, `${slabyPartner[1].w}:${slabyPartner[1].p} razem. Spróbujcie ustawienia jeden przy siatce, drugi z tyłu kortu.`);
+    minus(44 + (slabyPartner[1].p - slabyPartner[1].w) * 3, `Para ${imie(id)} i ${imie(slabyPartner[0])} się nie klei`, `${slabyPartner[1].w}:${slabyPartner[1].p} razem. Warto spróbować ustawienia: jeden przy siatce, drugi z tyłu kortu.`);
   }
   const rywale = Object.entries(r.przeciwnicy).filter(([pid]) => GRACZE.some((g) => g.id === pid));
   const ulubiony = rywale.filter(([, b]) => b.w >= 3 && b.w - b.p >= 2).sort((a, b) => (b[1].w - b[1].p) - (a[1].w - a[1].p))[0];
-  if (ulubiony) plus(46 + (ulubiony[1].w - ulubiony[1].p) * 3, `${imie(ulubiony[0])} Ci leży`, `${ulubiony[1].w}:${ulubiony[1].p} w meczach przeciw.`);
+  if (ulubiony) plus(46 + (ulubiony[1].w - ulubiony[1].p) * 3, `Łatwy rywal: ${imie(ulubiony[0])}`, `${ulubiony[1].w}:${ulubiony[1].p} w meczach przeciw.`);
   const trudny = rywale.filter(([, b]) => b.p >= 3 && b.p - b.w >= 2).sort((a, b) => (b[1].p - b[1].w) - (a[1].p - a[1].w))[0];
   if (trudny) {
-    minus(46 + (trudny[1].p - trudny[1].w) * 3, `Trudny rywal: ${imie(trudny[0])}`, `${trudny[1].w}:${trudny[1].p}. Zmień rytm: więcej wysokich lobów i skrótów, nie graj w tempie rywala.`);
+    minus(46 + (trudny[1].p - trudny[1].w) * 3, `Trudny rywal: ${imie(trudny[0])}`, `${trudny[1].w}:${trudny[1].p}. Rada: więcej wysokich lobów i skrótów, gra poza tempem rywala.`);
   }
 
   // ------------------------------------------------- tytuły i obecność
@@ -176,13 +179,13 @@ export function podsumowanieGracza(id, wieczory) {
   const najwiecejPkt = Math.max(0, ...r.meczeKolejno.map((m) => m.zdobyte ?? 0));
   const zapasPlus = [
     { waga: 8, t: `${r.mecze} ${liczba(r.mecze, 'mecz', 'mecze', 'meczów')} w sezonie`, d: `${r.wieczory} ${liczba(r.wieczory, 'wieczór', 'wieczory', 'wieczorów')} na korcie.` },
-    { waga: 7, t: `Najwięcej punktów w meczu: ${najwiecejPkt}`, d: 'Twój rekord w jednym meczu w tym sezonie.' },
-    { waga: 6, t: `${r.zdobyte} punktów zdobytych`, d: 'Licząc debel i singiel razem.' },
+    { waga: 7, t: `Najwięcej punktów w meczu: ${najwiecejPkt}`, d: 'Rekord w jednym meczu w tym sezonie.' },
+    { waga: 6, t: `${r.zdobyte} punktów zdobytych`, d: 'Debel i singiel razem.' },
   ];
   const zapasMinus = [
     { waga: 9, t: 'Serwis', d: 'Pewny, niski serwis to najtańsze punkty. Pięć minut serwisów przed graniem robi różnicę.' },
-    { waga: 8, t: 'Powrót na środek', d: 'Po każdym uderzeniu wracaj na środek kortu, wtedy dojdziesz do większości lotek.' },
-    { waga: 7, t: 'Rozgrzewka', d: 'Kilka minut lekkiego biegu i wymachów przed pierwszym meczem, pierwsze punkty też się liczą.' },
+    { waga: 8, t: 'Powrót na środek', d: 'Powrót na środek kortu po każdym uderzeniu, wtedy da się dojść do większości lotek.' },
+    { waga: 7, t: 'Rozgrzewka', d: 'Kilka minut lekkiego biegu i wymachów przed pierwszym meczem: pierwsze punkty też się liczą.' },
   ];
 
   const seed = grane.length;

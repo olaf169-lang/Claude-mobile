@@ -294,6 +294,9 @@ ekipy. Jeśli ruszasz reguły, przypomnij mu o tym wprost.
   i duży przycisk do panelu z błyskiem (wyłączonym przy `prefers-reduced-motion`).
   Zastąpiła „Twoje miejsce” i kafel „Twoje statystyki” w menu. Bez ksywki prosi
   o nią w tym samym miejscu.
+- **Nigdy samo „skuteczność”.** Procent ma mówić, czego dotyczy: „wygranych
+  meczów” albo „wygranych setów”, z liczbą „9 z 41” pod spodem. Dwa kafle
+  „skuteczność” z różnymi liczbami (22% mecze, 32% sety) myliły (2026-11-29).
 - **Trzy liczby na karcie Startu to mini-kafle z grafiką**: pierścień
   skuteczności, wygrane:przegrane z paskiem zieleń/czerwień, korona MVP (złota,
   gdy MVP > 0). Same cyfry w rzędzie wyglądały blado (uwaga 2026-11-29).
@@ -305,7 +308,8 @@ ekipy. Jeśli ruszasz reguły, przypomnij mu o tym wprost.
   z wagą; najmocniejszy zostaje, reszta rotuje o jeden z każdym nowym
   rozegranym wieczorem (seed = liczba wieczorów). Gdy reguł brak, zapas: fakty
   z sezonu (plusy) i ogólne porady badmintonowe (uwagi). Uwagi mają być
-  konkretne i do zrobienia na korcie, nie oceną. Nazwiska w mianowniku
+  konkretne i do zrobienia na korcie, nie oceną. **Trzecia osoba, bez „Ty”**
+  (panel czyta każdy, także cudzy; prośba 2026-11-29). Nazwiska w mianowniku
   („Trudny rywal: Tomek”), żeby nie odmieniać imion. Do reguł korzysta
   z `setyPrzewagaP` (sety przegrane na przewagi) w rekordzie gracza.
 - **Statystyki gracza to JEDEN panel w całej apce** (`js/staty-gracza.js`,
