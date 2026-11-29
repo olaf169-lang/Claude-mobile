@@ -137,10 +137,10 @@ function kartaSkladu() {
     ${naglowekZPomoca('Kto przyszedł?', 'sklady')}
     <div class="chipy">
       ${GRACZE.map((g) => `
-        <button class="chip ${wybrani.includes(g.id) ? 'wybrany' : ''}" type="button"
+        <button class="chip chip-gracz ${wybrani.includes(g.id) ? 'wybrany' : ''}" type="button"
           data-przelacz="${g.id}" aria-pressed="${wybrani.includes(g.id)}">${g.imie}</button>`).join('')}
       ${Object.keys(szkicGosci).map((id) => `
-        <button class="chip chip-gosc ${wybrani.includes(id) ? 'wybrany' : ''}" type="button"
+        <button class="chip chip-gracz chip-gosc ${wybrani.includes(id) ? 'wybrany' : ''}" type="button"
           data-przelacz="${id}" aria-pressed="${wybrani.includes(id)}">${bez(imieW(udawany, id))}</button>`).join('')}
       <button class="chip chip-dopisz" type="button" id="dopisz-osobe">+ dopisz osobę ${dymek('gosc')}</button>
     </div>

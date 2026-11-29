@@ -183,7 +183,7 @@ function zapytajKimJestes() {
       osobno w deblu i w singlu, a Twój wiersz będzie podświetlony.
       Wyniki i tak może wpisywać każdy.</p>
       <div class="chipy chipy-ja">
-        ${GRACZE.map((g) => `<button class="chip chip-duzy ${g.id === teraz ? 'wybrany' : ''}"
+        ${GRACZE.map((g) => `<button class="chip chip-duzy chip-gracz ${g.id === teraz ? 'wybrany' : ''}"
           type="button" data-wybor-ja="${g.id}">${g.imie}</button>`).join('')}
       </div>`,
   });
@@ -210,6 +210,28 @@ if (!localStorage.getItem(KLUCZ_JA) || !localStorage.getItem(KLUCZ_JA_OK)) {
   }, 1200);
 }
 
+/* Aktualizacje. Na telefonie apka potrafi wisieć w tle całymi dniami i po
+   powrocie NIE ładuje się od nowa, więc nowa wersja nie wchodziła, dopóki ktoś
+   nie zabił apki (zgłoszone 2026-11-29: dalej „Tytuły” po wdrożeniu „Przydomków”).
+   Teraz przy każdym powrocie do apki pytamy o nowy service worker, a gdy nowy
+   przejmie stronę, przeładowujemy ją sami, chyba że ktoś właśnie coś wpisuje
+   albo ma otwarty arkusz: wtedy przeładowanie czeka na wyjście z apki. */
 if ('serviceWorker' in navigator) {
-  window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+  const bylKontroler = Boolean(navigator.serviceWorker.controller);
+  let czeka = false;
+  const zajety = () => document.querySelector('.arkusz-tlo')
+    || document.activeElement?.matches?.('input, select, textarea');
+  const przeladuj = () => {
+    if (!document.hidden && zajety()) { czeka = true; return; }
+    location.reload();
+  };
+  navigator.serviceWorker.addEventListener('controllerchange', () => { if (bylKontroler) przeladuj(); });
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then((rej) => {
+      document.addEventListener('visibilitychange', () => {
+        if (document.hidden && czeka) location.reload();
+        else if (!document.hidden) rej.update().catch(() => {});
+      });
+    }).catch(() => {});
+  });
 }

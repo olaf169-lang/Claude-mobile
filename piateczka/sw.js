@@ -2,7 +2,7 @@
    wyniki w localStorage, więc service worker odpowiada wyłącznie za to, żeby
    w hali bez zasięgu w ogóle dało się ją otworzyć. */
 
-const POLKA = 'piateczka-v42';
+const POLKA = 'piateczka-v43';
 const SZKIELET = [
   './', './index.html', './styles.css', './manifest.webmanifest',
   './js/app.js', './js/dane.js', './js/liczenie.js', './js/elo.js', './js/tytuly.js',
@@ -15,7 +15,9 @@ const SZKIELET = [
 ];
 
 self.addEventListener('install', (e) => {
-  e.waitUntil(caches.open(POLKA).then((c) => c.addAll(SZKIELET)).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(POLKA)
+    .then((c) => c.addAll(SZKIELET.map((u) => new Request(u, { cache: 'reload' }))))
+    .then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', (e) => {
@@ -28,7 +30,10 @@ self.addEventListener('fetch', (e) => {
   const url = new URL(e.request.url);
   if (e.request.method !== 'GET' || url.origin !== location.origin) return;
   e.respondWith(
-    fetch(e.request)
+    // `no-cache`: przeglądarka i tak pyta serwer (304, gdy nic się nie zmieniło),
+    // zamiast podawać plik z własnej pamięci HTTP sprzed publikacji. Nawigacji
+    // nie ruszamy: przepisanie jej żądania psuje obsługę przekierowań.
+    (e.request.mode === 'navigate' ? fetch(e.request) : fetch(e.request, { cache: 'no-cache' }))
       .then((odp) => {
         const kopia = odp.clone();
         caches.open(POLKA).then((c) => c.put(e.request, kopia)).catch(() => {});

@@ -341,6 +341,16 @@ ekipy. Jeśli ruszasz reguły, przypomnij mu o tym wprost.
   (lewa `--zielen`, prawa `--akcent`) z plakietką L/P, a pod spodem stoi słownie
   „Lewa: ... vs prawa: ...”. Pułapka: plakietka miała `background: currentColor`
   przy kolorze tła karty i znikała.
+- **Ludzie na zielono, ustawienia na atramentowo.** Wybrany zawodnik (skład
+  „Kto przyszedł?”, „Kim jesteś?”, sędzia, lewa strona w „Dograj mecz”) ma klasę
+  `.chip-gracz` i zielone wypełnienie; format i zakres zostają w `--akcent`.
+- **Nowa wersja wchodzi sama.** Telefon trzyma PWA w tle i po powrocie jej nie
+  przeładowuje, więc po wdrożeniu ludzie dalej widzieli starą apkę (2026-11-29).
+  `app.js`: przy każdym powrocie do apki `rej.update()`, a gdy nowy service worker
+  przejmie stronę (`controllerchange`), strona sama się przeładowuje; jeśli ktoś
+  coś wpisuje albo ma otwarty arkusz, czeka do wyjścia z apki. `sw.js`: instalacja
+  z `cache: 'reload'`, zwykłe pliki z `cache: 'no-cache'` (nawigacji nie ruszamy).
+  Dalej obowiązuje: każda zmiana plików = podbij `POLKA`.
 - **„Lista Obecności”**: brązowy przydomek za samą frekwencję, dla kogoś, kto
   bywa na min. 80% wieczorów (min. 5) przy skuteczności poniżej 35% i min. 15
   meczach. Hasło to dosłowny cytat użytkownika: „Fajnie że jesteś. Szkoda że
