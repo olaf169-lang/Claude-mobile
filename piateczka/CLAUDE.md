@@ -332,6 +332,12 @@ ekipy. Jeśli ruszasz reguły, przypomnij mu o tym wprost.
 - **Ekran „Tytuły” nazywa się „Przydomki”** (menu dolne, nagłówek, kafel Startu;
   prośba użytkownika 2026-11-29). Trasa `#/tytuly` i nazwy plików bez zmian,
   żeby nie psuć zakładek i linków.
+- **Zaznaczenie ma być widać od razu, w obu motywach.** Wybrany chip (format
+  meczu, skład, zakres tabeli, sędzia, ksywka) jest PEŁNY w kolorze akcentu
+  z ptaszkiem ✓, a nie lekką mgiełką. Mgiełka po przejściu na monochromatyczny
+  akcent przestała się różnić od niewybranego (zgłoszone 2026-11-29). Nowy
+  przełącznik: użyj `.chip.wybrany` albo daj mu równie mocną różnicę (tło + znak),
+  nigdy sam odcień.
 - **„Lista Obecności”**: brązowy przydomek za samą frekwencję, dla kogoś, kto
   bywa na min. 80% wieczorów (min. 5) przy skuteczności poniżej 35% i min. 15
   meczach. Hasło to dosłowny cytat użytkownika: „Fajnie że jesteś. Szkoda że
