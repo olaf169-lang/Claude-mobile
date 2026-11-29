@@ -60,6 +60,7 @@ export function render(kontener, ctx) {
 
     ${coTerazPilne(ctx.wieczory) ? kartaCoTeraz(ctx.wieczory) : ''}
     ${kartaTwojeStaty(ctx.wieczory, ctx.ja, ctx.wybory)}
+    ${kartaGracze(ctx.wieczory, ctx.ja, ctx.wybory)}
     ${coTerazPilne(ctx.wieczory) ? '' : kartaCoTeraz(ctx.wieczory, { kompakt: true })}
     ${kartaCzworki(tabela, ctx.ja)}
     ${boss ? kartaBossa(boss, !aktualny, przydomekGracza(boss.zwyciezca.id, ctx.wieczory, ctx.wybory)) : ''}
@@ -106,6 +107,9 @@ export function render(kontener, ctx) {
 
   kontener.querySelectorAll('[data-staty-tryb]').forEach((el) =>
     el.addEventListener('click', () => staty(ctx.ja, el.dataset.statyTryb)));
+
+  kontener.querySelectorAll('[data-gracz-staty]').forEach((el) =>
+    el.addEventListener('click', () => staty(el.dataset.graczStaty)));
 
   kontener.querySelectorAll('.tabela-skrot [data-gracz]').forEach((el) =>
     el.addEventListener('click', () => staty(el.dataset.gracz)));
@@ -205,11 +209,31 @@ function kartaTwojeStaty(wieczory, ja, wybory) {
     moj: miejsceGracza(sezonowe, t.id, ja),
     forma: ranking(sezonowe, t.id).find((x) => x.id === ja)?.rating,
   }));
-  const liczby = r && r.mecze ? [
-    [`${r.meczeW}:${r.meczeP}`, 'bilans'],
-    [`${Math.round((r.meczeW / r.mecze) * 100)}%`, 'skuteczność'],
-    [String(mvp), mvp === 1 ? 'raz MVP' : 'razy MVP'],
-  ] : null;
+  const skut = r && r.mecze ? Math.round((r.meczeW / r.mecze) * 100) : 0;
+  /* Trzy liczby sezonu jako mini-kafle z grafiką: pierścień skuteczności,
+     pasek wygranych do przegranych, korona MVP. Wcześniej były to same cyfry
+     w rzędzie i wyglądały blado (uwaga użytkownika 2026-11-29). */
+  const OBWOD = 2 * Math.PI * 21;
+  const liczby = r && r.mecze ? `<div class="ty-liczby">
+      <div class="ty-l">
+        <span class="ty-pierscien" role="img" aria-label="Skuteczność ${skut} procent">
+          <svg viewBox="0 0 50 50" aria-hidden="true"><circle cx="25" cy="25" r="21" class="ty-pierscien-tlo"/>
+          <circle cx="25" cy="25" r="21" class="ty-pierscien-pas" stroke-dasharray="${(OBWOD * skut / 100).toFixed(1)} ${OBWOD.toFixed(1)}"/></svg>
+          <b>${skut}%</b>
+        </span>
+        <span class="ty-l-opis">skuteczność</span>
+      </div>
+      <div class="ty-l">
+        <b class="ty-l-wynik"><span class="plus">${r.meczeW}</span><i>:</i><span class="minus">${r.meczeP}</span></b>
+        <span class="ty-l-pasek" aria-hidden="true"><i style="width:${skut}%"></i></span>
+        <span class="ty-l-opis">wygrane : przegrane</span>
+      </div>
+      <div class="ty-l${mvp ? ' ty-l-mvp' : ''}">
+        <span class="ty-l-ikona" aria-hidden="true">👑</span>
+        <b class="ty-l-wynik">${mvp}×</b>
+        <span class="ty-l-opis">MVP wieczoru</span>
+      </div>
+    </div>` : '';
 
   return `<section class="karta karta-ty">
     <div class="ty-gora">
@@ -230,11 +254,38 @@ function kartaTwojeStaty(wieczory, ja, wybory) {
           : `<span class="ty-miejsce ty-brak"><b>·</b></span><span class="ty-tryb-detal">jeszcze nie grasz</span>`}
         </button>`).join('')}
     </div>
-    ${liczby ? `<div class="ty-liczby">${liczby.map(([v, l]) => `<div><b>${v}</b><span>${l}</span></div>`).join('')}</div>` : ''}
+    ${liczby}
     <button class="ty-cta" type="button" data-kafel="staty">
-      <span>Zobacz wszystkie statystyki</span><i aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"
+      <span>Wszystkie statystyki</span><i aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"
         fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></i>
     </button>
+  </section>`;
+}
+
+/** „Statystyki graczy”: pozostała trójka jako kafle. Dotknięcie otwiera ten
+    sam panel co własne statystyki, z podsumowaniem tej osoby (prośba
+    użytkownika 2026-11-29: „ja jako Piąteczka sprawdzam staty Jacka”). */
+function kartaGracze(wieczory, ja, wybory) {
+  const sezonowe = wieczory.filter((w) => !w.towarzyski);
+  const wszyscy = zbierz(sezonowe);
+  const inni = GRACZE.filter((g) => g.id !== ja);
+  return `<section class="karta karta-gracze">
+    <h2 class="karta-tytul">Statystyki graczy <span class="naglowek-nota cichy">dotknij, żeby zobaczyć</span></h2>
+    <div class="gr-kafle">
+      ${inni.map((g) => {
+        const r = wszyscy.get(g.id);
+        const skut = r?.mecze ? Math.round((r.meczeW / r.mecze) * 100) : null;
+        const p = przydomekGracza(g.id, sezonowe, wybory);
+        const m = TRYBY.map((t) => ({ t, m: miejsceGracza(sezonowe, t.id, g.id) }));
+        return `<button class="gr-kafel" type="button" data-gracz-staty="${g.id}" style="--kolor-gracza:${kolorGracza(g.id)}">
+          <span class="gr-godlo">${godlo(p?.id ?? null, { rozmiar: 42 })}</span>
+          <b class="gr-imie">${bez(g.imie)}</b>
+          <span class="gr-miejsca">${m.map(({ t, m: x }) => `<span class="gr-m gr-m-${t.id}"><i>${t.nazwa[0]}</i>${x ? `${x.miejsce}.` : '·'}</span>`).join('')}</span>
+          ${skut !== null ? `<span class="gr-skut"><span class="gr-pasek" aria-hidden="true"><i style="width:${skut}%"></i></span>${skut}%</span>`
+            : '<span class="gr-skut cichy">jeszcze nie grał</span>'}
+        </button>`;
+      }).join('')}
+    </div>
   </section>`;
 }
 

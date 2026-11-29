@@ -22,6 +22,7 @@ import { iskra, kolorGracza } from './wykresy.js';
 import { mojePrzydomki, godlo, historiaMvp, okresy } from './tytuly.js';
 import { wybory as wyboryPrzydomkow } from './baza.js';
 import { listaWyboru, podepnijWybor } from './wybor-przydomka.js';
+import { podsumowanieGracza } from './podsumowanie-gracza.js';
 import { ZDARZENIA, statystykiSezonu, ileSedziowanych, skutecznosc, wskazniki,
   sedziowaneGracza } from './sedzia.js';
 
@@ -268,6 +269,23 @@ function zakladkaPrzydomki(id, trafione, noszonyId, reczny) {
     Za co są pozostałe, zobaczysz w <a href="#/tytuly">Przydomkach</a>.</p>`;
 }
 
+/* ------------------------------------------------------------ podsumowanie */
+
+/** Karta na samej górze panelu: 3 mocne strony i 1-2 rzeczy do poprawy. */
+function kartaPodsumowania(id, wieczory) {
+  const p = podsumowanieGracza(id, wieczory);
+  if (!p) return '';
+  const lista = (l, klasa) => `<ul class="pods-lista ${klasa}">${l.map((x) =>
+    `<li><b>${bez(x.t)}</b><span>${bez(x.d)}</span></li>`).join('')}</ul>`;
+  return `<section class="pods">
+    <h4 class="pods-tytul pods-tytul-plus">Mocne strony</h4>
+    ${lista(p.mocne, 'pods-plus')}
+    <h4 class="pods-tytul pods-tytul-uwaga">Do poprawy</h4>
+    ${lista(p.doPoprawy, 'pods-uwaga')}
+    <p class="pods-nota">Z liczb sezonu. Zmienia się z każdym nowym wieczorem.</p>
+  </section>`;
+}
+
 /* ---------------------------------------------------------------- panel */
 
 /* Jedna przewijana strona zamiast zakładek (wybór użytkownika 2026-11-29):
@@ -302,6 +320,7 @@ export function pokazStatystyki(id, wieczory, { zakladka = 'liczby', tryb = 'raz
         <div><b>${p ? bez(p.nazwa) : 'Bez przydomka'}</b>
         <em>${p ? bez(p.haslo) : 'Jeszcze nic nie wpadło, zagraj kilka meczów'}</em></div>
       </div>
+      ${kartaPodsumowania(id, wieczory)}
       <nav class="st-skroty" aria-label="Sekcje statystyk">
         ${SEKCJE.map((z) => `<button type="button" data-skok="${z.id}">${z.nazwa}${
           z.id === 'przydomki' && trafione.length > 1 ? ` <i>${trafione.length}</i>` : ''}</button>`).join('')}

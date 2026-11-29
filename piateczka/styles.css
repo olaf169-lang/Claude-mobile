@@ -2219,18 +2219,6 @@ button.naglowek-link {
 .ty-podium-1 .ty-miejsce b { color: var(--zloto-jasne); }
 :root[data-motyw="jasny"] .ty-podium-1 .ty-miejsce b { color: var(--zloto); }
 
-.ty-liczby {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  margin: 0 0 14px;
-  padding: 10px 0;
-  border-top: 1px solid var(--kreska);
-  border-bottom: 1px solid var(--kreska);
-}
-.ty-liczby div { display: grid; justify-items: center; gap: 3px; }
-.ty-liczby div + div { border-left: 1px solid var(--kreska); }
-.ty-liczby b { font: 800 19px/1 var(--naglowkowy); font-variant-numeric: tabular-nums; }
-.ty-liczby span { font-size: 11.5px; color: var(--tekst-cichy); }
 
 .ty-cta {
   appearance: none;
@@ -2454,3 +2442,90 @@ button.naglowek-link {
   background: color-mix(in srgb, var(--zloto) 10%, var(--plyta)); }
 .kafel-zloty .kafel-st-v { color: var(--zloto-jasne); }
 :root[data-motyw="jasny"] .kafel-zloty .kafel-st-v { color: var(--zloto); }
+
+/* Start: trzy liczby sezonu jako mini-kafle z grafiką. */
+.ty-liczby { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 0 0 14px; }
+.ty-l {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 6px;
+  padding: 12px 6px 10px;
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--plyta-pelna) 55%, transparent);
+  border: 1px solid var(--kreska);
+  text-align: center;
+  min-width: 0;
+}
+.ty-l-opis { font-size: 11.5px; line-height: 1.2; font-weight: 600; color: var(--tekst-cichy); }
+.ty-l-wynik { font: 800 26px/1 var(--naglowkowy); letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.ty-l-wynik i { font-style: normal; color: var(--tekst-ledwie); margin: 0 1px; }
+.ty-l-pasek { display: block; width: 78%; height: 6px; border-radius: 99px; overflow: hidden;
+  background: color-mix(in srgb, var(--czerwien) 70%, transparent); }
+.ty-l-pasek i { display: block; height: 100%; background: var(--zielen); }
+.ty-pierscien { position: relative; width: 58px; height: 58px; display: grid; place-items: center; }
+.ty-pierscien svg { position: absolute; inset: 0; width: 100%; height: 100%; transform: rotate(-90deg); }
+.ty-pierscien circle { fill: none; stroke-width: 6; }
+.ty-pierscien-tlo { stroke: var(--kreska); }
+.ty-pierscien-pas { stroke: var(--zielen); stroke-linecap: round; }
+.ty-pierscien b { position: relative; font: 800 16px/1 var(--naglowkowy); }
+.ty-l-ikona { font-size: 22px; line-height: 1; filter: grayscale(1) opacity(.5); }
+.ty-l-mvp { border-color: color-mix(in srgb, var(--zloto) 50%, transparent);
+  background: color-mix(in srgb, var(--zloto) 12%, var(--plyta-pelna)); }
+.ty-l-mvp .ty-l-ikona { filter: none; }
+.ty-l-mvp .ty-l-wynik { color: var(--zloto-jasne); }
+:root[data-motyw="jasny"] .ty-l-mvp .ty-l-wynik { color: var(--zloto); }
+
+/* Start: statystyki pozostałych graczy. */
+.karta-gracze .karta-tytul { margin-bottom: 12px; }
+.gr-kafle { display: grid; grid-template-columns: repeat(auto-fit, minmax(96px, 1fr)); gap: 8px; }
+.gr-kafel {
+  appearance: none;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+  padding: 12px 6px 11px;
+  border-radius: 14px;
+  border: 1px solid var(--kreska);
+  border-top: 3px solid var(--kolor-gracza);
+  background: var(--plyta);
+  transition: transform .12s;
+  min-width: 0;
+}
+.gr-kafel:active { transform: scale(.97); }
+.gr-godlo { display: grid; }
+.gr-imie { font: 700 15px/1.1 var(--naglowkowy); }
+.gr-miejsca { display: flex; gap: 8px; font: 800 14px/1 var(--naglowkowy); }
+.gr-m { display: inline-flex; align-items: baseline; gap: 3px; }
+.gr-m i { font: 700 10px/1 var(--naglowkowy); font-style: normal; letter-spacing: .04em; }
+.gr-m-debel i { color: var(--tryb-debel); }
+.gr-m-singiel i { color: var(--tryb-singiel); }
+.gr-skut { display: grid; justify-items: center; gap: 4px; width: 100%; font-size: 12px; font-weight: 700; color: var(--tekst-cichy); }
+.gr-pasek { display: block; width: 70%; height: 5px; border-radius: 99px; background: var(--kreska); overflow: hidden; }
+.gr-pasek i { display: block; height: 100%; background: var(--zielen); }
+
+/* Podsumowanie na górze panelu statystyk. */
+.pods { margin: 0 0 14px; padding: 14px; border-radius: 16px; background: var(--plyta); border: 1px solid var(--kreska); }
+.pods-tytul { display: flex; align-items: center; gap: 8px; margin: 0 0 8px !important; font: 800 12px/1 var(--naglowkowy) !important;
+  letter-spacing: .1em; text-transform: uppercase; color: var(--tekst) !important; }
+.pods-tytul::before { content: ""; width: 8px; height: 8px; border-radius: 50%; }
+.pods-tytul-plus::before { background: var(--zielen); }
+.pods-tytul-uwaga { margin-top: 14px !important; }
+.pods-tytul-uwaga::before { background: var(--ostrzezenie, #E0A030); }
+.pods-lista { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.pods-lista li { display: grid; gap: 2px; padding: 0 0 0 26px; position: relative; }
+.pods-lista li::before {
+  position: absolute; left: 0; top: 1px;
+  width: 18px; height: 18px; border-radius: 6px;
+  display: grid; place-items: center;
+  font: 800 11px/1 var(--zwykly);
+}
+.pods-plus li::before { content: "✓"; background: color-mix(in srgb, var(--zielen) 18%, transparent); color: var(--zielen); }
+.pods-uwaga li::before { content: "→"; background: color-mix(in srgb, #E0A030 20%, transparent); color: #B87A10; }
+:root:not([data-motyw="jasny"]) .pods-uwaga li::before { color: #F0B848; }
+.pods-lista b { font: 700 14.5px/1.25 var(--naglowkowy); }
+.pods-lista span { font-size: 13px; line-height: 1.4; color: var(--tekst-cichy); }
+.pods-nota { margin: 12px 0 0 !important; font-size: 11.5px !important; color: var(--tekst-ledwie); }
