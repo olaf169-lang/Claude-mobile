@@ -299,7 +299,7 @@ ekipy. Jeśli ruszasz reguły, przypomnij mu o tym wprost.
 - **Statystyki gracza to JEDEN panel w całej apce** (`js/staty-gracza.js`,
   `pokazStatystyki(id, wieczory, { zakladka })`). Otwiera się z karty „Twoje
   statystyki” na górze Startu, ze skrótu tabeli, z pełnej tabeli i z rankingu
-  Formy (ten od razu na zakładce „Forma”).
+  Formy (ten od razu na sekcji „Forma”).
   Powód: liczby były w trzech miejscach pod trzema nazwami (Wyniki, Forma,
   Twoje staty), ludzie się gubili (2026-11-28 i 2026-11-29). Nazewnictwo w całej
   apce: „statystyki” (nie „staty”), „Forma” = ELO. **Jak dokładasz gdzieś listę
@@ -319,21 +319,20 @@ ekipy. Jeśli ruszasz reguły, przypomnij mu o tym wprost.
   z `SEZON.wolne`. „Na żywo” jest ZIELONE, nie złote. Regresja:
   `node piateczka/narzedzia/test-co-teraz.mjs` podstawia datę i przechodzi przez
   wszystkie stany.
-- **Panel statystyk ma cztery zakładki: Liczby / Forma / Rywale / Przydomki.**
-  Nagłówek z godłem stoi nad nimi. „Liczby” to jedna tabela z kolumnami
-  DEBEL / SINGIEL / RAZEM (wybór użytkownika: trzy kolumny obok siebie, „statystyk
-  możliwie jak najwięcej w czytelny sposób”), w sekcjach Tabela, Mecze, Sety,
-  Punkty, Serie, Obecność i tytuły. Miejsce i Forma tylko dla trybów (dla „razem”
-  nie ma tabeli), MVP i Gracz Miesiąca tylko w „razem”. Etykiety krótkie, żeby
-  mieściły się w jednej linii na telefonie; wyjaśnienia mniej oczywistych wierszy
-  są w nocie pod tabelą. „Forma”: ELO obu trybów z iskrą, miejscem, zmianą,
-  serią, maksimum i minimum, plus krzywa wieczoru. „Rywale”: przeciwnicy znów
-  w trzech kolumnach, partnerzy z debla. Po wyborze przydomka arkusz rysuje się
-  od nowa i WRACA na zakładkę „Przydomki”.
-- **W panelu statystyk najpierw liczby, przydomki na końcu.** „Liczby” pokazują
-  domyślnie tylko wiersze `glowny: true` (9 sztuk), resztę odsłania przycisk
-  „Pokaż wszystkie statystyki +N”. Objaśnienia i sędziowanie siedzą w zwijanych
-  `<details>`, żeby panel nie był ścianą tekstu (prośba użytkownika 2026-11-29).
+- **Panel statystyk to JEDNA przewijana strona z kafelkami** (wybór użytkownika
+  2026-11-29, po tym, jak tabela 3-kolumnowa z ukrytymi wierszami „źle się
+  czytała” i nie było widać, że coś jest schowane). Kolejno sekcje Liczby, Forma,
+  Rywale, Przydomki; na górze przyklejony pasek skrótów (`.st-skroty`), który
+  przewija do sekcji i podświetla bieżącą. W Liczbach przełącznik Razem / Debel /
+  Singiel (wybrany w kolorze trybu) i karty tematyczne: Mecze, Sety, Punkty,
+  Serie, Obecność, Z sędziowania. Kafel = duża liczba, etykieta, krótka
+  podpowiedź; procenty z paskiem. Na górze w trybie miejsce i Forma, w „razem”
+  MVP i Gracz Miesiąca (złoty kafel tylko, gdy jest czym się chwalić).
+  **Nic nie chowamy pod przyciskiem rozwijania**: to właśnie nie działało.
+  `pokazStatystyki(id, wieczory, { zakladka, tryb })`: `zakladka` przewija do
+  sekcji, `tryb` wybiera kafle (Start i Tabela przekazują swój tryb).
+  Arkusz daje fokus przyciskowi z `preventScroll`, bo inaczej długi arkusz
+  otwierał się na samym dole.
 - **Krzywa wieczoru** (`krzywaWieczoru` w `liczenie.js`): skuteczność w pierwszej
   i drugiej połowie wieczoru, z wieczorów o min. 4 dogranych meczach. Świadomie
   NIE liczy się do niczego, to ciekawostka, i zawsze pokazuje próbkę („5 z 12”),
@@ -406,7 +405,7 @@ ekipy. Jeśli ruszasz reguły, przypomnij mu o tym wprost.
 | `js/zamek.js` | kod administratora do zapisanych wieczorów |
 | `js/sedzia.js` | katalog zdarzeń, bilanse zagrań, parser polskiej transkrypcji |
 | `js/ekran-sedzia.js` | ekran sędziego: klikanie, dyktowanie, podgląd parsera |
-| `js/staty-gracza.js` | Jeden panel statystyk gracza (Liczby / Forma / Rywale / Przydomki) dla całej apki |
+| `js/staty-gracza.js` | Jeden panel statystyk gracza dla całej apki: jedna strona, skróty sekcji, kafle |
 | `js/tytuly.js` | Gracz Miesiąca, przydomki (3 poziomy, per-gracz), godła SVG z gradientem |
 | `js/wybor-przydomka.js` | wspólny wybór noszonego przydomka (lista + podpięcie) |
 | `js/pomoc.js` | **wszystkie** teksty regulaminu |
