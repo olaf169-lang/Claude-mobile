@@ -295,9 +295,9 @@ ekipy. Jeśli ruszasz reguły, przypomnij mu o tym wprost.
   Zastąpiła „Twoje miejsce” i kafel „Twoje statystyki” w menu. Bez ksywki prosi
   o nią w tym samym miejscu.
 - **Statystyki gracza to JEDEN panel w całej apce** (`js/staty-gracza.js`,
-  `pokazStatystyki(id, wieczory, { zakladka })`). Otwiera się z kafla „Twoje
-  statystyki” na Starcie (szeroki, pierwszy), z karty „Twoje miejsce”, ze skrótu
-  tabeli, z pełnej tabeli i z rankingu Formy (ten od razu na zakładce „Forma”).
+  `pokazStatystyki(id, wieczory, { zakladka })`). Otwiera się z karty „Twoje
+  statystyki” na górze Startu, ze skrótu tabeli, z pełnej tabeli i z rankingu
+  Formy (ten od razu na zakładce „Forma”).
   Powód: liczby były w trzech miejscach pod trzema nazwami (Wyniki, Forma,
   Twoje staty), ludzie się gubili (2026-11-28 i 2026-11-29). Nazewnictwo w całej
   apce: „statystyki” (nie „staty”), „Forma” = ELO. **Jak dokładasz gdzieś listę
