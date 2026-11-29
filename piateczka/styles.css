@@ -2334,3 +2334,123 @@ button.naglowek-link {
 .staty-objasnienia > p, .staty-objasnienia > .statystyki, .staty-objasnienia > ul { margin: 0 0 12px; font-size: 13px; line-height: 1.5; color: var(--tekst-cichy); }
 .staty-objasnienia .pomoc-nota { margin-bottom: 12px; }
 .staty-nota { margin: 8px 0 0; font-size: 12.5px; line-height: 1.45; color: var(--tekst-cichy); }
+
+/* ==========================================================================
+   Panel statystyk, wersja z kafelkami (2026-11-29). Jedna przewijana strona:
+   przyklejone skróty sekcji, przełącznik trybu, karty tematyczne z dużymi
+   liczbami. Zasada: liczba jest największa, etykieta pod nią, podpowiedź
+   najmniejsza. Kolor tylko tam, gdzie coś znaczy (plus, minus, zaszczyt).
+   ========================================================================== */
+.st-naglowek { display: flex; align-items: center; gap: 12px; margin: 0 0 12px; }
+.st-naglowek > div { display: grid; gap: 2px; min-width: 0; }
+.st-naglowek b { font: 700 16px/1.2 var(--naglowkowy); }
+.st-naglowek em { font-style: normal; font-size: 12.5px; line-height: 1.35; color: var(--tekst-cichy); }
+
+.st-skroty {
+  position: sticky;
+  top: -10px;
+  z-index: 3;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4px;
+  margin: 0 -18px;
+  padding: 8px 18px;
+  background: color-mix(in srgb, var(--plyta-pelna) 92%, transparent);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--kreska);
+}
+.st-skroty button {
+  appearance: none;
+  border: 0;
+  border-radius: 10px;
+  padding: 9px 2px;
+  background: transparent;
+  color: var(--tekst-cichy);
+  font: 700 13px/1 var(--naglowkowy);
+  cursor: pointer;
+  white-space: nowrap;
+}
+.st-skroty button[aria-current="true"] { background: var(--akcent); color: var(--na-akcencie); }
+.st-skroty i { font-style: normal; font-size: 10.5px; opacity: .8; }
+
+.st-sekcja { padding-top: 18px; }
+.st-sekcja + .st-sekcja { margin-top: 10px; border-top: 1px solid var(--kreska); }
+.st-sekcja-tytul { margin: 0 0 12px; font: 800 20px/1.1 var(--naglowkowy); letter-spacing: -.01em; }
+
+/* Razem / Debel / Singiel. Kolor trybu na wybranym, żeby od razu było
+   widać, które liczby się czyta. */
+.tryby-st {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4px;
+  padding: 4px;
+  margin-bottom: 12px;
+  border-radius: 14px;
+  background: var(--plyta);
+  border: 1px solid var(--kreska);
+}
+.tryb-st {
+  appearance: none;
+  border: 0;
+  border-radius: 10px;
+  min-height: 42px;
+  background: transparent;
+  color: var(--tekst-cichy);
+  font: 700 14.5px/1 var(--naglowkowy);
+  cursor: pointer;
+}
+.tryb-st[aria-selected="true"] { color: var(--na-akcencie); background: var(--akcent); box-shadow: var(--cien); }
+.tryb-st-debel[aria-selected="true"] { background: var(--tryb-debel); color: #fff; }
+.tryb-st-singiel[aria-selected="true"] { background: var(--tryb-singiel); color: #fff; }
+:root:not([data-motyw="jasny"]) .tryb-st-debel[aria-selected="true"],
+:root:not([data-motyw="jasny"]) .tryb-st-singiel[aria-selected="true"] { color: #0A1628; }
+
+.grupa-st-gora { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 14px; }
+.grupa-st-gora .kafel-st { padding: 14px 12px; }
+.grupa-st-gora .kafel-st-v { font-size: 30px; }
+
+.grupa-st { margin-bottom: 14px; }
+.grupa-st-tytul {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0 0 8px !important;
+  font: 800 12px/1 var(--naglowkowy) !important;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--tekst) !important;
+}
+.grupa-st-tytul span { font-size: 15px; letter-spacing: 0; }
+.grupa-st-tytul small { font: 500 11px/1 var(--zwykly); letter-spacing: 0; text-transform: none; color: var(--tekst-cichy); }
+.grupa-st-kafle { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+
+.kafel-st {
+  display: grid;
+  align-content: start;
+  gap: 4px;
+  padding: 12px;
+  border-radius: 14px;
+  background: var(--plyta);
+  border: 1px solid var(--kreska);
+  min-width: 0;
+}
+.kafel-st-szeroki { grid-column: 1 / -1; }
+.kafel-st-v {
+  font: 800 24px/1.05 var(--naglowkowy);
+  letter-spacing: -.01em;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.kafel-st-v small { font: 600 13px/1 var(--zwykly); color: var(--tekst-cichy); letter-spacing: 0; }
+.kafel-st-v small.plus { color: var(--zielen); }
+.kafel-st-v small.minus { color: var(--czerwien); }
+.kafel-st-l { font-size: 12.5px; font-weight: 600; color: var(--tekst-cichy); }
+.kafel-st-h { font-style: normal; font-size: 11.5px; line-height: 1.3; color: var(--tekst-ledwie); }
+.kafel-st-pasek { display: block; height: 6px; margin-top: 2px; border-radius: 99px; background: var(--kreska); overflow: hidden; }
+.kafel-st-pasek i { display: block; height: 100%; border-radius: inherit; background: var(--zielen); }
+.kafel-plus .kafel-st-v { color: var(--zielen); }
+.kafel-minus .kafel-st-v { color: var(--czerwien); }
+.kafel-zloty { border-color: color-mix(in srgb, var(--zloto) 55%, transparent);
+  background: color-mix(in srgb, var(--zloto) 10%, var(--plyta)); }
+.kafel-zloty .kafel-st-v { color: var(--zloto-jasne); }
+:root[data-motyw="jasny"] .kafel-zloty .kafel-st-v { color: var(--zloto); }

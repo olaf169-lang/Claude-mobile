@@ -97,7 +97,7 @@ export function render(kontener, ctx) {
 
   /* Statystyki otwiera karta „Twoje statystyki” na górze (kafle trybów
      i duży przycisk) oraz wiersz skrótu tabeli. */
-  const staty = (id) => pokazStatystyki(id, ctx.wieczory);
+  const staty = (id, tryb) => pokazStatystyki(id, ctx.wieczory, { tryb });
 
   kontener.querySelector('[data-kafel="staty"]')?.addEventListener('click', () => {
     if (ctx.ja) staty(ctx.ja);
@@ -105,7 +105,7 @@ export function render(kontener, ctx) {
   });
 
   kontener.querySelectorAll('[data-staty-tryb]').forEach((el) =>
-    el.addEventListener('click', () => staty(ctx.ja)));
+    el.addEventListener('click', () => staty(ctx.ja, el.dataset.statyTryb)));
 
   kontener.querySelectorAll('.tabela-skrot [data-gracz]').forEach((el) =>
     el.addEventListener('click', () => staty(el.dataset.gracz)));

@@ -57,7 +57,9 @@ export function arkusz({ tytul, tresc, stopka = '' }) {
     if (e.target === arkuszEl || e.target.closest('[data-zamknij]')) zamknijArkusz();
   });
   document.addEventListener('keydown', naEscape);
-  arkuszEl.querySelector('[data-zamknij]')?.focus();
+  // Bez przewijania: długi arkusz (statystyki) otwierał się na samym dole,
+  // bo przeglądarka przewijała do przycisku, który dostawał fokus.
+  arkuszEl.querySelector('[data-zamknij]')?.focus({ preventScroll: true });
   const el = arkuszEl;
   return { el, zamknij: zamknijArkusz };
 }
