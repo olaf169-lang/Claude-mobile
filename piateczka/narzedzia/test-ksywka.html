@@ -33,17 +33,17 @@ f.onload=async()=>{
   await sleep(600);
   log('2) po wyborze arkusz zamkniety: '+(d.querySelector('.arkusz')?'NIE':'TAK'));
   log('   pp:ja-potwierdzone = '+localStorage.getItem('pp:ja-potwierdzone'));
-  const karta=d.querySelector('.karta-moje');
-  log('   karta "Twoje miejsce" jest: '+(karta?'TAK':'NIE'));
+  const karta=d.querySelector('.karta-ty .ty-tryby');
+  log('   karta "Twoje statystyki" jest: '+(karta?'TAK':'NIE'));
   // teraz klikamy "zmien"
   d.querySelector('[data-zmien-ja]').click();
   await sleep(500);
   log('3) po kliknieciu "zmien" arkusz otwarty: '+(d.querySelector('.arkusz')?'TAK':'NIE'));
-  log('   karta "Twoje miejsce" NADAL jest: '+(d.querySelector('.karta-moje')?'TAK':'NIE'));
+  log('   karta "Twoje statystyki" NADAL jest: '+(d.querySelector('.karta-ty .ty-tryby')?'TAK':'NIE'));
   // zmieniamy na innego
   d.querySelector('[data-wybor-ja="jacek"]').click();
   await sleep(600);
-  const nota=d.querySelector('.karta-moje .naglowek-nota');
+  const nota=d.querySelector('.karta-ty .ty-imie');
   log('4) po zmianie karta pokazuje: '+(nota?nota.textContent.trim():'brak'));
   log('   pp:ja = '+localStorage.getItem('pp:ja'));
   log('GOTOWE');
