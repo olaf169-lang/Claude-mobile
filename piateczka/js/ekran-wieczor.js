@@ -672,9 +672,13 @@ function dograjMecz(wieczor, ctx) {
     const ok = strony.a.length >= 1 && strony.b.length >= 1
       && strony.a.length === strony.b.length;
     przycisk.disabled = !ok;
+    // Kto po której stronie, słowami: sam kolor chipa to za mało.
+    const imiona = (ids) => (ids.length ? ids.map((id) => bez(imieW(wieczor, id))).join(' + ') : '·');
+    const sklady = strony.a.length || strony.b.length
+      ? `<span class="podglad-strony">Lewa: <b>${imiona(strony.a)}</b> vs prawa: <b>${imiona(strony.b)}</b></span>` : '';
     podglad.innerHTML = ok
-      ? `<b>${strony.a.length === 1 ? 'Singiel' : 'Debel'}</b> · ${opisFormatu(format)}`
-      : 'Wybierz tyle samo osób po obu stronach.';
+      ? `<b>${strony.a.length === 1 ? 'Singiel' : 'Debel'}</b> · ${opisFormatu(format)}${sklady}`
+      : `Wybierz tyle samo osób po obu stronach.${sklady}`;
   }
   rysuj();
 
