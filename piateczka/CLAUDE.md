@@ -216,7 +216,7 @@ ekipy. Jeśli ruszasz reguły, przypomnij mu o tym wprost.
   (np. „Zapisz wieczór”, „wynik wieczoru”, „wieczór towarzyski”) też zostaje,
   bo to co innego niż pozycja menu.
 - **Noszony przydomek można wybrać ręcznie i jest to WSPÓLNE.** Gdy gracz łapie
-  się na kilka, sam wskazuje, który nosi (karta gracza na „Tytuły” i wiersz
+  się na kilka, sam wskazuje, który nosi (karta gracza na „Przydomkach” i wiersz
   w tabeli, komponent `js/wybor-przydomka.js`). Wybór leci do wszystkich przez
   nowy dokument `piateczkaUstawienia/przydomki` (mapa id gracza -> id przydomka),
   obsługiwany w `baza.js` (`wybory()`, `zapiszWybor()`), z kopią w localStorage.
@@ -292,14 +292,14 @@ ekipy. Jeśli ruszasz reguły, przypomnij mu o tym wprost.
   medal 🥇🥈🥉 tylko za pierwsze trzy miejsca, miejsca liczone wśród tych,
   którzy w danym trybie zagrali (`r.mecze > 0`), czyli tak samo jak w tabelach.
   Złoto zostaje przy pierwszym miejscu, srebro i brąz mają samą ramkę.
-- **Statystyki gracza otwiera się z CZTERECH miejsc**, nie tylko z wiersza
-  pełnej tabeli: kafel „Twoje staty” w menu Startu (szeroki, pierwszy), własny
-  kafel „Twoje miejsce”, wiersz skrótu tabeli na Starcie i wiersz pełnej tabeli.
-  Powód: ludzie nie trafiali do tych statystyk i myśleli, że są widoczne tylko
-  dla autora (zgłoszone 2026-11-28). Wejściem jest `pokazStatystyki(id,
-  wieczory, tryb)` eksportowane z `ekran-tabela.js`, które samo dolicza sobie
-  klasyfikację. **Jak dokładasz gdzieś listę graczy, zrób ją klikalną tym
-  samym wejściem**, bo niespójność (tu klikalne, tam nie) była osobną skargą.
+- **Statystyki gracza to JEDEN panel w całej apce** (`js/staty-gracza.js`,
+  `pokazStatystyki(id, wieczory, { zakladka })`). Otwiera się z kafla „Twoje
+  statystyki” na Starcie (szeroki, pierwszy), z karty „Twoje miejsce”, ze skrótu
+  tabeli, z pełnej tabeli i z rankingu Formy (ten od razu na zakładce „Forma”).
+  Powód: liczby były w trzech miejscach pod trzema nazwami (Wyniki, Forma,
+  Twoje staty), ludzie się gubili (2026-11-28 i 2026-11-29). Nazewnictwo w całej
+  apce: „statystyki” (nie „staty”), „Forma” = ELO. **Jak dokładasz gdzieś listę
+  graczy, zrób ją klikalną tym samym wejściem.**
 - **Start otwiera się od „co teraz”, nie od banera.** Duży nagłówek
   (powitanie + „Jak to działa”) jest tylko przy PIERWSZYM uruchomieniu; od
   następnego zwija się do jednej linijki (`pp:hero-zwiniety`). Stan czytany jest
@@ -311,18 +311,25 @@ ekipy. Jeśli ruszasz reguły, przypomnij mu o tym wprost.
   z `SEZON.wolne`. „Na żywo” jest ZIELONE, nie złote. Regresja:
   `node piateczka/narzedzia/test-co-teraz.mjs` podstawia datę i przechodzi przez
   wszystkie stany.
-- **Panel statystyk ma trzy zakładki: Wyniki / Rywale / Przydomki.** Nagłówek
-  z godłem stoi nad nimi. „Rywale” pokazują, dla jakiego trybu liczony jest
-  bilans, bo partnerów i rywali bierze się z trybu, z którego panel otwarto.
-  Po wyborze przydomka arkusz rysuje się od nowa i WRACA na zakładkę
-  „Przydomki” (`szczegoly(..., 'przydomki')`), inaczej wybór wyglądałby, jakby
-  nic się nie stało.
-- **W panelu statystyk najpierw STATY, przydomki na końcu.** Kto klika „Twoje
-  staty”, ma zobaczyć wyniki od razu, a nie przewijać listę przydomków.
+- **Panel statystyk ma cztery zakładki: Liczby / Forma / Rywale / Przydomki.**
+  Nagłówek z godłem stoi nad nimi. „Liczby” to jedna tabela z kolumnami
+  DEBEL / SINGIEL / RAZEM (wybór użytkownika: trzy kolumny obok siebie, „statystyk
+  możliwie jak najwięcej w czytelny sposób”), w sekcjach Tabela, Mecze, Sety,
+  Punkty, Serie, Obecność i tytuły. Miejsce i Forma tylko dla trybów (dla „razem”
+  nie ma tabeli), MVP i Gracz Miesiąca tylko w „razem”. Etykiety krótkie, żeby
+  mieściły się w jednej linii na telefonie; wyjaśnienia mniej oczywistych wierszy
+  są w nocie pod tabelą. „Forma”: ELO obu trybów z iskrą, miejscem, zmianą,
+  serią, maksimum i minimum, plus krzywa wieczoru. „Rywale”: przeciwnicy znów
+  w trzech kolumnach, partnerzy z debla. Po wyborze przydomka arkusz rysuje się
+  od nowa i WRACA na zakładkę „Przydomki”.
+- **W panelu statystyk najpierw liczby, przydomki na końcu.**
 - **Krzywa wieczoru** (`krzywaWieczoru` w `liczenie.js`): skuteczność w pierwszej
   i drugiej połowie wieczoru, z wieczorów o min. 4 dogranych meczach. Świadomie
   NIE liczy się do niczego, to ciekawostka, i zawsze pokazuje próbkę („5 z 12”),
   bo przy tych liczbach łatwo o nadinterpretację.
+- **Ekran „Tytuły” nazywa się „Przydomki”** (menu dolne, nagłówek, kafel Startu;
+  prośba użytkownika 2026-11-29). Trasa `#/tytuly` i nazwy plików bez zmian,
+  żeby nie psuć zakładek i linków.
 - **„Lista Obecności”**: brązowy przydomek za samą frekwencję, dla kogoś, kto
   bywa na min. 80% wieczorów (min. 5) przy skuteczności poniżej 35% i min. 15
   meczach. Hasło to dosłowny cytat użytkownika: „Fajnie że jesteś. Szkoda że
@@ -369,6 +376,7 @@ ekipy. Jeśli ruszasz reguły, przypomnij mu o tym wprost.
 | `js/zamek.js` | kod administratora do zapisanych wieczorów |
 | `js/sedzia.js` | katalog zdarzeń, bilanse zagrań, parser polskiej transkrypcji |
 | `js/ekran-sedzia.js` | ekran sędziego: klikanie, dyktowanie, podgląd parsera |
+| `js/staty-gracza.js` | Jeden panel statystyk gracza (Liczby / Forma / Rywale / Przydomki) dla całej apki |
 | `js/tytuly.js` | Gracz Miesiąca, przydomki (3 poziomy, per-gracz), godła SVG z gradientem |
 | `js/wybor-przydomka.js` | wspólny wybór noszonego przydomka (lista + podpięcie) |
 | `js/pomoc.js` | **wszystkie** teksty regulaminu |

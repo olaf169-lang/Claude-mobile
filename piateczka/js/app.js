@@ -26,7 +26,7 @@ const EKRANY = {
   'wieczor':   { modul: wieczor,   nazwa: 'Gra' },
   'tabela':    { modul: tabela,    nazwa: 'Tabela' },
   'elo':       { modul: elo,       nazwa: 'Forma' },
-  'tytuly':    { modul: tytuly,    nazwa: 'Tytuły' },
+  'tytuly':    { modul: tytuly,    nazwa: 'Przydomki' },
   'kalendarz': { modul: kalendarz, nazwa: 'Kalendarz' },
   'zasady':    { modul: zasady,    nazwa: 'Zasady' },
   'podsumowanie': { modul: podsumowanie, nazwa: 'Podsumowanie' },

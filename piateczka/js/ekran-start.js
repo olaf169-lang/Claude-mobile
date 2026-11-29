@@ -11,13 +11,14 @@ import { naglowekZPomoca, dymek } from './pomoc.js';
 import { bez, odmianaWygranych, odmiana } from './ui.js';
 import { kolorGracza } from './wykresy.js';
 import { zapros } from './pochwal.js';
-import { pokazStatystyki } from './ekran-tabela.js';
+import { pokazStatystyki } from './staty-gracza.js';
+import { ranking } from './elo.js';
 
 const KAFELKI = [
-  { akcja: 'staty',      ikona: '📈', nazwa: 'Twoje staty', opis: 'Bilans, pary, rywale' },
+  { akcja: 'staty',      ikona: '📈', nazwa: 'Twoje statystyki', opis: 'Liczby, Forma, rywale, przydomki' },
   { href: '#/tabela',    ikona: '📊', nazwa: 'Tabela',    opis: 'Debel i singiel osobno' },
   { href: '#/elo',       ikona: '🏸', nazwa: 'Forma',     opis: 'Krzywa i seria zwycięstw' },
-  { href: '#/tytuly',    ikona: '🏆', nazwa: 'Tytuły',    opis: 'MVP, Gracz Miesiąca, Puchar' },
+  { href: '#/tytuly',    ikona: '🏆', nazwa: 'Przydomki', opis: 'MVP, Gracz Miesiąca, Puchar' },
   { href: '#/kalendarz', ikona: '📅', nazwa: 'Kalendarz', opis: 'Terminy i wyniki' },
   { href: '#/zasady',    ikona: '📖', nazwa: 'Zasady',    opis: 'Jak to działa' },
   { href: '#/sedzia',    ikona: '🎙', nazwa: 'Sędzia',    opis: 'Zliczaj zagrania w meczu' },
@@ -107,7 +108,7 @@ export function render(kontener, ctx) {
   /* Statystyki da się teraz otworzyć z trzech miejsc: z kafelka w menu,
      z własnego kafla „Twoje miejsce” i z wiersza skrótu tabeli. Wcześniej
      wejście było tylko z pełnej tabeli i ludzie go nie znajdowali. */
-  const staty = (id, tryb) => pokazStatystyki(id, ctx.wieczory, tryb ?? trybSkrotu);
+  const staty = (id) => pokazStatystyki(id, ctx.wieczory);
 
   kontener.querySelector('[data-kafel="staty"]')?.addEventListener('click', () => {
     if (ctx.ja) staty(ctx.ja);
@@ -115,7 +116,7 @@ export function render(kontener, ctx) {
   });
 
   kontener.querySelectorAll('[data-staty-tryb]').forEach((el) =>
-    el.addEventListener('click', () => staty(ctx.ja, el.dataset.statyTryb)));
+    el.addEventListener('click', () => staty(ctx.ja)));
 
   kontener.querySelectorAll('.tabela-skrot [data-gracz]').forEach((el) =>
     el.addEventListener('click', () => staty(el.dataset.gracz)));
@@ -180,14 +181,16 @@ const MEDALE = { 1: '🥇', 2: '🥈', 3: '🥉' };
     telefonie jest inne. Miejsca liczone wśród tych, którzy w danym trybie
     w ogóle zagrali, czyli tak samo jak w tabelach. */
 function kartaMojeMiejsce(wieczory, ja) {
-  const kafle = TRYBY.map((t) => ({ id: t.id, nazwa: t.nazwa, moj: miejsceGracza(wieczory, t.id, ja) }));
+  const sezonowe = wieczory.filter((w) => !w.towarzyski);
+  const kafle = TRYBY.map((t) => ({ id: t.id, nazwa: t.nazwa, moj: miejsceGracza(wieczory, t.id, ja),
+    forma: ranking(sezonowe, t.id).find((r) => r.id === ja)?.rating }));
 
   return `<section class="karta karta-moje">
     <h2 class="karta-tytul">Twoje miejsce
       <span class="naglowek-nota cichy">${bez(gracz(ja).imie)}</span>
       <button class="naglowek-link" type="button" data-zmien-ja>zmień</button></h2>
     <div class="moje-kafle">
-      ${kafle.map(({ id, nazwa, moj }) => `
+      ${kafle.map(({ id, nazwa, moj, forma }) => `
         <button class="moje-kafel${moj && moj.miejsce <= 3 ? ` moje-podium-${moj.miejsce}` : ''}"
           type="button" data-staty-tryb="${id}" title="Pokaż swoje statystyki">
           <span class="moje-tryb">${nazwa}</span>
@@ -195,7 +198,7 @@ function kartaMojeMiejsce(wieczory, ja) {
               ${MEDALE[moj.miejsce] ? `<span class="moje-medal" aria-hidden="true">${MEDALE[moj.miejsce]}</span>` : ''}
               <b>${moj.miejsce}</b><em>z ${moj.ilu}</em>${strzalka(moj.zmiana)}
             </span>
-            <span class="moje-detal cichy">${moj.meczeW} ${odmianaWygranych(moj.meczeW)}</span>`
+            <span class="moje-detal cichy">${moj.meczeW} ${odmianaWygranych(moj.meczeW)} · Forma ${forma}</span>`
           : `<span class="moje-pozycja moje-brak">·</span>
              <span class="moje-detal cichy">jeszcze nie grasz</span>`}
           <span class="moje-wiecej">statystyki ›</span>
