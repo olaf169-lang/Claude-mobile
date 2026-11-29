@@ -11,6 +11,7 @@ import { TRYBY } from './liczenie.js';
 import { naglowekZPomoca, dymek } from './pomoc.js';
 import { zeZnakiem, klasaSalda } from './ui.js';
 import { linie, podepnijKrzyzyk, kolorGracza } from './wykresy.js';
+import { pokazStatystyki } from './staty-gracza.js';
 
 let tryb = 'debel';
 
@@ -54,7 +55,7 @@ export function render(kontener, ctx) {
         ${lista.map((r) => {
           const poziom = poziomFormy(r.dokladny);
           const znak = znaczekSerii(r.seria);
-          return `<li class="wiersz">
+          return `<li class="wiersz" data-gracz="${r.id}" tabindex="0" role="button">
             <span class="miejsce">${r.miejsce}</span>
             <span class="kropka-serii" style="background:${kolorGracza(r.id)}" aria-hidden="true"></span>
             <span class="wiersz-glowna">
@@ -67,7 +68,7 @@ export function render(kontener, ctx) {
         }).join('')}
       </ol>
       <p class="wskazowka">Znaczek przy nazwisku to seria zwycięstw ${dymek('seria')}, pokazuje się
-      od dwóch wygranych z rzędu.</p>
+      od dwóch wygranych z rzędu. Dotknij gracza, żeby zobaczyć jego statystyki.</p>
     </section>
 
     ${jestWykres ? `<section class="karta">
@@ -101,6 +102,10 @@ export function render(kontener, ctx) {
 
   kontener.querySelectorAll('[data-tryb]').forEach((el) =>
     el.addEventListener('click', () => { tryb = el.dataset.tryb; ctx.odswiez(); }));
+
+  // Wiersz rankingu otwiera ten sam panel co tabela, od razu na zakładce Forma.
+  kontener.querySelectorAll('.tabela-elo [data-gracz]').forEach((el) =>
+    el.addEventListener('click', () => pokazStatystyki(el.dataset.gracz, ctx.wieczory, { zakladka: 'forma' })));
 
   if (jestWykres) {
     podepnijKrzyzyk(kontener.querySelector('.wykres'), serie, etykiety, kontener);

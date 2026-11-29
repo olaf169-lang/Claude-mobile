@@ -1790,6 +1790,9 @@ button.naglowek-link {
 .zakladka-panel[hidden] { display: none; }
 .zakladka-tryb { margin: 10px 0 0; font-size: 12px; color: var(--tekst-cichy); }
 .zakladka-tryb b { color: var(--tekst); }
+.zakladki-4 { grid-template-columns: repeat(4, 1fr); }
+.zakladki-4 .zakladka { font-size: 12px; padding-left: 1px; padding-right: 1px; white-space: nowrap; letter-spacing: -.01em; }
+.zakladki-4 .zakladka i { padding: 1px 4px; margin-left: 1px; }
 
 /* Krzywa wieczoru: dwa kafle, początek i koniec grania. Kolor tylko wtedy,
    gdy różnica jest wyraźna, żeby szum nie udawał trendu. */
@@ -2089,3 +2092,36 @@ button.naglowek-link {
 /* Przycisk tuż pod rzędem chipów przyklejał się do nich, brakowało oddechu
    po tym, jak opis układu meczów przeniósł się na kartę „W co gracie?". */
 .chipy + .btn.szeroki { margin-top: 14px; }
+
+/* Statystyki gracza: jedna tabela Debel / Singiel / Razem. Etykieta po lewej,
+   trzy wąskie kolumny cyfr wyrównane do prawej, żeby dało się czytać w pionie.
+   Sekcje (Mecze, Sety, Punkty...) jako cienkie paski, nie osobne karty. */
+.staty-3 { width: 100%; border-collapse: collapse; margin: 12px 0 4px; font-size: 13.5px;
+  font-variant-numeric: tabular-nums; }
+.staty-3 th, .staty-3 td { padding: 6px 4px; }
+.staty-3 thead th { font: 700 11px/1 var(--naglowkowy); text-transform: uppercase;
+  letter-spacing: .04em; color: var(--tekst-ledwie); text-align: right; padding-bottom: 8px; }
+.staty-3 thead th.kol-debel { color: var(--tryb-debel); }
+.staty-3 thead th.kol-singiel { color: var(--tryb-singiel); }
+.staty-3 tbody th { text-align: left; font-weight: 500; color: var(--tekst-cichy); }
+.staty-3 td { text-align: right; white-space: nowrap; width: 21%; font-weight: 600; }
+.staty-3 td small { font-size: 10.5px; font-weight: 500; color: var(--tekst-cichy); }
+.staty-3 td small.plus, .staty-3 td small.minus { font-weight: 700; }
+.staty-3 td small.plus { color: var(--zielen); }
+.staty-3 td small.minus { color: var(--czerwien); }
+.staty-3 tbody tr + tr { border-top: 1px solid var(--kreska); }
+.staty-3 .staty-sekcja th { padding: 14px 4px 4px; font: 700 11px/1 var(--naglowkowy);
+  text-transform: uppercase; letter-spacing: .06em; color: var(--tekst); }
+.staty-3 tbody tr.staty-sekcja, .staty-3 tbody tr.staty-sekcja + tr { border-top: 0; }
+
+/* Forma w panelu gracza: blok na tryb, rating duży, iskra po prawej. */
+.forma-gracza { margin-top: 12px; padding: 10px 12px; background: var(--plyta); border-radius: var(--r-s); }
+.forma-gracza-gora { display: flex; align-items: center; gap: 10px; }
+.forma-gracza-gora > b { font: 700 26px/1 var(--naglowkowy); font-variant-numeric: tabular-nums; }
+.forma-gracza-gora .iskra { margin-left: auto; }
+.forma-gracza-tryb { font: 700 11px/1 var(--naglowkowy); text-transform: uppercase; letter-spacing: .04em; min-width: 52px; }
+.forma-gracza-tryb.kol-debel { color: var(--tryb-debel); }
+.forma-gracza-tryb.kol-singiel { color: var(--tryb-singiel); }
+.forma-gracza .lista-prosta li { padding: 6px 2px; background: none; }
+.forma-gracza .lista-prosta small { font-size: 10.5px; font-weight: 500; color: var(--tekst-cichy); }
+.tabela-elo .wiersz { cursor: pointer; }

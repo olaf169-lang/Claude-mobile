@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Ekran „Tytuły”: MVP, Gracz Miesiąca, katalog przydomków i Puchar.
+   Ekran „Przydomki” (dawniej „Tytuły”, trasa #/tytuly bez zmian): MVP, Gracz Miesiąca, katalog przydomków i Puchar.
 
    Katalog na dole jest jednocześnie instrukcją: każdy przydomek ma godło,
    hasło i dokładny warunek, jaki trzeba spełnić, żeby go dostać.
@@ -19,7 +19,7 @@ export function render(kontener, ctx) {
 
   kontener.innerHTML = `
     <div class="ekran-naglowek">
-      <h1>Tytuły</h1>
+      <h1>Przydomki</h1>
       <p class="podtytul">Jeden wieczór, jeden miesiąc, cały sezon</p>
     </div>
 

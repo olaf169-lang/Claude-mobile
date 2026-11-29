@@ -121,9 +121,9 @@ export const POMOC = {
       poziomu, temu ksywka rotuje z wieczorami.</p>
       <p><b>Debel i singiel liczą się razem</b>, do jednej puli meczów.</p>
       <p><b>Masz kilka? Możesz wybrać, który nosisz.</b> Dotknij swojego kafelka na ekranie
-      „Tytuły” albo swojego wiersza w tabeli i wskaż przydomek. „Auto” wraca na najlepszy.
+      „Przydomki” albo swojego wiersza w tabeli i wskaż przydomek. „Auto” wraca na najlepszy.
       Wybór widzą wszyscy.</p>
-      <p class="pomoc-nota">Pełna lista z godłami i warunkami jest na ekranie „Tytuły”.</p>`,
+      <p class="pomoc-nota">Pełna lista z godłami i warunkami jest na ekranie „Przydomki”.</p>`,
     wiecej: '#/tytuly',
   },
 
@@ -263,7 +263,7 @@ export const SEKCJE = [
     hasla: ['punktacja', 'tryby', 'werdykt', 'rotacja', 'format', 'sklady', 'gosc', 'towarzyski'],
   },
   {
-    id: 'tytuly', nazwa: 'Tytuły i trofea', godlo: '🏆',
+    id: 'tytuly', nazwa: 'Przydomki i trofea', godlo: '🏆',
     wstep: 'Trzy poziomy sławy: jeden wieczór, jeden miesiąc, cały sezon.',
     hasla: ['mvp', 'bigboss', 'przydomki', 'puchar'],
   },
