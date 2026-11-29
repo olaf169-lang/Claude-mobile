@@ -392,6 +392,13 @@ main {
   font-weight: 700;
   box-shadow: 0 1px 4px color-mix(in srgb, var(--akcent) 30%, transparent);
 }
+.chip.chip-gracz.wybrany {
+  /* Ludzie (skład, „Kim jesteś?”, sędzia) są zieleni, jak lewa strona w
+     „Dograj mecz”, a ustawienia (format, zakres) atramentowe. Użytkownik chciał
+     skład tak samo kolorowy jak w „Dograj mecz”, nie czarny (2026-11-29). */
+  background: var(--zielen);
+  border-color: var(--zielen);
+}
 .chip.wybrany::before {
   content: "✓";
   font-weight: 800;

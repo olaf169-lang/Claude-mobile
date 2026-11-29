@@ -156,7 +156,7 @@ function klikanie(wieczor, strony, ileSetow) {
           data-set-sedzia="${nr}" aria-pressed="${nr === aktywnySet}">${nr}</button>`).join('')}
     </div>
     <div class="chipy chipy-sedzia">
-      ${strony.map((id) => `<button class="chip chip-duzy ${id === kto ? 'wybrany' : ''}" type="button"
+      ${strony.map((id) => `<button class="chip chip-duzy chip-gracz ${id === kto ? 'wybrany' : ''}" type="button"
         data-kto="${id}" aria-pressed="${id === kto}">${bez(imieW(wieczor, id))}</button>`).join('')}
     </div>
     <div class="sedzia-przyciski" ${kto ? '' : 'data-nieaktywne'}>
