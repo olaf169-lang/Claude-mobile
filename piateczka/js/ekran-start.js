@@ -281,7 +281,7 @@ function kartaGracze(wieczory, ja, wybory) {
           <span class="gr-godlo">${godlo(p?.id ?? null, { rozmiar: 42 })}</span>
           <b class="gr-imie">${bez(g.imie)}</b>
           <span class="gr-miejsca">${m.map(({ t, m: x }) => `<span class="gr-m gr-m-${t.id}"><i>${t.nazwa[0]}</i>${x ? `${x.miejsce}.` : '·'}</span>`).join('')}</span>
-          ${skut !== null ? `<span class="gr-skut"><span class="gr-pasek" aria-hidden="true"><i style="width:${skut}%"></i></span>${skut}% meczów</span>`
+          ${skut !== null ? `<span class="gr-skut"><span class="gr-pasek" aria-hidden="true"><i style="width:${skut}%"></i></span><b>${skut}%</b><span>wygranych<br>meczów</span></span>`
             : '<span class="gr-skut cichy">jeszcze nie grał</span>'}
         </button>`;
       }).join('')}
