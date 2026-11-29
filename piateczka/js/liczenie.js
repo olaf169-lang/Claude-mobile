@@ -166,6 +166,7 @@ function pustyRekord(id) {
     bezZwyciestwa: 0,          // ile meczów z rzędu bez wygranej
     przegraneZRzedu: 0,        // ile PRZEGRANYCH z rzędu (remis też ją zeruje)
     setyPrzewagaW: 0,          // sety wygrane po dogrywce (powyżej granicy seta)
+    setyPrzewagaP: 0,          // sety PRZEGRANE po dogrywce
     najgorszyPrzegranySet: null, // ile punktów zdobyłem w najgorzej przegranym secie
     meczeKolejno: [],          // { data, wygrany, trzySety, tryb }, chronologicznie
     dni: [],                   // { data, w, p }, bilans pojedynczego wieczoru
@@ -261,6 +262,7 @@ export function rekordyWieczoru(wieczor, { wszyscy = false, tryb = null } = {}) 
             // Set wygrany po dogrywce: własny wynik przebił granicę seta.
             if (mojePkt > granica) s.setyPrzewagaW += 1;
           } else if (ichPkt > mojePkt) {
+            if (ichPkt > granica) s.setyPrzewagaP += 1;
             s.najgorszyPrzegranySet = s.najgorszyPrzegranySet === null
               ? mojePkt : Math.min(s.najgorszyPrzegranySet, mojePkt);
           }
@@ -292,7 +294,7 @@ export function zbierz(wieczory, opcje = {}) {
       if (dzien.mecze === 0) continue;
       const s = daj(id);
       for (const pole of ['zdobyte', 'stracone', 'roznica', 'setyW', 'setyP',
-        'meczeW', 'meczeP', 'meczeR', 'mecze', 'setyPrzewagaW']) {
+        'meczeW', 'meczeP', 'meczeR', 'mecze', 'setyPrzewagaW', 'setyPrzewagaP']) {
         s[pole] += dzien[pole];
       }
       if (dzien.najgorszyPrzegranySet !== null) {

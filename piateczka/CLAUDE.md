@@ -296,6 +296,20 @@ ekipy. Jeśli ruszasz reguły, przypomnij mu o tym wprost.
   i duży przycisk do panelu z błyskiem (wyłączonym przy `prefers-reduced-motion`).
   Zastąpiła „Twoje miejsce” i kafel „Twoje statystyki” w menu. Bez ksywki prosi
   o nią w tym samym miejscu.
+- **Trzy liczby na karcie Startu to mini-kafle z grafiką**: pierścień
+  skuteczności, wygrane:przegrane z paskiem zieleń/czerwień, korona MVP (złota,
+  gdy MVP > 0). Same cyfry w rzędzie wyglądały blado (uwaga 2026-11-29).
+- **„Statystyki graczy” pod kartą Startu** (`kartaGracze`): pozostała trójka jako
+  kafle (godło, miejsca D/S, pasek skuteczności), dotknięcie otwiera ich panel.
+- **Podsumowanie gracza** (`js/podsumowanie-gracza.js`, czysta logika): na górze
+  panelu ZAWSZE 3 mocne strony i 1-2 rzeczy do poprawy, w każdym panelu, nie
+  tylko własnym (prośba użytkownika 2026-11-29). Reguły dorzucają kandydatów
+  z wagą; najmocniejszy zostaje, reszta rotuje o jeden z każdym nowym
+  rozegranym wieczorem (seed = liczba wieczorów). Gdy reguł brak, zapas: fakty
+  z sezonu (plusy) i ogólne porady badmintonowe (uwagi). Uwagi mają być
+  konkretne i do zrobienia na korcie, nie oceną. Nazwiska w mianowniku
+  („Trudny rywal: Tomek”), żeby nie odmieniać imion. Do reguł korzysta
+  z `setyPrzewagaP` (sety przegrane na przewagi) w rekordzie gracza.
 - **Statystyki gracza to JEDEN panel w całej apce** (`js/staty-gracza.js`,
   `pokazStatystyki(id, wieczory, { zakladka })`). Otwiera się z karty „Twoje
   statystyki” na górze Startu, ze skrótu tabeli, z pełnej tabeli i z rankingu
@@ -405,6 +419,7 @@ ekipy. Jeśli ruszasz reguły, przypomnij mu o tym wprost.
 | `js/zamek.js` | kod administratora do zapisanych wieczorów |
 | `js/sedzia.js` | katalog zdarzeń, bilanse zagrań, parser polskiej transkrypcji |
 | `js/ekran-sedzia.js` | ekran sędziego: klikanie, dyktowanie, podgląd parsera |
+| `js/podsumowanie-gracza.js` | 3 mocne strony i 1-2 uwagi do panelu statystyk, rotacja z wieczorami |
 | `js/staty-gracza.js` | Jeden panel statystyk gracza dla całej apki: jedna strona, skróty sekcji, kafle |
 | `js/tytuly.js` | Gracz Miesiąca, przydomki (3 poziomy, per-gracz), godła SVG z gradientem |
 | `js/wybor-przydomka.js` | wspólny wybór noszonego przydomka (lista + podpięcie) |
