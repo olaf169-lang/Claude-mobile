@@ -216,12 +216,12 @@ function kartaTwojeStaty(wieczory, ja, wybory) {
   const OBWOD = 2 * Math.PI * 21;
   const liczby = r && r.mecze ? `<div class="ty-liczby">
       <div class="ty-l">
-        <span class="ty-pierscien" role="img" aria-label="Skuteczność ${skut} procent">
+        <span class="ty-pierscien" role="img" aria-label="Wygranych meczów: ${skut} procent">
           <svg viewBox="0 0 50 50" aria-hidden="true"><circle cx="25" cy="25" r="21" class="ty-pierscien-tlo"/>
           <circle cx="25" cy="25" r="21" class="ty-pierscien-pas" stroke-dasharray="${(OBWOD * skut / 100).toFixed(1)} ${OBWOD.toFixed(1)}"/></svg>
           <b>${skut}%</b>
         </span>
-        <span class="ty-l-opis">skuteczność</span>
+        <span class="ty-l-opis">wygranych meczów</span>
       </div>
       <div class="ty-l">
         <b class="ty-l-wynik"><span class="plus">${r.meczeW}</span><i>:</i><span class="minus">${r.meczeP}</span></b>
@@ -281,7 +281,7 @@ function kartaGracze(wieczory, ja, wybory) {
           <span class="gr-godlo">${godlo(p?.id ?? null, { rozmiar: 42 })}</span>
           <b class="gr-imie">${bez(g.imie)}</b>
           <span class="gr-miejsca">${m.map(({ t, m: x }) => `<span class="gr-m gr-m-${t.id}"><i>${t.nazwa[0]}</i>${x ? `${x.miejsce}.` : '·'}</span>`).join('')}</span>
-          ${skut !== null ? `<span class="gr-skut"><span class="gr-pasek" aria-hidden="true"><i style="width:${skut}%"></i></span>${skut}%</span>`
+          ${skut !== null ? `<span class="gr-skut"><span class="gr-pasek" aria-hidden="true"><i style="width:${skut}%"></i></span>${skut}% meczów</span>`
             : '<span class="gr-skut cichy">jeszcze nie grał</span>'}
         </button>`;
       }).join('')}
