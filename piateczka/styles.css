@@ -1627,21 +1627,28 @@ details.akord[open] .akord-glowa { border-bottom: 1px solid var(--kreska); }
 .znak-ok { color: var(--zielen); font-weight: 700; }
 .znak-toku { color: var(--tekst-ledwie); }
 
+/* „Dograj mecz”: wybrany zawodnik jest PEŁNY w kolorze swojej strony,
+   lewa zieleń, prawa akcent, z plakietką L/P. Wcześniej był tylko obrys,
+   a plakietka miała tło `currentColor` przy kolorze tła karty, więc znikała
+   i prawa strona wyglądała jak niezaznaczona (zgłoszone 2026-11-29).
+   `--na-akcencie` daje czytelny tekst na zieleni w obu motywach. */
 .chip .chip-strona {
   display: inline-grid;
   place-items: center;
-  width: 17px; height: 17px;
+  width: 18px; height: 18px;
   margin-right: 6px;
   border-radius: 5px;
-  background: currentColor;
-  color: var(--tlo);
-  font: 800 10px/1 var(--zwykly);
+  background: var(--na-akcencie);
+  font: 800 10.5px/1 var(--zwykly);
   font-style: normal;
 }
-.chip.strona-a { border-color: var(--zielen); color: var(--zielen); }
-.chip.strona-b { border-color: var(--akcent); color: var(--akcent); }
-.chip.strona-a .chip-strona,
-.chip.strona-b .chip-strona { color: var(--plyta-pelna); }
+.chip.strona-a, .chip.strona-b { color: var(--na-akcencie); font-weight: 700;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, .18); }
+.chip.strona-a { background: var(--zielen); border-color: var(--zielen); }
+.chip.strona-b { background: var(--akcent); border-color: var(--akcent); }
+.chip.strona-a .chip-strona { color: var(--zielen); }
+.chip.strona-b .chip-strona { color: var(--akcent); }
+.podglad-strony { display: block; margin-top: 2px; }
 
 /* ---------------------------------------------------------- zamek */
 

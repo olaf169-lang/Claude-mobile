@@ -337,7 +337,10 @@ ekipy. Jeśli ruszasz reguły, przypomnij mu o tym wprost.
   z ptaszkiem ✓, a nie lekką mgiełką. Mgiełka po przejściu na monochromatyczny
   akcent przestała się różnić od niewybranego (zgłoszone 2026-11-29). Nowy
   przełącznik: użyj `.chip.wybrany` albo daj mu równie mocną różnicę (tło + znak),
-  nigdy sam odcień.
+  nigdy sam odcień. W „Dograj mecz” wybrany zawodnik jest pełny w kolorze strony
+  (lewa `--zielen`, prawa `--akcent`) z plakietką L/P, a pod spodem stoi słownie
+  „Lewa: ... vs prawa: ...”. Pułapka: plakietka miała `background: currentColor`
+  przy kolorze tła karty i znikała.
 - **„Lista Obecności”**: brązowy przydomek za samą frekwencję, dla kogoś, kto
   bywa na min. 80% wieczorów (min. 5) przy skuteczności poniżej 35% i min. 15
   meczach. Hasło to dosłowny cytat użytkownika: „Fajnie że jesteś. Szkoda że
