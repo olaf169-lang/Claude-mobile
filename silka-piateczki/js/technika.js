@@ -349,3 +349,132 @@ export const ZASADY_SERII = [
   'Opuszczanie wolniej niż podnoszenie: 2 do 3 s w dół, płynnie w górę.',
   'Gdy w obu seriach dojdziesz do górnej granicy powtórzeń, następnym razem dokładasz ciężar. Apka podpowie to sama.',
 ];
+
+// Dokładny opis każdej pozycji rozciągania. Otwiera się po dotknięciu pozycji
+// na liście i z przycisku „Jak to zrobić” w trybie prowadzonym (prośba
+// użytkownika 2026-11-29: „kliknąć i dokładniej opisałoby co i jak robić”).
+// po: co rozciąga i po co. kroki: wejście w pozycję po kolei. czuj: gdzie
+// ma ciągnąć. bledy: czego nie robić. kolano: wersja przy kontuzji kolana.
+// skala: jak zrobić łatwiej albo mocniej.
+export const ROZCIAGANIE_OPIS = {
+  zginacze: {
+    po: 'Rozciąga zginacze biodra (mięsień biodrowo-lędźwiowy i prosty uda). Skracają się od siedzenia i ciągną miednicę w przodopochylenie. To najważniejsza pozycja z całej szóstki.',
+    kroki: [
+      'Pod kolano tylnej nogi połóż złożony ręcznik albo matę.',
+      'Klęknij na jednym kolanie, druga stopa płasko z przodu. Oba kolana zgięte mniej więcej pod kątem prostym, przednie kolano nad kostką.',
+      'Tułów pionowo, ręce na biodrach.',
+      'Podwiń miednicę: kość ogonowa w dół, pępek do kręgosłupa, jakbyś chciał spłaszczyć dół pleców.',
+      'Mocno ściśnij pośladek nogi, na której klęczysz, i trzymaj to napięcie do końca.',
+      'Dopiero teraz przesuń biodra kilka centymetrów do przodu. Ręka po stronie tylnej nogi może pójść w górę.',
+      'Oddychaj spokojnie. Na każdym wydechu pogłęb pozycję o milimetr.',
+    ],
+    czuj: 'Ciągnięcie z przodu biodra i w górnej części uda nogi, na której klęczysz. Nie w dole pleców.',
+    bledy: [
+      'Wyginanie się w lędźwiach zamiast podwinięcia miednicy. Wtedy pracują plecy, a biodro prawie nic.',
+      'Za długi wypad do przodu. Wystarczy kilka centymetrów, jeśli miednica jest podwinięta.',
+      'Puszczenie pośladka w połowie czasu.',
+    ],
+    kolano: 'Gdy klęczenie boli mimo ręcznika, zrób to leżąc: połóż się na plecach na krawędzi łóżka, przyciągnij jedno kolano rękami do klatki, a drugą nogę opuść swobodnie za krawędź. Ciągnie w tym samym miejscu, kolano bez nacisku.',
+    skala: 'Łatwiej: mniejszy ruch biodrami do przodu. Mocniej: tylną stopę oprzyj o ścianę albo kanapę za sobą.',
+  },
+  czworka: {
+    po: 'Rozciąga pośladek i mięśnie obracające biodro (m.in. gruszkowaty). Pomaga przy sztywnych biodrach i bólu dołu pleców.',
+    kroki: [
+      'Połóż się na plecach, kolana zgięte, stopy płasko na podłodze.',
+      'Kostkę jednej nogi połóż na udzie drugiej, tuż nad kolanem. Kolano odchyl na zewnątrz, nogi tworzą cyfrę 4.',
+      'Stopę nogi leżącej na udzie zadrzyj palcami do siebie i trzymaj tak do końca.',
+      'Unieś z podłogi stopę nogi, na której leży kostka.',
+      'Złap tę nogę rękami za udo, od tyłu, pod kolanem. Jedna ręka przechodzi między nogami.',
+      'Przyciągaj udo do klatki, aż poczujesz ciągnięcie w pośladku nogi ułożonej na górze.',
+      'Głowa i barki zostają na podłodze.',
+    ],
+    czuj: 'Pośladek i bok biodra nogi, której kostka leży na udzie.',
+    bledy: [
+      'Ciągnięcie za goleń zamiast za udo. To dokłada nacisku na kolano.',
+      'Unoszenie głowy i barków.',
+      'Luźna, opadająca stopa nogi na górze.',
+    ],
+    kolano: 'Zadarta stopa stabilizuje kolano, nie odpuszczaj jej. Jeśli kolano nogi ułożonej na górze dalej boli, zostaw drugą stopę na podłodze i tylko delikatnie odpychaj kolano ręką od siebie.',
+    skala: 'Łatwiej: druga stopa zostaje na podłodze. Mocniej: przyciągaj udo bliżej klatki.',
+  },
+  'tyl-uda': {
+    po: 'Rozciąga tył uda. Sztywny tył uda ogranicza skłon i wypad, a przy przodopochyleniu miednicy często jest napięty.',
+    kroki: [
+      'Połóż się na plecach, obie nogi proste.',
+      'Zahacz ręcznik albo pasek o śródstopie jednej nogi i złap końce oburącz.',
+      'Unieś tę nogę prosto w górę, kolano prawie proste, ale nie zablokowane na siłę.',
+      'Druga noga leży płasko na podłodze, palce do sufitu, udo dociśnięte do podłogi.',
+      'Podciągaj nogę ręcznikiem, aż poczujesz wyraźne ciągnięcie. Wtedy trzymaj, bez szarpania.',
+    ],
+    czuj: 'Tył uda, od pośladka do zgięcia kolana.',
+    bledy: [
+      'Odrywanie pośladka albo biodra od podłogi.',
+      'Zginanie nogi, która ma leżeć płasko.',
+      'Ciągnięcie aż do kłującego bólu pod kolanem albo mrowienia w nodze. To nerw, nie mięsień: odpuść kilka centymetrów.',
+    ],
+    kolano: 'Nie dociskaj kolana do pełnego wyprostu. Lekkie ugięcie nic nie psuje, tył uda dalej pracuje.',
+    skala: 'Łatwiej: noga niżej, kolano bardziej ugięte. Mocniej: zadrzyj palce stopy do siebie.',
+  },
+  lydka: {
+    po: 'Rozciąga górną część łydki (mięsień brzuchaty). W badmintonie ciągle pracujesz na palcach, więc łydki się skracają.',
+    kroki: [
+      'Stań przodem do ściany i oprzyj o nią dłonie na wysokości barków.',
+      'Jedną nogę cofnij o duży krok, mniej więcej dwie długości stopy. Przednie kolano lekko ugięte.',
+      'Obie stopy ustaw prosto, palce w stronę ściany.',
+      'Tylna noga prosta w kolanie, cała pięta wciśnięta w podłogę.',
+      'Przesuwaj biodra w stronę ściany, aż poczujesz łydkę tylnej nogi. Tułów i tylna noga w jednej linii.',
+    ],
+    czuj: 'Środek i górę łydki tylnej nogi.',
+    bledy: [
+      'Pięta odrywa się od podłogi.',
+      'Tylna stopa obrócona palcami na zewnątrz.',
+      'Wypinanie pośladków zamiast przesuwania bioder do ściany.',
+    ],
+    kolano: 'Przy kontuzji kolana ta pozycja jest bezpieczna: kolano tylko prostujesz, bez skrętu i nacisku.',
+    skala: 'Łatwiej: krótszy krok. Mocniej: dłuższy krok albo palce tylnej stopy oparte o ścianę lub stopień.',
+  },
+  achilles: {
+    po: 'Rozciąga dolną część łydki (mięsień płaszczkowaty) i okolice ścięgna Achillesa. Przy wypadach i hamowaniu w badmintonie to miejsce dostaje najmocniej.',
+    kroki: [
+      'Ta sama pozycja przy ścianie co poprzednio, ale krok krótszy.',
+      'Ugnij tylne kolano, cała pięta dalej na podłodze.',
+      'Przenieś ciężar na tylną nogę i opuszczaj biodra lekko w dół i do ściany.',
+      'Trzymaj spokojnie, bez sprężynowania.',
+    ],
+    czuj: 'Nisko, tuż nad piętą tylnej nogi.',
+    bledy: [
+      'Podnoszenie pięty, wtedy ciągnięcie znika.',
+      'Bujanie się. Ścięgno nie lubi szarpania, tylko stałe napięcie.',
+    ],
+    kolano: 'Kolano tylnej nogi zgięte tylko lekko, bez dociskania w dół. Jeśli w kolanie coś ciągnie, mniej zginaj.',
+    skala: 'Łatwiej: mniej ugięte kolano. Mocniej: palce tylnej stopy na niskim stopniu albo książce.',
+  },
+  '90-90': {
+    po: 'Ruchomość bioder w obrocie, do środka i na zewnątrz. Przydaje się przy zmianach kierunku na korcie i przy sztywnych biodrach.',
+    kroki: [
+      'Usiądź na podłodze. Przednia noga zgięta pod kątem prostym: udo do przodu, goleń w poprzek przed Tobą.',
+      'Tylna noga też zgięta pod kątem prostym: udo w bok, goleń do tyłu.',
+      'Ręce oprzyj na podłodze za sobą. Siedź wysoko, plecy proste.',
+      'Unieś oba kolana i przełóż je na drugą stronę jak wycieraczki. Stopy zostają mniej więcej w miejscu.',
+      'Teraz druga noga jest z przodu. Zatrzymaj się na chwilę i wróć.',
+      'Jedno przejście trwa około 3 s. W 45 s robisz około 8 przejść.',
+    ],
+    czuj: 'Biodra, pośladki i pachwiny. Lekkie napięcie w biodrze, w kolanach nic.',
+    bledy: [
+      'Garbienie się i opadanie tułowia.',
+      'Przerzucanie kolan siłą rozpędu zamiast powoli.',
+      'Wciskanie kolan w podłogę na siłę.',
+    ],
+    kolano: 'To jedyna pozycja z obrotem w kolanie. Jeśli kolano boli, rozstaw stopy szerzej, otwórz kąty powyżej 90° i nie dociskaj kolan do podłogi. Ostry ból w kolanie: przerwij i zostań przy pozostałych pięciu.',
+    skala: 'Łatwiej: szerzej stopy, ręce za plecami. Mocniej: bez podparcia rękami.',
+  },
+};
+
+// Zasady wspólne dla każdej pozycji rozciągania.
+export const ZASADY_ROZCIAGANIA = [
+  'Napięcie na 5 do 6 w skali 10. Ma ciągnąć, nie boleć.',
+  'Bez sprężynowania. Wchodzisz w pozycję powoli i trzymasz.',
+  'Oddychaj normalnie. Na wydechu mięsień puszcza, wtedy pogłęb o milimetr.',
+  'Najlepiej zaraz po badmintonie albo siłowni, kiedy mięśnie są ciepłe.',
+  'Kłujący ból, mrowienie albo drętwienie: wyjdź z pozycji i zrób ją płycej.',
+];

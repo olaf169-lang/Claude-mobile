@@ -83,3 +83,10 @@ frameworka, jak reszta aplikacji w tym monorepo. Opis funkcji: `README.md`.
   bo na siłowni bywa brak zasięgu.
 - Koks składa się z osobnych brył z obrysem; całość liczona z `masa` (0..1) i `poza` (0..1).
   Gdy coś w nim poprawiasz, zrób zrzut dla masy 0, 0,5 i 1 w obu pozach.
+
+## Opis rozciągania (2026-11-29)
+
+- Każda pozycja ma dokładny opis w `ROZCIAGANIE_OPIS` (technika.js): po co, kroki,
+  co czuć, błędy, wersja przy kolanie, łatwiej albo mocniej. Sprawdzarka pilnuje
+  kompletu. Arkusz `szczegolyRozciagania` (arkusze.js) otwiera się z listy
+  i z przycisku „Jak to zrobić?” w trybie prowadzonym, który najpierw pauzuje zegar.

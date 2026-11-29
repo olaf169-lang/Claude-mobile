@@ -9,7 +9,7 @@ import { join, extname } from 'node:path';
 import assert from 'node:assert/strict';
 
 import { CWICZENIA, PLANY_START, ROZCIAGANIE, POZIOMY, ODZNAKI, TRUDNOSC, POMIARY, GRUPY_POMIAROW } from '../js/dane.js';
-import { TECHNIKA } from '../js/technika.js';
+import { TECHNIKA, ROZCIAGANIE_OPIS } from '../js/technika.js';
 import {
   sprawdzRekord, podpowiedz, serie, poziom, policzXp, wTerminie, rozciaganieWTygodniu, praca, xpLaczne,
 } from '../js/logika.js';
@@ -56,6 +56,14 @@ test('każde ćwiczenie ma ustawienie, błąd i wskazówki pro', () => {
     assert(t && t.ustawienie && t.blad && t.pro?.length >= 2, `brak pełnego opisu techniki dla ${c.id}`);
   }
   for (const id of Object.keys(TECHNIKA)) assert(CWICZENIA.some((c) => c.id === id), `opis techniki dla nieznanego ćwiczenia ${id}`);
+});
+
+test('każda pozycja rozciągania ma pełny opis', () => {
+  for (const r of ROZCIAGANIE) {
+    const o = ROZCIAGANIE_OPIS[r.id];
+    assert(o && o.po && o.kroki?.length >= 3 && o.czuj && o.bledy?.length && o.kolano && o.skala, `brak pełnego opisu rozciągania ${r.id}`);
+  }
+  for (const id of Object.keys(ROZCIAGANIE_OPIS)) assert(ROZCIAGANIE.some((r) => r.id === id), `opis dla nieznanej pozycji ${id}`);
 });
 
 test('lista zdjęć zgodna z danymi i z sw.js', () => {

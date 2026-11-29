@@ -1,11 +1,11 @@
 // Arkusze dolne: szczegóły ćwiczenia (technika, historia, wykres)
 // i wybór ćwiczenia (zamienniki, wszystkie wg obszaru, własne).
 
-import { OBSZARY } from './dane.js';
+import { OBSZARY, ROZCIAGANIE } from './dane.js';
 import { cwiczenie, wszystkieCwiczenia, dodajWlasne, pobierz } from './magazyn.js';
 import { arkusz, esc, ruch, kolor, IKONY, toast } from './ui.js';
 import { punktyCwiczenia, duzy } from './wykres.js';
-import { TECHNIKA, ZASADY_SERII } from './technika.js';
+import { TECHNIKA, ZASADY_SERII, ROZCIAGANIE_OPIS, ZASADY_ROZCIAGANIA } from './technika.js';
 import { fmtKg, e1rm, serieCwiczenia, trudnosc, fmtMnoznik } from './logika.js';
 
 const TYPY = { hantle: 'Hantle', maszyna: 'Maszyna', wyciag: 'Wyciąg', cialo: 'Masa ciała' };
@@ -72,6 +72,35 @@ export function szczegoly(cwId, { akcje = '' } = {}) {
     : '<div class="pusto">Jeszcze tego nie robiłeś. Pierwszy wpis będzie punktem startowym do rekordów.</div>'}
     </section>
   `);
+}
+
+// Dokładny opis pozycji rozciągania: po co, krok po kroku, co czuć, błędy,
+// wersja przy kontuzji kolana. Ten sam arkusz z listy i z trybu prowadzonego.
+export function szczegolyRozciagania(id, { poZamknieciu } = {}) {
+  const r = ROZCIAGANIE.find((x) => x.id === id);
+  const o = ROZCIAGANIE_OPIS[id];
+  if (!r || !o) return null;
+  const lista = (l) => `<ul class="rady">${l.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`;
+  return arkusz(`
+    <div class="arkusz-gora">
+      <div>
+        <span class="chip" style="--kolor:${kolor('nogi')}"><i></i>Rozciąganie</span>
+        <h2 style="margin-top:8px">${esc(r.nazwa)}</h2>
+        <p class="cichy maly" style="margin:4px 0 0">${r.sekundy} s${r.strony === 2 ? ' na każdą stronę' : ''}</p>
+      </div>
+      <button class="btn btn-ikona" type="button" data-zamknij aria-label="Zamknij">${IKONY.zamknij}</button>
+    </div>
+    ${ruch(r.img, { duzy: true, id: r.id, nazwa: r.nazwa, obszar: 'nogi' })}
+    <h3 class="tech-tytul">Po co</h3><p class="tech-tekst">${esc(o.po)}</p>
+    <h3 class="tech-tytul">Jak to zrobić</h3>
+    <ol class="rady kroki">${o.kroki.map((x) => `<li>${esc(x)}</li>`).join('')}</ol>
+    <h3 class="tech-tytul">Co masz czuć</h3><p class="tech-tekst">${esc(o.czuj)}</p>
+    <h3 class="tech-tytul">Uważaj</h3><div class="tech-blad">${lista(o.bledy)}</div>
+    <h3 class="tech-tytul">Przy kolanie</h3><p class="tech-tekst">${esc(o.kolano)}</p>
+    <h3 class="tech-tytul">Łatwiej albo mocniej</h3><p class="tech-tekst">${esc(o.skala)}</p>
+    <details class="tech-zasady"><summary>Zasady rozciągania</summary>${lista(ZASADY_ROZCIAGANIA)}</details>
+    <button class="btn btn-pelny" type="button" data-zamknij style="margin-top:14px">Jasne</button>
+  `, { poZamknieciu });
 }
 
 function elementListy(c, wybrane = false) {

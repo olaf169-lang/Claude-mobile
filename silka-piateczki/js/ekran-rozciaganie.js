@@ -6,6 +6,7 @@ import { pobierz, zmien } from './magazyn.js';
 import { rozciaganieWTygodniu, poziom, xpLaczne, noweOdznaki } from './logika.js';
 import { esc, ruch, IKONY, dzwiek, wibruj, czas } from './ui.js';
 import { swietujRozciaganie } from './swieto.js';
+import { szczegolyRozciagania } from './arkusze.js';
 
 const PRZYGOTUJ = 4;
 
@@ -34,11 +35,13 @@ export function ekranRozciaganie(el) {
       <div class="kropki" aria-hidden="true">${Array.from({ length: ROZCIAGANIE_W_TYGODNIU }, (_, i) => `<i class="${i < wTyg ? 'pelny' : ''}"></i>`).join('')}</div>
     </div>
     <ol class="rozc-lista">
-      ${ROZCIAGANIE.map((r) => `<li>${ruch(r.img, { id: r.id, obszar: 'nogi', nazwa: r.nazwa })}<span><b>${esc(r.nazwa)}</b><span class="maly cichy">${r.sekundy} s${r.strony === 2 ? ' na stronę' : ''}</span></span></li>`).join('')}
+      ${ROZCIAGANIE.map((r) => `<li><button type="button" data-opis="${r.id}">${ruch(r.img, { id: r.id, obszar: 'nogi', nazwa: r.nazwa })}<span><b>${esc(r.nazwa)}</b><span class="maly cichy">${r.sekundy} s${r.strony === 2 ? ' na stronę' : ''}</span><span class="rozc-jak">Jak to zrobić ›</span></span></button></li>`).join('')}
     </ol>
+    <p class="maly cichy" style="text-align:center;margin-top:-4px">Dotknij pozycji, żeby zobaczyć dokładny opis krok po kroku.</p>
     <button class="btn btn-kreda btn-pelny" type="button" data-start>Start, ${Math.round(calosc / 60)} minut</button>
     <p class="maly cichy" style="text-align:center">Apka sama odlicza i daje sygnał przy zmianie strony.</p>`;
   el.querySelector('[data-start]').addEventListener('click', prowadz);
+  el.querySelectorAll('[data-opis]').forEach((b) => b.addEventListener('click', () => szczegolyRozciagania(b.dataset.opis)));
 }
 
 function prowadz() {
@@ -78,6 +81,7 @@ function prowadz() {
           <div class="zegar-liczba" data-liczba aria-live="off">${faza === 'przygotuj' ? zostalo : czas(zostalo)}</div>
         </div>
         <p class="maly ${faza === 'przygotuj' ? '' : 'cichy'}" style="max-width:36ch;margin:0">${faza === 'przygotuj' ? 'Ustaw się w pozycji. ' : ''}${esc(k.r.rada)}</p>
+        <button class="btn btn-maly" type="button" data-jak>Jak to zrobić?</button>
         ${nast ? `<p class="maly cichy" style="margin:0">Dalej: ${esc(nast.r.nazwa)}${nast.strona ? `, ${nast.strona.toLowerCase()}` : ''}</p>` : ''}
       </div>
       <div class="prowadzenie-dol">
@@ -144,6 +148,12 @@ function prowadz() {
     else if (e.target.closest('[data-wstecz]')) idzDo(i - 1);
     else if (e.target.closest('[data-dalej]')) idzDo(i + 1);
     else if (e.target.closest('[data-pauza]')) { pauza = !pauza; rysuj(); }
+    else if (e.target.closest('[data-jak]')) {
+      // Opis zatrzymuje zegar, żeby czytanie nie zjadało czasu pozycji.
+      pauza = true;
+      rysuj();
+      szczegolyRozciagania(lista[i].r.id);
+    }
   });
 
   rysuj();

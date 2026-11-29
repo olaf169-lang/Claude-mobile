@@ -383,7 +383,14 @@ h3 { font-size: 20px; font-weight: 700; }
 
 /* ROZCIĄGANIE */
 .rozc-lista { list-style: none; padding: 0; margin: 14px 0; display: grid; gap: 8px; }
-.rozc-lista li { display: grid; grid-template-columns: 92px 1fr; gap: 12px; align-items: center; background: var(--grafit); border-radius: var(--r); padding: 8px; border: 1px solid var(--linia); }
+.rozc-lista li > button { display: grid; grid-template-columns: 92px 1fr; gap: 12px; align-items: center; width: 100%; text-align: left; color: inherit; font: inherit; background: var(--grafit); border-radius: var(--r); padding: 8px; border: 1px solid var(--linia); cursor: pointer; }
+.rozc-lista li > button:active { transform: scale(.99); }
+.rozc-jak { display: block; margin-top: 4px; font-size: 13px; font-weight: 600; color: var(--t-zielona); }
+.kroki li::marker { font-weight: 700; color: var(--t-zielona); }
+.btn-maly { min-height: 36px; padding: 6px 14px; font-size: 14px; }
+/* Opis pozycji otwarty z trybu prowadzonego musi leżeć NAD nim. */
+.prowadzenie ~ .zaslona { z-index: 60; }
+.prowadzenie ~ .arkusz { z-index: 61; }
 .rozc-lista b { display: block; line-height: 1.15; }
 .prowadzenie {
   position: fixed; inset: 0; z-index: 50; background: var(--zeliwo); display: grid;
