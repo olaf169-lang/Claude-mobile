@@ -73,7 +73,7 @@ export function render(kontener, ctx) {
     el.addEventListener('click', () => { zakres = el.dataset.zakres; ctx.odswiez(); }));
 
   kontener.querySelectorAll('[data-gracz]').forEach((el) =>
-    el.addEventListener('click', () => pokazStatystyki(el.dataset.gracz, ctx.wieczory)));
+    el.addEventListener('click', () => pokazStatystyki(el.dataset.gracz, ctx.wieczory, { tryb })));
 }
 
 function wiersz(r, ja, seria) {
