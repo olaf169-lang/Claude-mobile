@@ -2478,7 +2478,7 @@ button.naglowek-link {
 
 /* Start: statystyki pozostałych graczy. */
 .karta-gracze .karta-tytul { margin-bottom: 12px; }
-.gr-kafle { display: grid; grid-template-columns: repeat(auto-fit, minmax(96px, 1fr)); gap: 8px; }
+.gr-kafle { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
 .gr-kafel {
   appearance: none;
   font: inherit;
@@ -2503,7 +2503,9 @@ button.naglowek-link {
 .gr-m i { font: 700 10px/1 var(--naglowkowy); font-style: normal; letter-spacing: .04em; }
 .gr-m-debel i { color: var(--tryb-debel); }
 .gr-m-singiel i { color: var(--tryb-singiel); }
-.gr-skut { display: grid; justify-items: center; gap: 4px; width: 100%; font-size: 12px; font-weight: 700; color: var(--tekst-cichy); }
+.gr-skut { display: grid; justify-items: center; gap: 3px; width: 100%; text-align: center; }
+.gr-skut b { font: 800 17px/1 var(--naglowkowy); }
+.gr-skut > span:last-child { font-size: 10.5px; line-height: 1.2; font-weight: 600; color: var(--tekst-cichy); }
 .gr-pasek { display: block; width: 70%; height: 5px; border-radius: 99px; background: var(--kreska); overflow: hidden; }
 .gr-pasek i { display: block; height: 100%; background: var(--zielen); }
 
