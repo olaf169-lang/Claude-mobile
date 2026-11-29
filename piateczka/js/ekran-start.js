@@ -3,10 +3,10 @@
    ========================================================================== */
 
 import { GRACZE, gracz, SEZON, poPolsku, najblizszyWtorek, dzisiajIso, krotkaData } from './dane.js';
-import { klasyfikacja, wieczorRozegrany, mvpWieczoru, miejsceGracza, TRYBY,
+import { klasyfikacja, zbierz, wieczorRozegrany, mvpWieczoru, miejsceGracza, TRYBY,
   mecze as meczeZ, meczKompletny } from './liczenie.js';
 import { zamkniety } from './zamek.js';
-import { graczMiesiaca, przydomekGracza, godlo } from './tytuly.js';
+import { graczMiesiaca, przydomekGracza, godlo, historiaMvp } from './tytuly.js';
 import { naglowekZPomoca, dymek } from './pomoc.js';
 import { bez, odmianaWygranych, odmiana } from './ui.js';
 import { kolorGracza } from './wykresy.js';
@@ -15,7 +15,6 @@ import { pokazStatystyki } from './staty-gracza.js';
 import { ranking } from './elo.js';
 
 const KAFELKI = [
-  { akcja: 'staty',      ikona: '📈', nazwa: 'Twoje statystyki', opis: 'Liczby, Forma, rywale, przydomki' },
   { href: '#/tabela',    ikona: '📊', nazwa: 'Tabela',    opis: 'Debel i singiel osobno' },
   { href: '#/elo',       ikona: '🏸', nazwa: 'Forma',     opis: 'Krzywa i seria zwycięstw' },
   { href: '#/tytuly',    ikona: '🏆', nazwa: 'Przydomki', opis: 'MVP, Gracz Miesiąca, Puchar' },
@@ -59,8 +58,9 @@ export function render(kontener, ctx) {
       </div>
     </section>`}
 
-    ${kartaCoTeraz(ctx.wieczory)}
-    ${ctx.ja ? kartaMojeMiejsce(ctx.wieczory, ctx.ja) : ''}
+    ${coTerazPilne(ctx.wieczory) ? kartaCoTeraz(ctx.wieczory) : ''}
+    ${kartaTwojeStaty(ctx.wieczory, ctx.ja, ctx.wybory)}
+    ${coTerazPilne(ctx.wieczory) ? '' : kartaCoTeraz(ctx.wieczory, { kompakt: true })}
     ${kartaCzworki(tabela, ctx.ja)}
     ${boss ? kartaBossa(boss, !aktualny, przydomekGracza(boss.zwyciezca.id, ctx.wieczory, ctx.wybory)) : ''}
     ${mvp ? kartaMvp(ostatni, mvp) : ''}
@@ -81,17 +81,7 @@ export function render(kontener, ctx) {
         <span class="cichy">Wyślij link, otwiera się w przeglądarce.</span>
       </div>
       <button class="btn btn-obrys" type="button" id="wyslij-link">🔗 Wyślij link</button>
-    </section>
-
-    ${ctx.ja ? '' : `
-    <section class="karta karta-ja">
-      <h2 class="karta-tytul">Kim jesteś? ${dymek('ktowpisuje')}</h2>
-      <div class="chipy">
-        ${GRACZE.map((g) => `<button class="chip" type="button"
-          data-ja="${g.id}">${g.imie}</button>`).join('')}
-      </div>
-      <p class="wskazowka">Pokaże Twoje miejsce i podświetli Twój wiersz. Wpisywać może każdy.</p>
-    </section>`}`;
+    </section>`;
 
   kontener.querySelectorAll('[data-skrot-tryb]').forEach((el) =>
     el.addEventListener('click', () => { trybSkrotu = el.dataset.skrotTryb; ctx.odswiez(); }));
@@ -105,14 +95,13 @@ export function render(kontener, ctx) {
 
   kontener.querySelector('#wyslij-link')?.addEventListener('click', () => zapros());
 
-  /* Statystyki da się teraz otworzyć z trzech miejsc: z kafelka w menu,
-     z własnego kafla „Twoje miejsce” i z wiersza skrótu tabeli. Wcześniej
-     wejście było tylko z pełnej tabeli i ludzie go nie znajdowali. */
+  /* Statystyki otwiera karta „Twoje statystyki” na górze (kafle trybów
+     i duży przycisk) oraz wiersz skrótu tabeli. */
   const staty = (id) => pokazStatystyki(id, ctx.wieczory);
 
   kontener.querySelector('[data-kafel="staty"]')?.addEventListener('click', () => {
     if (ctx.ja) staty(ctx.ja);
-    else ctx.wybierzJa();          // bez ksywki nie wiadomo, czyje staty pokazać
+    else ctx.wybierzJa();          // bez ksywki nie wiadomo, czyje statystyki pokazać
   });
 
   kontener.querySelectorAll('[data-staty-tryb]').forEach((el) =>
@@ -122,14 +111,29 @@ export function render(kontener, ctx) {
     el.addEventListener('click', () => staty(el.dataset.gracz)));
 }
 
+/** Czy „co teraz” wymaga działania: wieczór w toku albo dziś wtorek bez
+    wpisów. Wtedy karta stoi NAD statystykami. Pozostałe stany (dziś zapisany,
+    najbliższe granie) to informacja i schodzą pod statystyki jako pasek
+    (prośba użytkownika 2026-11-29: na górze ma być coś, w co każdy chce kliknąć). */
+export function coTerazPilne(wieczory) {
+  const dzis = dzisiajIso();
+  const dzisiejszy = wieczory.find((w) => w.data === dzis) ?? null;
+  if (dzisiejszy) return !zamkniety(dzisiejszy);
+  return najblizszyWtorek() === dzis;
+}
+
 /** „Co teraz”: jedna karta na górze, która mówi, co się dzieje i co kliknąć.
     Cztery stany, od najpilniejszego: wieczór w toku dziś, dziś już zapisany,
     dziś wtorek bez wpisów, a w pozostałe dni najbliższy wtorek. */
-export function kartaCoTeraz(wieczory) {
+export function kartaCoTeraz(wieczory, { kompakt = false } = {}) {
   const dzis = dzisiajIso();
   const dzisiejszy = wieczory.find((w) => w.data === dzis) ?? null;
   const nastepny = najblizszyWtorek();
-  const karta = ({ nad, tytul, detal, href, przycisk, zywa = false }) => `
+  const karta = ({ nad, tytul, detal, href, przycisk, zywa = false }) => kompakt ? `
+    <a class="karta teraz-pasek" href="${href}">
+      <span class="teraz-pasek-tekst"><span class="teraz-nad">${nad}</span><b>${tytul}</b></span>
+      <span class="teraz-pasek-akcja">${przycisk} ›</span>
+    </a>` : `
     <section class="karta karta-teraz${zywa ? ' karta-teraz-zywa' : ''}">
       <p class="teraz-nad">${zywa ? '<i class="teraz-kropka" aria-hidden="true"></i>' : ''}${nad}</p>
       <h2 class="teraz-tytul">${tytul}</h2>
@@ -176,34 +180,61 @@ export function kartaCoTeraz(wieczory) {
 
 const MEDALE = { 1: '🥇', 2: '🥈', 3: '🥉' };
 
-/** Twoje miejsce, osobno w deblu i w singlu, bo to dwie osobne rozgrywki.
-    Pokazuje się dopiero, gdy ktoś wskazał swoją ksywkę, więc na każdym
-    telefonie jest inne. Miejsca liczone wśród tych, którzy w danym trybie
-    w ogóle zagrali, czyli tak samo jak w tabelach. */
-function kartaMojeMiejsce(wieczory, ja) {
+/** „Twoje statystyki”: pierwsza karta Startu, zaprojektowana tak, żeby każdy
+    chciał w nią kliknąć zaraz po włączeniu apki. Godło i przydomek, miejsce
+    w deblu i w singlu, trzy liczby z całego sezonu i duży przycisk do panelu.
+    Zastąpiła kartę „Twoje miejsce” i górny „Wieczór zapisany” (2026-11-29).
+    Bez wskazanej ksywki prosi o nią, bo nie wiadomo, czyje to statystyki. */
+function kartaTwojeStaty(wieczory, ja, wybory) {
+  if (!ja) {
+    return `<section class="karta karta-ty">
+      <p class="ty-nad">Twoje statystyki</p>
+      <h2 class="ty-imie">Kim jesteś?</h2>
+      <p class="ty-opis">Wskaż siebie, a zobaczysz swoje miejsce, Formę i bilans.</p>
+      <div class="chipy">
+        ${GRACZE.map((g) => `<button class="chip chip-duzy" type="button" data-ja="${g.id}">${g.imie}</button>`).join('')}
+      </div>
+    </section>`;
+  }
   const sezonowe = wieczory.filter((w) => !w.towarzyski);
-  const kafle = TRYBY.map((t) => ({ id: t.id, nazwa: t.nazwa, moj: miejsceGracza(wieczory, t.id, ja),
-    forma: ranking(sezonowe, t.id).find((r) => r.id === ja)?.rating }));
+  const p = przydomekGracza(ja, sezonowe, wybory);
+  const r = zbierz(sezonowe).get(ja);
+  const mvp = historiaMvp(sezonowe).filter((x) => x.mvp.gracze.includes(ja)).length;
+  const tryby = TRYBY.map((t) => ({
+    ...t,
+    moj: miejsceGracza(sezonowe, t.id, ja),
+    forma: ranking(sezonowe, t.id).find((x) => x.id === ja)?.rating,
+  }));
+  const liczby = r && r.mecze ? [
+    [`${r.meczeW}:${r.meczeP}`, 'bilans'],
+    [`${Math.round((r.meczeW / r.mecze) * 100)}%`, 'skuteczność'],
+    [String(mvp), mvp === 1 ? 'raz MVP' : 'razy MVP'],
+  ] : null;
 
-  return `<section class="karta karta-moje">
-    <h2 class="karta-tytul">Twoje miejsce
-      <span class="naglowek-nota cichy">${bez(gracz(ja).imie)}</span>
-      <button class="naglowek-link" type="button" data-zmien-ja>zmień</button></h2>
-    <div class="moje-kafle">
-      ${kafle.map(({ id, nazwa, moj, forma }) => `
-        <button class="moje-kafel${moj && moj.miejsce <= 3 ? ` moje-podium-${moj.miejsce}` : ''}"
-          type="button" data-staty-tryb="${id}" title="Pokaż swoje statystyki">
-          <span class="moje-tryb">${nazwa}</span>
-          ${moj ? `<span class="moje-pozycja">
-              ${MEDALE[moj.miejsce] ? `<span class="moje-medal" aria-hidden="true">${MEDALE[moj.miejsce]}</span>` : ''}
-              <b>${moj.miejsce}</b><em>z ${moj.ilu}</em>${strzalka(moj.zmiana)}
-            </span>
-            <span class="moje-detal cichy">${moj.meczeW} ${odmianaWygranych(moj.meczeW)} · Forma ${forma}</span>`
-          : `<span class="moje-pozycja moje-brak">·</span>
-             <span class="moje-detal cichy">jeszcze nie grasz</span>`}
-          <span class="moje-wiecej">statystyki ›</span>
+  return `<section class="karta karta-ty">
+    <div class="ty-gora">
+      <span class="ty-godlo">${godlo(p?.id ?? null, { rozmiar: 54 })}</span>
+      <div class="ty-kto">
+        <p class="ty-nad">Twoje statystyki</p>
+        <h2 class="ty-imie">${bez(gracz(ja).imie)}</h2>
+        <em class="ty-przydomek">${p ? `„${bez(p.nazwa)}”` : 'bez przydomka'}</em>
+      </div>
+      <button class="naglowek-link ty-zmien" type="button" data-zmien-ja>zmień</button>
+    </div>
+    <div class="ty-tryby">
+      ${tryby.map(({ id, nazwa, moj, forma }) => `
+        <button class="ty-tryb ty-${id}${moj && moj.miejsce <= 3 ? ` ty-podium-${moj.miejsce}` : ''}" type="button" data-staty-tryb="${id}">
+          <span class="ty-tryb-nazwa">${nazwa}</span>
+          ${moj ? `<span class="ty-miejsce">${MEDALE[moj.miejsce] ? `<i aria-hidden="true">${MEDALE[moj.miejsce]}</i>` : ''}<b>${moj.miejsce}.</b><em>z ${moj.ilu}</em>${strzalka(moj.zmiana)}</span>
+            <span class="ty-tryb-detal">${moj.meczeW} W · Forma ${forma}</span>`
+          : `<span class="ty-miejsce ty-brak"><b>·</b></span><span class="ty-tryb-detal">jeszcze nie grasz</span>`}
         </button>`).join('')}
     </div>
+    ${liczby ? `<div class="ty-liczby">${liczby.map(([v, l]) => `<div><b>${v}</b><span>${l}</span></div>`).join('')}</div>` : ''}
+    <button class="ty-cta" type="button" data-kafel="staty">
+      <span>Zobacz wszystkie statystyki</span><i aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"
+        fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></i>
+    </button>
   </section>`;
 }
 

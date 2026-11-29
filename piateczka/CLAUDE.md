@@ -287,11 +287,13 @@ ekipy. Jeśli ruszasz reguły, przypomnij mu o tym wprost.
   przeklikuje cały przepływ i wszystkie linie mają wyjść na TAK.
   Świadomie JEDNA zaczepka na start: podpowiedź o dymkach ⓘ czeka wtedy na
   kolejne wejście, żeby nie nachodziły na siebie.
-- **„Twoje miejsce” stoi na górze Startu**, zaraz pod nagłówkiem, bo to rzecz
-  osobista i ma być widoczna od razu. Osobny kafel na debla i na singla,
-  medal 🥇🥈🥉 tylko za pierwsze trzy miejsca, miejsca liczone wśród tych,
-  którzy w danym trybie zagrali (`r.mecze > 0`), czyli tak samo jak w tabelach.
-  Złoto zostaje przy pierwszym miejscu, srebro i brąz mają samą ramkę.
+- **Start zaczyna się od karty „Twoje statystyki”** (`kartaTwojeStaty`, prośba
+  użytkownika 2026-11-29: „coś, w co każdy chce kliknąć od razu po włączeniu”).
+  Godło i przydomek, miejsce w deblu i singlu (kafle z paskiem w kolorze trybu,
+  medal tylko za podium), trzy liczby z sezonu (bilans, skuteczność, MVP)
+  i duży przycisk do panelu z błyskiem (wyłączonym przy `prefers-reduced-motion`).
+  Zastąpiła „Twoje miejsce” i kafel „Twoje statystyki” w menu. Bez ksywki prosi
+  o nią w tym samym miejscu.
 - **Statystyki gracza to JEDEN panel w całej apce** (`js/staty-gracza.js`,
   `pokazStatystyki(id, wieczory, { zakladka })`). Otwiera się z kafla „Twoje
   statystyki” na Starcie (szeroki, pierwszy), z karty „Twoje miejsce”, ze skrótu
@@ -300,6 +302,10 @@ ekipy. Jeśli ruszasz reguły, przypomnij mu o tym wprost.
   Twoje staty), ludzie się gubili (2026-11-28 i 2026-11-29). Nazewnictwo w całej
   apce: „statystyki” (nie „staty”), „Forma” = ELO. **Jak dokładasz gdzieś listę
   graczy, zrób ją klikalną tym samym wejściem.**
+- **„Co teraz” stoi NAD statystykami tylko wtedy, gdy trzeba działać**
+  (`coTerazPilne`: wieczór w toku albo dziś wtorek bez wpisów). „Wieczór zapisany”
+  i „Najbliższe granie” to informacja, więc idą pod statystyki jako cienki pasek
+  (`kartaCoTeraz(w, { kompakt: true })`).
 - **Start otwiera się od „co teraz”, nie od banera.** Duży nagłówek
   (powitanie + „Jak to działa”) jest tylko przy PIERWSZYM uruchomieniu; od
   następnego zwija się do jednej linijki (`pp:hero-zwiniety`). Stan czytany jest
@@ -322,7 +328,10 @@ ekipy. Jeśli ruszasz reguły, przypomnij mu o tym wprost.
   serią, maksimum i minimum, plus krzywa wieczoru. „Rywale”: przeciwnicy znów
   w trzech kolumnach, partnerzy z debla. Po wyborze przydomka arkusz rysuje się
   od nowa i WRACA na zakładkę „Przydomki”.
-- **W panelu statystyk najpierw liczby, przydomki na końcu.**
+- **W panelu statystyk najpierw liczby, przydomki na końcu.** „Liczby” pokazują
+  domyślnie tylko wiersze `glowny: true` (9 sztuk), resztę odsłania przycisk
+  „Pokaż wszystkie statystyki +N”. Objaśnienia i sędziowanie siedzą w zwijanych
+  `<details>`, żeby panel nie był ścianą tekstu (prośba użytkownika 2026-11-29).
 - **Krzywa wieczoru** (`krzywaWieczoru` w `liczenie.js`): skuteczność w pierwszej
   i drugiej połowie wieczoru, z wieczorów o min. 4 dogranych meczach. Świadomie
   NIE liczy się do niczego, to ciekawostka, i zawsze pokazuje próbkę („5 z 12”),

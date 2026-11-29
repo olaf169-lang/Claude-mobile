@@ -2158,3 +2158,179 @@ button.naglowek-link {
 .forma-gracza .lista-prosta li { padding: 6px 2px; background: none; }
 .forma-gracza .lista-prosta small { font-size: 10.5px; font-weight: 500; color: var(--tekst-cichy); }
 .tabela-elo .wiersz { cursor: pointer; }
+
+/* ------------------------------------------------ Twoje statystyki (Start)
+   Pierwsza karta Startu. Ma przyciągać: miękka poświata w kolorach obu
+   trybów (błękit debla z lewej u góry, kolor singla z prawej na dole), duże
+   cyfry miejsc i pełny przycisk z przesuwającym się błyskiem. Złoto tylko
+   w medalach, reszta na akcencie i kolorach trybów. */
+.karta-ty {
+  overflow: hidden;
+  padding: 18px 16px 16px;
+  border-color: color-mix(in srgb, var(--akcent) 22%, transparent);
+  background:
+    radial-gradient(110% 70% at 0% 0%, color-mix(in srgb, var(--tryb-debel) 24%, transparent), transparent 62%),
+    radial-gradient(110% 70% at 100% 100%, color-mix(in srgb, var(--tryb-singiel) 20%, transparent), transparent 62%),
+    var(--plyta-pelna);
+}
+.ty-gora { display: flex; align-items: center; gap: 12px; }
+.ty-godlo { flex: none; display: grid; filter: drop-shadow(0 4px 10px rgba(0, 0, 0, .22)); }
+.ty-kto { flex: 1; min-width: 0; display: grid; gap: 2px; }
+.ty-nad {
+  margin: 0;
+  font: 700 11px/1 var(--naglowkowy);
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--tekst-cichy);
+}
+.ty-imie { margin: 2px 0 0; font: 800 26px/1.05 var(--naglowkowy); letter-spacing: -.01em; }
+.ty-przydomek { font-size: 13px; color: var(--tekst-cichy); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ty-zmien { align-self: flex-start; font-size: 12.5px; color: var(--tekst-cichy); }
+.ty-opis { margin: 6px 0 12px; color: var(--tekst-cichy); font-size: 14px; }
+
+.ty-tryby { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 16px 0 12px; }
+.ty-tryb {
+  appearance: none;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+  display: grid;
+  gap: 6px;
+  padding: 12px 12px 11px;
+  border-radius: 14px;
+  border: 1px solid var(--kreska);
+  border-top: 3px solid var(--kolor-trybu);
+  background: color-mix(in srgb, var(--plyta-pelna) 55%, transparent);
+  backdrop-filter: blur(6px);
+  transition: transform .12s;
+}
+.ty-tryb:active { transform: scale(.98); }
+.ty-debel { --kolor-trybu: var(--tryb-debel); }
+.ty-singiel { --kolor-trybu: var(--tryb-singiel); }
+.ty-tryb-nazwa { font: 700 11px/1 var(--naglowkowy); letter-spacing: .1em; text-transform: uppercase; color: var(--kolor-trybu); }
+.ty-miejsce { display: flex; align-items: baseline; gap: 5px; }
+.ty-miejsce i { font-style: normal; font-size: 22px; line-height: 1; align-self: center; }
+.ty-miejsce b { font: 800 34px/1 var(--naglowkowy); letter-spacing: -.02em; }
+.ty-miejsce em { font-style: normal; font-size: 13px; color: var(--tekst-cichy); }
+.ty-miejsce .moje-zmiana { margin-left: auto; }
+.ty-brak b { color: var(--tekst-ledwie); }
+.ty-tryb-detal { font-size: 12.5px; color: var(--tekst-cichy); }
+.ty-podium-1 .ty-miejsce b { color: var(--zloto-jasne); }
+:root[data-motyw="jasny"] .ty-podium-1 .ty-miejsce b { color: var(--zloto); }
+
+.ty-liczby {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin: 0 0 14px;
+  padding: 10px 0;
+  border-top: 1px solid var(--kreska);
+  border-bottom: 1px solid var(--kreska);
+}
+.ty-liczby div { display: grid; justify-items: center; gap: 3px; }
+.ty-liczby div + div { border-left: 1px solid var(--kreska); }
+.ty-liczby b { font: 800 19px/1 var(--naglowkowy); font-variant-numeric: tabular-nums; }
+.ty-liczby span { font-size: 11.5px; color: var(--tekst-cichy); }
+
+.ty-cta {
+  appearance: none;
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  min-height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 0 10px 0 20px;
+  border: 0;
+  border-radius: 16px;
+  background: var(--akcent);
+  color: var(--na-akcencie);
+  font: 700 16.5px/1 var(--naglowkowy);
+  cursor: pointer;
+  box-shadow: 0 8px 22px -10px color-mix(in srgb, var(--akcent) 70%, transparent);
+  transition: transform .12s;
+}
+.ty-cta:active { transform: scale(.985); }
+.ty-cta i {
+  font-style: normal;
+  display: grid;
+  place-items: center;
+  width: 38px; height: 38px;
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--na-akcencie) 14%, transparent);
+  font-size: 22px;
+}
+/* Błysk co kilka sekund: mówi „dotknij mnie”, ale nie miga natrętnie. */
+.ty-cta::after {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 -40%;
+  width: 35%;
+  background: linear-gradient(100deg, transparent, color-mix(in srgb, var(--na-akcencie) 22%, transparent), transparent);
+  transform: skewX(-18deg);
+  animation: ty-blysk 4.5s ease-in-out 1.2s infinite;
+}
+@keyframes ty-blysk {
+  0%   { left: -40%; }
+  28%  { left: 120%; }
+  100% { left: 120%; }
+}
+@media (prefers-reduced-motion: reduce) { .ty-cta::after { animation: none; display: none; } }
+
+/* „Co teraz”, gdy nic nie trzeba robić: cienki pasek pod statystykami. */
+.teraz-pasek {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 16px;
+  text-decoration: none;
+  color: inherit;
+}
+.teraz-pasek-tekst { display: grid; gap: 4px; min-width: 0; }
+.teraz-pasek .teraz-nad { margin: 0; }
+.teraz-pasek b { font: 700 15.5px/1.2 var(--naglowkowy); }
+.teraz-pasek-akcja { flex: none; font-size: 13px; font-weight: 700; color: var(--akcent); }
+
+/* Panel statystyk: zwijanie do najważniejszych wierszy. */
+.staty-3.zwiniete .staty-dod { display: none; }
+.staty-rozwin {
+  appearance: none;
+  width: 100%;
+  margin: 10px 0 4px;
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 14px;
+  border: 1.5px solid var(--akcent);
+  background: var(--akcent-mgla);
+  color: var(--tekst);
+  font: 700 15px/1 var(--naglowkowy);
+  cursor: pointer;
+}
+.staty-rozwin i {
+  font-style: normal;
+  font: 700 12px/1 var(--zwykly);
+  padding: 4px 7px;
+  border-radius: 999px;
+  background: var(--akcent);
+  color: var(--na-akcencie);
+}
+.staty-rozwin b { font-size: 14px; transition: transform .2s; }
+.staty-rozwin[aria-expanded="true"] i { display: none; }
+.staty-rozwin[aria-expanded="true"] b { transform: rotate(180deg); }
+.staty-objasnienia { margin-top: 10px; border-radius: var(--r-s); background: var(--plyta); padding: 0 12px; }
+.staty-objasnienia > summary {
+  cursor: pointer;
+  padding: 12px 0;
+  font-weight: 700;
+  font-size: 14px;
+  list-style-position: inside;
+}
+.staty-objasnienia > p, .staty-objasnienia > .statystyki, .staty-objasnienia > ul { margin: 0 0 12px; font-size: 13px; line-height: 1.5; color: var(--tekst-cichy); }
+.staty-objasnienia .pomoc-nota { margin-bottom: 12px; }
+.staty-nota { margin: 8px 0 0; font-size: 12.5px; line-height: 1.45; color: var(--tekst-cichy); }

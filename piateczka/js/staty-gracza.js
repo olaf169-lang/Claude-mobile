@@ -68,15 +68,15 @@ function wiersze(d) {
   const kolejno = (r, f) => r.meczeKolejno.filter(f).length;
   return [
     { sekcja: 'Tabela' },
-    { nazwa: 'Miejsce', tylko: 'tryby', f: (k) => k.miejsce
+    { glowny: true, nazwa: 'Miejsce', tylko: 'tryby', f: (k) => k.miejsce
       ? `${k.miejsce.miejsce}.<small> z ${k.miejsce.ilu}</small>${strzalka(k.miejsce.zmiana)}` : null },
-    { nazwa: 'Forma (ELO)', tylko: 'tryby', f: (k) => (k.elo && k.r)
+    { glowny: true, nazwa: 'Forma (ELO)', tylko: 'tryby', f: (k) => (k.elo && k.r)
       ? `${k.elo.rating}<small> ${poziomFormy(k.elo.dokladny).emoji}</small>` : null },
     { sekcja: 'Mecze' },
     { nazwa: 'Rozegrane', f: (k) => k.r.mecze },
-    { nazwa: 'Bilans W:P', f: (k) => saldo(k.r.meczeW, k.r.meczeP)
+    { glowny: true, nazwa: 'Bilans W:P', f: (k) => saldo(k.r.meczeW, k.r.meczeP)
       + (k.r.meczeR ? `<small> +${k.r.meczeR} rem.</small>` : '') },
-    { nazwa: 'Skuteczność', f: (k) => proc(k.r.meczeW, k.r.mecze) },
+    { glowny: true, nazwa: 'Skuteczność', f: (k) => proc(k.r.meczeW, k.r.mecze) },
     { nazwa: 'Bez straty seta', f: (k) => kolejno(k.r, (m) => m.wygrany && !m.trzySety) },
     { nazwa: 'Trzysetówki W:P', f: (k) => {
       const w = kolejno(k.r, (m) => m.trzySety && m.wygrany);
@@ -84,22 +84,22 @@ function wiersze(d) {
       return w + p ? saldo(w, p) : '0';
     } },
     { sekcja: 'Sety' },
-    { nazwa: 'Bilans W:P', f: (k) => saldo(k.r.setyW, k.r.setyP) },
+    { glowny: true, nazwa: 'Bilans W:P', f: (k) => saldo(k.r.setyW, k.r.setyP) },
     { nazwa: 'Skuteczność', f: (k) => proc(k.r.setyW, k.r.setyW + k.r.setyP) },
     { nazwa: 'Na przewagę', f: (k) => k.r.setyPrzewagaW },
     { nazwa: 'Rywal do 8 pkt', f: (k) => k.r.meczeKolejno.reduce((s, m) => s + (m.setyDoOsmiu ?? 0), 0) },
     { sekcja: 'Punkty' },
-    { nazwa: 'Zdobyte', f: (k) => k.r.zdobyte },
+    { glowny: true, nazwa: 'Zdobyte', f: (k) => k.r.zdobyte },
     { nazwa: 'Stracone', f: (k) => k.r.stracone },
     { nazwa: 'Bilans', f: (k) => `<b class="${klasaSalda(k.r.roznica)}">${zeZnakiem(k.r.roznica)}</b>` },
-    { nazwa: 'Średnio na set', f: (k) => {
+    { glowny: true, nazwa: 'Średnio na set', f: (k) => {
       const sety = k.r.setyW + k.r.setyP;
       return sety ? z1(k.r.zdobyte / sety) : null;
     } },
     { nazwa: 'Najsłabszy set', f: (k) => k.r.najgorszyPrzegranySet },
     { sekcja: 'Serie' },
-    { nazwa: 'Najdłuższa W', f: (k) => k.r.najdluzszaSeria },
-    { nazwa: 'Teraz', f: (k) => (k.r.seria ? `<b class="plus">${k.r.seria} W</b>`
+    { glowny: true, nazwa: 'Najdłuższa W', f: (k) => k.r.najdluzszaSeria },
+    { glowny: true, nazwa: 'Teraz', f: (k) => (k.r.seria ? `<b class="plus">${k.r.seria} W</b>`
       : k.r.przegraneZRzedu ? `<b class="minus">${k.r.przegraneZRzedu} P</b>` : '0') },
     { nazwa: 'Najlepszy wieczór', f: (k) => {
       const naj = [...k.r.dni].sort((a, b) => b.w - a.w || (b.w - b.p) - (a.w - a.p))[0];
@@ -118,6 +118,10 @@ function strzalka(zmiana) {
   return `<small class="${zmiana > 0 ? 'plus' : 'minus'}"> ${zmiana > 0 ? '▲' : '▼'}${Math.abs(zmiana)}</small>`;
 }
 
+/* Domyślnie widać tylko wiersze `glowny`, reszta czeka pod przyciskiem
+   „Pokaż wszystkie” (prośba użytkownika 2026-11-29: mniej tekstu, więcej po
+   rozwinięciu, przycisk ma być czytelny). Sekcja bez żadnego głównego
+   wiersza znika w całości razem z nagłówkiem. */
 function zakladkaLiczby(id, d, wieczory) {
   const komorka = (w, kolumna) => {
     const k = d.kol[kolumna.id];
@@ -126,21 +130,30 @@ function zakladkaLiczby(id, d, wieczory) {
     const v = w.f(k);
     return `<td>${v === null || v === undefined ? PUSTE : v}</td>`;
   };
-  const tabela = `<table class="staty-3">
+  const lista = wiersze(d);
+  const sekcjaMaGlowny = (i) => {
+    for (let j = i + 1; j < lista.length && !lista[j].sekcja; j++) if (lista[j].glowny) return true;
+    return false;
+  };
+  const dodatkowe = lista.filter((w) => !w.sekcja && !w.glowny).length;
+  const tabela = `<table class="staty-3 zwiniete" data-liczby>
     <thead><tr><th></th>${KOLUMNY.map((k) => `<th class="kol-${k.id}">${k.nazwa}</th>`).join('')}</tr></thead>
-    <tbody>${wiersze(d).map((w) => (w.sekcja
-      ? `<tr class="staty-sekcja"><th colspan="4">${w.sekcja}</th></tr>`
-      : `<tr><th>${w.nazwa}</th>${KOLUMNY.map((k) => komorka(w, k)).join('')}</tr>`)).join('')}
+    <tbody>${lista.map((w, i) => (w.sekcja
+      ? `<tr class="staty-sekcja${sekcjaMaGlowny(i) ? '' : ' staty-dod'}"><th colspan="4">${w.sekcja}</th></tr>`
+      : `<tr${w.glowny ? '' : ' class="staty-dod"'}><th>${w.nazwa}</th>${KOLUMNY.map((k) => komorka(w, k)).join('')}</tr>`)).join('')}
     </tbody></table>`;
-  const nieGral = KOLUMNY.filter((k) => k.id !== 'razem' && !d.kol[k.id].r).map((k) => k.nazwa.toLowerCase());
 
   return `${tabela}
-    <p class="pomoc-nota">${nieGral.length ? `W ${nieGral.join(' i ')} jeszcze bez meczu, stąd kropki. ` : ''}
-    <b>Na przewagę</b>: sety wygrane po grze na przewagi. <b>Rywal do 8 pkt</b>: wygrane sety,
-    w których rywal zdobył najwyżej 8 punktów. <b>Najsłabszy set</b>: najmniej Twoich punktów
-    w przegranym secie. <b>Teraz</b>: bieżąca seria wygranych (W) albo porażek (P).
-    Razem to debel i singiel w jednej puli. Miejsca i Formy dla „razem” nie ma, bo to
-    dwie osobne rozgrywki. Liczą się tylko mecze dograne do końca, bez wieczorów towarzyskich.</p>
+    <button class="staty-rozwin" type="button" data-rozwin aria-expanded="false">
+      <span data-rozwin-tekst>Pokaż wszystkie statystyki</span><i>+${dodatkowe}</i><b aria-hidden="true">▾</b>
+    </button>
+    <details class="staty-objasnienia">
+      <summary>Co znaczą te liczby?</summary>
+      <p><b>Razem</b>: debel i singiel w jednej puli, bez miejsca i Formy, bo to dwie osobne rozgrywki.
+      <b>Na przewagę</b>: sety wygrane po grze na przewagi. <b>Rywal do 8 pkt</b>: wygrane sety, w których
+      rywal zdobył najwyżej 8 punktów. <b>Najsłabszy set</b>: najmniej Twoich punktów w przegranym secie.
+      <b>Teraz</b>: bieżąca seria wygranych (W) albo porażek (P). Liczą się tylko mecze dograne do końca.</p>
+    </details>
     ${sedziowanie(id, wieczory)}`;
 }
 
@@ -151,7 +164,8 @@ function sedziowanie(id, wieczory) {
   const ileMeczow = sedziowaneGracza(wieczory, id);
   const sedziowanych = ileSedziowanych(wieczory);
   const na = (x) => (ileMeczow ? z1(x / ileMeczow) : '0');
-  return `<h4>Z sędziowania ${dymek('sedzia')}</h4>
+  return `<details class="staty-objasnienia staty-sedzia">
+    <summary>Z sędziowania (${ileMeczow} ${ileMeczow === 1 ? 'mecz' : 'meczów'})</summary>
     <div class="statystyki">
       <div><span>${w.winnery}</span><em>winnerów</em></div>
       <div><span>${w.bledy}</span><em>błędów</em></div>
@@ -167,7 +181,8 @@ function sedziowanie(id, wieczory) {
     </ul>
     <p class="pomoc-nota">Z ${ileMeczow} ${ileMeczow === 1 ? 'sędziowanego meczu' : 'sędziowanych meczów'} tej osoby
     (wszystkich sędziowanych: ${sedziowanych}). Asy: ${w.asy}, błędy serwisowe: ${w.bledySerwisowe}.
-    Nie liczy się do tabeli ani do Formy.</p>`;
+    Nie liczy się do tabeli ani do Formy. ${dymek('sedzia')}</p>
+    </details>`;
 }
 
 /* --------------------------------------------------------------- Forma */
@@ -210,14 +225,12 @@ function zakladkaForma(id, d) {
       <div class="krzywa-kafel ${k.roznica >= 10 ? 'krzywa-gora' : k.roznica <= -10 ? 'krzywa-dol' : ''}">
         <span>Druga połowa</span><b>${k.poz.proc}%</b><em>${k.poz.w} z ${k.poz.ile}</em></div>
     </div>
-    <p class="pomoc-nota">${k.roznica >= 10 ? 'Rozkręcasz się w trakcie wieczoru.'
+    <p class="staty-nota">${k.roznica >= 10 ? 'Rozkręcasz się w trakcie wieczoru.'
       : k.roznica <= -10 ? 'Najlepiej grasz na początku, potem schodzi.'
-        : 'Równe tempo przez cały wieczór.'} Skuteczność w pierwszej i drugiej połowie meczów
-    wieczoru, z wieczorów z co najmniej 4 dogranymi meczami. Ciekawostka, nie liczy się nigdzie.</p>` : '';
+        : 'Równe tempo przez cały wieczór.'} Ciekawostka, nie liczy się nigdzie.</p>` : '';
 
   return `${bloki}
-    <p class="pomoc-nota">Forma to rating ELO ${dymek('elo')}: rośnie za wygrane z mocniejszymi,
-    spada za porażki ze słabszymi. Debel i singiel mają osobne. Nie liczy się do tabeli.</p>
+    <p class="staty-nota">Rośnie za wygrane, najmocniej z mocniejszymi. Nie liczy się do tabeli. ${dymek('elo')}</p>
     ${krzywa}
     <p><a class="naglowek-link" href="#/elo">Ranking Formy i szanse zestawień ›</a></p>`;
 }
@@ -248,7 +261,7 @@ function zakladkaRywale(id, d) {
     : '<p class="pomoc-nota">Jeszcze bez debla.</p>';
 
   return `<h4>Przeciw komu (W:P)</h4>${przeciw}
-    <p class="pomoc-nota">Na plus to Ty jesteś ich zmorą, na minus oni Twoją.</p>
+    <p class="staty-nota">Na plus Ty jesteś ich zmorą, na minus oni Twoją.</p>
     <h4>W parze z kim, debel (W:P)</h4>${wParze}`;
 }
 
@@ -297,6 +310,12 @@ export function pokazStatystyki(id, wieczory, { zakladka = 'liczby' } = {}) {
     a.el.querySelectorAll('[data-panel]').forEach((pn) => { pn.hidden = pn.dataset.panel !== nazwa; });
   };
   pokaz(panele[zakladka] ? zakladka : 'liczby');
+  const rozwin = a.el.querySelector('[data-rozwin]');
+  rozwin?.addEventListener('click', () => {
+    const otwarte = a.el.querySelector('[data-liczby]').classList.toggle('zwiniete') === false;
+    rozwin.setAttribute('aria-expanded', String(otwarte));
+    rozwin.querySelector('[data-rozwin-tekst]').textContent = otwarte ? 'Zwiń do najważniejszych' : 'Pokaż wszystkie statystyki';
+  });
   a.el.querySelectorAll('[data-zakladka]').forEach((b) =>
     b.addEventListener('click', () => pokaz(b.dataset.zakladka)));
   // Po wyborze przydomka arkusz rysuje się od nowa; wracamy na tę samą zakładkę.
