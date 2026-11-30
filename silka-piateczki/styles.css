@@ -386,17 +386,26 @@ h3 { font-size: 20px; font-weight: 700; }
 .rozc-lista li { display: grid; grid-template-columns: 92px 1fr; gap: 12px; align-items: center; background: var(--grafit); border-radius: var(--r); padding: 8px; border: 1px solid var(--linia); }
 .rozc-lista b { display: block; line-height: 1.15; }
 .prowadzenie {
+  /* Cały ekran prowadzenia mieści się w widocznej wysokości: przyciski
+     zawsze na dole, a gdy tekstu jest za dużo, przewija się sam środek. */
   position: fixed; inset: 0; z-index: 50; background: var(--zeliwo); display: grid;
-  grid-template-rows: auto 1fr auto; padding: calc(14px + env(safe-area-inset-top, 0px)) 16px calc(16px + var(--dol));
+  grid-template-rows: auto minmax(0, 1fr) auto; height: 100dvh;
+  padding: calc(10px + env(safe-area-inset-top, 0px)) 16px calc(12px + var(--dol));
   max-width: 600px; margin: 0 auto;
 }
-.prowadzenie .ruch-duzy { max-height: 34vh; }
-.prowadzenie-srodek { display: grid; align-content: center; justify-items: center; gap: 10px; text-align: center; }
-.zegar { position: relative; width: 210px; height: 210px; }
+.prowadzenie .ruch-duzy { height: min(22dvh, 210px); width: auto; max-width: 100%; aspect-ratio: 560 / 373; margin: 0 auto; flex: none; }
+.prowadzenie-srodek {
+  display: grid; align-content: safe center; justify-items: center; gap: 6px; text-align: center;
+  overflow-y: auto; overscroll-behavior: contain; padding: 4px 0;
+}
+.prowadzenie-srodek h2 { font-size: 24px; }
+.prowadzenie-srodek p { margin: 0; }
+.zegar { position: relative; width: min(180px, 24dvh); aspect-ratio: 1; }
 .zegar svg { width: 100%; height: 100%; transform: rotate(-90deg); }
-.zegar-liczba { position: absolute; inset: 0; display: grid; place-items: center; font-family: var(--naglowek); font-weight: 800; font-size: 74px; }
-.strona { font-family: var(--naglowek); font-weight: 800; font-size: 26px; color: var(--t-zolta); }
-.prowadzenie-dol { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
+.zegar-liczba { position: absolute; inset: 0; display: grid; place-items: center; font-family: var(--naglowek); font-weight: 800; font-size: min(64px, 8.5dvh); }
+.strona { font-family: var(--naglowek); font-weight: 800; font-size: 24px; color: var(--t-zolta); }
+.prowadzenie-dol { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; padding-top: 8px; border-top: 1px solid var(--linia); }
+.prowadzenie-dol .btn { min-height: 54px; }
 
 /* POSTĘPY */
 .rekordy { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
