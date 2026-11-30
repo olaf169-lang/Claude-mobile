@@ -1,0 +1,1601 @@
+{
+ "wersja": "1.0.0",
+ "wydanie": "2026-11-30",
+ "dotyczy_dnia": "2026-11-29",
+ "wygenerowano": "2026-11-30T18:08:11+00:00",
+ "strefa": "Europe/Warsaw",
+ "tryb": "ekstrakcyjny",
+ "demo": false,
+ "pozycje": [
+  {
+   "dział": {
+    "id": "polska",
+    "nazwa": "Polska",
+    "emoji": "🇵🇱",
+    "opis": "polityka, gospodarka, handel, sprawy krajowe"
+   },
+   "nagłówek": "\"Przegrał? Zasłużył na to\". Po wynikach świętują Trump i polscy politycy",
+   "lead": "Zasłużył na przegraną - przekazał Donald Trump w rozmowie z reporterami, reagując na porażkę formacji premiera Hiszpanii Pedro Sancheza w wyborach. Po przeliczeniu prawie wszystkich głosów wszystko wskazuje na to, że władzę przejmie prawicowa koalicja Partii Ludowej (PP) z VOX.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-11-29T23:07:45+00:00",
+   "źródło": {
+    "nazwa": "Interia Fakty",
+    "url": "https://wydarzenia.interia.pl/zagranica/news-przegral-zasluzyl-na-to-po-wynikach-swietuja-trump-i-polscy,nId,23580896",
+    "domena": "wydarzenia.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000NL1N1CGB70HGU-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Gratulacje dla wygranych płyną z Węgier - zarówno od byłego, jak i obecnego premiera.",
+      "W Polsce sukces ogłaszają zarówno koalicja, jak i opozycja.",
+      "Częściowe wyniki po podliczeniu ponad 98 proc. głosów dają konserwatywnej PP 132 mandaty , a Vox - 52, co łącznie daje większość 184 mandatów pozwalającą, w razie zawarcia koalicji przez te partie, na utworzenie rządu .",
+      "Dotychczas rządząca Partia Socjalistyczna premiera Pedro Sancheza ma 116 mandatów.",
+      "Według agencji EFE Sanchez pogratulował telefonicznie liderowi PP Alberto Nunezowi Fejioo.",
+      "Niedługo później premier publicznie ogłosił porażkę, akceptując wyniki głosowania.",
+      "O rezultatach z Hiszpanii Donald Trump dowiedział się od przedstawicieli mediów, z którymi rozmawiał przed Białym Domem. - Przegrał?",
+      "Zasłużył na przegraną - skomentował krótko prezydent USA.",
+      "W przeszłości Sanchez wielokrotnie krytykował działania USA w Wenezueli i na Bliskim Wschodzie jako niezgodne z prawem międzynarodowym."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Hiszpańska wojna domowa – wojna domowa pomiędzy rządem Republiki Hiszpańskiej, wyłonionym przez koalicję Frontu Ludowego i wspierającymi go siłami a prawicową opozycją, która toczyła się w Hiszpanii w latach 1936–1939. Traktowana przez mocarstwa europejskie jako poligon do testowania nowych rodzajów broni w warunkach bojowych."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Hiszpańska wojna domowa",
+     "url": "https://pl.wikipedia.org/wiki/Hiszpa%C5%84ska_wojna_domowa"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "98 proc.",
+    "132",
+    "52",
+    "184",
+    "116"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Hiszpańska wojna domowa",
+    "opis": "wojna w latach 1936–1939 pomiędzy stronnictwami republikanów (socjaldemokraci, komuniści, Baskowie, Katalończycy) i frankistów (nacjonaliści, karliści, faszyści)",
+    "tekst": "Hiszpańska wojna domowa – wojna domowa pomiędzy rządem Republiki Hiszpańskiej, wyłonionym przez koalicję Frontu Ludowego i wspierającymi go siłami a prawicową opozycją, która toczyła się w Hiszpanii w latach 1936–1939. Traktowana przez mocarstwa europejskie jako poligon do testowania nowych rodzajów broni w warunkach bojowych.",
+    "url": "https://pl.wikipedia.org/wiki/Hiszpa%C5%84ska_wojna_domowa",
+    "język": "pl"
+   },
+   "tagi": [
+    "Hiszpanii",
+    "Partii Ludowej",
+    "Sancheza",
+    "Sanchez"
+   ],
+   "emotki": [
+    "🏛️",
+    "🗳️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Fakty",
+     "tytuł": "\"Przegrał? Zasłużył na to\". Po wynikach świętują Trump i polscy politycy",
+     "url": "https://wydarzenia.interia.pl/zagranica/news-przegral-zasluzyl-na-to-po-wynikach-swietuja-trump-i-polscy,nId,23580896"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.577,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.0,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.527,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "polska",
+    "nazwa": "Polska",
+    "emoji": "🇵🇱",
+    "opis": "polityka, gospodarka, handel, sprawy krajowe"
+   },
+   "nagłówek": "Nawrocki rozmawiał z Trumpem, jasna deklaracja. \"Potwierdził zobowiązania\"",
+   "lead": "Prezydent RP Karol Nawrocki rozmawiał w niedzielę z prezydentem USA Donaldem Trumpem - przekazał szef Biura Polityki Międzynarodowej Prezydenta RP Marcin Przydacz. \"Prezydent Donald Trump potwierdził zobowiązania wynikające z art.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-11-29T20:49:29+00:00",
+   "źródło": {
+    "nazwa": "Interia Fakty",
+    "url": "https://wydarzenia.interia.pl/kraj/news-nawrocki-rozmawial-z-trumpem-jasna-deklaracja-potwierdzil-zo,nId,23580889",
+    "domena": "wydarzenia.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000NL1IXQ8X3KLD1-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "5 NATO, zapewniając, że Polska jest i będzie bezpieczna\" - dodał prezydencki minister.",
+      "Jak przekazał Marcin Przydacz na agendzie rozmów poruszono cztery główne tematy : współpracę polsko-amerykańską, w tym przede wszystkim w polityce bezpieczeństwa, amerykańską obecność wojskową w Polsce oraz kooperację przemysłów zbrojeniowych , sytuację w Europie Środkowej i Wschodniej oraz dialog polsko-amerykański w kontekście zbliżającego się szczytu G20 w Miami.",
+      "Nawrocki miał podziękować za to, że w wyniku bezpośredniej rozmowy prezydentów Biały Dom podjął decyzję o rozlokowaniu w Polsce pierwszego w Europie centrum serwisowego rakiet PAC-3 do systemu Patriot.",
+      "Przypomnijmy, że do bezpośredniej rozmowy prezydentów USA i Polski doszło we wrześniu , podczas wizyty Nawrockiego w USA.",
+      "Przydacz informował wówczas, że podczas spotkania polski prezydent poruszył sprawę stałej obecności amerykańskich żołnierzy w Polsce.",
+      "Tutaj jest teraz zadanie dla ministra obrony narodowej, dla wiceministrów, dla dyrektorów, dla wojska polskiego, aby przekuć tę deklarację i gotowość polityczną, zielone światło, w konkretne decyzje - podkreślał wówczas Przydacz.",
+      "W listopadzie wicepremier Władysław Kosiniak-Kamysz po spotkaniu z szefem Pentagonu Pete'em Hegsethem ogłosił, że USA dały zielone światło dla stałej bazy wojsk amerykańskich w Polsce .",
+      "Ostateczną decyzję w sprawie Biały Dom ma ogłosić na początku grudnia. - Wierzymy, że dobre relacje prezydenta Nawrockiego pozwolą na pozytywny finał całej sprawy - dodawał szef polskiego MON."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Marcin Paweł Przydacz – polski prawnik, urzędnik państwowy i polityk, adwokat, w latach 2019–2023 podsekretarz stanu w Ministerstwie Spraw Zagranicznych, w 2023 i od 2025 sekretarz stanu w Kancelarii Prezydenta RP i szef Biura Polityki Międzynarodowej, poseł na Sejm X kadencji (2023–2025)."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Marcin Przydacz",
+     "url": "https://pl.wikipedia.org/wiki/Marcin_Przydacz"
+    }
+   ],
+   "dlaczego_to_ważne": "Przydacz zauważył przy tym, że \"po raz pierwszy w sposób otwarty prezydent USA mówi wprost, że Stany Zjednoczone będą lokować żołnierzy w ramach stałej obecności w Polsce\". - Ta decyzja została już wypracowana, więc tutaj poza potwierdzeniem tego faktu ze strony prezydenta Donalda Trumpa niewiele już więcej na poziomie prezydenckim można wykonać.",
+   "liczby": [],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Marcin Przydacz",
+    "opis": "polski polityk",
+    "tekst": "Marcin Paweł Przydacz – polski prawnik, urzędnik państwowy i polityk, adwokat, w latach 2019–2023 podsekretarz stanu w Ministerstwie Spraw Zagranicznych, w 2023 i od 2025 sekretarz stanu w Kancelarii Prezydenta RP i szef Biura Polityki Międzynarodowej, poseł na Sejm X kadencji (2023–2025).",
+    "url": "https://pl.wikipedia.org/wiki/Marcin_Przydacz",
+    "język": "pl"
+   },
+   "tagi": [
+    "Polsce",
+    "USA",
+    "Marcin Przydacz",
+    "Donald Trump"
+   ],
+   "emotki": [
+    "🏛️",
+    "⚔️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Fakty",
+     "tytuł": "Nawrocki rozmawiał z Trumpem, jasna deklaracja. \"Potwierdził zobowiązania\"",
+     "url": "https://wydarzenia.interia.pl/kraj/news-nawrocki-rozmawial-z-trumpem-jasna-deklaracja-potwierdzil-zo,nId,23580889"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.094,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.0,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.498,
+     "treściwość": 0.396,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "swiat",
+    "nazwa": "Świat",
+    "emoji": "🌍",
+    "opis": "polityka międzynarodowa, dyplomacja, handel globalny"
+   },
+   "nagłówek": "Eisenkot najwyraźniej odrzuca starania Netanjahu o zawarcie porozumienia w sprawie rządu jedności narodowej",
+   "lead": "Lider Likudu Netanjahu, który walczy o polityczne przetrwanie, zaproponował rotację na stanowisku premiera ze swoim głównym rywalem Gadim Eisenkotem, byłym generałem, który ma nadzieję zostać kolejnym premierem Izraela. Wydaje się, że po rozmowach między nimi Eisenkot zdystansował się od pomysłu utworzenia rządu jedności z Benjaminem Netanjahu…",
+   "język_źródła": "en",
+   "opublikowano": "2026-11-29T14:58:55+00:00",
+   "źródło": {
+    "nazwa": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+    "domena": "theguardian.com"
+   },
+   "obraz": "https://i.guim.co.uk/img/media/0758487f125f891f78ade1d9041547c8d515d47f/316_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=5d45fdf6dc1031d692c826441226a970",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Źródło w centrowej partii Jaszar Eisenkota poinformowało dziennik „Haaretz”, że rozmowy zakończyły się z powodu znacznych rozbieżności zdań z Likudem, dodając, że Eisenkot powiedział Netanjahu, iż ten będzie mile widziany w jego rządzie po jego utworzeniu.",
+      "Propozycja utworzenia rządu jedności z rotacyjnym stanowiskiem premiera wyszła od Netanjahu, dzień po tym, jak Eisenkot zapowiedział ogłoszenie utworzenia kolejnego rządu Izraela w ustawowym terminie do 6 grudnia, bez korzystania z możliwości przedłużenia go o 14 dni.",
+      "W sobotnim wpisie w mediach społecznościowych Netanjahu stwierdził: „Moja odpowiedzialność jako przywódcy wymaga ode mnie, bym odłożył wszystko na bok… i wyraził zgodę na to, by Gadi Eisenkot pełnił funkcję premiera jako pierwszy, podczas gdy ja będę pełnił funkcję premiera zastępczego na początku kadencji”. W ubiegłomiesięcznych wyborach siły popierające Netanjahu uzyskały zaledwie 53 mandaty, natomiast blok czterech partii pod przywództwem Eisenkota zdobył 48 mandatów, co oznacza, że żadna z tych formacji nie ma większości w 120-osobowym Knesecie.",
+      "Wśród zwolenników Eisenkota panuje silny sprzeciw wobec współpracy z partiami arabskimi, które odniosły bezprecedensowy sukces, zdobywając 19 mandatów.",
+      "Eisenkot, były generał wywodzący się z środowiska robotniczego, prowadził kampanię antykorupcyjną i oskarżał Netanjahu, najdłużej urzędującego premiera Izraela, o niezdolność do pełnienia funkcji.",
+      "Potępił również „rasistowską i agresywną kampanię mającą na celu odebranie legitymizacji” arabskim obywatelom Izraela po tym, jak Netanjahu bezpodstawnie oskarżył partie arabskie o fałszerstwa wyborcze.",
+      "W piątek Eisenkot oskarżył Likud o blokowanie rozmów koalicyjnych w celu doprowadzenia do nowych wyborów. „Likud … nie chciał iść na kompromis i przez dwa tygodnie odmawiał przedstawienia choćby jednej konkretnej propozycji” – powiedział Eisenkot w oświadczeniu.",
+      "Jego szeroki obóz polityczny jest podzielony co do tego, czy zawierać sojusze z partiami ultraortodoksyjnymi czy z listami wyborczymi reprezentującymi większość arabską, czy też utworzyć rząd jedności z Likudem.",
+      "Przeciwnicy Netanjahu wyśmiali jego propozycję rotacyjnego sprawowania urzędu premiera."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Premier Izraela Benjamin Netanjahu i inni izraelscy parlamentarzyści uczestniczą w sesji parlamentarnej w Knesecie, izraelskim parlamencie, w Jerozolimie, podczas głosowania w sprawie wyboru Matana Kahany na nowego przewodniczącego Knesetu, we wtorek",
+      "Ohad Zwigenberg/AP ukryj podpis TEL AWIW, Izrael – Słaba pozycja premiera Izraela Benjamina Netanjahu osłabła jeszcze bardziej w niedzielę, po tym jak rozmowy na temat utworzenia rządu jedności z liderem opozycji Gadim Eisenkotem zakończyły się brakiem postępów.",
+      "Netanjahu liczył na to, że Eisenkot, któremu powierzono zadanie utworzenia nowego rządu w głęboko podzielonym kraju po nierozstrzygniętych wyborach krajowych, zgodzi się na rząd jedności narodowej, jeśli to on będzie pierwszym premierem w ramach rotacji.",
+      "Nie planuje się kolejnych spotkań między Eisenkotem a Netanjahu, a brak postępów nie wróży dobrze utrzymaniu się przy władzy najdłużej urzędującego premiera Izraela.",
+      "Ani blok Netanjahu, ani blok Eisenkota nie uzyskały wymaganej większości 61 mandatów spośród 120 członków Knesetu, co sprawiło, że obaj liderzy nie mieli łatwej drogi do utworzenia rządu po wyborach."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Benjamin „Bibi” Netanjahu jest izraelskim politykiem i dyplomatą, który od 2022 roku pełni funkcję premiera Izraela. Netanjahu, który wcześniej pełnił urząd premiera w latach 1996–1999 oraz 2009–2021, jest najdłużej urzędującym premierem Izraela."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Benjamin Netanyahu",
+     "url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "14",
+    "53",
+    "48",
+    "120",
+    "19",
+    "36"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Benjamin Netanyahu",
+    "opis": "Prime Minister of Israel (1996–1999; 2009–2021; 2022–present)",
+    "tekst": "Benjamin \"Bibi\" Netanyahu is an Israeli politician and diplomat who has served as prime minister of Israel since 2022. Having previously held office from 1996 to 1999 and from 2009 to 2021, Netanyahu is Israel's longest-serving prime minister.",
+    "url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+    "język": "en"
+   },
+   "tagi": [
+    "Eisenkot",
+    "Netanyahu",
+    "Palestinian",
+    "October"
+   ],
+   "emotki": [
+    "🏛️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "The Guardian",
+     "tytuł": "Eisenkot appears to reject Netanyahu’s push for unity government deal",
+     "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot"
+    },
+    {
+     "nazwa": "NPR",
+     "tytuł": "Israel's Netanyahu and Eisenkot end unity government talks without agreement",
+     "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/netanyahu-eisenkot-meet-to-discuss-forming-unity-government"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 3,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.495,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.35,
+     "eksponowanie": 0.27,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.425,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Eisenkot appears to reject Netanyahu’s push for unity government deal",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "swiat",
+    "nazwa": "Świat",
+    "emoji": "🌍",
+    "opis": "polityka międzynarodowa, dyplomacja, handel globalny"
+   },
+   "nagłówek": "Prawica wygrała wybory w Hiszpanii. „Piękny sygnał dla Europy”",
+   "lead": "Po przeliczeniu niemal wszystkich głosów Partia Ludowa zdobyła 132 mandaty, a Vox – 52. Socjaliści, na czele z dotychczasowym premierem Pedro Sanchezem, uzyskali 116 miejsc.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-11-30T04:31:00+00:00",
+   "źródło": {
+    "nazwa": "RMF24 Świat",
+    "url": "https://www.rmf24.pl/fakty/swiat/news-prawica-wygrala-wybory-w-hiszpanii-piekny-sygnal-dla-europy,nIdn,1028197",
+    "domena": "rmf24.pl"
+   },
+   "obraz": "https://rmf.rmffm.pl/news/attachments/3f/b4/alberto-nuneza-feijoo-fot-636x421-3fb4e1b2.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Do bezwzględnej większości w niższej izbie hiszpańskiego parlamentu potrzeba 176 mandatów.",
+      "PP i Vox mają razem 184 miejsca, a po doliczeniu dwóch deputowanych UPN ich blok osiąga 186 mandatów.",
+      "Partia Ludowa wraca do władzy po około ośmiu i pół roku, a Vox może po raz pierwszy wejść do rządu centralnego Hiszpanii od czasu zakończenia dyktatury Francisco Franco.",
+      "Tysiące zwolenników Partii Ludowej zgromadziły się w niedzielę wieczorem przed siedzibą ugrupowania w Madrycie.",
+      "Uczestnicy machali hiszpańskimi flagami w kolorach żółtym i czerwonym oraz niebieskimi flagami PP.",
+      "Gdy lider partii Alberto Nunez Feijoo pojawił się przed zgromadzonymi, tłum skandował: „Premier!",
+      "Hiszpania przemówiła dziś i przemówiła jasno – powiedział Feijóo.",
+      "Lider zwycięskiego ugrupowania podkreślił, że wyborcy oczekują zmiany.",
+      "Pogratulował również Santiago Abascalowi, liderowi Vox, którego partia uzyskała trzeci wynik w wyborach."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Hiszpańska wojna domowa – wojna domowa pomiędzy rządem Republiki Hiszpańskiej, wyłonionym przez koalicję Frontu Ludowego i wspierającymi go siłami a prawicową opozycją, która toczyła się w Hiszpanii w latach 1936–1939. Traktowana przez mocarstwa europejskie jako poligon do testowania nowych rodzajów broni w warunkach bojowych."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Hiszpańska wojna domowa",
+     "url": "https://pl.wikipedia.org/wiki/Hiszpa%C5%84ska_wojna_domowa"
+    }
+   ],
+   "dlaczego_to_ważne": "Wynik oznacza wyraźne przesunięcie hiszpańskiej sceny politycznej w prawo .",
+   "liczby": [
+    "132",
+    "52",
+    "116",
+    "176",
+    "184",
+    "186"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Hiszpańska wojna domowa",
+    "opis": "wojna w latach 1936–1939 pomiędzy stronnictwami republikanów (socjaldemokraci, komuniści, Baskowie, Katalończycy) i frankistów (nacjonaliści, karliści, faszyści)",
+    "tekst": "Hiszpańska wojna domowa – wojna domowa pomiędzy rządem Republiki Hiszpańskiej, wyłonionym przez koalicję Frontu Ludowego i wspierającymi go siłami a prawicową opozycją, która toczyła się w Hiszpanii w latach 1936–1939. Traktowana przez mocarstwa europejskie jako poligon do testowania nowych rodzajów broni w warunkach bojowych.",
+    "url": "https://pl.wikipedia.org/wiki/Hiszpa%C5%84ska_wojna_domowa",
+    "język": "pl"
+   },
+   "tagi": [
+    "Vox",
+    "Hiszpanii",
+    "Partii Ludowej",
+    "Europy"
+   ],
+   "emotki": [
+    "🗳️",
+    "🏛️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "RMF24 Świat",
+     "tytuł": "Prawica wygrała wybory w Hiszpanii. „Piękny sygnał dla Europy”",
+     "url": "https://www.rmf24.pl/fakty/swiat/news-prawica-wygrala-wybory-w-hiszpanii-piekny-sygnal-dla-europy,nIdn,1028197"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 2.571,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.05,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.594,
+     "treściwość": 0.077,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "sport-pl",
+    "nazwa": "Sport w Polsce",
+    "emoji": "🏅",
+    "opis": "badminton, tenis, piłka nożna, siatkówka, lekkoatletyka i reszta"
+   },
+   "nagłówek": "San Antonio Spurs – Boston Celtics, NBA [MECZ]",
+   "lead": "Spotkanie NBA: San Antonio Spurs – Boston Celtics.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-11-29T23:37:00+00:00",
+   "źródło": {
+    "nazwa": "TVP Sport",
+    "url": "https://sport.tvp.pl/96545859/san-antonio-spurs-boston-celtics-nba-transmisja-na-zywo-online-live-stream-29112026",
+    "domena": "sport.tvp.pl"
+   },
+   "obraz": null,
+   "sekcje": [],
+   "dlaczego_to_ważne": "",
+   "liczby": [],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "San Antonio Spurs Boston Celtics",
+    "Antonio Spurs Boston Celtics",
+    "Spotkanie"
+   ],
+   "emotki": [
+    "🏀"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "TVP Sport",
+     "tytuł": "San Antonio Spurs – Boston Celtics, NBA [MECZ]",
+     "url": "https://sport.tvp.pl/96545859/san-antonio-spurs-boston-celtics-nba-transmisja-na-zywo-online-live-stream-29112026"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 2.095,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.0,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.0,
+     "świeżość": 0.533,
+     "treściwość": 0.062,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "sport-swiat",
+    "nazwa": "Sport na świecie",
+    "emoji": "🌐",
+    "opis": "wielkie ligi, turnieje i rekordy poza Polską"
+   },
+   "nagłówek": "Arsenal i Manchester City kończą mecz remisem pełnym kontrowersji",
+   "lead": "Jurrien Timber zdobywa wyrównującą bramkę dla Arsenalu w końcówce meczu, dzięki czemu drużyna dzieli się łupem z Manchesterem City w spotkaniu, w którym system VAR miał wpływ na kilka kluczowych decyzji.",
+   "język_źródła": "en",
+   "opublikowano": "2026-11-29T20:00:10+00:00",
+   "źródło": {
+    "nazwa": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cwlym43dxnj7o?at_medium=RSS&at_campaign=rss",
+    "domena": "bbc.co.uk"
+   },
+   "obraz": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/39b9/live/0fd39010-ec2e-11f1-a094-5fdc692f3e33.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Pomocnik wściekły po „rażącym” zagraniu ręką Manchester City domaga się „wyczerpującego wyjaśnienia” Manchester City zażądał „wyczerpującego wyjaśnienia” od Pro Ref w związku z kilkoma „kluczowymi decyzjami” po tym, jak nie przyznano im rzutu karnego w końcówce emocjonującego meczu z Arsenalem, który zakończył się remisem. Elliot Anderson twierdzi, że mistrzowie Premier League są „chronieni” przez sędziów.",
+      "Kai Havertz odpowiedział na bramkę otwierającą Erlinga Haalanda w nerwowej pierwszej połowie, a potem Enzo Fernández przywrócił przewagę City trzy minuty po przerwie.",
+      "Pojawiły się kontrowersje wokół drugiego gola wyrównującego strzelonego przez Jurriëna Timbera, gdy Gabriel Magalhães najwyraźniej przeszkodził Gianluigiemu Donnarummie łokciem, ale sędzia asystent wideo (VAR) orzekł, że nie było faulu.",
+      "Frustracja City przerodziła się w gniew w ostatniej minucie doliczonego czasu gry, kiedy to uderzenie głową Josko Gvardiola zmierzające do bramki zostało zablokowane przez rękę Viktora Gyökeresa.",
+      "Sędzia John Brooks dał znak do kontynuowania gry, zanim system VAR orzekł, że zagranie nie było celowe, ponieważ ramię zawodnika było „przylegające do ciała”. „Powinniśmy byli dziś wygrać. Przeciwnicy byli dziś naprawdę chronieni przez kilka czynników.",
+      "Felix Jones kwestionuje decyzję sędziego po porażce Springboksów w końcówce meczu Asystent trenera odpowiada na pytania mediów z powodu zawieszenia Rassiego Erasmusa Reprezentacja RPA kwestionowała „frustrującą” decyzję sędziego podjętą w końcówce meczu, która ich zdaniem drogo ich kosztowała w ekscytującym finale Mistrzostw Narodów, rozstrzygniętym ostatecznie przez ostatnie przyłożenie Francuza Théo Attissogbe’a na stadionie Twickenham.",
+      "Springboks prowadzili 34:33 na kilka sekund przed końcem meczu po karnym kopnięciu Maniego Libboka w 79. minucie i mieli piłkę w posiadaniu w pobliżu linii środkowej boiska, a obie drużyny grały w czternastkę."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "20",
+    "34",
+    "33",
+    "79",
+    "14",
+    "13"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Man City",
+    "Jurrien Timber",
+    "Arsenal"
+   ],
+   "emotki": [],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "BBC Sport",
+     "tytuł": "Arsenal and Man City play out controversy-filled draw",
+     "url": "https://www.bbc.co.uk/sport/football/videos/cwlym43dxnj7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian Sport",
+     "tytuł": "Elliot Anderson says Arsenal ‘protected’ by officials after City denied late penalty",
+     "url": "https://www.theguardian.com/football/2026/nov/29/elliot-anderson-says-arsenal-protected-by-officials-after-manchester-city-denied-late-penalty"
+    },
+    {
+     "nazwa": "The Guardian Sport",
+     "tytuł": "‘You can go and look’: South Africa coach claims officials missed pivotal France penalty",
+     "url": "https://www.theguardian.com/sport/2026/nov/29/rugby-union-nations-championship-south-africa-france-coach-claims-officials-missed-illegal-tackle"
+    },
+    {
+     "nazwa": "BBC Football",
+     "tytuł": "Did Gabriel foul Donnarumma on Arsenal equaliser?",
+     "url": "https://www.bbc.co.uk/sport/football/videos/cqvg2mx322z5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "BBC Football",
+     "tytuł": "Blatant handball? Foul? Hair pull? - Man City fury in Arsenal draw",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 6.349,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.99,
+     "eksponowanie": 0.72,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.539,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Arsenal and Man City play out controversy-filled draw",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "sport-swiat",
+    "nazwa": "Sport na świecie",
+    "emoji": "🌐",
+    "opis": "wielkie ligi, turnieje i rekordy poza Polską"
+   },
+   "nagłówek": "Kto znalazł się w tygodniowej drużynie Premier League wybranej przez Troya?",
+   "lead": "Po każdej kolejce meczów Premier League w tym sezonie Troy Deeney przedstawia nam swoją drużynę tygodnia. Czy zgadzasz się z jego wyborami?",
+   "język_źródła": "en",
+   "opublikowano": "2026-11-29T21:32:07+00:00",
+   "źródło": {
+    "nazwa": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cm3egp9x124lo?at_medium=RSS&at_campaign=rss",
+    "domena": "bbc.co.uk"
+   },
+   "obraz": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ddc7/live/5308b390-ec3f-11f1-99b6-a35a62fa4264.png",
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Manchester City dwukrotnie prowadził nad mistrzami w dramatycznym meczu, w którym doszło do wielu kontrowersji związanych z VAR. To było bardzo burzliwe spotkanie.",
+      "Pewne zagrania sprawiły nam wiele problemów, ale naprawdę muszę pochwalić zespół za to, jak zareagował na dwukrotne przegrywanie.",
+      "Zadbały o to ich naruszenia ponad 100 przepisów finansowych Premier League.",
+      "Mecz między Arsenalem a Manchesterem City był idealnym spotkaniem na ten moment – działo się wszystko, ale nic się nie zmieniło. Czy to był świetny mecz piłkarski?",
+      "Pod koniec ekscytującego, pełnego emocji, a czasami bardzo zabawnego popołudnia na Emirates Stadium zdecydowanie czuło się, że to było coś wyjątkowego.",
+      "Arsenal utrzymuje bezpieczną przewagę na czele tabeli i w pełni zasługuje na swoją obecną pozycję, choćby tylko dlatego, że jest mniej zrujnowany, mniej zawodny i mniej histerycznie rozrzutny niż wszyscy inni.",
+      "Po pierwsze, Manchester City grał naprawdę dobrze przez 70 minut, rozpracował słabe punkty Arsenalu, zwłaszcza w pomocy, i wyglądał jak drużyna, która naprawdę powinna poprowadzić nas do zaciętej, trwającej pół roku walki o tytuł, gdyby nie fakt, że cały ich sezon rozgrywa się w cieniu oszustw na skalę przemysłową."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "100",
+    "90",
+    "30",
+    "88",
+    "86",
+    "83"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Troy's Premier League",
+    "Premier League",
+    "Troy Deeney"
+   ],
+   "emotki": [
+    "⚽",
+    "🏛️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "BBC Sport",
+     "tytuł": "Who has made Troy's Premier League team of the week?",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cm3egp9x124lo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian Sport",
+     "tytuł": "Arsenal 2-2 Manchester City: Premier League – as it happened",
+     "url": "https://www.theguardian.com/football/live/2026/nov/29/arsenal-v-manchester-city-premier-league-live-score-updates"
+    },
+    {
+     "nazwa": "The Guardian Football",
+     "tytuł": "Gyökeres hands us the perfect finale to a Premier League age of rage classic | Barney Ronay",
+     "url": "https://www.theguardian.com/football/2026/nov/29/arsenal-manchester-city-viktor-gyokeres-handball-penalty-premier-league"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.947,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.637,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 1.4,
+     "świeżość": 0.51,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Who has made Troy's Premier League team of the week?",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "technologia",
+    "nazwa": "Technologia i nauka",
+    "emoji": "🧪",
+    "opis": "AI, inżynieria, medycyna, biologia — co właśnie stało się możliwe"
+   },
+   "nagłówek": "Co 580 000 wiadomości ChatGPT ujawnia na temat sposobu, w jaki naukowcy korzystają ze sztucznej inteligencji",
+   "lead": "Ponad dwie trzecie naukowców, którzy zarejestrowali się w wersji premium ChatGPT ukierunkowanej na badania, wykorzystało ten model do generowania pomysłów związanych z ich pracą – wynika z analizy przeprowadzonej przez OpenAI. „Jednym z najważniejszych sposobów, w jaki sztuczna inteligencja może wpłynąć na nasz świat, jest właśnie kanał nauki, wywierający wpływ na takie kwestie jak…",
+   "język_źródła": "en",
+   "opublikowano": "2026-11-30T00:00:00+00:00",
+   "źródło": {
+    "nazwa": "Nature",
+    "url": "https://www.nature.com/articles/d41586-026-03898-z",
+    "domena": "nature.com"
+   },
+   "obraz": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03898-z/d41586-026-03898-z_54037114.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Naukowcy złożyli wniosek o korzystanie z bezpłatnego planu, który został uruchomiony w lipcu i zapewnia im dostęp do najnowszych modeli sztucznej inteligencji firmy.",
+      "Wśród zaangażowanych naukowców znaleźli się badacze posiadający stopień doktora habilitowanego oraz członkowie kadry akademickiej, reprezentujący różne dyscypliny – od biologii po matematykę.",
+      "Zespół OpenAI pogrupował wiadomości według zadań, które naukowcy próbowali wykonać, takich jak pisanie lub tworzenie koncepcji.",
+      "Autorzy stwierdzili, że ponad połowa wiadomości kierowanych do ChatGPT przez przeciętnego naukowca była związana z czytaniem i pisaniem.",
+      "Istnieje „duża rozbieżność między tym, jak powszechnie sztuczna inteligencja jest wykorzystywana w pisaniu, a tym, jak rzadko przyznaje się do takiego jej wykorzystania” – mówi Sebastian Porsdam Mann, etyk z Centrum Zaawansowanych Studiów nad Prawem Innowacji w Biologii na Uniwersytecie Kopenhaskim. „Większość zasad obowiązujących w czasopismach na to zezwala, ale wymaga od autorów, aby to zadeklarowali” – mówi, jednak niewielu z nich faktycznie to robi.",
+      "Inni badacze podchodzą jednak z podejrzeniem do wykorzystywania tego modelu do generowania pomysłów. „Istnieje ryzyko, że wykorzystanie sztucznej inteligencji do generowania nowych pomysłów badawczych może spowodować, iż badania będą koncentrować się na tych samych popularnych tematach, zamiast eksplorować szeroki wachlarz nowych pomysłów” – mówi Elisabeth Bik, konsultantka ds. rzetelności naukowej z San Francisco w stanie Kalifornia.",
+      "Autorzy badania również zwracają uwagę na tę kwestię.",
+      "Chris Liao, doktorant ekonomii na Uniwersytecie Kalifornijskim w Berkeley i współautor badania, twierdzi, że sztuczna inteligencja już teraz pomaga naukowcom przyspieszyć ich pracę, ale jedną z ważnych nierozstrzygniętych kwestii jest to, jaki ma ona wpływ na powstawanie pomysłów. „W jakim stopniu te pomysły znajdują odzwierciedlenie w [ostatecznej] pracy i jaki jest szerszy wpływ [tych] pomysłów?",
+      "Czy wpadamy na lepsze pomysły, czy po prostu na więcej pomysłów?” Ankietowani naukowcy stwierdzili również, że ChatGPT pozwolił im zaoszczędzić czas i zwiększył ich produktywność, umożliwiając wykonywanie zadań badawczych prawie dwa razy szybciej."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Nature, opublikowano online: 30 listopada 2026 r.; doi:10.1038/d41586-026-03889-0 Agencje kosmiczne i metrolodzy chcą wprowadzić ustandaryzowany czas księżycowy, ale nie mogą dojść do porozumienia co do najlepszego sposobu jego określenia.",
+      "Niezwykłe kamienie, skamieniałości i starożytne narzędzia krzemienne odkryte w prehistorycznych stanowiskach archeologicznych w Izraelu mogą zawierać wskazówki dotyczące ewolucji ludzkiego umysłu.",
+      "Naukowcy sugerują, że wczesni ludzie zbierali te przedmioty jako osobiste pamiątki, wykorzystując je do przywoływania ważnych przeżyć i potencjalnie wpływając na rozwój pamięci osobistej oraz poczucia tożsamości.",
+      "Podniesienie kolorowej muszelki podczas wycieczki na plażę lub przywiezienie do domu nietypowego kamienia z wycieczki pieszej to znany ludzki odruch.",
+      "Chociaż takie przedmioty mogą mieć niewielką wartość praktyczną lub pieniężną, mogą przywoływać żywe wspomnienia związane z ludźmi, miejscami i doświadczeniami.",
+      "Nowe badania przeprowadzone na Uniwersytecie w Tel Awiwie sugerują, że ludzie mogli zbierać pamiątki już 500 tysięcy lat temu i że nawyk ten mógł odegrać istotną rolę w ewolucji pamięci."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "ChatGPT – chatbot opracowany przez OpenAI, oparty na generatywnej sztucznej inteligencji, służący do generowania odpowiedzi na dane wprowadzane przez użytkownika. Model ten został opracowany na podstawie dużych zbiorów danych, aby mógł prowadzić rozmowę i angażować się w różne tematy, od ogólnych rozmów po określone obszary wiedzy."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: ChatGPT",
+     "url": "https://pl.wikipedia.org/wiki/ChatGPT"
+    }
+   ],
+   "dlaczego_to_ważne": "Zespół OpenAI przeprowadził również ankietę wśród 251 naukowców, pytając ich o opinie na temat sztucznej inteligencji i jej wpływu na badania naukowe.",
+   "liczby": [
+    "580,000",
+    "1,819",
+    "251",
+    "45%",
+    "10.1038",
+    "026"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "ChatGPT",
+    "opis": "chatbot firmy OpenAI",
+    "tekst": "ChatGPT – chatbot opracowany przez OpenAI, oparty na generatywnej sztucznej inteligencji, służący do generowania odpowiedzi na dane wprowadzane przez użytkownika. Model ten został opracowany na podstawie dużych zbiorów danych, aby mógł prowadzić rozmowę i angażować się w różne tematy, od ogólnych rozmów po określone obszary wiedzy.",
+    "url": "https://pl.wikipedia.org/wiki/ChatGPT",
+    "język": "pl"
+   },
+   "tagi": [
+    "ChatGPT",
+    "University",
+    "OpenAI",
+    "Beijing"
+   ],
+   "emotki": [
+    "🤖",
+    "🔬"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Nature",
+     "tytuł": "What 580,000 ChatGPT messages reveal about how scientists use AI",
+     "url": "https://www.nature.com/articles/d41586-026-03898-z"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "The Moon needs its own official time: scientists can’t agree on what it should be",
+     "url": "https://www.nature.com/articles/d41586-026-03889-0"
+    },
+    {
+     "nazwa": "ScienceDaily",
+     "tytuł": "Early humans collected strange stones 500,000 years ago. Scientists may know why",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 3,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 6.312,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.645,
+     "eksponowanie": 1.17,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.538,
+     "treściwość": 0.359,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "What 580,000 ChatGPT messages reveal about how scientists use AI",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "technologia",
+    "nazwa": "Technologia i nauka",
+    "emoji": "🧪",
+    "opis": "AI, inżynieria, medycyna, biologia — co właśnie stało się możliwe"
+   },
+   "nagłówek": "Korekta autora: Zmiana tożsamości komórki pozwala resztkowemu rakowi podstawnokomórkowemu (BCC) przetrwać pomimo zahamowania szlaku Hedgehog",
+   "lead": "Nature, opublikowano online: 30 listopada 2026 r.; doi:10.1038/s41586-026-11468-6 Poprawka autora: Zmiana tożsamości komórki pozwala resztkowemu rakowi podstawnokomórkowemu przetrwać pomimo zahamowania szlaku Hedgehog",
+   "język_źródła": "en",
+   "opublikowano": "2026-11-30T00:00:00+00:00",
+   "źródło": {
+    "nazwa": "Nature",
+    "url": "https://www.nature.com/articles/s41586-026-11468-6",
+    "domena": "nature.com"
+   },
+   "obraz": null,
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Nature, Opublikowano online: 30 listopada 2026 r.; doi:10.1038/s41586-026-11472-w Korekta autora: Tworzenie funkcjonalnie zintegrowanych sferoidów ludzkiego przodomózgowia"
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "30",
+    "10.1038",
+    "026",
+    "11468",
+    "11472"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Hedgehog",
+    "Author Correction",
+    "Nature Published",
+    "Correction"
+   ],
+   "emotki": [],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Nature",
+     "tytuł": "Author Correction: A cell identity switch allows residual BCC to survive Hedgehog pathway inhibition",
+     "url": "https://www.nature.com/articles/s41586-026-11468-6"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "Author Correction: Assembly of functionally integrated human forebrain spheroids",
+     "url": "https://www.nature.com/articles/s41586-026-11472-w"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.962,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.495,
+     "eksponowanie": 1.71,
+     "słowa_kluczowe": 0.0,
+     "świeżość": 0.538,
+     "treściwość": 0.219,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Author Correction: A cell identity switch allows residual BCC to survive Hedgehog pathway inhibition",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "fizyka",
+    "nazwa": "Fizyka",
+    "emoji": "⚛️",
+    "opis": "cząstki, materia, energia, kwanty — świat na najgłębszym poziomie"
+   },
+   "nagłówek": "Proponowany eksperyment z ultrazimnymi atomami może rozstrzygnąć trwający od dziesięcioleci spór dotyczący czasu docierania cząstek kwantowych",
+   "lead": "Mimo że teoria kwantowa z powodzeniem wyjaśnia takie zjawiska, jak falowe zachowanie cząstek, nie ma ona powszechnie akceptowanej odpowiedzi na pytanie, które wydaje się bardzo podstawowe: ile czasu zajmuje cząstce dotarcie do określonego miejsca lub detektora po jej emisji? Jest to znane jako kwantowy czas przybycia…",
+   "język_źródła": "en",
+   "opublikowano": "2026-11-29T13:00:06+00:00",
+   "źródło": {
+    "nazwa": "Phys.org",
+    "url": "https://phys.org/news/2026-11-ultracold-atoms-decades-debate-quantum.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/proposed-experiment-wi.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Istnieje wiele pomysłów i dyskusji, przy czym duża część debaty koncentruje się na konkurencyjnych podejściach teoretycznych i definicjach.",
+      "I chociaż ostateczna odpowiedź pozostaje nieuchwytna, proponowany eksperyment z ultrazimnymi atomami mógłby wykluczyć niektóre z możliwych wyjaśnień.",
+      "Pascal Naidon i Lucas Happ z instytutu RIKEN w Japonii oraz Denis Boiron z Uniwersytetu Paris-Saclay we Francji zaprojektowali proponowaną konfigurację.",
+      "Aby ocenić wykonalność tego pomysłu, naukowcy wykorzystali modele matematyczne i symulacje komputerowe do przewidzenia, co zarejestruje detektor.",
+      "Zespół opisuje swoje prace w artykule przyjętym do publikacji w czasopiśmie „Physical Review Letters” i umieszczonym na serwerze preprintów arXiv.",
+      "W eksperymencie wykorzystano chmurę 10 000 atomów helu schłodzonych do temperatury bliskiej zeru absolutnemu, aby utworzyć tzw. kondensat Bosego-Einsteina.",
+      "W tych warunkach atomy mają ten sam stan kwantowy, co oznacza, że zachowują się zbiorowo jak jeden układ kwantowy.",
+      "Umożliwia to jednoczesne badanie zachowania tysięcy identycznych atomów.",
+      "Celem eksperymentu jest pośrednie zmierzenie czasów dotarcia poprzez zliczanie liczby atomów docierających do detektora umieszczonego w różnych miejscach w kolejnych próbach."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "10,000",
+    "45",
+    "10.1103",
+    "683",
+    "10.48550"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Physical Review Letters",
+    "Bose-Einstein",
+    "Université Paris-Saclay",
+    "Pascal Naidon"
+   ],
+   "emotki": [
+    "⚛️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org",
+     "tytuł": "Proposed experiment with ultracold atoms could settle a decades-old debate about quantum particle arrival times",
+     "url": "https://phys.org/news/2026-11-ultracold-atoms-decades-debate-quantum.html"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.34,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.2,
+     "eksponowanie": 0.54,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.4,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Proposed experiment with ultracold atoms could settle a decades-old debate about quantum particle arrival times",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "fizyka",
+    "nazwa": "Fizyka",
+    "emoji": "⚛️",
+    "opis": "cząstki, materia, energia, kwanty — świat na najgłębszym poziomie"
+   },
+   "nagłówek": "Dwa eksperymenty wydłużają czas życia kubitów bez powtarzanych pomiarów syndromu błędów",
+   "lead": "Technologie kwantowe, czyli systemy przetwarzające, przechowujące lub gromadzące dane z wykorzystaniem efektów mechaniki kwantowej, mogą w niektórych zadaniach przewyższać swoimi osiągami odpowiedniki klasyczne. Jednak delikatne stany kwantowe, których używają do kodowania i przetwarzania informacji, mogą być łatwo zakłócone przez zakłócenia lub zmiany w ich otoczeniu…",
+   "język_źródła": "en",
+   "opublikowano": "2026-11-29T20:00:01+00:00",
+   "źródło": {
+    "nazwa": "Phys.org",
+    "url": "https://phys.org/news/2026-11-qubit-lifetime-error-syndrome.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/two-distinct-studies-e.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Naukowcy i inżynierowie zajmujący się kwantami opracowują zatem techniki korekcji błędów kwantowych, które mogą chronić informacje poprzez ich kodowanie w kubicie logicznym.",
+      "Jest to starannie uporządkowany stan kwantowy, który pozwala systemom na cofnięcie niektórych błędów.",
+      "Wiele technik korekcji błędów kwantowych polega na wielokrotnym gromadzeniu wyników pomiarów w celu wykrycia oznak błędu, a następnie wykorzystaniu tych informacji do podjęcia decyzji, jaką korektę zastosować.",
+      "Chociaż niektóre z nich przyniosły obiecujące wyniki, niedoskonałe pomiary i opóźnienia mogą powodować dalsze problemy i błędy.",
+      "W dwóch artykułach opublikowanych niedawno w czasopiśmie Nature Physics niezależne zespoły z Uniwersytetu Tsinghua i innych instytucji oraz z Międzynarodowej Akademii Kwantowej i innych instytucji przedstawiły alternatywne podejście zwane autonomiczną kwantową korekcją błędów (AQEC).",
+      "„Nasze badanie było inspirowane wcześniejszymi badaniami naszej grupy nad symulacją kanałów kwantowych i wdrażaniem dowolnych operacji kwantowych” – powiedział Phys.org Weizhou Cai, badacz z Chińskiego Uniwersytetu Nauki i Technologii oraz współautor pierwszej pracy.",
+      "„Kanały kwantowe, opisane matematycznie za pomocą odwzorowań całkowicie dodatnich i zachowujących ślad (CPTP), stanowią ogólne ramy do opisu fizycznie możliwych do zrealizowania procesów kwantowych, w tym kwantowej korekcji błędów.",
+      "Co ważne, niektóre metody implementacji kanałów kwantowych nie wymagają pomiarów ani informacji zwrotnej w czasie rzeczywistym”. Aby przetestować swój pomysł, naukowcy wykorzystali kontrolowane interakcje z pomocniczymi kubitami w celu odtworzenia procesu korekcji błędów.",
+      "Mówiąc prościej, w systemie wykorzystali kubity „pomocnicze” do przenoszenia informacji związanych z błędami, przywracając w ten sposób przechowywane informacje kwantowe bez konieczności pomiaru syndromów błędów."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Międzynarodowa Akademia Kwantowej Nauki o Cząsteczkach (IAQMS) to międzynarodowe naukowe towarzystwo uczonych, zajmujące się wszystkimi zastosowaniami teorii kwantowej w chemii i fizyce chemicznej. Powstała w Mentonie w 1967 roku. Członkami założycielami byli Raymond Daudel, Per-Olov Löwdin, Robert G. Parr, John Pople i Bernard Pullman. Jej powstanie wspierał Louis de Broglie."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: International Academy of Quantum Molecular Science",
+     "url": "https://en.wikipedia.org/wiki/International_Academy_of_Quantum_Molecular_Science"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "100,000",
+    "4%",
+    "18%",
+    "10.1038",
+    "026",
+    "03528"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "International Academy of Quantum Molecular Science",
+    "opis": "Organization devoted to applying quantum physics to chemistry",
+    "tekst": "The International Academy of Quantum Molecular Science (IAQMS) is an international scientific learned society covering all applications of quantum theory to chemistry and chemical physics. It was created in Menton in 1967. The founding members were Raymond Daudel, Per-Olov Löwdin, Robert G. Parr, John Pople and Bernard Pullman. Its foundation was supported by Louis de Broglie.",
+    "url": "https://en.wikipedia.org/wiki/International_Academy_of_Quantum_Molecular_Science",
+    "język": "en"
+   },
+   "tagi": [
+    "Cai",
+    "International Quantum Academy",
+    "Nature Physics",
+    "Phys.org"
+   ],
+   "emotki": [
+    "⚛️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org",
+     "tytuł": "Two experiments extend qubit lifetime without repeated error syndrome measurements",
+     "url": "https://phys.org/news/2026-11-qubit-lifetime-error-syndrome.html"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.097,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.2,
+     "eksponowanie": 0.63,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.488,
+     "treściwość": 0.429,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Two experiments extend qubit lifetime without repeated error syndrome measurements",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "astronomia",
+    "nazwa": "Astronomia",
+    "emoji": "🔭",
+    "opis": "kosmos, misje, teleskopy i to, co widać nad głową"
+   },
+   "nagłówek": "Maleńkie czarne dziury mogły ogrzewać wczesny Wszechświat łagodniej, niż się spodziewano",
+   "lead": "Zespół astrofizyków ustalił, że populacja maleńkich czarnych dziur mogła ogrzewać wczesny Wszechświat w miarę ich parowania, pozostawiając znacznie słabszy ślad fal grawitacyjnych, niż przewidywały niektóre modele. Nowe obliczenia osłabiają ograniczenie, które wykluczało niektóre wersje tego proponowanego rozdziału w…",
+   "język_źródła": "en",
+   "opublikowano": "2026-11-29T15:30:02+00:00",
+   "źródło": {
+    "nazwa": "Phys.org Astronomy",
+    "url": "https://phys.org/news/2026-11-tiny-black-holes-early-universe.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/tiny-black-holes-could.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Yann Gouttenoire, Nicholas Leister i Pedro Schwaller przedstawiają swoje wnioski w czasopiśmie „Physical Review Letters”.",
+      "Ich kluczową zmianą było uwzględnienie rozkładu mas czarnych dziur wymaganego przez fizykę ich powstawania.",
+      "Proponowanymi obiektami są prymordialne czarne dziury, które mogły powstać z wyjątkowo gęstych obszarów wczesnego Wszechświata.",
+      "Te, które bierzemy tu pod uwagę, ważyłyby mniej niż około 1 miliarda gramów, czyli 1000 ton metrycznych – to niewiele jak na czarne dziury.",
+      "Zgodnie z teorią Stephena Hawkinga, tracą one masę, emitując promieniowanie, i odparowują, zanim powstaną pierwsze lekkie jądra atomowe.",
+      "Gdyby były wystarczająco liczne, mogłyby na krótko zatrzymać większość energii Wszechświata, a następnie, zanikając, przekształcić ją w promieniowanie.",
+      "We wcześniejszych badaniach analizowano mechanizm „poltergeista”, w którym niemal jednoczesne parowanie wywoływało silne fale dźwiękowe w gorącym promieniowaniu, generując fale grawitacyjne – wędrujące zniekształcenia czasoprzestrzeni.",
+      "Czarne dziury zniknęłyby, ale ich zniknięcie spowodowałoby wstrząsy we wszechświecie.",
+      "Badania te wykazały również, że rozkład mas, a tym samym czasów parowania, osłabia sygnał."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Portal Universe Today miał niedawno zaszczyt zapoznać się z kilkoma przełomowymi badaniami dotyczącymi czarnych dziur we wczesnym Wszechświecie, w tym ze związkami między pierwotnymi czarnymi dziurami a młodymi gwiazdami oraz mikroskopijnymi czarnymi dziurami ponownego ogrzewania wczesnego Wszechświata.",
+      "Aby uzupełnić te niezwykłe badania, obecnie badamy supermasywne czarne dziury we wczesnym Wszechświecie. Wyniki tych badań zostały niedawno opublikowane w czasopiśmie Science Advances.",
+      "Na potrzeby badania naukowcy skorzystali z obserwatorium Atacama Large Millimeter/submillimeter Array (ALMA) położonego na pustyni Atakama w Chile, aby przeprowadzić obserwacje radiowe supermasywnej czarnej dziury znajdującej się w centrum WISE J224607.56−052634.9 (zwanej również W2246-0526).",
+      "Jest to galaktyka macierzysta kwazara przesłonięta pyłem, która według szacunków istniała krótko po Wielkim Wybuchu i jest również 300 bilionów razy jaśniejsza od naszego Słońca.",
+      "Naukowcy próbowali to zrobić, określając, jaki wpływ na otaczające środowisko miała jej supermasywna grawitacja. Ostatecznie badacze stwierdzili, że supermasywna czarna dziura W2246-0526 ma masę około 6,5 miliarda razy większą od masy naszego Słońca."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "1 billion",
+    "1,000",
+    "10.1103",
+    "052634.9",
+    "300 trillion",
+    "6.5 billion"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Ultralight Primordial Black Hole Window Physical Review Letters",
+    "Reduced Gravitational Wave Signal Reopens",
+    "Physical Review Letters Master's",
+    "Gouttenoire Nicholas Leister"
+   ],
+   "emotki": [],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org Astronomy",
+     "tytuł": "Tiny black holes could have heated the early universe more quietly than expected",
+     "url": "https://phys.org/news/2026-11-tiny-black-holes-early-universe.html"
+    },
+    {
+     "nazwa": "Universe Today",
+     "tytuł": "Telescope Weighs a 6.5B-Solar-Mass Early-Universe Quasar",
+     "url": "https://www.universetoday.com/articles/telescope-weighs-a-65b-solar-mass-early-universe-quasar"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 7.066,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.35,
+     "eksponowanie": 1.35,
+     "słowa_kluczowe": 1.4,
+     "świeżość": 0.566,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Tiny black holes could have heated the early universe more quietly than expected",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "astronomia",
+    "nazwa": "Astronomia",
+    "emoji": "🔭",
+    "opis": "kosmos, misje, teleskopy i to, co widać nad głową"
+   },
+   "nagłówek": "A distant galaxy may host two supermassive black holes merging into one",
+   "lead": "Galaxy mergers are common in the early universe. When two galaxies merge, their central supermassive black holes can sink toward the new center and end up in a binary system, orbiting each other.",
+   "język_źródła": "en",
+   "opublikowano": "2026-11-29T18:20:01+00:00",
+   "źródło": {
+    "nazwa": "Phys.org Astronomy",
+    "url": "https://phys.org/news/2026-11-distant-galaxy-host-supermassive-black.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/-a-distant-galaxy-may.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Astronomers have found possible evidence for one such pair of supermassive black holes in AzTEC-1, a massive galaxy observed as it appeared about 1.4 billion years after the Big Bang.",
+      "The paper was published in The Astrophysical Journal Letters on Oct.",
+      "When two supermassive black holes get close, spiral together and merge, they create ripples in spacetime called gravitational waves.",
+      "They can merge into one or they can be kicked through the system or out of it.",
+      "Observing these events using light is tricky because black holes are shrouded in dust, which absorbs and blocks much of the light they emit.",
+      "AzTEC-1, first discovered almost two decades ago, is a bright millimeter-wavelength galaxy in a well-studied patch of deep space called the COSMOS field.",
+      "It is dusty and forms stars at a furious rate of roughly 1,170 solar masses per year.",
+      "In this new study, a team of astronomers led by Jed McKinney of the University of Texas at Austin uses JWST spectroscopy to study this galaxy.",
+      "It shows certain emission-line ratios that are signs of a black hole actively feeding on gas."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Understanding the origin and evolution of black holes is quite endeavor, including how they form, behave, what they’re made of, what happens when they collide, and even what happens if you fall into one.",
+      "But now imagine trying to understand black holes of the early universe, known as primordial black holes, and how they behaved almost immediately after the Big Bang.",
+      "How did they contribute to the formation and evolution of the early universe, specifically immediately after the Big Bang?",
+      "Now, a team of researchers from the PRISMA++ Cluster of Excellence and Mainz Institute for Theoretical Physics in Germany might be one step closer to solving this cosmic conundrum.",
+      "As discussed in a recent study published in Physical Review Letters, the researchers propose that microscopic black holes were responsible for reheating the very young universe immediately after the latter’s post-Big Bang expansion.",
+      "The longstanding theory is the universe expanded rapidly after the Big Bang, followed by a period of cooling then a period of reheating to continue the expansion."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "The Aztec Empire, also known as the Triple Alliance or historiographically as the Tenochca Empire but most accurately known as the Mexica, was an alliance of three Nahua city-states: Mexico-Tenochtitlan, Tetzcoco, and Tlacopan. These three city-states ruled that area in and around the Valley of Mexico from 1428 until the combined forces of the Spanish conquistadores and their native allies who ruled under Hernán Cortés defeated them in 1521. Its people and civil society are historiographically referred to as the Aztecs or the Culhua-Mexica."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Aztec Empire",
+     "url": "https://en.wikipedia.org/wiki/Aztec_Empire"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "1.4 billion",
+    "30",
+    "1,170",
+    "1,245",
+    "2,500",
+    "675"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Aztec Empire",
+    "opis": "Alliance of three Nahua city states in Mexico (1428–1521)",
+    "tekst": "The Aztec Empire, also known as the Triple Alliance or historiographically as the Tenochca Empire but most accurately known as the Mexica, was an alliance of three Nahua city-states: Mexico-Tenochtitlan, Tetzcoco, and Tlacopan. These three city-states ruled that area in and around the Valley of Mexico from 1428 until the combined forces of the Spanish conquistadores and their native allies who ruled under Hernán Cortés defeated them in 1521. Its people and civil society are historiographically referred to as the Aztecs or the Culhua-Mexica.",
+    "url": "https://en.wikipedia.org/wiki/Aztec_Empire",
+    "język": "en"
+   },
+   "tagi": [
+    "AzTEC-1",
+    "Astrophysical Journal Letters",
+    "Astrophysical Journal Letters Shreejaya Karantha",
+    "Candidate Supermassive Black Hole Binary"
+   ],
+   "emotki": [
+    "🌌"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org Astronomy",
+     "tytuł": "A distant galaxy may host two supermassive black holes merging into one",
+     "url": "https://phys.org/news/2026-11-distant-galaxy-host-supermassive-black.html"
+    },
+    {
+     "nazwa": "Universe Today",
+     "tytuł": "Exploding Microscopic Black Holes Warmed Young Universe",
+     "url": "https://www.universetoday.com/articles/exploding-microscopic-black-holes-warmed-young-universe"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.997,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.35,
+     "eksponowanie": 1.08,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.467,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "geografia",
+    "nazwa": "Geografia",
+    "emoji": "🗺️",
+    "opis": "Ziemia, klimat, oceany, wulkany, mapy i granice"
+   },
+   "nagłówek": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
+   "lead": "Researchers have uncovered evidence of a profound transformation in Earth's geological history. Around 2.5 billion years ago, the mechanisms responsible for forming and reshaping the planet's crust underwent a fundamental change, marking a transition toward modern plate tectonics.",
+   "język_źródła": "en",
+   "opublikowano": "2026-11-29T04:15:58+00:00",
+   "źródło": {
+    "nazwa": "ScienceDaily Earth",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
+    "domena": "sciencedaily.com"
+   },
+   "obraz": "https://www.sciencedaily.com/images/1920/early-earth-plate-tectonics.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "The movement of tectonic plates continually reshapes Earth's continents and ocean basins while helping regulate the planet's climate and magnetic field over billions of years.",
+      "However, determining when this system emerged has proven exceptionally difficult.",
+      "The process itself erases much of its geological history by recycling crustal material deep within Earth.",
+      "A team at Curtin University has now identified a distinctive chemical signature in rocks collected from across the globe.",
+      "The disappearance of this signature roughly 2.5 billion years ago provides compelling evidence of a major shift in how the planet operated.",
+      "A Mysterious Chemical Fingerprint in Ancient Rocks Lead author Dr.",
+      "Janne Liebmann, a Research Fellow in Curtin's Timescales of Mineral Systems Group within the Curtin Frontier Institute of Geoscience Solutions, explained that the discovery offers an unusual window into the development of Earth's earliest crust.",
+      "\"New crust often forms by melting older rock, leaving behind a distinctive chemical fingerprint,\" Dr.",
+      "\"We searched for this fingerprint in thousands of rocks from around the world, spanning almost four billion years of Earth's history."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "2.5 billion"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Earth",
+    "Earth's",
+    "Curtin University",
+    "When Earth's Modern Tectonic Engine Emerged According"
+   ],
+   "emotki": [
+    "🪐",
+    "🔬"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "ScienceDaily Earth",
+     "tytuł": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 2.956,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.0,
+     "eksponowanie": 0.9,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.291,
+     "treściwość": 0.415,
+     "język_działu": 0.0
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "geografia",
+    "nazwa": "Geografia",
+    "emoji": "🗺️",
+    "opis": "Ziemia, klimat, oceany, wulkany, mapy i granice"
+   },
+   "nagłówek": "A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries",
+   "lead": "An earthquake with a preliminary magnitude of 5 rattled a swath of Southern California on Saturday morning, but there were no immediate reports of injuries or significant damage. The quake was centered 3 miles (5 kilometers) southwest of Manhattan Beach, a tony coastal city southwest of downtown Los Angeles.",
+   "język_źródła": "en",
+   "opublikowano": "2026-11-29T10:50:59+00:00",
+   "źródło": {
+    "nazwa": "Phys.org Earth",
+    "url": "https://phys.org/news/2026-11-magnitude-earthquake-california-usgs-injuries.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/southern-california.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "It was followed by dozens of aftershocks, one of which caused the press box to sway at the historic Rose Bowl stadium in Pasadena ahead of the rivalry football game between the University of Southern California and the University of California, Los Angeles.",
+      "The Los Angeles Fire Department briefly went into earthquake mode, deploying personnel from 106 neighborhood stations to examine infrastructure for damage.",
+      "It returned to normal operations after determining that no damage or injuries were reported in the city.",
+      "California is crisscrossed by faults, and temblors are commonplace, though many are too small to be felt.",
+      "Still, the quake provided a holiday weekend jolt for people in densely populated Southern California—it was the largest in the region since 2014.",
+      "Teresa Macias had just gotten out of bed and made her coffee when her house in Lomita, southeast of Manhattan Beach, began to shake around 9:30 a.m.",
+      "The painted bottles that she decorates fell to the floor, and her dog ran underneath her bed in a panic.",
+      "\"This one got everybody's attention,\" the 66-year-old office clerk told The Associated Press.",
+      "\"It was a big jolt, and the way it was moving the house, you knew that it was a 5-point-something.\" Lucy Jones, a veteran seismologist in Southern California, said the series of aftershocks was \"probably a bit more active than average, but well within the normal range.\" Manhattan Beach urged people to be prepared for additional aftershocks, which can occur minutes, hours or sometimes days after the initial shake."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "California is a state in the Western United States. It is bordered by Oregon to the north, the Mexican state of Baja California to the south, Nevada to the east, Arizona to the southeast, and the Pacific Ocean to the west. With a population of over 39 million across an area of 163,696 square miles (423,970 km2), it is the most populous U.S. state and the third largest by land area."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: California",
+     "url": "https://en.wikipedia.org/wiki/California"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "106",
+    "30",
+    "66",
+    "5.0",
+    "5 km"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "California",
+    "opis": "U.S. state",
+    "tekst": "California is a state in the Western United States. It is bordered by Oregon to the north, the Mexican state of Baja California to the south, Nevada to the east, Arizona to the southeast, and the Pacific Ocean to the west. With a population of over 39 million across an area of 163,696 square miles (423,970 km2), it is the most populous U.S. state and the third largest by land area.",
+    "url": "https://en.wikipedia.org/wiki/California",
+    "język": "en"
+   },
+   "tagi": [
+    "Southern California",
+    "Manhattan Beach",
+    "Associated Press",
+    "University"
+   ],
+   "emotki": [
+    "⚽"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org Earth",
+     "tytuł": "A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries",
+     "url": "https://phys.org/news/2026-11-magnitude-earthquake-california-usgs-injuries.html"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 2.456,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.15,
+     "eksponowanie": 0.36,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.373,
+     "treściwość": 0.223,
+     "język_działu": 0.0
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "popkultura",
+    "nazwa": "Popkultura",
+    "emoji": "🎬",
+    "opis": "film, seriale, muzyka, gry i to, o czym mówi internet"
+   },
+   "nagłówek": "Nie żyje Mike Love z The Beach Boys. Miał 85 lat",
+   "lead": "Nie żyje Mike Love , amerykański piosenkarz, jeden z założycieli legendarnego zespołu The Beach Boys . Wiadomość potwierdziła jego agentka, informując, że Love",
+   "język_źródła": "pl",
+   "opublikowano": "2026-11-29T09:44:00+00:00",
+   "źródło": {
+    "nazwa": "Filmweb",
+    "url": "https://www.filmweb.pl/news/Nie+%C5%BCyje+Mike+Love+z+The+Beach+Boys.+Mia%C5%82+85+lat-169895",
+    "domena": "filmweb.pl"
+   },
+   "obraz": "https://fwcdn.pl/nph/1985708/2026/79629_1.16.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Mike Love, współzałożyciel i wokalista The Beach Boys, zmarł w wieku 85 lat — poinformowała agentka muzyka.",
+      "Artysta odszedł w sobotni wieczór 28 listopada w otoczeniu rodziny."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "85 lat",
+    "28",
+    "80",
+    "5,000",
+    "60",
+    "70"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Beach Boys",
+    "Mike Love",
+    "Love"
+   ],
+   "emotki": [
+    "🎵"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Filmweb",
+     "tytuł": "Nie żyje Mike Love z The Beach Boys. Miał 85 lat",
+     "url": "https://www.filmweb.pl/news/Nie+%C5%BCyje+Mike+Love+z+The+Beach+Boys.+Mia%C5%82+85+lat-169895"
+    },
+    {
+     "nazwa": "Onet Kultura",
+     "tytuł": "Nie żyje Mike Love. Słynny muzyk miał 85 lat",
+     "url": "https://kultura.onet.pl/muzyka/wiadomosci/mike-love-nie-zyje-wspoltworzyl-zespol-the-beach-boys/sshklgl"
+    },
+    {
+     "nazwa": "BBC Kultura",
+     "tytuł": "The Beach Boys co-founder Mike Love dies aged 85",
+     "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian Music",
+     "tytuł": "Mike Love was hard to love – but his influence on the Beach Boys, from R&B to business sense, was undeniable",
+     "url": "https://www.theguardian.com/music/2026/nov/29/mike-love-hard-to-love-influence-beach-boys-r-and-b-undeniable"
+    },
+    {
+     "nazwa": "The Guardian Culture",
+     "tytuł": "Beach Boys co-founder and singer Mike Love dies aged 85",
+     "url": "https://www.theguardian.com/culture/2026/nov/29/beach-boys-co-founder-and-singer-mike-love-dies-aged-85"
+    },
+    {
+     "nazwa": "Pitchfork",
+     "tytuł": "The Beach Boys’ Mike Love Dies at 85",
+     "url": "https://pitchfork.com/story/the-beach-boys-mike-love-dies-at-85/"
+    }
+   ],
+   "liczba_źródeł": 5,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 12.735,
+    "składowe": {
+     "potwierdzenia": 7.6,
+     "ranga_źródła": 1.987,
+     "eksponowanie": 1.35,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.448,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "popkultura",
+    "nazwa": "Popkultura",
+    "emoji": "🎬",
+    "opis": "film, seriale, muzyka, gry i to, o czym mówi internet"
+   },
+   "nagłówek": "Harry Styles fan injured after falling from balcony at concert",
+   "lead": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
+   "język_źródła": "en",
+   "opublikowano": "2026-11-29T21:00:57+00:00",
+   "źródło": {
+    "nazwa": "BBC Kultura",
+    "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
+    "domena": "bbc.co.uk"
+   },
+   "obraz": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23ae/live/c8be25b0-ec8b-11f1-99a1-253766e7ad8b.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Woman in a stable condition after she fell several metres at Marvel stadium, with witnesses ‘nearly vomiting and collapsing’ A Harry Styles fan has been hospitalised with multiple injuries after she fell from a balcony at the singer’s concert in Melbourne .",
+      "Footage taken at the end of the show at Marvel stadium on Saturday night captured the moment the woman lost her balance after she climbed onto the railing to pose for a photo with a friend, then fell several metres onto seats below. “I just remember the screams from the crowd on the floor and people were nearly vomiting and collapsing from what they witnessed,” concertgoer Bianca Vicino told broadcaster 7News . “Everybody was watching them at that point, I would say, because there were people yelling at them to get down,” Jaymie Vicino, another concertgoer, told 7News.",
+      "Adele Dyson saw the two women posing for a selfie as she was leaving the stadium with her daughters. “It was an absolute horrible end to an amazing concert,” she told the broadcaster. “… in a terrifying moment, we watched her fall.",
+      "It was horrific.” Emergency services were called to the venue at 11pm and paramedics treated the woman at the scene before she was taken to hospital, an Ambulance Victoria spokesperson confirmed.",
+      "Saturday’s show was the second of four performances Styles is giving at Marvel stadium as part of his residency approach on his Together, Together tour, which has seen 108 shows performed in just 18 cities around the world."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "11",
+    "108",
+    "18",
+    "12",
+    "13"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Melbourne",
+    "Audience",
+    "Styles"
+   ],
+   "emotki": [],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "BBC Kultura",
+     "tytuł": "Harry Styles fan injured after falling from balcony at concert",
+     "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian Music",
+     "tytuł": "Harry Styles fan taken to hospital after fall from balcony at Melbourne concert",
+     "url": "https://www.theguardian.com/music/2026/nov/30/harry-styles-fan-hospitalised-balcony-fall-melbourne-concert-marvel-stadium"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 4.838,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.357,
+     "eksponowanie": 0.54,
+     "słowa_kluczowe": 0.0,
+     "świeżość": 0.541,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "miejsce": 2
+  }
+ ],
+ "braki": [],
+ "statystyki": {
+  "kanały_ok": 70,
+  "kanały_błędne": 1,
+  "znaki_tłumaczone": 19754,
+  "niedziałające_kanały": [
+   {
+    "url": "https://www.crazynauka.pl/feed/",
+    "powód": "brak wpisów / nieznany format"
+   }
+  ],
+  "działy": 17,
+  "artykuły_w_oknie": 35
+ }
+}
