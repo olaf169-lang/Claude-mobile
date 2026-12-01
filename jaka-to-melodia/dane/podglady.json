@@ -1,6 +1,6 @@
 {
  "wersja": 1,
- "wygenerowano": "2026-11-25T14:45:09.039Z",
+ "wygenerowano": "2026-12-01T23:35:04.933Z",
  "utwory": {
   "phil-collins--in-the-air-tonight": {
    "podglad": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/d5/19/0fd51913-f97c-b88b-a4d2-bbf833116daa/mzaf_13159865170747963555.plus.aac.p.m4a",
@@ -22409,6 +22409,22 @@
    "zrodloId": "1378695892",
    "tytulZrodla": "I Won",
    "wykonawcaZrodla": "Ty Dolla $ign"
+  },
+  "don-toliver-lil-durk-and-latto--fast-lane": {
+   "podglad": "https://cdnt-preview.dzcdn.net/api/1/1/9/9/f/0/99f8b0200c2095c875bb18e47bcfea98.mp3?hdnea=exp=1796168905~acl=/api/1/1/9/9/f/0/99f8b0200c2095c875bb18e47bcfea98.mp3*~data=user_id=0,application_id=42~hmac=6d5f8c697d50462aca28a193a27843700f55ad927537c04571dde10b22c4fdb9",
+   "okladka": "https://cdn-images.dzcdn.net/images/cover/22cb3900e9e216e747293b677b870664/500x500-000000-80-0-0.jpg",
+   "zrodlo": "deezer",
+   "zrodloId": "1392459962",
+   "tytulZrodla": "Fast Lane",
+   "wykonawcaZrodla": "Don Toliver"
+  },
+  "earth-wind-and-fire--earth-wind-and-fire": {
+   "podglad": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b0/47/47/b0474795-7214-fc3c-fc46-7b57e4763667/mzaf_4042270340187695061.plus.aac.p.m4a",
+   "okladka": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/af/f5/27/aff5278f-088a-b89f-7072-477692b4058b/08PNDIM02874.rgb.jpg/500x500bb.jpg",
+   "zrodlo": "itunes",
+   "zrodloId": "1478353475",
+   "tytulZrodla": "Meet Earth, Wind & Fire (Live)",
+   "wykonawcaZrodla": "Earth, Wind & Fire"
   }
  },
  "braki": [
@@ -22431,8 +22447,6 @@
   "Czerwone Gitary · Bądź gotowy dziś do drogi",
   "Dawid Podsiadło · Wiśnie",
   "De Mono · Zostawcie Titanica",
-  "Don Toliver, Lil Durk & Latto · Fast Lane",
-  "Earth, Wind & Fire · Earth, Wind & Fire",
   "Edyta Bartosiewicz · Ja to ja",
   "Emiliana Torrini · The Gollum Song",
   "Enej · Ostatni dzień tej zimy",
