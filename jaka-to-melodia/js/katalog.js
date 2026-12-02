@@ -20,7 +20,21 @@ export const KATEGORIE = [
   { id: 'disney',  nazwa: 'Disney',              emoji: '🏰', specjalna: true },
   { id: 'furious', nazwa: 'Szybcy i wściekli',   emoji: '🏎️', specjalna: true },
   { id: 'szanty',  nazwa: 'Szanty',              emoji: '⚓', specjalna: true },
+  // Jeden wykonawca, krakowski raper Hakuna. Utworów jest garść i wszystkie
+  // z lat 2020., więc kategoria gra bez względu na wybrane epoki (bezDekad)
+  // i pyta tylko o tytuł (jednegoWykonawcy): pytanie o wykonawcę miałoby
+  // zawsze tę samą odpowiedź.
+  { id: 'hakuna',  nazwa: 'Hakuna',              emoji: '🥔', specjalna: true, bezDekad: true, jednegoWykonawcy: true },
 ];
+
+const KATEGORIE_BEZ_DEKAD = new Set(KATEGORIE.filter((k) => k.bezDekad).map((k) => k.id));
+const KATEGORIE_JEDNEGO_WYKONAWCY = new Set(KATEGORIE.filter((k) => k.jednegoWykonawcy).map((k) => k.id));
+
+/** Czy kategoria wchodzi do puli niezależnie od zaznaczonych epok. */
+export const bezDekad = (kategoria) => KATEGORIE_BEZ_DEKAD.has(kategoria);
+
+/** Czy cała kategoria to jeden wykonawca (pytamy wtedy tylko o tytuł). */
+export const jednegoWykonawcy = (kategoria) => KATEGORIE_JEDNEGO_WYKONAWCY.has(kategoria);
 
 export const DEKADY = [
   { id: 1960, nazwa: 'lata 60.', krotka: '60.' },

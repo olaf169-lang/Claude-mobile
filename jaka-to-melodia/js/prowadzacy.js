@@ -480,9 +480,13 @@ export function uruchom() {
   function przyjmijTemat({ id, kategorie, dekady }) {
     if (stan.faza !== 'wybor-tematu' || id !== stan.wybierajacy) return;
     if (!Array.isArray(kategorie) || !kategorie.length || !Array.isArray(dekady) || !dekady.length) return;
+    // Gracz dostaje do wyboru cały katalog (kategorieDostepne), więc i tu
+    // sprawdzamy względem całego katalogu, a nie Ustawień ze startu gry.
+    // Przy filtrze po Ustawieniach kategoria dodana do aplikacji po ich
+    // zapisaniu (np. Hakuna) po cichu wypadała z tematu.
     zacznijRunde({
-      kategorie: kategorie.filter((k) => stan.ustawienia.kategorie.includes(k)),
-      dekady: dekady.filter((d) => stan.ustawienia.dekady.includes(d)),
+      kategorie: kategorie.filter((k) => KATEGORIE.some((kat) => kat.id === k)),
+      dekady: dekady.filter((d) => DEKADY.some((dek) => dek.id === d)),
     });
   }
 

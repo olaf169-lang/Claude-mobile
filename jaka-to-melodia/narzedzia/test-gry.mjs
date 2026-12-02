@@ -216,7 +216,13 @@ sprawdz('każda kategoria da się zagrać w pojedynkę', () => {
       { ...USTAWIENIA_DOMYSLNE, kategorie: [kategoria.id], dlugoscSerii: 10 },
       { katalog },
     );
-    assert.equal(seria.length, 10, `${kategoria.nazwa}: wyszło ${seria.length} pytań`);
+    // Mała kategoria specjalna (Hakuna, 8 utworów) daje tyle, ile ma, byle
+    // starczyło na rundę Turnieju Piąteczki (5 piosenek). Gra sama skraca
+    // wtedy serię i mówi o tym prowadzącemu.
+    const pula = pulaUtworow({ kategorie: [kategoria.id], dekady: USTAWIENIA_DOMYSLNE.dekady }, { katalog });
+    const oczekiwane = kategoria.specjalna ? Math.min(10, pula.length) : 10;
+    assert.equal(seria.length, oczekiwane, `${kategoria.nazwa}: wyszło ${seria.length} pytań`);
+    assert.ok(seria.length >= 5, `${kategoria.nazwa}: za mało na rundę Turnieju (${seria.length})`);
   }
 });
 
@@ -269,6 +275,40 @@ sprawdz('bonus za serię działa dopiero od drugiego trafienia i ma sufit', () =
   assert.equal(punktyZaOdpowiedz({ ...wspolne, seria: 2 }), 110);
   assert.equal(punktyZaOdpowiedz({ ...wspolne, seria: 9 }), 150);
   assert.equal(punktyZaOdpowiedz({ ...wspolne, seria: 9, bonusSerii: false }), 100);
+});
+
+/* --- kategoria jednego wykonawcy (Hakuna) --- */
+
+sprawdz('Hakuna gra przy dowolnych epokach, nie tylko z latami 2020.', () => {
+  const sama = pulaUtworow({ kategorie: ['hakuna'], dekady: [1980] }, { katalog });
+  assert.ok(sama.length >= 5, `za mało Hakuny z latami 80.: ${sama.length}`);
+  assert.equal(sama.filter((u) => u.gatunek !== 'hakuna').length, 0);
+  const zRockiem = pulaUtworow({ kategorie: ['hakuna', 'rock'], dekady: [1970] }, { katalog });
+  assert.ok(zRockiem.some((u) => u.gatunek === 'rock' && u.dekada === 1970));
+  assert.ok(zRockiem.some((u) => u.gatunek === 'hakuna'));
+  assert.equal(zRockiem.filter((u) => u.gatunek === 'rock' && u.dekada !== 1970).length, 0);
+});
+
+sprawdz('runda Hakuny ma pełne 5 pytań i pyta tylko o tytuł', () => {
+  for (let ziarno = 1; ziarno <= 30; ziarno += 1) {
+    const seria = ulozSerie(
+      { ...USTAWIENIA_DOMYSLNE, kategorie: ['hakuna'], dekady: [1960], typyPytan: 'wykonawca' },
+      { katalog, ziarno, ile: 5 },
+    );
+    assert.equal(seria.length, 5);
+    for (const runda of seria) {
+      assert.equal(runda.typ, 'tytul');
+      assert.equal(runda.odpowiedzi.length, 4);
+      assert.equal(new Set(runda.odpowiedzi).size, 4, `powtórzona odpowiedź: ${runda.odpowiedzi}`);
+    }
+  }
+});
+
+sprawdz('w pytaniu o Hakunę złe odpowiedzi to jego inne kawałki', () => {
+  const tektura = katalog.find((u) => u.id === 'hakuna--tektura');
+  const bledne = dobierzBledne(tektura, katalog, 'tytul', losowanie(7));
+  assert.equal(bledne.length, 3);
+  assert.equal(bledne.filter((u) => u.gatunek === 'hakuna').length, 3);
 });
 
 /* --- tabela --- */

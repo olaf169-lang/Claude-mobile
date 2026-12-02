@@ -164,6 +164,28 @@ zapamiętuje id ostatniego pojedynku gracza; ekran startowy pokazuje
 wtedy przycisk „Wróć do Turnieju Piąteczki”. Czyści się, gdy pojedynek
 się kończy (dla nie-`readOnly` widza).
 
+## Kategoria Hakuna (2026-12-02)
+
+Specjalna kategoria jednego wykonawcy (krakowski raper Hakuna, 8 utworów
+z lat 2020.). Dwie flagi w `KATEGORIE` (`js/katalog.js`):
+- `bezDekad`: kategoria wchodzi do puli przy każdym wyborze epok, inaczej
+  Hakuna z latami 80. dawała pustą pulę;
+- `jednegoWykonawcy`: pytamy tylko o tytuł, a złe odpowiedzi mogą być
+  wszystkie jego kawałkami (normalnie limit to 2 tego samego wykonawcy).
+Test „każda kategoria da się zagrać w pojedynkę” wymagał 10 piosenek, dla
+specjalnych wymaga teraz min(10, pula) i co najmniej 5 (runda Turnieju).
+`przyjmijTemat` w `prowadzacy.js` filtruje temat od gracza po całym
+katalogu, a nie po zapisanych Ustawieniach: stare Ustawienia nie znały
+nowej kategorii i po cichu ją wycinały.
+
+Wyszukiwarka iTunes nie zwraca „Boks Stop” i „Jkzp” (są tylko w lookupie
+po ID wykonawcy 1866701373), więc ich wpisy w `podglady.json` wstawiono
+ręcznie. Pełne odświeżenie (`--odswiez`) je zgubi. Utworów „Chłop chłopu
+chłopem”, „Big Smoke” i „Jak będę stary” nie ma w iTunes ani na Deezerze.
+Środowisko chmurowe „Claude-mobile” ma dopuszczone itunes.apple.com
+i api.deezer.com, więc z sesji na nim API muzyczne działają (Node:
+`NODE_USE_ENV_PROXY=1 NODE_EXTRA_CA_CERTS=/root/.ccr/ca-bundle.crt`).
+
 ## Rozbudowa katalogu, jak to działa teraz (2026-10-05)
 
 Stan: **3982 utwory**, 1140 wykonawców, 601 pytań filmowych, cel ~4000

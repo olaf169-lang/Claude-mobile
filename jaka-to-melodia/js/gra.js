@@ -13,6 +13,7 @@
 
 import {
   przygotujKatalog, DEKADY, KATEGORIE, istnieje, zdradzaFilm, daSieSpytacOFilm,
+  bezDekad, jednegoWykonawcy,
 } from './katalog.js';
 
 export const MAKS_PUNKTOW = 100;
@@ -78,7 +79,10 @@ export function pulaUtworow(ustawienia, { katalog = przygotujKatalog(), maPodgla
   return katalog.filter(
     (u) =>
       kategorie.has(u.gatunek) &&
-      dekady.has(u.dekada) &&
+      // Kategoria jednego wykonawcy z jednej epoki (Hakuna) gra przy każdym
+      // wyborze epok, także pustym, inaczej po zaznaczeniu jej z latami 80.
+      // pula byłaby pusta i runda by nie ruszyła.
+      (dekady.has(u.dekada) || bezDekad(u.gatunek)) &&
       // Filmowa pyta o film, w którym utwór usłyszałeś, bez znanego filmu
       // nie da się z tego zrobić pytania, więc taki wpis po prostu nie wchodzi
       // do puli (tak samo jak utwór bez nagrania przy grze z dźwiękiem).
@@ -135,8 +139,10 @@ export function dobierzBledne(utwor, katalog, typ, losuj, ile = 3) {
       if (zajete.has(kandydat[pole])) continue;
       if (typ === 'wykonawca' && kandydat.kluczeWykonawcow.some((a) => zajeciArtysci.has(a))) continue;
       // Trzy kawałki tego samego wykonawcy w jednym pytaniu to już nie zagadka.
+      // Wyjątek: kategoria jednego wykonawcy, tam cała zabawa to odróżnić jego
+      // kawałki od siebie.
       if (typ === 'tytul' && kandydat.kluczWykonawcy === utwor.kluczWykonawcy) {
-        if (tenSamWykonawca >= 2) continue;
+        if (tenSamWykonawca >= 2 && !jednegoWykonawcy(utwor.gatunek)) continue;
         tenSamWykonawca += 1;
       }
       zajete.add(kandydat[pole]);
@@ -254,8 +260,9 @@ export function ulozSerie(ustawienia, {
       odlozone.push(utwor);
       utwor = kolejka.shift();
     }
-    const typ =
-      ustawienia.typyPytan === 'mix'
+    const typ = jednegoWykonawcy(utwor.gatunek)
+      ? 'tytul'
+      : ustawienia.typyPytan === 'mix'
         ? (losuj() < 0.65 ? 'tytul' : 'wykonawca')
         : ustawienia.typyPytan;
     rundy.push(zbudujRunde(utwor, katalog, typ, losuj));

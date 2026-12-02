@@ -365,15 +365,17 @@ try {
   assert.equal((await host.textContent('#dalej-po-rundzie')).trim(), 'Zobacz wynik gry',
     'jedna runda w grze, a przycisk nie prowadzi do końcowego podsumowania');
   const ostatnie = oczekiwanaSeria[oczekiwanaSeria.length - 1];
+  // Przy pytaniu filmowym karta pokazuje na górze film, a tytuł piosenki niżej.
+  const tytulKarty = ostatnie.utwor.gatunek === 'filmowa' ? ostatnie.utwor.film : ostatnie.utwor.tytul;
   assert.equal(await host.isHidden('#karta-ostatniej-piosenki'), false,
     'brak karty z ostatnią piosenką na ekranie wyników rundy (prowadzący)');
-  assert.equal((await host.textContent('#ostatnia-piosenka-tytul')).trim(), ostatnie.utwor.tytul,
+  assert.equal((await host.textContent('#ostatnia-piosenka-tytul')).trim(), tytulKarty,
     'karta ostatniej piosenki pokazuje zły tytuł');
   assert.equal(await gracze[0].strona.isHidden('#karta-ostatniej-piosenki-gracz'), false,
     'brak karty z ostatnią piosenką na ekranie wyników rundy (gracz)');
-  assert.equal((await gracze[0].strona.textContent('#ostatnia-piosenka-tytul-gracz')).trim(), ostatnie.utwor.tytul,
+  assert.equal((await gracze[0].strona.textContent('#ostatnia-piosenka-tytul-gracz')).trim(), tytulKarty,
     'gracz widzi inny tytuł ostatniej piosenki niż prowadzący');
-  zapisz(`ekran wyników rundy pokazuje podium (${podiumRundy.join(' · ')}) i ostatnią piosenkę (${ostatnie.utwor.tytul})`);
+  zapisz(`ekran wyników rundy pokazuje podium (${podiumRundy.join(' · ')}) i ostatnią piosenkę (${tytulKarty})`);
 
   /* --- koniec gry --- */
 

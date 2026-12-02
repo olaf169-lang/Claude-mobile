@@ -2994,6 +2994,16 @@ export const UTWORY = [
   { tytul: 'Angel Pt. 1', wykonawca: 'Kodak Black feat. Jimin, JVKE & Muni Long', rok: 2023, gatunek: 'furious', film: 'Fast X' },
   { tytul: "Let's Ride", wykonawca: 'YG, Ty Dolla $ign & Lambo4oe', rok: 2023, gatunek: 'furious', film: 'Fast X' },
   { tytul: "Won't Back Down", wykonawca: 'YoungBoy Never Broke Again, Dermot Kennedy & Bailey Zimmerman', rok: 2023, gatunek: 'furious', film: 'Fast X' },
+  // --- hakuna (8) ---
+  { tytul: 'Boks Stop', wykonawca: 'Hakuna', rok: 2022, gatunek: 'hakuna' },
+  { tytul: 'Jkzp', wykonawca: 'Hakuna & Młody Hustler', rok: 2022, gatunek: 'hakuna' },
+  { tytul: 'Flacha Na Trzech', wykonawca: 'Hakuna', rok: 2022, gatunek: 'hakuna' },
+  { tytul: 'Hakuna Batata', wykonawca: 'Hakuna', rok: 2023, gatunek: 'hakuna' },
+  { tytul: 'Tektura', wykonawca: 'Hakuna', rok: 2024, gatunek: 'hakuna' },
+  { tytul: 'Robert Lewandowski', wykonawca: 'Hakuna', rok: 2024, gatunek: 'hakuna' },
+  { tytul: 'niegrzeczni chłopcy', wykonawca: 'Hakuna', rok: 2024, gatunek: 'hakuna' },
+  { tytul: 'Klucz', wykonawca: 'Hakuna', rok: 2025, gatunek: 'hakuna' },
+
   // --- szanty (1) ---
   { tytul: 'My Mother Told Me', wykonawca: 'Perły i Łotry', rok: 2021, gatunek: 'szanty' },
 
