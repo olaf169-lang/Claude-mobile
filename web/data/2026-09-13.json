@@ -1,0 +1,2047 @@
+{
+ "wersja": "1.0.0",
+ "wydanie": "2026-09-13",
+ "dotyczy_dnia": "2026-09-12",
+ "wygenerowano": "2026-09-13T06:13:55+00:00",
+ "strefa": "Europe/Warsaw",
+ "tryb": "ekstrakcyjny",
+ "demo": false,
+ "pozycje": [
+  {
+   "dział": {
+    "id": "polska",
+    "nazwa": "Polska",
+    "emoji": "🇵🇱",
+    "opis": "polityka, gospodarka, handel, sprawy krajowe"
+   },
+   "nagłówek": "Polska poderwała śmigłowiec. Alert RCB dla mieszkańców dwóch województw",
+   "lead": "Rosyjski atak powietrzny na terenie Ukrainy. Sytuacja jest monitorowana.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-12T13:02:00+00:00",
+   "źródło": {
+    "nazwa": "RMF24",
+    "url": "https://www.rmf24.pl/fakty/polska/news-polska-poderwala-smiglowiec-alert-rcb-dla-mieszkancow-dwoch-,nIdn,1017432",
+    "domena": "rmf24.pl"
+   },
+   "obraz": "https://rmf.rmffm.pl/news/attachments/f5/80/polska-poderwala-smiglowiec-wyslano-alert-rcb-fot-636x421-f580d56f.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "W przestrzeni RP operuje polskie lotnictwo.",
+      "Śledź komunikaty” – brzmiała treść alertu RCB wysłanego w sobotę przed godz.",
+      "Ostrzeżenie otrzymali mieszkańcy 25 powiatów i miast na prawach powiatu w województwie lubelskim oraz 24 w województwie podkarpackim .",
+      "W województwie lubelskim alert wysłano m.in. do mieszkańców Lublina, Chełma, Zamościa i Białej Podlaskiej oraz powiatów: puławskiego, opolskiego, lubelskiego, kraśnickiego, janowskiego, włodawskiego, łęczyńskiego, świdnickiego, chełmskiego, krasnostawskiego, hrubieszowskiego, zamojskiego, tomaszowskiego, biłgorajskiego, łukowskiego, bialskiego, ryckiego, radzyńskiego, parczewskiego i lubartowskiego.",
+      "Rzeszowa, Przemyśla, Krosna i Tarnobrzega oraz powiatów: tarnobrzeskiego, stalowowolskiego, niżańskiego, leżajskiego, kolbuszowskiego, mieleckiego, dębickiego, ropczycko-sędziszowskiego, rzeszowskiego, łańcuckiego, przeworskiego, jarosławskiego, lubaczowskiego, jasielskiego, strzyżowskiego, brzozowskiego, przemyskiego, sanockiego, leskiego, krośnieńskiego i bieszczadzkiego.",
+      "Działania mają charakter prewencyjny i są ukierunkowane na zapewnienie bezpieczeństwa polskiej przestrzeni powietrznej, szczególnie w rejonach przyległych do obszarów objętych rosyjskimi uderzeniami ."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Dowództwo Operacyjne Rodzajów Sił Zbrojnych poinformowało o podniesieniu stanu gotowości wybranych sił i środków w związku z aktywnością rosyjskich dronów w zachodniej Ukrainie.",
+      "DORSZ poinformowało o poderwaniu wojskowego śmigłowca , który ma \"realizować zadania związane z monitorowaniem sytuacji i zapewnieniem bezpieczeństwa\".",
+      "Wskazano jednocześnie, że podjęte działania mają charakter prewencyjny , a ich celem jest zapewnienie bezpieczeństwa polskiej przestrzeni powietrznej, zwłaszcza w regionach przylegających do tych, które narażone są na ataki Rosjan.",
+      "DORSZ zapewnia, że sytuacja jest stale monitorowana, a wszystkie siły są w stanie gotowości do \"natychmiastowej reakcji\" .",
+      "\"W związku z aktywnością odrzutowych bezzałogowych statków powietrznych Federacji Rosyjskiej rozpoczęło się operowanie lotnictwa wojskowego w polskiej przestrzeni powietrznej\" - powiadomiło Dowództwa Operacyjnego Rodzajów Sił Zbrojnych.",
+      "Wojsko zaznacza, że \"zgodnie z obowiązującymi procedurami Dowództwo Operacyjne RSZ, poprzez Centrum Operacji Powietrznych - Dowództwo Komponentu Powietrznego, uruchomiło niezbędne siły i środki pozostające w jego dyspozycji\".",
+      "Na miejsce skierowano strażaków, którzy szybko opanowali sytuację\" - przekazała w komunikacie Państwowa Służba Ukrainy ds."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Służba Bezpieczeństwa Ukrainy, SBU – ukraińska służba specjalna podległa Prezydentowi Ukrainy, kontrolowana przez Radę Najwyższą Ukrainy. Powstała 20 września 1991 z ukraińskich struktur radzieckiego KGB. Do zadań SBU należy m.in. kontrwywiad, ochrona informacji niejawnych, kontrola proliferacji materiałów przydatnych do produkcji broni masowego rażenia, walka z przestępczością gospodarczą, przestępczością komputerową itd."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Służba Bezpieczeństwa Ukrainy",
+     "url": "https://pl.wikipedia.org/wiki/S%C5%82u%C5%BCba_Bezpiecze%C5%84stwa_Ukrainy"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "15",
+    "25",
+    "24",
+    "20",
+    "00",
+    "4.19"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Polsat News",
+     "ujęcie": "Rządowe Centrum Bezpieczeństwa wydało alert dla województwa lubelskiego i podkarpackiego.",
+     "url": "https://www.polsatnews.pl/wiadomosc/2026-09-12/dowodztwo-operacyjne-reaguje-na-dzialania-rosjan-wydano-alert-rcb/"
+    },
+    {
+     "źródło": "Interia Fakty",
+     "ujęcie": "4.19 nad ranem Dowództwo Operacyjne Rodzajów Sił Zbrojnych poinformowało o poderwaniu lotnictwa w odpowiedzi na atak, który Rosja prowadzi przeciwko Ukrainie .",
+     "url": "https://wydarzenia.interia.pl/kraj/news-rosja-atakuje-ukraine-polska-poderwala-mysliwce-zawyly-syren,nId,23542861"
+    },
+    {
+     "źródło": "Gazeta.pl",
+     "ujęcie": "Witalij Buneczko, szef żytomierskiej administracji wojskowej, potwierdził, że podczas ataku Rosjanie uderzyli w \"zagraniczne przedsiębiorstwo\".",
+     "url": "https://wiadomosci.gazeta.pl/swiat/7,198075,33020342,zmasowany-atak-na-ukraine-media-rosja-uderzyla-w-zaklad-polskiej.html"
+    }
+   ],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Służba Bezpieczeństwa Ukrainy",
+    "opis": "",
+    "tekst": "Służba Bezpieczeństwa Ukrainy, SBU – ukraińska służba specjalna podległa Prezydentowi Ukrainy, kontrolowana przez Radę Najwyższą Ukrainy. Powstała 20 września 1991 z ukraińskich struktur radzieckiego KGB. Do zadań SBU należy m.in. kontrwywiad, ochrona informacji niejawnych, kontrola proliferacji materiałów przydatnych do produkcji broni masowego rażenia, walka z przestępczością gospodarczą, przestępczością komputerową itd.",
+    "url": "https://pl.wikipedia.org/wiki/S%C5%82u%C5%BCba_Bezpiecze%C5%84stwa_Ukrainy",
+    "język": "pl"
+   },
+   "tagi": [
+    "Ukrainy",
+    "Systemu Obrony Powietrznej",
+    "Lublina Chełma Zamościa",
+    "Białej Podlaskiej"
+   ],
+   "emotki": [
+    "⚔️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "RMF24",
+     "tytuł": "Polska poderwała śmigłowiec. Alert RCB dla mieszkańców dwóch województw",
+     "url": "https://www.rmf24.pl/fakty/polska/news-polska-poderwala-smiglowiec-alert-rcb-dla-mieszkancow-dwoch-,nIdn,1017432"
+    },
+    {
+     "nazwa": "Polsat News",
+     "tytuł": "Rosyjskie drony blisko granicy z Polską. Pilny alert RCB dla dwóch województw",
+     "url": "https://www.polsatnews.pl/wiadomosc/2026-09-12/dowodztwo-operacyjne-reaguje-na-dzialania-rosjan-wydano-alert-rcb/"
+    },
+    {
+     "nazwa": "Interia Fakty",
+     "tytuł": "Rosja atakuje Ukrainę. Polska poderwała myśliwce, zawyły syreny",
+     "url": "https://wydarzenia.interia.pl/kraj/news-rosja-atakuje-ukraine-polska-poderwala-mysliwce-zawyly-syren,nId,23542861"
+    },
+    {
+     "nazwa": "Gazeta.pl",
+     "tytuł": "Zmasowany atak na Ukrainę. Zełenski: Rosja uderzyła w zakład polskiej firmy",
+     "url": "https://wiadomosci.gazeta.pl/swiat/7,198075,33020342,zmasowany-atak-na-ukraine-media-rosja-uderzyla-w-zaklad-polskiej.html"
+    }
+   ],
+   "liczba_źródeł": 4,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 10.961,
+    "składowe": {
+     "potwierdzenia": 5.7,
+     "ranga_źródła": 1.607,
+     "eksponowanie": 1.71,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.597,
+     "treściwość": 0.497,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "polska",
+    "nazwa": "Polska",
+    "emoji": "🇵🇱",
+    "opis": "polityka, gospodarka, handel, sprawy krajowe"
+   },
+   "nagłówek": "Kolejny prezydent ze Śląska idzie za Morawieckim. Wywodzi się z SLD",
+   "lead": "Dariusz Wójtowicz jest prezydentem Mysłowic od 2018 r. Wcześniej przez dwie dekady zasiadał w Radzie Miasta Mysłowice.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-12T15:40:00+00:00",
+   "źródło": {
+    "nazwa": "RMF24",
+    "url": "https://www.rmf24.pl/regiony/slaskie/news-kolejny-prezydent-ze-slaska-idzie-za-morawieckim-wywodzi-sie,nIdn,1017440",
+    "domena": "rmf24.pl"
+   },
+   "obraz": "https://rmf.rmffm.pl/news/attachments/a8/af/prezydent-myslowic-dariusz-wojtowicz-fot-636x421-a8af0bfc.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Wywodzi się ze środowiska Sojuszu Lewicy Demokratycznej.",
+      "Współpracował m.in. z Bezpartyjnymi Samorządowcami.",
+      "Szliśmy z różnych stron politycznych, różnymi ścieżkami, ale połączyła nas miłość do naszych małych ojczyzn i miłość do naszej wielkiej ojczyzny – powiedział Mateusz Morawiecki na nagraniu, które zamieścił w mediach społecznościowych.",
+      "Dariusz Wójtowicz dodał, że najważniejszy jest dla niego samorząd, mieszkańcy i ich potrzeby oraz inwestycje.",
+      "W przeszłości chwalił zaangażowanie Mateusza Morawieckiego jako posła i premiera na rzecz Mysłowic.",
+      "Prezydent Mysłowic to kolejny samorządowiec z woj. śląskiego, który dołączył do Rozwoju Plus.",
+      "Wcześniej zrobił to prezydent Świętochłowic Daniel Beger.",
+      "Obaj mają wystąpić 26 września na Ogólnopolskim Forum Samorządowym „Samorząd + Rozwój Plus” w Tomaszowie Mazowieckim.",
+      "Zapowiedziano również udział prezydenta Jastrzębia-Zdroju Michała Urgoła."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Niewykluczone, że wkrótce inicjatywę byłego premiera wesprą kolejne twarze - prezydium lubelskiego PiS wnioskuje bowiem o usunięcie z partii czterech miejskich radnych.",
+      "Fotel prezydenta objął w 2018 roku.",
+      "Marcin Jakóbczyk, Eugeniusz Bielak, Elżbieta Boczkowska i Radosław Skrzetuski poinformowali w zeszłym tygodniu o utworzeniu nowego klubu w radzie miasta i dołączeniu do stowarzyszenia byłego premiera.",
+      "Jak wyjaśnił w swoim oświadczeniu, kierujący organizacją Mateusz Morawiecki jest dla niego \"sprawdzonym i wiarygodnym partnerem\"."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Mateusz Jakub Morawiecki is a Polish economist and politician who served as Prime Minister of Poland from 2017 to 2023. A former member of the Law and Justice (PiS) party, he previously served in the cabinet of prime minister Beata Szydło as deputy prime minister from 2015 to 2017, Minister of Development from 2015 to 2018 and Minister of Finance from 2016 to 2018. Prior to his political appointment, Morawiecki had an extensive business career."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Mateusz Morawiecki",
+     "url": "https://en.wikipedia.org/wiki/Mateusz_Morawiecki"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "26",
+    "41",
+    "31",
+    "18",
+    "13",
+    "500"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Polsat News",
+     "ujęcie": "Prezydent Mysłowic Dariusz Wójtowicz dołączył do stowarzyszenia Rozwój Plus - ogłosił Mateusz Morawiecki.",
+     "url": "https://www.polsatnews.pl/wiadomosc/2026-09-12/kolejny-transfer-do-rozwoju-plus-morawiecki-komentuje/"
+    },
+    {
+     "źródło": "Interia Fakty",
+     "ujęcie": "Prezydent Mysłowic Dariusz Wójtowicz dołączył do stowarzyszenia Rozwój Plus Mateusza Morawieckiego.",
+     "url": "https://wydarzenia.interia.pl/kraj/news-wojtowicz-dolaczyl-do-rozwoju-plus-szlismy-z-roznych-stron,nId,23542820"
+    }
+   ],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Mateusz Morawiecki",
+    "opis": "Prime Minister of Poland from 2017 to 2023",
+    "tekst": "Mateusz Jakub Morawiecki is a Polish economist and politician who served as Prime Minister of Poland from 2017 to 2023. A former member of the Law and Justice (PiS) party, he previously served in the cabinet of prime minister Beata Szydło as deputy prime minister from 2015 to 2017, Minister of Development from 2015 to 2018 and Minister of Finance from 2016 to 2018. Prior to his political appointment, Morawiecki had an extensive business career.",
+    "url": "https://en.wikipedia.org/wiki/Mateusz_Morawiecki",
+    "język": "en"
+   },
+   "tagi": [
+    "Mysłowic",
+    "Rozwój Plus",
+    "Ogólnopolskim Forum Samorządowym Samorząd",
+    "Jastrzębia-Zdroju Michała Urgoła"
+   ],
+   "emotki": [
+    "🏛️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "RMF24",
+     "tytuł": "Kolejny prezydent ze Śląska idzie za Morawieckim. Wywodzi się z SLD",
+     "url": "https://www.rmf24.pl/regiony/slaskie/news-kolejny-prezydent-ze-slaska-idzie-za-morawieckim-wywodzi-sie,nIdn,1017440"
+    },
+    {
+     "nazwa": "Polsat News",
+     "tytuł": "Kolejny transfer do Rozwoju Plus. Morawiecki komentuje",
+     "url": "https://www.polsatnews.pl/wiadomosc/2026-09-12/kolejny-transfer-do-rozwoju-plus-morawiecki-komentuje/"
+    },
+    {
+     "nazwa": "Interia Fakty",
+     "tytuł": "Prezydent miasta dołączył do Rozwoju Plus. \"Szliśmy z różnych stron\"",
+     "url": "https://wydarzenia.interia.pl/kraj/news-wojtowicz-dolaczyl-do-rozwoju-plus-szlismy-z-roznych-stron,nId,23542820"
+    },
+    {
+     "nazwa": "Interia Fakty",
+     "tytuł": "Włodarz miasta w Rozwoju Plus. Morawiecki zbroi samorządowe zaplecze",
+     "url": "https://wydarzenia.interia.pl/kraj/news-wlodarz-miasta-w-rozwoju-plus-morawiecki-zbroi-samorzadowe-z,nId,23542504"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 8.963,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 1.607,
+     "eksponowanie": 1.08,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.485,
+     "treściwość": 0.441,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "swiat",
+    "nazwa": "Świat",
+    "emoji": "🌍",
+    "opis": "polityka międzynarodowa, dyplomacja, handel globalny"
+   },
+   "nagłówek": "Trump ma plan na Irlandię. Drobny szczegół: nie należy do niego ani Belfast, ani Londyn",
+   "lead": "Jak podaje „The Guardian”, przebywający w Irlandii prezydent USA Donald Trump, powiedział, że „bardzo chciałby” zobaczyć zjednoczoną Irlandię i „może to się stać teraz”, podczas jego wizyty w Dublinie. Jak dodaje agencja Reutera, te słowa nie zostały dobrze przyjęte ani Londynie, ani przez unionistów w Irlandii…",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-12T11:35:00+00:00",
+   "źródło": {
+    "nazwa": "RMF24 Świat",
+    "url": "https://www.rmf24.pl/fakty/swiat/news-trump-ma-plan-na-irlandie-drobny-szczegol-nie-nalezy-do-nieg,nIdn,1017421",
+    "domena": "rmf24.pl"
+   },
+   "obraz": "https://rmf.rmffm.pl/news/attachments/54/19/donald-trump-w-dublinie-w-irlandii-12-wrzesnia-2026-fot-636x421-5419597a.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Reuters przypomina, że słowa amerykańskiego prezydenta padły kilka tygodni po tym, jak nowy brytyjski premier Andy Burnham oświadczył, że referendum w sprawie wystąpienia Irlandii Północnej ze Zjednoczonego Królestwa „nie wchodzi w grę”.",
+      "Cóż, nie chcę sprawiać problemów, ale powiem wam, że bardzo chciałbym zobaczyć zjednoczenie.",
+      "Oczywiście Wielka Brytania będzie miała w tej sprawie coś do powiedzenia... ale myślę, że byłaby to fantastyczna sprawa - powiedział Trump dziennikarzom, siedząc obok premiera Irlandii Micheála Martina po ich spotkaniu w Dublinie.",
+      "Z mojego punktu widzenia to się w końcu stanie.",
+      "Równie dobrze może się to stać teraz.",
+      "Rozmawiamy o tym i masz tu właściwego człowieka, żeby to ruszyć - dodał Trump, zwracając się do premiera.",
+      "Zgodnie z postanowieniami Porozumienia Wielkopiątkowego z 1998 roku, referendum w sprawie wystąpienia z Wielkiej Brytanii może zostać przeprowadzone wyłącznie decyzją brytyjskiego rządu .",
+      "Porozumienie to zakończyło trzy dekady przemocy między irlandzkimi nacjonalistami dążącymi do zjednoczenia Irlandii a unionistami, którzy chcieli, by Irlandia Północna pozostała częścią Zjednoczonego Królestwa.",
+      "Agencja Reutera podkreśla, że choć sondaże wskazują, że w Irlandii Północnej wyraźna większość opowiada się za pozostaniem w strukturach Zjednoczonego Królestwa, różnica ta nieco się zmniejszyła, odkąd wyjście Wielkiej Brytanii z Unii Europejskiej sprawiło, że kwestia zjednoczenia stała się ważniejszym punktem debaty politycznej."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Irlandia, także Republika Irlandii – państwo wyspiarskie w zachodniej części Europy, zajmujące większość terytorium wyspy Irlandia, członek Unii Europejskiej."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Irlandia",
+     "url": "https://pl.wikipedia.org/wiki/Irlandia"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "300",
+    "162",
+    "17",
+    "11",
+    "250"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Onet Świat",
+     "ujęcie": "Donald Trump oznajmił, że chciałby zobaczyć zjednoczoną Irlandię. — To się w końcu stanie — stwierdził.",
+     "url": "https://wiadomosci.onet.pl/swiat/donald-trump-chce-zjednoczenia-irlandii-jest-reakcja-brytyjskich-wladz/0rmrn19"
+    }
+   ],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Irlandia",
+    "opis": "państwo wyspiarskie w Europie Zachodniej",
+    "tekst": "Irlandia, także Republika Irlandii – państwo wyspiarskie w zachodniej części Europy, zajmujące większość terytorium wyspy Irlandia, członek Unii Europejskiej.",
+    "url": "https://pl.wikipedia.org/wiki/Irlandia",
+    "język": "pl"
+   },
+   "tagi": [
+    "Trump",
+    "USA",
+    "Zjednoczonego Królestwa",
+    "Irlandii Północnej"
+   ],
+   "emotki": [
+    "🏛️",
+    "🗳️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "RMF24 Świat",
+     "tytuł": "Trump ma plan na Irlandię. Drobny szczegół: nie należy do niego ani Belfast, ani Londyn",
+     "url": "https://www.rmf24.pl/fakty/swiat/news-trump-ma-plan-na-irlandie-drobny-szczegol-nie-nalezy-do-nieg,nIdn,1017421"
+    },
+    {
+     "nazwa": "Onet Świat",
+     "tytuł": "Donald Trump chce zjednoczenia Irlandii. Stanowcza reakcja Londynu",
+     "url": "https://wiadomosci.onet.pl/swiat/donald-trump-chce-zjednoczenia-irlandii-jest-reakcja-brytyjskich-wladz/0rmrn19"
+    },
+    {
+     "nazwa": "The Guardian",
+     "tytuł": "Trump asks Smithsonian to install ‘Colossus statue’ of George Washington with exhibit",
+     "url": "https://www.theguardian.com/us-news/2026/sep/12/trump-smithsonian-george-washington-statue-exhibit"
+    },
+    {
+     "nazwa": "The Guardian",
+     "tytuł": "Donald Trump says he would ‘love’ to see united Ireland",
+     "url": "https://www.theguardian.com/us-news/2026/sep/12/donald-trump-says-he-would-love-to-see-united-ireland"
+    },
+    {
+     "nazwa": "The Guardian",
+     "tytuł": "Trump says he would ‘love’ to see unified Ireland and ‘it may as well happen now’ as he visits Dublin – as it happened",
+     "url": "https://www.theguardian.com/us-news/live/2026/sep/12/donald-trump-ireland-golf-catherine-connolly-us-politics-latest-news-updates"
+    },
+    {
+     "nazwa": "Politico Europe",
+     "tytuł": "Trump says he would ‘love’ to see a united Ireland",
+     "url": "https://www.politico.eu/article/donald-trump-says-he-would-love-to-see-united-ireland/"
+    },
+    {
+     "nazwa": "Deutsche Welle",
+     "tytuł": "Trump visits Ireland, says unification would be 'fantastic'",
+     "url": "https://www.dw.com/en/trump-visits-ireland-says-unification-would-be-fantastic/a-79244685?maca=en-rss-en-world-4025-rdf"
+    },
+    {
+     "nazwa": "Al Jazeera",
+     "tytuł": "Trump says he would ‘love to see’ a united Ireland during Irish visit",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/9/13/12-09-sv-trump-for-united-ireland-ir?traffic_source=rss"
+    }
+   ],
+   "liczba_źródeł": 6,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 14.107,
+    "składowe": {
+     "potwierdzenia": 9.5,
+     "ranga_źródła": 2.348,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.559,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "swiat",
+    "nazwa": "Świat",
+    "emoji": "🌍",
+    "opis": "polityka międzynarodowa, dyplomacja, handel globalny"
+   },
+   "nagłówek": "Co ze spotkaniem Putin-Zełenski? Rosja odpowiada na propozycję",
+   "lead": "Wołodymyr Zełenski osobiście zaproponował Władimirowi Putinowi negocjacje pokojowe podczas szczytu G20 w Miami w grudniu 2026 roku . Jednak - według informacji przekazanych przez Uszakowa - wyjazd nie był jeszcze w ogóle omawiany.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-12T16:39:00+00:00",
+   "źródło": {
+    "nazwa": "RMF24 Świat",
+    "url": "https://www.rmf24.pl/fakty/swiat/news-co-ze-spotkaniem-putin-zelenski-rosja-odpowiada-na-propozycj,nIdn,1017443",
+    "domena": "rmf24.pl"
+   },
+   "obraz": "https://rmf.rmffm.pl/news/attachments/30/ae/wolodymyr-zelenski-636x421-30ae8202.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Prace toczą się na szczeblu eksperckim, nasi specjaliści stale pracują nad dokumentami na zbliżający się szczyt i wszystko odbywa się jak zwykle.",
+      "Co do możliwości podróży Putina, jeszcze nawet o tym nie rozmawialiśmy - powiedział asystent rosyjskiego dyktatora.",
+      "Uszakow potwierdził, że trwają rozmowy dotyczące zakończenia wojny ze stroną amerykańską i przebiegają one w „przyjaznej i konstruktywnej atmosferze”.",
+      "Z kolei minister spraw zagranicznych Rosji Siergiej Ławrow oświadczył, że Rosja nie zaprzestanie działań wojennych przeciwko Ukrainie w trakcie ewentualnych negocjacji.",
+      "Nadal jesteśmy gotowi do negocjacji, ale nie wstrzymamy specjalnej operacji wojskowej na czas negocjacji - powiedział reporterom na szczycie BRICS w Nowym Delhi.",
+      "Zaproszenie Wołodymyra Zełenskiego do Moskwy Ławrow nazwał „ogromnym gestem dobrej woli” ze strony Rosji.",
+      "Po rozmowach w Kijowie z osobami uczestniczącymi w kontaktach z przedstawicielami USA i Rosji wicepremier, szef MSZ Radosław Sikorski powiedział, że ma lepsze rozeznanie w sprawie stanu negocjacji pokojowych.",
+      "Zastrzegł jednak, że nie będzie ujawniał szczegółów.",
+      "Rozmawiałem z osobami, które brały udział w rozmowach, i to z przedstawicielami władz amerykańskich, i ze stroną rosyjską."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Rzecznik Kremla Dmitrij Pieskow przyznał, że Władimir Putin nie podjął jeszcze decyzji, czy pojedzie na szczyt G20 do Miami.",
+      "Oferta skomentowana została też przez Jurija Uszakowa i Siergieja Ławrowa. - Jeszcze nie wiemy, czy pojedziemy do Miam i - powiedział Dmitrij Pieskow , pytany o to, czy Władimir Putin rozważy propozycję Wołodymyra Zełenskiego dotyczącą spotkania na wschodnim wybrzeżu Stanów Zjednoczonych.",
+      "Przedstawiciel Putina po raz kolejny podkreślił, że jeśli ukraiński przywódca chce się z nim spotkać, powinien przyjechać do Moskwy, a oferta wciąż pozostaje \"otwarta\".",
+      "Głos w sprawie propozycji Zełenskiego zabrał też główny doradca rosyjskiego prezydenta ds. polityki zagranicznej Jurij Uszakow .",
+      "Jak wskazał, Rosja przygotowuje się do szczytu G20, a \"prace toczą się na szczeblu eksperckim\". - Co do możliwości podróży Putina, jeszcze nawet o tym nie rozmawialiśmy - wskazał.",
+      "Prezydent Ukrainy Wołodymyr Zełenski oświadczył, że należy poszukiwać możliwości zawarcia rozejmu energetycznego z Rosją i zrezygnować z wzajemnych ataków na infrastrukturę, a także odblokować ruch statków handlowych na Morzu Czarnym.",
+      "Ukraiński prezydent ocenił, że jego kraj jest w dobrej pozycji negocjacyjnej. - Musimy się spotkać, porozmawiać i podjąć decyzje (...) Liczą się rezultaty, i tyle - podkreślił."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Wołodymyr Ołeksandrowycz Zełenski – ukraiński polityk, satyryk, aktor, scenarzysta, prezenter telewizyjny, producent filmowy i przedsiębiorca, z wykształcenia prawnik. Od 2019 prezydent Ukrainy."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Wołodymyr Zełenski",
+     "url": "https://pl.wikipedia.org/wiki/Wo%C5%82odymyr_Ze%C5%82enski"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "21",
+    "14",
+    "15",
+    "20",
+    "100",
+    "280"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Polsat News Świat",
+     "ujęcie": "Jednocześnie wezwał do nałożenia nowych sankcji na państwo agresora.",
+     "url": "https://www.polsatnews.pl/wiadomosc/2026-09-11/zelenski-przedstawil-nowa-propozycje-chodzi-o-ataki-na-infrastrukture-energetyczna/"
+    },
+    {
+     "źródło": "Onet Świat",
+     "ujęcie": "Rzecznik Kremla Dmitrij Pieskow oświadczył, że Moskwa oczekuje wizyty prezydenta Ukrainy w Rosji, a nie spotkania na marginesie szczytu G20.",
+     "url": "https://wiadomosci.onet.pl/swiat/rosja-odpowiada-na-propozycje-zelenskiego-zaproszenie-pozostaje-wazne/4vwhql9"
+    }
+   ],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Wołodymyr Zełenski",
+    "opis": "ukraiński polityk, prezydent Ukrainy od 2019 roku, wcześniej aktor i satyryk",
+    "tekst": "Wołodymyr Ołeksandrowycz Zełenski – ukraiński polityk, satyryk, aktor, scenarzysta, prezenter telewizyjny, producent filmowy i przedsiębiorca, z wykształcenia prawnik. Od 2019 prezydent Ukrainy.",
+    "url": "https://pl.wikipedia.org/wiki/Wo%C5%82odymyr_Ze%C5%82enski",
+    "język": "pl"
+   },
+   "tagi": [
+    "Ukrainie",
+    "Wołodymyra Zełenskiego",
+    "Kijowie",
+    "Ukrainą"
+   ],
+   "emotki": [
+    "🤝",
+    "🏛️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "RMF24 Świat",
+     "tytuł": "Co ze spotkaniem Putin-Zełenski? Rosja odpowiada na propozycję",
+     "url": "https://www.rmf24.pl/fakty/swiat/news-co-ze-spotkaniem-putin-zelenski-rosja-odpowiada-na-propozycj,nIdn,1017443"
+    },
+    {
+     "nazwa": "Polsat News Świat",
+     "tytuł": "Zełenski zaproponował Putinowi spotkanie. Jest odpowiedź z Kremla",
+     "url": "https://www.polsatnews.pl/wiadomosc/2026-09-12/zelenski/"
+    },
+    {
+     "nazwa": "Polsat News Świat",
+     "tytuł": "Zełenski zapowiada. W tej kwestii chce porozumienia z Rosją",
+     "url": "https://www.polsatnews.pl/wiadomosc/2026-09-11/zelenski-przedstawil-nowa-propozycje-chodzi-o-ataki-na-infrastrukture-energetyczna/"
+    },
+    {
+     "nazwa": "Polsat News Świat",
+     "tytuł": "\"Musimy się spotkać\". Zełenski wskazał Putinowi czas i miejsce",
+     "url": "https://www.polsatnews.pl/wiadomosc/2026-09-12/spotkanie-zelenskiego-z-putinem-prezydent-ukrainy-deklaruje-gotowosc/"
+    },
+    {
+     "nazwa": "Onet Świat",
+     "tytuł": "Kreml reaguje na propozycję Zełenskiego. \"Może przyjechać do Moskwy\"",
+     "url": "https://wiadomosci.onet.pl/swiat/rosja-odpowiada-na-propozycje-zelenskiego-zaproszenie-pozostaje-wazne/4vwhql9"
+    },
+    {
+     "nazwa": "Deutsche Welle",
+     "tytuł": "DW exclusive: Zelenskyy offers to meet Putin at G20 in Miami",
+     "url": "https://www.dw.com/en/dw-exclusive-zelenskyy-offers-to-meet-putin-at-g20-in-miami/a-79241703?maca=en-rss-en-world-4025-rdf"
+    }
+   ],
+   "liczba_źródeł": 4,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 10.665,
+    "składowe": {
+     "potwierdzenia": 5.7,
+     "ranga_źródła": 1.808,
+     "eksponowanie": 1.08,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.492,
+     "treściwość": 0.385,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "sport-pl",
+    "nazwa": "Sport w Polsce",
+    "emoji": "🏅",
+    "opis": "badminton, tenis, piłka nożna, siatkówka, lekkoatletyka i reszta"
+   },
+   "nagłówek": "Trzysetowy thriller w finale Sabalenka - Rybakina. Znamy mistrzynię US Open",
+   "lead": "Tegoroczny US Open w singlu kobiet ułożył się w taki sposób, że w najlepszej \"4\" zameldowały się cztery najwyżej rozstawione tenisistki, a do finału dotarły turniejowa \"1\" oraz \"2\" . To zagwarantowało nam wyjątkowy pojedynek.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-12T22:37:16+00:00",
+   "źródło": {
+    "nazwa": "Interia Sport",
+    "url": "https://sport.interia.pl/tenis/us-open/news-trzysetowy-thriller-w-finale-sabalenka-rybakina-znamy-mistrz,nId,23542851",
+    "domena": "sport.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000NA8ZJ9NHI42YM-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Ustępująca liderka rankingu WTA, czyli Aryna Sabalenka, mierzyła się z zawodniczką, która od poniedziałku przejmie stery w głównym zestawieniu - Jeleną Rybakiną.",
+      "Drugi wielkoszlemowy finał na kortach twardych w tym sezonie i znów dochodzi w nim do starcia pomiędzy Białorusinką oraz reprezentantką Kazachstanu.",
+      "Tenisistka z Mińska miała się za co rewanżować.",
+      "Gdy Rybakina wygrywała Australian Open 2026 , Sabalenka nie wykorzystała wysokiego prowadzenia w trzecim secie.",
+      "Poza tym Aryna z pewnością chciała udowodnić, że to ona wciąż jest tą najlepszą zawodniczką na świecie i to kwestia czasu, kiedy wróci na szczyt.",
+      "Pierwsze rozdanie przeszła bez większych problemów, ale podczas kolejnego napotkała już na problemy.",
+      "Po tym, jak Rybakina wykonała skuteczne minięcie, pojawiły się dwa break pointy dla Kazaszki.",
+      "Chociaż Aryna doprowadziła do równowagi, to po podwójnym błędzie serwisowym nastała jeszcze jedna okazja na przełamanie .",
+      "Wściekła Sabalenka uderzyła mocno piłkę do góry, za co otrzymała ostrzeżenie od sędziego."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Białorusinka z Kazaszką zmierzą się ze sobą w finale US Open 2026.",
+      "Relacja tekstowa na żywo od godziny 22:00.",
+      "Polska zagra z Izraelem w swym drugim meczu w mistrzostwach Europy w siatkówce 2026.",
+      "W kolejnych meczach fazy grupowej Polacy zmierzą się z Izraelem (12 września), Macedonią Północną (13 września), Ukrainą (15 września) oraz Bułgarią (16 września).",
+      "Mecz Polska - Izrael będzie pierwszą konfrontacją tych reprezentacji w finałach mistrzostw Europy, choć obie ekipy rywalizowały ze sobą przed laty w kwalifikacjach do tego turnieju.",
+      "Kazaszka pokonała Arynę Sabalenkę, zgarniając rekordową wygraną w wysokości ponad 20 mln zł.",
+      "W finale US Open 2026 spotkały się Aryna Sabalenka i Jelena Rybakina."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Aryna Siarhiejeuna Sabalenka – białoruska tenisistka, zwyciężczyni Australian Open 2023 i 2024 oraz US Open 2024 i 2025 w grze pojedynczej, US Open 2019 i Australian Open 2021 w grze podwójnej, finalistka WTA Finals 2022 i 2025 w grze pojedynczej kobiet, reprezentantka kraju w rozgrywkach Pucharu Billie Jean King. Liderka rankingu deblowego WTA od 22 lutego do 4 kwietnia 2021 roku. Od września 2023 do 6 listopada 2023 i ponownie od 21 października 2024 roku liderka rankingu singlowego WTA."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Aryna Sabalenka",
+     "url": "https://pl.wikipedia.org/wiki/Aryna_Sabalenka"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "30",
+    "15",
+    "4, 5",
+    "7, 6",
+    "2026 pkt",
+    "1007"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Interia Sport",
+     "ujęcie": "Sezon w Wielkich Szlemach rozpoczął się od finału między Aryną Sabalenką i Jeleną Rybakiną w Australian Open.",
+     "url": "https://sport.interia.pl/tenis/us-open/na-zywo-aryna-sabalenka-jelena-rybakina-final-us-open-2026-relacja-n,nzId,9154"
+    },
+    {
+     "źródło": "Onet Sport",
+     "ujęcie": "Aryna Sabalenka jest zdewastowana.",
+     "url": "https://przegladsportowy.onet.pl/tenis/us-open/wrze-po-tym-co-zrobila-aryna-sabalenka-juz-po-finale-us-open/fxgwt9t"
+    },
+    {
+     "źródło": "Polsat Sport",
+     "ujęcie": "Polscy siatkarze w mistrzostwach Europy 2026 rywalizują w grupie B, której mecze rozgrywane są w Sofii.",
+     "url": "https://www.polsatsport.pl/wiadomosc/2026-09-12/me-siatkarzy-2026-polska-izrael-relacja-live-i-wynik-na-zywo-online/"
+    }
+   ],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Aryna Sabalenka",
+    "opis": "białoruska tenisistka",
+    "tekst": "Aryna Siarhiejeuna Sabalenka – białoruska tenisistka, zwyciężczyni Australian Open 2023 i 2024 oraz US Open 2024 i 2025 w grze pojedynczej, US Open 2019 i Australian Open 2021 w grze podwójnej, finalistka WTA Finals 2022 i 2025 w grze pojedynczej kobiet, reprezentantka kraju w rozgrywkach Pucharu Billie Jean King. Liderka rankingu deblowego WTA od 22 lutego do 4 kwietnia 2021 roku. Od września 2023 do 6 listopada 2023 i ponownie od 21 października 2024 roku liderka rankingu singlowego WTA.",
+    "url": "https://pl.wikipedia.org/wiki/Aryna_Sabalenka",
+    "język": "pl"
+   },
+   "tagi": [
+    "Sabalenka",
+    "Rybakina",
+    "Kazachstanu",
+    "Mińska"
+   ],
+   "emotki": [
+    "🎾"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Trzysetowy thriller w finale Sabalenka - Rybakina. Znamy mistrzynię US Open",
+     "url": "https://sport.interia.pl/tenis/us-open/news-trzysetowy-thriller-w-finale-sabalenka-rybakina-znamy-mistrz,nId,23542851"
+    },
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Aryna Sabalenka - Jelena Rybakina. Finał US Open 2026. Relacja na żywo",
+     "url": "https://sport.interia.pl/tenis/us-open/na-zywo-aryna-sabalenka-jelena-rybakina-final-us-open-2026-relacja-n,nzId,9154"
+    },
+    {
+     "nazwa": "Onet Sport",
+     "tytuł": "Gorąco po tym, co zrobiła Aryna Sabalenka już po finale US Open",
+     "url": "https://przegladsportowy.onet.pl/tenis/us-open/wrze-po-tym-co-zrobila-aryna-sabalenka-juz-po-finale-us-open/fxgwt9t"
+    },
+    {
+     "nazwa": "Polsat Sport",
+     "tytuł": "ME siatkarzy 2026: Polska - Izrael. Relacja live i wynik na żywo",
+     "url": "https://www.polsatsport.pl/wiadomosc/2026-09-12/me-siatkarzy-2026-polska-izrael-relacja-live-i-wynik-na-zywo-online/"
+    },
+    {
+     "nazwa": "Onet Sport",
+     "tytuł": "Największe pieniądze w historii! Fortuna dla Jeleny Rybakiny po zwycięstwie w US Open",
+     "url": "https://przegladsportowy.onet.pl/tenis/us-open/najwieksze-pieniadze-w-historii-fortuna-dla-jeleny-rybakiny-po-zwyciestwie-w-us-open/8w7tpj8"
+    },
+    {
+     "nazwa": "Polsat Sport",
+     "tytuł": "Trzysetowy bój w finale! Oto mistrzyni US Open",
+     "url": "https://www.polsatsport.pl/wiadomosc/2026-09-12/aryna-sabalenka-jelena-rybakina-wynik-meczu-kto-wygral-final-us-open/"
+    },
+    {
+     "nazwa": "Polsat Sport",
+     "tytuł": "ME siatkarzy 2026: Bułgaria - Ukraina. Relacja live i wynik na żywo",
+     "url": "https://www.polsatsport.pl/wiadomosc/2026-09-12/me-siatkarzy-2026-bulgaria-ukraina-relacja-live-i-wynik-na-zywo/"
+    },
+    {
+     "nazwa": "Polsat Sport",
+     "tytuł": "ME siatkarzy 2026: Belgia - Finlandia. Relacja live i wynik na żywo",
+     "url": "https://www.polsatsport.pl/wiadomosc/2026-09-12/me-siatkarzy-2026-belgia-finlandia-relacja-live-i-wynik-na-zywo/"
+    },
+    {
+     "nazwa": "Polsat Sport",
+     "tytuł": "ME siatkarzy 2026: Rumunia - Niemcy. Relacja live i wynik na żywo",
+     "url": "https://www.polsatsport.pl/wiadomosc/2026-09-12/me-siatkarzy-2026-rumunia-niemcy-relacja-live-i-wynik-na-zywo/"
+    },
+    {
+     "nazwa": "Polsat Sport",
+     "tytuł": "ME siatkarzy 2026: Grecja - Włochy. Relacja live i wynik na żywo",
+     "url": "https://www.polsatsport.pl/wiadomosc/2026-09-12/me-siatkarzy-2026-grecja-wlochy-relacja-live-i-wynik-na-zywo/"
+    },
+    {
+     "nazwa": "Polsat Sport",
+     "tytuł": "Finał US Open: Aryna Sabalenka - Jelena Rybakina. Relacja live i wynik na żywo",
+     "url": "https://www.polsatsport.pl/wiadomosc/2026-09-12/us-open-aryna-sabalenka-jelena-rybakina-relacja-live-i-wynik-na-zywo/"
+    },
+    {
+     "nazwa": "Weszło",
+     "tytuł": "Sabalenka straciła wszystko. Rybakina mistrzynią US Open!",
+     "url": "https://weszlo.com/sabalenka-zdetronizowana-jelena-rybakina-mistrzynia-us-open"
+    }
+   ],
+   "liczba_źródeł": 4,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 11.135,
+    "składowe": {
+     "potwierdzenia": 5.7,
+     "ranga_źródła": 2.692,
+     "eksponowanie": 0.45,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.593,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "sport-pl",
+    "nazwa": "Sport w Polsce",
+    "emoji": "🏅",
+    "opis": "badminton, tenis, piłka nożna, siatkówka, lekkoatletyka i reszta"
+   },
+   "nagłówek": "Sprint Klaudii po 150 tys. dolarów. Rewanż Polki za finał mistrzostw Europy",
+   "lead": "Cztery tygodnie temu Klaudia Kazimierska została wicemistrzynią Europy na 1500 metrów - w Birmingham zdobyła swój pierwszy indywidualny medal dla Polski w seniorskiej imprezie. Minął tydzień, a w Diamentowej Lidze w Chorzowie ustanowiła rekord kraju na tym dystansie , wręcz go zdemolowała, o niemal dwie sekundy.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-12T17:45:26+00:00",
+   "źródło": {
+    "nazwa": "Interia Sport",
+    "url": "https://sport.interia.pl/lekkoatletyka/news-sprint-klaudii-po-150-tys-dolarow-rewanz-polki-za-final-mist,nId,23542613",
+    "domena": "sport.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000NA8UHLME5GV3T-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "I bynajmniej nie był to koniec szalonych dni 25-latki z Włocławka, a od czterech lat już mieszkającej i trenującej w Eugene.",
+      "Dwa tygodnie temu Klaudia ustanowiła rekord życiowy w biegu na 800 metrów - w Berlinie pojawiły się błędy taktyczne, które uniemożliwiły pokuszenie się może nawet o rekord Polski.",
+      "A tydzień temu przeszła do historii polskiej lekkiej atletyki po raz kolejny - jako pierwsza Polka wygrała Diamentową Ligę.",
+      "W finale w Brukseli długo biegła na końcu stawki, ale jej ostatnie 400 metrów było w zabójczym dla innych tempie.",
+      "Triumfowała w czasie 3:54.05 , najlepszym w tym roku na świecie, z poprzedniego rekordu kraju urwała ponad półtorej sekundy.",
+      "I nic dziwnego, że była uważana za jedną z faworytek do triumfu w Budapeszcie i zgarnięcie rekordowych pieniędzy.",
+      "Bo za wygraną jedna z uczestniczek miała dostać 150 tys. dolarów.",
+      "Z grona największych gwiazd brakowało właściwie tylko Faith Kipyegon - rekordzistka świata zaliczyła w maju w Chinach bieg na 5000 metrów, w lipcu dwa starty w DL w Eugene i Monaco na milę oraz 3000 metrów.",
+      "Można się było spodziewać, że rywalizacja w Budapeszcie będzie zupełnie inna niż ta w Brukseli."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Reprezentacja Polski w drugim pojedynku rozgrywek w grupie B na mistrzostwach Europy w Sofii znów pokazała, że rywale tej klasy co Izrael wystawiają się na ciężkie lanie.",
+      "Podopieczni Nikoli Grbicia pokonali Izrael 3:0 (25:16, 25:17, 25:18), przez całe spotkanie kontrolując sytuację na boisku i nie pozwalając rywalom na nawiązanie równorzędnej walki.",
+      "Polscy siatkarze bardzo szybko odskoczyli rywalom w premierowej partii (9:4) i powiększali przewagę w środkowej części seta (13:6, 16:17).",
+      "Po ataku Kewina Sasaka różnica wzrosła do dziesięciu oczek (19:9), a ostatni punkt dał Polakom serwis rywali w siatkę (25:16).",
+      "W drugiej odsłonie również od pierwszych akcji przeważali Polacy (5:1, 9:5), którzy w środkowej części seta powiększyli punktowy dystans po serii wygranych akcji (15:7).",
+      "W ostatniej akcji Jakub Nowak skutecznie zaatakował ze środka (25:17).",
+      "Po wyrównanym otwarciu (5:5), znów uzyskali przewagę (11:7), powiększyli ją po dwóch asach Tomasza Fornala (14:9) i pewnie zmierzali po zwycięstwo (18:11, 22:14)."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "1500",
+    "25",
+    "800",
+    "400",
+    "54.05",
+    "150 tys."
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Interia Sport",
+     "ujęcie": "Zespół z Bliskiego Wschodu grał ambitnie, ale osłabiony brakiem swojego młodego asa Marka Rury, był bezradny.",
+     "url": "https://sport.interia.pl/siatkowka/mistrzostwa-europy-mezczyzn/news-tryb-deklasacji-w-meczu-polska-izrael-lekcja-siatkowki-gwiaz,nId,23542628"
+    },
+    {
+     "źródło": "Polsat Sport",
+     "ujęcie": "Polscy siatkarze odnieśli drugie zwycięstwo na mistrzostwach Europy.",
+     "url": "https://www.polsatsport.pl/wiadomosc/2026-09-12/semeniuk-powiedzial-wprost-po-meczu-z-izraelem-bardziej-meczymy-sie-na-treningach/"
+    }
+   ],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Hunter Bell",
+    "Budapeszcie",
+    "Birmingham",
+    "Brukseli"
+   ],
+   "emotki": [
+    "📈",
+    "🏅"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Sprint Klaudii po 150 tys. dolarów. Rewanż Polki za finał mistrzostw Europy",
+     "url": "https://sport.interia.pl/lekkoatletyka/news-sprint-klaudii-po-150-tys-dolarow-rewanz-polki-za-final-mist,nId,23542613"
+    },
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Tryb deklasacji w meczu Polska - Izrael. Lekcja siatkówki, gwiazdor patrzył",
+     "url": "https://sport.interia.pl/siatkowka/mistrzostwa-europy-mezczyzn/news-tryb-deklasacji-w-meczu-polska-izrael-lekcja-siatkowki-gwiaz,nId,23542628"
+    },
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Polska wygrywa z Izraelem 3:0 w meczu mistrzostw Europy siatkarzy [WIDEO]",
+     "url": "https://sport.interia.pl/siatkowka/mistrzostwa-europy-mezczyzn/video-trzy-sety-i-komplet-punktow-polska-lepsza-od-izraela-wideo,nId,23542797"
+    },
+    {
+     "nazwa": "Polsat Sport",
+     "tytuł": "Do 16, 17 i 18! Zdecydowane zwycięstwo polskich siatkarzy w mistrzostwach Europy",
+     "url": "https://www.polsatsport.pl/wiadomosc/2026-09-11/polska-izrael-wynik-meczu-me-siatkarzy-kto-wygral-mecz-polski-w-siatkowke/"
+    },
+    {
+     "nazwa": "Polsat Sport",
+     "tytuł": "Semeniuk powiedział wprost po meczu z Izraelem. \"Bardziej męczymy się na treningach\"",
+     "url": "https://www.polsatsport.pl/wiadomosc/2026-09-12/semeniuk-powiedzial-wprost-po-meczu-z-izraelem-bardziej-meczymy-sie-na-treningach/"
+    },
+    {
+     "nazwa": "Polsat Sport",
+     "tytuł": "Polska - Macedonia Północna. Wynik meczu ME siatkarzy. Kto wygrał?",
+     "url": "https://www.polsatsport.pl/wiadomosc/2026-09-12/polska-macedonia-wynik-meczu-polskich-siatkarzy-me-2026-kto-wygral-w-siatke/"
+    },
+    {
+     "nazwa": "Polsat Sport",
+     "tytuł": "Mistrzostwa Europy w siatkówce 2026. Wyniki i skróty meczów - sobota 12.09",
+     "url": "https://www.polsatsport.pl/wiadomosc/2026-09-12/mistrzostwa-europy-w-siatkowce-2026-wyniki-i-skroty-meczow-sobota-12-09/"
+    },
+    {
+     "nazwa": "Polsat Sport",
+     "tytuł": "Mistrzostwa Europy siatkarzy 2026. Terminarz turnieju. Kiedy mecze?",
+     "url": "https://www.polsatsport.pl/wiadomosc/2026-08-10/mistrzostwa-europy-siatkarzy-2026-terminarz-turnieju-kiedy-mecze/"
+    },
+    {
+     "nazwa": "Polsat Sport",
+     "tytuł": "Polska - Izrael. Skrót meczu reprezentacji siatkarzy w mistrzostwach Europy (WIDEO)",
+     "url": "https://www.polsatsport.pl/wiadomosc/2026-09-12/polska-izrael-skrot-meczu-reprezentacji-siatkarzy-w-mistrzostwach-europy-wideo/"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 7.706,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 2.265,
+     "eksponowanie": 0.63,
+     "słowa_kluczowe": 1.4,
+     "świeżość": 0.511,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "sport-swiat",
+    "nazwa": "Sport na świecie",
+    "emoji": "🌐",
+    "opis": "wielkie ligi, turnieje i rekordy poza Polską"
+   },
+   "nagłówek": "Rybakina rozbiła bank. Bajeczna wypłata od Amerykanów",
+   "lead": "Jelena Rybakina po raz pierwszy w karierze okazała się najlepsza w wielkoszlemowym US Open. Końcowy triumf w Nowym Jorku sprawił, że reprezentantka Kazachstanu zainkasowała aż 5,5 miliona dolarów, czyli ponad 20 mln złotych!",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-13T01:13:10+00:00",
+   "źródło": {
+    "nazwa": "Sportowe Fakty",
+    "url": "https://sportowefakty.wp.pl/tenis/1273604/rybakina-rozbila-bank-bajeczna-wyplata-od-amerykanow",
+    "domena": "sportowefakty.wp.pl"
+   },
+   "obraz": "https://sf-administracja.wpcdn.pl/storage2/featured_original/6aa5f881b15871_77110957.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Dobiegła końca rywalizacja w kobiecym wielkoszlemowym US Open .",
+      "W finale doszło do pojedynku dwóch najlepszych obecnie tenisistek na świecie, czyli Jeleny Rybakiny i Aryny Sabalenki .",
+      "Ich starcie rozstrzygnęło się na przestrzeni trzech setów.",
+      "W premierowej odsłonie reprezentantka Kazachstanu zwyciężyła 6:4, zaś w II partii Białorusinka triumfowała 7:5.",
+      "Ostatecznie lepsza okazała się Rybakina po wygranej 6:2.",
+      "Dzięki temu zainkasowała gigantyczną wypłatę, bo zarobiła aż 5,5 miliona dolarów, czyli ponad 20 mln złotych.",
+      "Spore pieniądze wpłyną również na konto Sabalenki, która otarła się o trzeci z rzędu triumf w Nowym Jorku.",
+      "Finalistka turnieju zgarnęła 2,8 miliona dolarów, czyli nieco ponad 10,4 mln złotych.",
+      "Przypomnijmy, że w tym sezonie organizatorzy US Open ustanowili rekord pod względem wynagrodzeń dla tenisistów ."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Kazachstan, Republika Kazachstanu – państwo leżące częściowo w Azji i częściowo w Europie – tereny na zachód od rzeki Emba), powstałe w 1991 w wyniku rozpadu Związku Radzieckiego, graniczące z Chinami, Kirgistanem (980 km), Turkmenistanem (380 km), Uzbekistanem (2300 km) oraz Federacją Rosyjską (6467 km). Łączna długość granic Kazachstanu wynosi 12 187 km. Kazachstan ma również dostęp do największego jeziora świata – Morza Kaspijskiego – na długości 2340 km – jest przy tym największym państwem śródlądowym na świecie pod względem powierzchni. Całkowita powierzchnia kraju wynosi 2 724 902 km²."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Kazachstan",
+     "url": "https://pl.wikipedia.org/wiki/Kazachstan"
+    }
+   ],
+   "dlaczego_to_ważne": "Tym samym reprezentantka Kazachstanu, która w poniedziałek (14 września) oficjalnie zostanie liderką światowego rankingu WTA , po raz pierwszy w karierze wygrała US Open.",
+   "liczby": [
+    "5,5 miliona",
+    "20 mln zł",
+    "14",
+    "2,8 miliona",
+    "10,4 mln zł",
+    "100 milionów"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Kazachstan",
+    "opis": "państwo w Azji i Europie",
+    "tekst": "Kazachstan, Republika Kazachstanu – państwo leżące częściowo w Azji i częściowo w Europie – tereny na zachód od rzeki Emba), powstałe w 1991 w wyniku rozpadu Związku Radzieckiego, graniczące z Chinami, Kirgistanem (980 km), Turkmenistanem (380 km), Uzbekistanem (2300 km) oraz Federacją Rosyjską (6467 km). Łączna długość granic Kazachstanu wynosi 12 187 km. Kazachstan ma również dostęp do największego jeziora świata – Morza Kaspijskiego – na długości 2340 km – jest przy tym największym państwem śródlądowym na świecie pod względem powierzchni. Całkowita powierzchnia kraju wynosi 2 724 902 km².",
+    "url": "https://pl.wikipedia.org/wiki/Kazachstan",
+    "język": "pl"
+   },
+   "tagi": [
+    "Open",
+    "Kazachstanu",
+    "Nowym Jorku",
+    "Amerykanów Jelena Rybakina"
+   ],
+   "emotki": [
+    "🎾"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Sportowe Fakty",
+     "tytuł": "Rybakina rozbiła bank. Bajeczna wypłata od Amerykanów",
+     "url": "https://sportowefakty.wp.pl/tenis/1273604/rybakina-rozbila-bank-bajeczna-wyplata-od-amerykanow"
+    },
+    {
+     "nazwa": "BBC Sport",
+     "tytuł": "'I'm still in shock' - GB's Skupski wins US Open doubles title with Harrison",
+     "url": "https://www.bbc.co.uk/sport/tennis/articles/cn8mvvgxnlno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "BBC Sport",
+     "tytuł": "GB's Hewett beats Oda to win fifth US Open title",
+     "url": "https://www.bbc.co.uk/sport/tennis/articles/clym44jvy9zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "BBC Sport",
+     "tytuł": "Rybakina wins US Open to inflict further pain on Sabalenka",
+     "url": "https://www.bbc.co.uk/sport/tennis/articles/clym434j01xo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian Sport",
+     "tytuł": "Elena Rybakina beats Aryna Sabalenka to seal dramatic US Open title triumph",
+     "url": "https://www.theguardian.com/sport/2026/sep/13/elena-rybakina-beats-aryna-sabalenka-us-open-title-tennis"
+    },
+    {
+     "nazwa": "The Guardian Sport",
+     "tytuł": "Elena Rybakina beats Aryna Sabalenka to win US Open for first time – as it happened",
+     "url": "https://www.theguardian.com/sport/live/2026/sep/12/aryna-sabalenka-v-elena-rybakina-us-open-2026-womens-singles-final-live"
+    },
+    {
+     "nazwa": "Sky Sports",
+     "tytuł": "Brits Skupski, Hewett clinch respective US Open doubles, wheelchair titles",
+     "url": "https://www.skysports.com/tennis/news/12040/13585139/us-open-2026-brits-neal-skupski-alfie-hewett-clinch-respective-doubles-wheelchair-titles-at-flushing-meadows"
+    },
+    {
+     "nazwa": "Sky Sports",
+     "tytuł": "Rybakina beats Sabalenka to win US Open title and cement her rise to No 1",
+     "url": "https://www.skysports.com/tennis/news/12040/13585140/us-open-elena-rybakina-cements-her-spot-as-world-no-1-by-dethroning-two-time-winner-aryna-sabalenka-in-new-york"
+    },
+    {
+     "nazwa": "Sky Sports",
+     "tytuł": "'Extraordinary Rybakina can do it all | Sabalenka didn't know what to do!'",
+     "url": "https://www.skysports.com/tennis/live-blog/12040/13584677/us-open-live-scores-updates-news-commentary-results-from-new-york-with-aryna-sabalenka-takes-on-elena-rybakina-in-the-womens-final"
+    }
+   ],
+   "liczba_źródeł": 4,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 12.585,
+    "składowe": {
+     "potwierdzenia": 5.7,
+     "ranga_źródła": 2.65,
+     "eksponowanie": 1.62,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.565,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "sport-swiat",
+    "nazwa": "Sport na świecie",
+    "emoji": "🌐",
+    "opis": "wielkie ligi, turnieje i rekordy poza Polską"
+   },
+   "nagłówek": "Nadzieja gospodarzy nie boi się presji w finale. \"Wierzę w swój tenis\"",
+   "lead": "Ben Shelton awansował do finału wielkoszlemowego US Open 2026. Choć Amerykanin nie będzie faworytem meczu z Alexandrem Zverevem, emanuje pewnością siebie. - Wierzę w swój tenis mocniej niż kiedykolwiek wcześniej - zapewnił.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-13T03:42:11+00:00",
+   "źródło": {
+    "nazwa": "Sportowe Fakty",
+    "url": "https://sportowefakty.wp.pl/tenis/1273599/nadzieja-gospodarzy-nie-boi-sie-presji-w-finale-wierze-w-swoj-tenis",
+    "domena": "sportowefakty.wp.pl"
+   },
+   "obraz": "https://sf-administracja.wpcdn.pl/storage2/featured_original/6a9e1611da3099_63411976.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Przed startem US Open 2026 amerykańscy kibice mieli duże nadzieje związane z występami swoich tenisistów.",
+      "W największym stopniu spełnił je Ben Shelton .",
+      "23-latek z Atlanty dotarł bowiem do finału turnieju w Nowym Jorku. - To niewiarygodne uczucie.",
+      "Jestem niezwykle podekscytowany, przede wszystkim ze względu na mój sztab.",
+      "Mam wokół siebie mnóstwo wspierających mnie ludzi, którzy spędzili ze mną mnóstwo czasu i poświęcili swoje życie dla mojego rozwoju.",
+      "Dlatego w tej chwili jestem po prostu ogromnie szczęśliwy z ich powodu.",
+      "Oczywiście na tym nie koniec – praca nie została jeszcze skończona - mówił po zwycięstwie (4:6, 6:3, 6:3, 7:5) nad Francesem Tiafoe'em w półfinale.",
+      "ZOBACZ WIDEO: Legenda tenisa o Świątek: Gra już naprawdę dobrze.",
+      "Ale czy tyle w US Open wystarczy?"
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Alexander „Sascha” Zverev – niemiecki tenisista pochodzenia rosyjskiego, zwycięzca dwudziestu pięciu turniejów ATP w grze pojedycznej, w tym French Open 2026, złoty medalista igrzysk olimpijskich z Tokio (2020) w grze pojedynczej, dwukrotny zwycięzca ATP Finals, triumfator Australian Open 2014 w grze pojedynczej chłopców, reprezentant w Pucharze Davisa."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Alexander Zverev",
+     "url": "https://pl.wikipedia.org/wiki/Alexander_Zverev"
+    }
+   ],
+   "dlaczego_to_ważne": "Nie Dla Sheltona to pierwszy w karierze awans do wielkoszlemowego finału.",
+   "liczby": [
+    "23",
+    "6, 6",
+    "3, 6",
+    "3, 7",
+    "20",
+    "00"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Alexander Zverev",
+    "opis": "niemiecki tenisista",
+    "tekst": "Alexander „Sascha” Zverev – niemiecki tenisista pochodzenia rosyjskiego, zwycięzca dwudziestu pięciu turniejów ATP w grze pojedycznej, w tym French Open 2026, złoty medalista igrzysk olimpijskich z Tokio (2020) w grze pojedynczej, dwukrotny zwycięzca ATP Finals, triumfator Australian Open 2014 w grze pojedynczej chłopców, reprezentant w Pucharze Davisa.",
+    "url": "https://pl.wikipedia.org/wiki/Alexander_Zverev",
+    "język": "pl"
+   },
+   "tagi": [
+    "Open",
+    "Alexandrem Zverevem",
+    "Ben Shelton",
+    "Francesem Tiafoe'em"
+   ],
+   "emotki": [
+    "🎾"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Sportowe Fakty",
+     "tytuł": "Nadzieja gospodarzy nie boi się presji w finale. \"Wierzę w swój tenis\"",
+     "url": "https://sportowefakty.wp.pl/tenis/1273599/nadzieja-gospodarzy-nie-boi-sie-presji-w-finale-wierze-w-swoj-tenis"
+    },
+    {
+     "nazwa": "BBC Sport",
+     "tytuł": "American Shelton to face Zverev in US Open final",
+     "url": "https://www.bbc.co.uk/sport/tennis/articles/clykzn81n4go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian Sport",
+     "tytuł": "Ben Shelton faces date with destiny against Zverev in US Open final",
+     "url": "https://www.theguardian.com/sport/2026/sep/12/ben-shelton-alexander-zverev-2026-mens-us-open-final-preview-tennis"
+    },
+    {
+     "nazwa": "Sky Sports",
+     "tytuł": "Shelton relishing challenge of first Grand Slam final against Zverev at US Open",
+     "url": "https://www.skysports.com/tennis/news/12040/13585138/us-open-ben-shelton-is-relishing-the-challenge-of-a-first-grand-slam-final-against-alexander-zverev-in-new-york"
+    }
+   ],
+   "liczba_źródeł": 4,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 10.486,
+    "składowe": {
+     "potwierdzenia": 5.7,
+     "ranga_źródła": 1.78,
+     "eksponowanie": 0.36,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.596,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "technologia",
+    "nazwa": "Technologia i nauka",
+    "emoji": "🧪",
+    "opis": "AI, inżynieria, medycyna, biologia — co właśnie stało się możliwe"
+   },
+   "nagłówek": "Łatka do Windows 11 psuje komputery. Microsoft: instaluj szybciej",
+   "lead": "Łatka do Windows 11 psuje komputery. Microsoft: instaluj szybciej",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-12T14:20:00+00:00",
+   "źródło": {
+    "nazwa": "Spider's Web",
+    "url": "https://spidersweb.pl/2026/09/windows-11-problemy-po-aktualizacji-2026-wrzesien.html",
+    "domena": "spidersweb.pl"
+   },
+   "obraz": null,
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Firma ostrzegała, żę okładanie krytycznych poprawek bezpieczeństwa na dwa tygodnie daje cyberprzestępcom zbyt dużo czasu, by wykorzystać znane luki.",
+      "W związku z tym Microsoft zalecił, by okres odroczenia aktualizacji jakościowych skrócić do mniej niż trzech dni, terminy instalacji ustawić na zero lub jeden dzień, a okres łaski ograniczyć do maksymalnie dwóch dni.",
+      "Problem w tym, że tegoroczna wrześniowa aktualizacja Windows 11, oznaczona kodem KB5124008, okazała się psuć wiele funkcji."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "11",
+    "10",
+    "25",
+    "6600",
+    "7700",
+    "7800"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Antyweb",
+     "ujęcie": "Ostatnio Microsoft wypuścił dużą wrześniową łatkę, która niwelowała mnóstwo luk i błędów.",
+     "url": "https://antyweb.pl/microsoft-strzela-sobie-w-stope-ich-wrzesniowa-aktualizacja-windowsa-psuje-mase-funkcji"
+    }
+   ],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Windows",
+    "Łatka"
+   ],
+   "emotki": [
+    "💻"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Spider's Web",
+     "tytuł": "Łatka do Windows 11 psuje komputery. Microsoft: instaluj szybciej",
+     "url": "https://spidersweb.pl/2026/09/windows-11-problemy-po-aktualizacji-2026-wrzesien.html"
+    },
+    {
+     "nazwa": "Antyweb",
+     "tytuł": "Microsoft strzela sobie w stopę. Ich wrześniowa aktualizacja Windowsa psuje masę funkcji",
+     "url": "https://antyweb.pl/microsoft-strzela-sobie-w-stope-ich-wrzesniowa-aktualizacja-windowsa-psuje-mase-funkcji"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 4.479,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.135,
+     "eksponowanie": 0.27,
+     "słowa_kluczowe": 0.0,
+     "świeżość": 0.429,
+     "treściwość": 0.245,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "technologia",
+    "nazwa": "Technologia i nauka",
+    "emoji": "🧪",
+    "opis": "AI, inżynieria, medycyna, biologia — co właśnie stało się możliwe"
+   },
+   "nagłówek": "Sam Altman mówi, że upublicznienie OpenAI w 2026 r. byłoby „nierozsądne”",
+   "lead": "Powiedział również, że „absolutnie” możliwe jest zbudowanie sztucznej inteligencji poza kontrolą człowieka. Prezes OpenAI Sam Altman potwierdził, że w 2026 r. nie będzie IPO OpenAI podczas wywiadu z Fortune .",
+   "język_źródła": "en",
+   "opublikowano": "2026-09-12T21:16:28+00:00",
+   "źródło": {
+    "nazwa": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/994384/sam-altman-no-openai-ipo-ill-advised",
+    "domena": "theverge.com"
+   },
+   "obraz": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK201_SAM_ALTMAN_CVIRGINIA2D-1.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "W odniesieniu do tego ostatniego powiedział, że jest to „absolutnie” możliwe, ale obiecał podjąć działania, aby temu zapobiec, nawet jeśli oznaczałoby to wstrzymanie treningu, dodając, że „istnieją ryzyka, których nie powinniśmy być w stanie ponieść w imieniu ludzkości. - Nie spieszymy się z pierwszą ofertą publiczną.",
+      "Właściwie myślę, że biorąc pod uwagę wszystko, co dzieje się z bezpieczeństwem, byłby to teraz nierozsądny moment, aby to upublicznić.",
+      "I nie czujemy na to presji.",
+      "Mówiliśmy od dawna, że zrobimy to, kiedy będziemy gotowi…",
+      "Mamy wiele rzeczy do zrobienia. Zaloguj się, aby zobaczyć powiadomienia lub utwórz konto, aby dołączyć do rozmowy."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Chociaż OpenAI złożyło poufny wniosek o IPO , według dyrektora generalnego Sama Altmana firma nie wejdzie w tym roku na giełdę.",
+      "Altman był niedawno przesłuchiwany przez redaktora naczelnego Fortune, Alysona Shontella; wśród skutków włamania OpenAI-HuggingFace, a także szerszych dyskusji na temat bezpieczeństwa sztucznej inteligencji, Shontell zapytał, czy OpenAI nadal odczuwa presję, aby „działać naprawdę szybko” ze względu na swoje plany IPO. - Nie spieszymy się z pierwszą ofertą publiczną - powiedział Altman. - Właściwie myślę, że biorąc pod uwagę wszystko, co dzieje się z bezpieczeństwem, teraz byłby nierozważny moment, aby to ujawnić. Zamiast tego nalegał, aby OpenAI publiczne „kiedy jesteśmy gotowi, czyli kiedy firma jest gotowa, kiedy czujemy się gotowi na to, jak wygląda ta chwila w społeczeństwie dzięki tej technologii.„ Kiedy naciskał na to, czy oznacza to, że pierwsza oferta publiczna nie odbędzie się w 2026 r., Altman odpowiedział: „Powiedziałbym, że nie w 2026 r., tak.",
+      "Mamy wiele rzeczy do zrobienia.„ The New York Times doniósł w czerwcu, że chociaż OpenAI zatrudniło bankierów i prawników w celu wejścia na giełdę w trzecim lub czwartym kwartale 2026 r., firma skłaniała się ku 2027 r. ze względu na zmienność akcji technologicznych i własne wyzwania finansowe."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "45"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Altman",
+    "OpenAI",
+    "Hugging Face",
+    "Sam Altman"
+   ],
+   "emotki": [
+    "🤖"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "The Verge",
+     "tytuł": "Sam Altman says OpenAI going public in 2026 would be ‘ill-advised’",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/994384/sam-altman-no-openai-ipo-ill-advised"
+    },
+    {
+     "nazwa": "TechCrunch",
+     "tytuł": "OpenAI’s Sam Altman says it would be ‘ill-advised’ to go public in 2026",
+     "url": "https://techcrunch.com/2026/09/12/openais-sam-altman-says-it-would-be-ill-advised-to-go-public-in-2026/"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.662,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.2,
+     "eksponowanie": 1.62,
+     "słowa_kluczowe": 0.0,
+     "świeżość": 0.516,
+     "treściwość": 0.426,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Sam Altman says OpenAI going public in 2026 would be ‘ill-advised’",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "fizyka",
+    "nazwa": "Fizyka",
+    "emoji": "⚛️",
+    "opis": "cząstki, materia, energia, kwanty — świat na najgłębszym poziomie"
+   },
+   "nagłówek": "CERN znajduje gluony zachowujące się dziwnie głęboko w jądrach atomowych",
+   "lead": "Eksperyment CERN dał fizykom znacznie dokładniejsze spojrzenie na zachowanie gluonów w jądrach atomowych, dostarczając nowych dowodów, które mogą pomóc w rozróżnieniu między dwoma konkurującymi wyjaśnieniami tego, co dzieje się w bardzo małych skalach. Fizyk z University of Kansas Daniel Tapia Takaki odegrał wiodącą rolę w badaniu…",
+   "język_źródła": "en",
+   "opublikowano": "2026-09-12T15:04:06+00:00",
+   "źródło": {
+    "nazwa": "ScienceDaily Physics",
+    "url": "https://www.sciencedaily.com/releases/2026/09/260911214303.htm",
+    "domena": "sciencedaily.com"
+   },
+   "obraz": "https://www.sciencedaily.com/images/1920/particle-collision-physics-accelerator.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Naukowcy donoszą o pierwszym wielowymiarowym pomiarze niespójnej produkcji fotonuklearnej J/ψ (wymawiane „JAY-sigh”), która śledzi zarówno transfer energii interakcji, jak i pędu.",
+      "Razem pomiary te pozwalają naukowcom zbadać, w jaki sposób gluony są rozmieszczone w jądrach atomowych z niespotykaną dotąd szczegółowością.",
+      "Gluony to cząstki, które pomagają wiązać kwarki ze sobą za pomocą silnej siły.",
+      "Chociaż kwarki są powszechnie opisywane jako podstawowe fragmenty protonów i neutronów, znaczna część masy zwykłej materii pochodzi z energii związanej z gluonami i silną siłą.",
+      "„Zrozumienie, jak zachowują się gluony w jądrach, jest zatem niezbędne do zrozumienia, w jaki sposób materia sama nabywa swoją masę i strukturę.„ Tapia Takaki pomagała prowadzić badania, ściśle współpracując z naukowcami z Politechniki Czeskiej w Pradze.",
+      "KU posiada partnerstwo instytucjonalne z uczelnią, które obejmuje wymiany obejmujące zarówno studentów, jak i naukowców.",
+      "Aby zbadać niewielkie zmiany w rozmieszczeniu gluonów w jądrach, naukowcy wykorzystali technikę znaną jako niespójna produkcja fotonuklearna J/ψ.",
+      "„Pomiary przeprowadzono przy użyciu danych zebranych podczas Run 2 Wielkiego Zderzacza Hadronów, gdzie szybko poruszające się jądra ołowiu przechodzą blisko siebie bez bezpośredniego zderzenia” - powiedziała Tapia Takaki.",
+      "„W tych spotkaniach intensywne pola elektromagnetyczne otaczające jądra zachowują się jak wiązki wysokoenergetycznych fotonów."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Kansas to stan bez dostępu do morza w środkowo-zachodnim regionie Stanów Zjednoczonych. Od północy graniczy z Nebraską, od zachodu z Kolorado, od południa z Oklahomą, a od wschodu z Missouri. Kansas zostało nazwane na cześć rzeki Kansas, która z kolei została nazwana na cześć ludu Kansa. Jego stolicą jest Topeka, a najbardziej zaludnionym miastem Wichita; jednak największym obszarem miejskim jest dwustanowy obszar metropolitalny Kansas City otaczający Kansas City w stanie Missouri, który graniczy z Kansas i Missouri."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Kansas",
+     "url": "https://en.wikipedia.org/wiki/Kansas"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "0.6, 0.3",
+    "0.2",
+    "20",
+    "633 billion"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Kansas",
+    "opis": "U.S. state",
+    "tekst": "Kansas is a landlocked state in the Midwestern region of the United States. It borders Nebraska to the north, Colorado to the west, Oklahoma to the south, and Missouri to the east. Kansas is named after the Kansas River, in turn named after the Kansa people. Its capital is Topeka, and its most populous city is Wichita; however, the largest urban area is the bi-state Kansas City metropolitan area surrounding Kansas City, Missouri, which straddles the border of Kansas and Missouri.",
+    "url": "https://en.wikipedia.org/wiki/Kansas",
+    "język": "en"
+   },
+   "tagi": [
+    "Tapia Takaki",
+    "J/ψ",
+    "Daniel Tapia Takaki",
+    "Kansas"
+   ],
+   "emotki": [
+    "🔬"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "ScienceDaily Physics",
+     "tytuł": "CERN finds gluons behaving strangely deep inside atomic nuclei",
+     "url": "https://www.sciencedaily.com/releases/2026/09/260911214303.htm"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.588,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.05,
+     "eksponowanie": 0.9,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.438,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "CERN finds gluons behaving strangely deep inside atomic nuclei",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "fizyka",
+    "nazwa": "Fizyka",
+    "emoji": "⚛️",
+    "opis": "cząstki, materia, energia, kwanty — świat na najgłębszym poziomie"
+   },
+   "nagłówek": "Fizycy zamieniają klasyczne światło w maszynę kwantową do przetwarzania informacji",
+   "lead": "Komputery kwantowe obiecują rozwiązywać problemy, które są niezwykle trudne dla dzisiejszych komputerów. Ale istnieje poważna przeszkoda: systemy kwantowe są notorycznie kruche.",
+   "język_źródła": "en",
+   "opublikowano": "2026-09-12T14:00:01+00:00",
+   "źródło": {
+    "nazwa": "Phys.org",
+    "url": "https://phys.org/news/2026-09-physicists-classical-quantum-machine.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-turn-light.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Hałas, utrata, a nawet drobne zakłócenia mogą zniszczyć delikatne zachowanie, które daje im moc.",
+      "Niezwykle trudne jest również budowanie układów z wieloma cząstkami kwantowymi.",
+      "Fizycy z Louisiana State University zademonstrowali inną drogę.",
+      "Zamiast zaczynać od delikatnego źródła światła kwantowego, zespół zaczyna od jasnego, łatwo dostępnego światła klasycznego i używa sieci optycznej wraz z pomiarami, które liczą fotony jeden po drugim.",
+      "Ta kombinacja ujawnia i wykorzystuje ukryte wielofotonowe zachowanie kwantowe do przetwarzania informacji.",
+      "W badaniu opublikowanym w czasopiśmie Advanced Science naukowcy z Wydziału Fizyki i Astronomii LSU donoszą o pierwszym tego rodzaju wytrzymałym wielofotonowym zbiorniku kwantowym, który działa w temperaturze pokojowej, tolerując jednocześnie znaczny hałas i straty.",
+      "Platforma ma dostęp do układów wielocząsteczkowych z maksymalnie 40 fotonami, symuluje złożoną dynamikę kwantową i wykorzystuje tę samą maszynę optyczną do uczenia się kilku bardzo różnych funkcji matematycznych.",
+      "Jasne klasyczne światło jest znacznie łatwiejsze do wytworzenia niż delikatne stany kwantowe i może zawierać dużą liczbę fotonów.",
+      "Jednak z jednego pomiaru na drugi liczba fotonów docierających do detektora zmienia się w sposób naturalny."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Astronomia jest nauką przyrodniczą, która bada obiekty niebieskie i zjawiska zachodzące w kosmosie. Wykorzystuje matematykę, fizykę i chemię, aby wyjaśnić ich pochodzenie i ogólną ewolucję. Przedmiotem zainteresowania są planety, księżyce, gwiazdy, mgławice, galaktyki, meteoroidy, asteroidy i komety. Istotne zjawiska obejmują eksplozje supernowych, rozbłyski gamma, kwazary, blazary, pulsary i kosmiczne promieniowanie tła mikrofalowego. Mówiąc bardziej ogólnie, astronomia bada wszystko, co pochodzi spoza ziemskiej atmosfery. Kosmologia jest gałęzią astronomii, która bada wszechświat jako całość."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Astronomy",
+     "url": "https://en.wikipedia.org/wiki/Astronomy"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "40",
+    "861",
+    "100,000",
+    "10.1002"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Astronomy",
+    "opis": "Scientific study of celestial objects",
+    "tekst": "Astronomy is a natural science that studies celestial objects and the phenomena that occur in the cosmos. It uses mathematics, physics, and chemistry to explain their origin and their overall evolution. Objects of interest include planets, moons, stars, nebulae, galaxies, meteoroids, asteroids, and comets. Relevant phenomena include supernova explosions, gamma ray bursts, quasars, blazars, pulsars, and cosmic microwave background radiation. More generally, astronomy studies everything that originates beyond Earth's atmosphere. Cosmology is the branch of astronomy that studies the universe as a whole.",
+    "url": "https://en.wikipedia.org/wiki/Astronomy",
+    "język": "en"
+   },
+   "tagi": [
+    "LSU's Quantum Photonics Laboratory",
+    "Astronomy",
+    "Physics",
+    "Hong"
+   ],
+   "emotki": [
+    "⚛️",
+    "🔬"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org",
+     "tytuł": "Physicists turn classical light into a quantum machine for information processing",
+     "url": "https://phys.org/news/2026-09-physicists-classical-quantum-machine.html"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.575,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.2,
+     "eksponowanie": 0.81,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.425,
+     "treściwość": 0.44,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Physicists turn classical light into a quantum machine for information processing",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "astronomia",
+    "nazwa": "Astronomia",
+    "emoji": "🔭",
+    "opis": "kosmos, misje, teleskopy i to, co widać nad głową"
+   },
+   "nagłówek": "Dlaczego gwiazdy wokół czarnej dziury naszej galaktyki tęsknią za towarzyszami?",
+   "lead": "Nowe badanie sugeruje, że młode gwiazdy krążące wokół centralnej czarnej dziury Drogi Mlecznej mogą mieć zaskakująco zwyczajne pochodzenie. Ale wpływ czarnej dziury może być tym, co sprawia, że ich pochodzenie wygląda bardziej egzotycznie niż w rzeczywistości.",
+   "język_źródła": "en",
+   "opublikowano": "2026-09-12T12:40:01+00:00",
+   "źródło": {
+    "nazwa": "Phys.org Astronomy",
+    "url": "https://phys.org/news/2026-09-stars-galaxy-black-hole-companions.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/why-are-the-stars-arou.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Wraz z kształtowaniem ich orbit, może również zniszczyć ich gwiezdnych towarzyszy.",
+      "Artykuł przedstawiający tę pracę został opublikowany w Astronomy & Astrophysics w sierpniu",
+      "Gromada gwiazd znana jako gromada S znajduje się bardzo blisko centralnej supermasywnej czarnej dziury Drogi Mlecznej, Strzelca A* (Sgr A*), w odległości około 0,04 parseka (0,13 roku świetlnego).",
+      "Czarna dziura ma masę około 4 milionów razy większą niż Słońce.",
+      "Te gwiazdy typu B są zaskakująco młode - mają średnio kilka milionów lat.",
+      "Jednak konwencjonalne formowanie się gwiazd nie powinno być możliwe tak blisko czarnej dziury, ponieważ intensywna grawitacja czarnej dziury powinna rozerwać każdą chmurę gazu, zanim zapadnie się, tworząc gwiazdy.",
+      "Astronomowie nazywają tę zagadkową sytuację „paradoksem młodości”. „Istnieją dwa pomysły na to, jak mogły powstać młode gwiazdy S.",
+      "Formacja in situ sugeruje, że gwiazdy powstały tam, gdzie je dziś widzimy.",
+      "Wiąże się to z potężnym wybuchem Sgr A* około 6 milionów lat temu."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Droga Mleczna lub Galaktyka Drogi Mlecznej, lub po prostu Galaktyka, to galaktyka, która zawiera Układ Słoneczny, z nazwą opisującą pojawienie się galaktyki z Ziemi: mgliste pasmo światła widziane na nocnym niebie utworzone z gwiazd w innych ramionach galaktyki, które są tak daleko, że nie można ich indywidualnie odróżnić gołym okiem."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Milky Way",
+     "url": "https://en.wikipedia.org/wiki/Milky_Way"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "11",
+    "0.04",
+    "0.13",
+    "4 million",
+    "6 million",
+    "69"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Milky Way",
+    "opis": "Galaxy containing the Solar System",
+    "tekst": "The Milky Way or Milky Way Galaxy, or simply the Galaxy, is the galaxy that includes the Solar System, with the name describing the galaxy's appearance from Earth: a hazy band of light seen in the night sky formed from stars in other arms of the galaxy, which are so far away that they cannot be individually distinguished by the naked eye.",
+    "url": "https://en.wikipedia.org/wiki/Milky_Way",
+    "język": "en"
+   },
+   "tagi": [
+    "Sgr",
+    "Astronomy",
+    "Galactic",
+    "Astrophysics"
+   ],
+   "emotki": [
+    "🌌"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org Astronomy",
+     "tytuł": "Why are the stars around our galaxy's black hole missing their companions?",
+     "url": "https://phys.org/news/2026-09-stars-galaxy-black-hole-companions.html"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 4.042,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.2,
+     "eksponowanie": 0.9,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.408,
+     "treściwość": 0.484,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Why are the stars around our galaxy's black hole missing their companions?",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "geografia",
+    "nazwa": "Geografia",
+    "emoji": "🗺️",
+    "opis": "Ziemia, klimat, oceany, wulkany, mapy i granice"
+   },
+   "nagłówek": "Prognozy sezonowe mogą dać północnym Indiom miesiące ostrzeżenia przed poważnym zimowym zanieczyszczeniem powietrza",
+   "lead": "yuanyu Xie, Cara Clase, Princeton University Northern India doświadcza jednych z najgorszych na świecie zimowych zanieczyszczeń powietrza, a niebezpieczne epizody często skłaniają do działań w zakresie kontroli awaryjnej. W dużych miastach, takich jak Delhi, wskaźnik jakości powietrza osiągnął poziom powyżej 999 - ponad 30 razy wyższy niż wskaźnik Światowej Organizacji Zdrowia…",
+   "język_źródła": "en",
+   "opublikowano": "2026-09-11T16:20:04+00:00",
+   "źródło": {
+    "nazwa": "Phys.org Earth",
+    "url": "https://phys.org/news/2026-09-seasonal-northern-india-months-severe.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/seasonal-forecasts-cou.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Nowe badanie wykazało, że wiele zmian zanieczyszczenia zimą z roku na rok można powiązać z wielkoskalowymi systemami pogodowymi - i że relacje te mogą stanowić użyteczne ostrzeżenie przed niezwykle zanieczyszczonymi zimowymi miesiącami z wyprzedzeniem.",
+      "W badaniu opublikowanym w Science Advances stwierdzono, że 70% rocznych zmian zimowego zanieczyszczenia powietrza w północnych Indiach można wyjaśnić częstotliwością zachodnich zakłóceń - burzowych systemów, które przemieszczają się na wschód z regionu Morza Śródziemnego w kierunku Azji Południowej, wzmacniając wentylację pionową i przynosząc opady, które pomagają usunąć nagromadzone zanieczyszczenia z powietrza.",
+      "Zimy z częstszymi zachodnimi zakłóceniami mają zatem tendencję do doświadczania niższych poziomów zanieczyszczenia powietrza, podczas gdy zimy z mniejszą liczbą tych burz są bardziej podatne na utrzymujące się poważne zanieczyszczenia.",
+      "Naukowcy odkryli ponadto, że częstotliwość zachodnich zakłóceń jest powiązana z wzorcami temperatury oceanu, które są już widoczne podczas poprzedniej jesieni.",
+      "Korzystając z tego połączenia, pokazują, że ogólną dotkliwość zimowego zanieczyszczenia północnych Indii można przewidzieć z około sezonowym wyprzedzeniem.",
+      "„Obecnie wiele najbardziej destrukcyjnych działań w zakresie zanieczyszczenia powietrza jest podejmowanych dopiero po tym, jak poważne zanieczyszczenie już się rozwija” - mówi główny autor Yuanyu Xie, współpracownik naukowy C-PREE.",
+      "„Jeśli naukowcy będą w stanie przewidzieć ogólną dotkliwość nadchodzących miesięcy zimowych z wyprzedzeniem, rządy, przedsiębiorstwa i społeczności będą miały więcej czasu na przygotowanie.„ Zimowe zanieczyszczenie powietrza jest ogromnym wyzwaniem w północnych Indiach, w tym na gęsto zaludnionej równinie indogangetycznej i w regionie Delhi.",
+      "Podczas ciężkich epizodów władze mogą wdrożyć środki nadzwyczajne w celu zmniejszenia emisji, w tym wstrzymać działalność budowlaną, ograniczyć niektóre gałęzie przemysłu i ograniczyć ruch pojazdów.",
+      "Takie interwencje mogą zmniejszyć ekspozycję, ale są trudne do wdrożenia w krótkim czasie."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Kilka lat dotkliwej suszy zmusza ludzi do opuszczenia swoich domów w Angoli w poszukiwaniu wody i jedzenia w sąsiedniej Namibii. „Jest tu prawdziwy głód i pragnienie; dlatego wioska została wyludniona” - powiedział Amnesty International w 2021 roku Nghikembua (nie jego prawdziwe imię), który mieszka w prowincji Cunene w południowej Angoli.",
+      "Nghikembua powiedział, że prawie wszyscy pełnosprawni ludzie z jego wioski odeszli, pozostawiając tylko starszych, takich jak on sam: „Ci, którzy jeszcze mieli trochę siły, czuli się zmuszeni do opuszczenia wioski do Namibii.„ Ponad 1,8 miliona ludzi mieszka w Cunene, a prawie 75% populacji jest wiejska i zależy od pasterstwa i rolnictwa na własne potrzeby. „Południowa Angola od wielu lat doświadcza powtarzających się poważnych susz, ekstremalnych upałów i degradacji środowiska, pozostawienie rodzin bez wody, upraw lub żywego inwentarza ” - powiedział Victor Nyamori, badacz Amnesty International i prawnik ds. migracji, który zebrał zeznania do niedawno opublikowanego raportu z Nghikembua.",
+      "Według raportu Amnesty International około 30% obszaru zostało zdegradowane przez pustynnienie, pozostawiając wiele społeczności żyjących na własne potrzeby bez środków do życia. „Namibia również ucierpiała z powodu suszy, ale państwo zareagowało znacznie lepiej i wprowadziło rozwiązania, które zapobiegają popadaniu ludności w brak bezpieczeństwa żywnościowego i zapewniają dostęp do wody” - powiedział Mongabay Nyamori w rozmowie telefonicznej.",
+      "W latach 2023-2024 silne wydarzenie El Niño spowodowało najpoważniejszą suszę w regionie od ponad wieku.",
+      "Namibia zareagowała na suszę, zwiększając pomoc żywnościową i wodną, wspierając właścicieli zwierząt gospodarskich i inwestując w ochronę socjalną. „Angola również nie odpowiedziała, co oznacza, że dla Angolczyków przekroczenie granicy stało się kwestią przetrwania” - powiedział Nyamori. „Dla Angolczyków przesiedlenie oznacza również życie w ekstremalnie rzadkich, a czasem niebezpiecznych warunkach.",
+      "Dla kobiet i dzieci oznacza to ryzyko przemocy seksualnej i przemocy ze względu na płeć oraz handlu ludźmi.„ Historycznie rzecz biorąc, mobilność sezonowa stanowiła ważną część życia społecznego, gospodarczego i zwyczajowego w regionie, umożliwiając społecznościom dostęp do pastwisk i wody podczas suszy."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Indie, oficjalnie Republika Indii, to kraj w Azji Południowej. Jest siódmym co do wielkości krajem na świecie pod względem powierzchni i największym pod względem liczby ludności. Od południa graniczy z Oceanem Indyjskim, od południowego zachodu z Morzem Arabskim, a od południowego wschodu z Zatoką Bengalską, od zachodu graniczy z Pakistanem, od północy z Chinami, Nepalem i Bhutanem, a od wschodu z Bangladeszem i Mjanmą. Na Oceanie Indyjskim Indie znajdują się w pobliżu Sri Lanki i Malediwów."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: India",
+     "url": "https://en.wikipedia.org/wiki/India"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "999",
+    "30",
+    "70%",
+    "100,000",
+    "2.5",
+    "10.1126"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "India",
+    "opis": "Country in South Asia",
+    "tekst": "India, officially the Republic of India, is a country in South Asia. It is the world's seventh-largest country by area and the largest by population. Bounded by the Indian Ocean on the south, the Arabian Sea on the southwest, and the Bay of Bengal on the southeast, it shares land borders with Pakistan to the west; China, Nepal, and Bhutan to the north; and Bangladesh and Myanmar to the east. In the Indian Ocean, India is near Sri Lanka and the Maldives.",
+    "url": "https://en.wikipedia.org/wiki/India",
+    "język": "en"
+   },
+   "tagi": [
+    "India",
+    "Science Advances",
+    "Winter",
+    "Delhi"
+   ],
+   "emotki": [
+    "🔬"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org Earth",
+     "tytuł": "Seasonal forecasts could give northern India months of warning before severe winter air pollution",
+     "url": "https://phys.org/news/2026-09-seasonal-northern-india-months-severe.html"
+    },
+    {
+     "nazwa": "Mongabay",
+     "tytuł": "Angolan communities return to seasonal migration amid severe drought",
+     "url": "https://news.mongabay.com/short-article/2026/09/angolan-communities-return-to-seasonal-migration-amid-severe-drought/"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 4,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 4.643,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.307,
+     "eksponowanie": 0.81,
+     "słowa_kluczowe": 0.0,
+     "świeżość": 0.199,
+     "treściwość": 0.427,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Seasonal forecasts could give northern India months of warning before severe winter air pollution",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "geografia",
+    "nazwa": "Geografia",
+    "emoji": "🗺️",
+    "opis": "Ziemia, klimat, oceany, wulkany, mapy i granice"
+   },
+   "nagłówek": "Ocean Południowy może przerzucić się z pochłaniacza dwutlenku węgla na źródło węgla w scenariuszach łagodzących",
+   "lead": "Plany ograniczenia globalnego wzrostu temperatury do 1,5°C powyżej poziomu sprzed epoki przemysłowej zależą od osiągnięcia zerowej emisji netto oraz, w wielu przypadkach, od aktywnego usuwania dwutlenku węgla (CO 2 ) z powietrza. Chociaż pomaga to ograniczyć ekstremalne warunki pogodowe, wzrost poziomu morza, utratę ekosystemów i ryzyko nieodwracalnego pogorszenia klimatu…",
+   "język_źródła": "en",
+   "opublikowano": "2026-09-12T17:20:01+00:00",
+   "źródło": {
+    "nazwa": "Phys.org Earth",
+    "url": "https://phys.org/news/2026-09-southern-ocean-flip-carbon-source.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/southern-ocean-may-fli.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Symulacje klimatyczne wykorzystane w badaniu sugerują, że Ocean Południowy wokół Antarktydy może zmienić się z ważnego pochłaniacza dwutlenku węgla w bogate źródło węgla.",
+      "Szacuje się, że oceany na świecie wchłonęły około 30% emisji dwutlenku węgla spowodowanej przez człowieka, a Oceany Południowe stanowią około 40% do 50% tej absorpcji.",
+      "Dzieje się tak, ponieważ zimniejsza woda rozpuszcza CO 2 , który następnie miesza się i transportuje do głębszych wód.",
+      "Fitoplankton żyjący w nasłonecznionych wodach powierzchniowych wspomaga ten proces, pobierając CO 2 do fotosyntezy i przekształcając węgiel w materię organiczną.",
+      "Naukowcy nie są jednak pewni, czy Ocean Południowy pozostanie niezawodnym pochłaniaczem dwutlenku węgla po spadku emisji.",
+      "Podczas gdy modele klimatyczne na ogół kontynuowały absorpcję dwutlenku węgla w Oceanie Południowym, ponieważ emisje stale rosną, niektóre badania sugerują, że może nastąpić przejście z absorpcji CO 2 na uwalnianie go w ramach ścieżek usuwania dwutlenku węgla.",
+      "Autorzy nowego badania piszą: „Poprzednie badania wykazały, że system fizyczny SO [Oceanu Południowego] reaguje nieliniowo na szlaki usuwania CO 2, a zachowanie to staje się coraz bardziej wyraźne w dłuższej perspektywie czasowej.",
+      "Porównali 10 symulacji dla każdego scenariusza i porównali niedawny pobór CO2 przez ocean w modelu z szacunkami opartymi na obserwacji.",
+      "Symulacje wykazały, że Ocean Południowy zmienia się ze skromnego absorbera CO 2 w znaczące źródło CO 2 w obu scenariuszach emisji."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Ocean jest zbiornikiem słonej wody, który pokrywa około 70,8% powierzchni Ziemi. Ocean jest umownie podzielony na duże zbiorniki wodne, które są również określane jako oceany, a same są w większości podzielone na morza, zatoki i kolejne zbiorniki wodne. Ocean zawiera 97% wody na Ziemi i jest podstawowym składnikiem hydrosfery Ziemi, działając jako ogromny rezerwuar ciepła dla budżetu energetycznego Ziemi, a także dla obiegu węgla i obiegu wody, tworząc podstawę dla wzorców klimatycznych i pogodowych na całym świecie. Ocean jest niezbędny do życia na Ziemi, kryjąc większość ziemskich zwierząt i przeciwstawiając się życiu. Zapoczątkowała fotosyntezę, a tym samym tlen atmosferyczny Ziemi, a mimo to dostarcza jego połowę."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Ocean",
+     "url": "https://en.wikipedia.org/wiki/Ocean"
+    }
+   ],
+   "dlaczego_to_ważne": "Takie zjawisko może ostatecznie wywołać opóźnione i wieloaspektowe skutki dla dynamiki węgla oceanicznego, wprowadzając znaczną niepewność do prognoz przyszłego strumienia CO 2 i ogólnego wpływu łagodzenia klimatu.„ Aby ocenić reakcję Oceanu Południowego na scenariusze redukcji CO 2, zespół przeprowadził dwa wyidealizowane, długoterminowe scenariusze emisji: jeden osiągający zerową emisję netto (ZEC) i jeden…",
+   "liczby": [
+    "1.5°C",
+    "30%",
+    "40%",
+    "50%",
+    "10",
+    "8.6"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Ocean",
+    "opis": "Body of salt water covering most of Earth",
+    "tekst": "The ocean is the body of salt water that covers approximately 70.8% of Earth. The ocean is conventionally divided into large bodies of water, which are also referred to as oceans, and are themselves mostly divided into seas, gulfs and subsequent bodies of water. The ocean contains 97% of Earth's water and is the primary component of Earth's hydrosphere, acting as a huge reservoir of heat for Earth's energy budget, as well as for its carbon cycle and water cycle, forming the basis for climate and weather patterns worldwide. The ocean is essential to life on Earth, harbouring most of Earth's animals and protist life. It originated photosynthesis and therefore Earth's atmospheric oxygen, and still supplies half of it.",
+    "url": "https://en.wikipedia.org/wiki/Ocean",
+    "język": "en"
+   },
+   "tagi": [
+    "Southern Ocean",
+    "Science Advances",
+    "Antarctic",
+    "Master's"
+   ],
+   "emotki": [
+    "🌊"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org Earth",
+     "tytuł": "Southern Ocean may flip from carbon sink to carbon source under mitigation scenarios",
+     "url": "https://phys.org/news/2026-09-southern-ocean-flip-carbon-source.html"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 4.327,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.15,
+     "eksponowanie": 0.81,
+     "słowa_kluczowe": 1.4,
+     "świeżość": 0.467,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Southern Ocean may flip from carbon sink to carbon source under mitigation scenarios",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "popkultura",
+    "nazwa": "Popkultura",
+    "emoji": "🎬",
+    "opis": "film, seriale, muzyka, gry i to, o czym mówi internet"
+   },
+   "nagłówek": "Jeremy Thomas nie żyje. Producent \"Ostatniego cesarza\" i \"IO\" miał 77 lat",
+   "lead": "Nie żyje słynny brytyjski producent Jeremy Thomas . Laureat Oscara odpowiedzialny za powstanie m.in. \" Ostatniego cesarza \", \" IO \", \"<a class='internal'",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-12T16:32:00+00:00",
+   "źródło": {
+    "nazwa": "Filmweb",
+    "url": "https://www.filmweb.pl/news/Jeremy+Thomas+nie+%C5%BCyje.+Producent+%22Ostatniego+cesarza%22+i+%22IO%22+mia%C5%82+77+lat-168574",
+    "domena": "filmweb.pl"
+   },
+   "obraz": "https://fwcdn.pl/nph/49468/2026/76975_1.16.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Jeremy Thomas w trakcie swojej trwającej ponad pół wieku kariery wyprodukował przeszło 80 filmów."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "80",
+    "13",
+    "77"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Onet Kultura",
+     "ujęcie": "Dostał Oscara za najlepszy film roku za \"Ostatniego cesarza\".",
+     "url": "https://kultura.onet.pl/wiadomosci/nie-zyje-jeremy-thomas-legendarny-brytyjski-producent-mial-77-lat/5br7jb6"
+    }
+   ],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Ostatniego",
+    "Jeremy Thomas",
+    "Oscara"
+   ],
+   "emotki": [
+    "🎬"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Filmweb",
+     "tytuł": "Jeremy Thomas nie żyje. Producent \"Ostatniego cesarza\" i \"IO\" miał 77 lat",
+     "url": "https://www.filmweb.pl/news/Jeremy+Thomas+nie+%C5%BCyje.+Producent+%22Ostatniego+cesarza%22+i+%22IO%22+mia%C5%82+77+lat-168574"
+    },
+    {
+     "nazwa": "Onet Kultura",
+     "tytuł": "Nie żyje Jeremy Thomas. Legendarny brytyjski producent miał 77 lat",
+     "url": "https://kultura.onet.pl/wiadomosci/nie-zyje-jeremy-thomas-legendarny-brytyjski-producent-mial-77-lat/5br7jb6"
+    },
+    {
+     "nazwa": "BBC Kultura",
+     "tytuł": "Oscar-winning film producer Jeremy Thomas dies aged 77",
+     "url": "https://www.bbc.co.uk/news/articles/c3v4nzrk4rlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian Film",
+     "tytuł": "Film producer Jeremy Thomas was a cross between a kindly Cambridge don and the movie world’s cool uncle",
+     "url": "https://www.theguardian.com/film/2026/sep/12/jeremy-thomas-film-producer-kindly-cambridge-don-cool-uncle"
+    },
+    {
+     "nazwa": "The Guardian Film",
+     "tytuł": "Jeremy Thomas, British producer of The Last Emperor and Sexy Beast, dies aged 77",
+     "url": "https://www.theguardian.com/film/2026/sep/12/jeremy-thomas-producer-the-last-emperor-sexy-beast-dies"
+    }
+   ],
+   "liczba_źródeł": 4,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 12.507,
+    "składowe": {
+     "potwierdzenia": 5.7,
+     "ranga_źródła": 1.86,
+     "eksponowanie": 2.79,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.457,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "popkultura",
+    "nazwa": "Popkultura",
+    "emoji": "🎬",
+    "opis": "film, seriale, muzyka, gry i to, o czym mówi internet"
+   },
+   "nagłówek": "Festiwal w Wenecji zakończony. Złoty Lew dla \"Nieznajomej\"",
+   "lead": "Wenecja znów na ustach świata. W sobotni wieczór na Lido najważniejszy laur festiwalu — Złoty Lew — powędrował do filmu \"Nieznajoma\" w reżyserii May el-Toukhy.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-12T20:01:24+00:00",
+   "źródło": {
+    "nazwa": "Onet Kultura",
+    "url": "https://kultura.onet.pl/wiadomosci/zloty-lew-dla-nieznajomej-wenecja-nagradza-kobiece-glosy-i-odwazne-kino/sz1d5l1",
+    "domena": "kultura.onet.pl"
+   },
+   "obraz": "https://cdn.kultura.onet.pl/1/pQvk9lGaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9hMDk4NzE4Yy1kNDRjLTRkZmUtOTkxZS01YWI3ZjY2MTg2NjQuanBlZ5KVAwDMqs0MAM0GwJMFzQlgzQZA3gACoTAHoTEE",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "To triumf kobiecej perspektywy, ale też wyraz uznania dla odważnych tematów i nieoczywistych historii.",
+      "Kobietom znacznie trudniej jest zdobyć finansowanie na filmy.",
+      "Może też tematy, które chcą poruszać, nie zawsze uznawane są za sztukę wysoką?"
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Poznaliśmy zwycięzców 83.",
+      "O Złotego Lwa walczyło 21 filmów z całego świata.",
+      "MFF w Wenecji znalazły się między innymi najnowsze filmy Wernera Herzoga, Floriana Zellera, Danny'ego Boyle'a i Hirokazu Kore-edy.",
+      "49-letnia reżyserka tworzy w Danii, a wywodzi się z rodziny o egipskich korzeniach."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Festiwal Filmowy w Wenecji – międzynarodowy festiwal filmowy w Wenecji, uznawany za najstarszą imprezę filmową na świecie. Festiwal został utworzony w 1932 przez hrabiego Giuseppe Volpi di Misurata jako Esposizione Internazionale d'Arte Cinematografica. Festiwal nie odbywa się w Wenecji właściwej, lecz na wyspie Lido, na przełomie sierpnia i września. Festiwal jest obecnie częścią Biennale w Wenecji."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Międzynarodowy Festiwal Filmowy w Wenecji",
+     "url": "https://pl.wikipedia.org/wiki/Mi%C4%99dzynarodowy_Festiwal_Filmowy_w_Wenecji"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "83",
+    "21",
+    "15",
+    "49",
+    "24",
+    "72"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Interia Film",
+     "ujęcie": "Jury pod przewodnictwem Maggie Gyllenhaal przyznało go filmowi \"Woman Unknown\" May el-Toukhy.",
+     "url": "https://film.interia.pl/wenecja/news-znamy-zwyciezcow-83-festiwalu-w-wenecji-zloty-lew-dla-woman,nId,23542812"
+    }
+   ],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Międzynarodowy Festiwal Filmowy w Wenecji",
+    "opis": "festiwal filmowy w Wenecji",
+    "tekst": "Festiwal Filmowy w Wenecji – międzynarodowy festiwal filmowy w Wenecji, uznawany za najstarszą imprezę filmową na świecie. Festiwal został utworzony w 1932 przez hrabiego Giuseppe Volpi di Misurata jako Esposizione Internazionale d'Arte Cinematografica. Festiwal nie odbywa się w Wenecji właściwej, lecz na wyspie Lido, na przełomie sierpnia i września. Festiwal jest obecnie częścią Biennale w Wenecji.",
+    "url": "https://pl.wikipedia.org/wiki/Mi%C4%99dzynarodowy_Festiwal_Filmowy_w_Wenecji",
+    "język": "pl"
+   },
+   "tagi": [
+    "Nieznajomej Wenecja",
+    "Nieznajoma",
+    "Złoty Lew",
+    "Wenecji"
+   ],
+   "emotki": [
+    "🎬"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Onet Kultura",
+     "tytuł": "Festiwal w Wenecji zakończony. Złoty Lew dla \"Nieznajomej\"",
+     "url": "https://kultura.onet.pl/wiadomosci/zloty-lew-dla-nieznajomej-wenecja-nagradza-kobiece-glosy-i-odwazne-kino/sz1d5l1"
+    },
+    {
+     "nazwa": "Interia Film",
+     "tytuł": "Znamy zwycięzców 83. Festiwalu w Wenecji. Złoty Lew dla \"Woman Unknown\"",
+     "url": "https://film.interia.pl/wenecja/news-znamy-zwyciezcow-83-festiwalu-w-wenecji-zloty-lew-dla-woman,nId,23542812"
+    },
+    {
+     "nazwa": "The Guardian Film",
+     "tytuł": "Woman Unknown wins Venice film festival as NAZA takes special jury prize",
+     "url": "https://www.theguardian.com/film/2026/sep/12/woman-unknown-wins-venice-film-festival-as-naza-takes-special-jury-prize"
+    },
+    {
+     "nazwa": "The Guardian Film",
+     "tytuł": "Bold and bravura choices as Venice celebrates A Woman Unknown, Possible Love – and NAZA",
+     "url": "https://www.theguardian.com/film/2026/sep/12/bold-bravura-choices-venice-film-festival-woman-unknown-possible-love-naza"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 9.801,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 1.615,
+     "eksponowanie": 2.52,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.516,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  }
+ ],
+ "braki": [],
+ "statystyki": {
+  "kanały_ok": 70,
+  "kanały_błędne": 3,
+  "znaki_tłumaczone": 15964,
+  "niedziałające_kanały": [
+   {
+    "url": "https://astronet.pl/feed/",
+    "powód": "HTTP 503"
+   },
+   {
+    "url": "https://businessinsider.com.pl/.feed",
+    "powód": "ConnectionError"
+   },
+   {
+    "url": "https://skyandtelescope.org/feed/",
+    "powód": "HTTP 403"
+   }
+  ],
+  "działy": 17,
+  "artykuły_w_oknie": 75
+ }
+}

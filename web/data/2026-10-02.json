@@ -1,0 +1,1812 @@
+{
+ "wersja": "1.0.0",
+ "wydanie": "2026-10-02",
+ "dotyczy_dnia": "2026-10-01",
+ "wygenerowano": "2026-10-02T11:46:20+00:00",
+ "strefa": "Europe/Warsaw",
+ "tryb": "ekstrakcyjny",
+ "demo": false,
+ "pozycje": [
+  {
+   "dział": {
+    "id": "polska",
+    "nazwa": "Polska",
+    "emoji": "🇵🇱",
+    "opis": "polityka, gospodarka, handel, sprawy krajowe"
+   },
+   "nagłówek": "Ceny paliw w dół. Minister zapowiada obniżki, padł konkretny termin",
+   "lead": "To już pewne – ceny paliw na polskich stacjach będą niższe . Minister finansów i gospodarki Andrzej Domański podczas konferencji prasowej w Milwaukee, na marginesie szczytu G20, ogłosił, że rząd jest gotowy do wprowadzenia obniżek.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-01T19:35:00+00:00",
+   "źródło": {
+    "nazwa": "RMF24",
+    "url": "https://www.rmf24.pl/fakty/polska/news-ceny-paliw-w-dol-minister-zapowiada-obnizki-padl-konkretny-t,nIdn,1020084",
+    "domena": "rmf24.pl"
+   },
+   "obraz": "https://rmf.rmffm.pl/news/attachments/81/98/zdjecie-ilustracyjne-636x421-8198e781.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Ceny paliw na stacjach mogą w weekend spaść o około 1,2-1,3 zł na litrze – poinformował w czwartek minister finansów i gospodarki Andrzej Domański.",
+      "Dodał, że ustawa o podatku od nadmiarowych zysków koncernów paliwowych wpłynęła do Rządowego Centrum Legislacji.",
+      "Jeszcze dziś będzie ogłoszona.",
+      "Szacunkowo o około 1,2-1,3 zł na litrze” – napisał Domański na platformie X.",
+      "Ustawa została opublikowana ok. godz.",
+      "Według ministra obniżka może wynieść nawet około 1 zł na litrze .",
+      "Chciałbym, abyśmy utrzymali ten program minimum do końca tego roku – dodał.",
+      "Minister Domański nie krył rozczarowania postawą prezydenta, który – jak podkreślił – zwlekał z podpisaniem ustawy umożliwiającej obniżki podatków na paliwa.",
+      "Prezydent zupełnie niepotrzebnie zwlekał wiele, wiele tygodni z podpisaniem ustawy, bo przypomnę, że tę ustawę mógł podpisać znacznie, znacznie wcześniej i wtedy ceny na stacjach benzynowych byłyby już od wielu tygodni niższe – powiedział Domański."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Prezydent Karol Nawrocki podpisał ustawę dotyczącą nadmiarowych zysków koncernów paliwowych i skieruje ją do Trybunału Konstytucyjnego do kontroli w trybie następczym - poinformował w orędziu prezydent.",
+      "\"Podpisałem ustawę dotyczącą nadmiarowych zysków koncernów paliwowych i zakończę proces ustawiania Polaków w roli politycznych zakładników\" - powiedział prezydent.",
+      "Oczekuję także od Sejmu rozpoczęcia prac nad moim projektem ustawy, który prowadzi do rzeczywistego obniżenia cen paliw i prawdziwego ograniczenia zysków koncernów\" - dodał Karol Nawrocki.",
+      "\"Ostatnio agencja Moody's obniżyła Polsce rating, czyli ocenę naszej wiarygodności, na którą pracowaliśmy przez 35 lat.",
+      "Szacowane pierwotnie na 4 mld zł wpływy z nowego podatku miałyby posłużyć sfinansowaniu rządowego pakietu osłonowego \"Ceny Paliwa Niżej\", którego całkowity koszt - jak informowało Ministerstwo Finansów - wyniósł około 5,2 mld zł.",
+      "Szacunkowo o około 1,2-1,3 zł na litrze - poinformował minister finansów i gospodarki Andrzej Domański.",
+      "\"Ustawa o podatku od nadzwyczajnych zysków osiągniętych w okresie od marca 2026 r. do marca 2027 r. ze zbycia paliw ciekłych ogłoszona już w Dzienniku Ustaw RP\" - przekazała."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Andrzej Jan Domański – polski ekonomista i polityk, poseł na Sejm X kadencji, w latach 2023–2025 minister finansów, a od 2025 minister finansów i gospodarki w trzecim rządzie Donalda Tuska, wiceprzewodniczący Koalicji Obywatelskiej."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Andrzej Domański",
+     "url": "https://pl.wikipedia.org/wiki/Andrzej_Doma%C5%84ski"
+    }
+   ],
+   "dlaczego_to_ważne": "Oznacza to, że już w weekend ceny na stacjach paliwowych będą niższe.",
+   "liczby": [
+    "1,2",
+    "1,3 zł",
+    "22",
+    "1 zł",
+    "35 lat",
+    "150 miliardów zł"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Bankier.pl",
+     "ujęcie": "Jako Prezydent Rzeczypospolitej zwrócę się do Trybunału Konstytucyjnego o jej zbadanie w trybie następczym\" - dodał.",
+     "url": "https://www.bankier.pl/wiadomosc/Koncerny-paliwowe-zaplaca-wiekszy-podatek-Jest-podpis-prezydenta-9206295.html"
+    },
+    {
+     "źródło": "Gazeta.pl",
+     "ujęcie": "Jako Prezydent Rzeczypospolitej zwrócę się do Trybunału Konstytucyjnego o jej zbadanie w trybie następczym - przekazał Nawrocki. - Prezydent zupełnie niepotrzebnie zwlekał wiele, wiele tygodni z podpisaniem ustawy, bo przypomnę, że tę ustawę mógł podpisać znacznie, znacznie wcześniej i wtedy ceny na stacjach…",
+     "url": "https://wiadomosci.gazeta.pl/polityka/7,198012,33056066,domanski-reaguje-na-decyzje-nawrockiego-ceny-na-stacjach-w.html"
+    }
+   ],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Andrzej Domański",
+    "opis": "polski polityk i ekonomista, poseł na Sejm RP (od 2023), minister finansów (od 2023)",
+    "tekst": "Andrzej Jan Domański – polski ekonomista i polityk, poseł na Sejm X kadencji, w latach 2023–2025 minister finansów, a od 2025 minister finansów i gospodarki w trzecim rządzie Donalda Tuska, wiceprzewodniczący Koalicji Obywatelskiej.",
+    "url": "https://pl.wikipedia.org/wiki/Andrzej_Doma%C5%84ski",
+    "język": "pl"
+   },
+   "tagi": [
+    "Domański",
+    "Andrzej Domański",
+    "Rządowego Centrum Legislacji",
+    "Milwaukee"
+   ],
+   "emotki": [
+    "🏛️",
+    "💰",
+    "🤝"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "RMF24",
+     "tytuł": "Ceny paliw w dół. Minister zapowiada obniżki, padł konkretny termin",
+     "url": "https://www.rmf24.pl/fakty/polska/news-ceny-paliw-w-dol-minister-zapowiada-obnizki-padl-konkretny-t,nIdn,1020084"
+    },
+    {
+     "nazwa": "Bankier.pl",
+     "tytuł": "Przełom w wojnie o ceny paliw. Prezydent podpisuje ustawę, rząd obiecuje spadek cen na stacjach",
+     "url": "https://www.bankier.pl/wiadomosc/Koncerny-paliwowe-zaplaca-wiekszy-podatek-Jest-podpis-prezydenta-9206295.html"
+    },
+    {
+     "nazwa": "Interia Fakty",
+     "tytuł": "Ceny na stacjach w dół, są szczegóły. Domański zapowiada",
+     "url": "https://wydarzenia.interia.pl/kraj/news-ceny-na-stacjach-w-dol-sa-szczegoly-domanski-zapowiada,nId,23552343"
+    },
+    {
+     "nazwa": "Gazeta.pl",
+     "tytuł": "Domański reaguje na decyzję Nawrockiego. \"Ceny na stacjach w Polsce będą w końcu niższe\"",
+     "url": "https://wiadomosci.gazeta.pl/polityka/7,198012,33056066,domanski-reaguje-na-decyzje-nawrockiego-ceny-na-stacjach-w.html"
+    },
+    {
+     "nazwa": "Gazeta.pl",
+     "tytuł": "Nawrocki podpisał ustawę ws. cen paliw, rząd zapowiada, kiedy obniżki [NA POCZĄTEK DNIA]",
+     "url": "https://wiadomosci.gazeta.pl/polityka/7,197990,33055917,nawrocki-podpisal-ustawe-ws-cen-paliw-rzad-zapowiada-kiedy.html"
+    }
+   ],
+   "liczba_źródeł": 4,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 9.955,
+    "składowe": {
+     "potwierdzenia": 5.7,
+     "ranga_źródła": 1.765,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.594,
+     "treściwość": 0.346,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "polska",
+    "nazwa": "Polska",
+    "emoji": "🇵🇱",
+    "opis": "polityka, gospodarka, handel, sprawy krajowe"
+   },
+   "nagłówek": "Waldemar Żurek o Marcinie Romanowskim. Chciał \"strzelić gola\" prokuraturze",
+   "lead": "- Chodziło o to, by \"strzelić gola\" prokuraturze - mówił w czwartek Waldemar Żurek w rozmowie z WP. Minister sprawiedliwości ma wątpliwości, by Marcin Romanowski faktycznie chciał wrócić do Polski po uprawomocnieniu decyzji sądu o przyznaniu listu żelaznego. - Nie ma jeszcze biletów powrotnych do Polski - przyznał…",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-01T14:51:30+00:00",
+   "źródło": {
+    "nazwa": "Interia Fakty",
+    "url": "https://wydarzenia.interia.pl/kraj/news-waldemar-zurek-o-marcinie-romanowskim-chcial-strzelic-gola-p,nId,23552229",
+    "domena": "wydarzenia.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000NCSVQNKY4LR20-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Podkreślił, że najpierw Romanowski poczeka, aż decyzja Sądu Okręgowego w Warszawie o przyznaniu mu listu żelaznego się uprawomocni. - Nie wiem, kiedy to nastąpi.",
+      "Prawdopodobnie nie tak szybko, jak byśmy tego chcieli - dodał mecenas.",
+      "Z dziennikarzami WP rozmawiał w czwartek również szef wymiaru sprawiedliwości Waldemar Żurek .",
+      "Zdaniem prokuratora generalnego decyzja sądu nic nie zmienia, bo nie jest prawomocna. - Na dodatek mamy poważne wątpliwości prawne co do składu orzekającego .",
+      "Ten sędzia był już kiedyś oceniany przez sąd wyższej instancji, który stwierdził, że został nieprawidłowo powołany.",
+      "Widzimy też, że swoje sympatie polityczne ujawnia w internecie, na profilu w mediach społecznościowych.",
+      "Ten sędzia podpisał też listy poparcia do neo-KRS, a także został powołany na funkcję komisarza wyborczego, która wiąże się z dodatkowymi dochodami - mówił Żurek.",
+      "Dodał, że \"musimy poczekać na to co dalej\" i zapewnił, że podległa mu prokuratura złoży w tej sprawie zażalenie .",
+      "Powiedział również, że sędzia nie uznał wprowadzonych przez PiS przepisów o możliwości zablokowania listu żelaznego przez prokuratora. - Sam trochę uśmiecham się pod nosem - skonentował."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Marcin Romanowski – polski prawnik, polityk i urzędnik państwowy, doktor nauk prawnych, w latach 2019–2023 podsekretarz stanu, a w 2023 sekretarz stanu w Ministerstwie Sprawiedliwości, poseł na Sejm X kadencji. Od stycznia 2024 zastępca przedstawiciela Sejmu RP w Zgromadzeniu Parlamentarnym Rady Europy."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Marcin Romanowski",
+     "url": "https://pl.wikipedia.org/wiki/Marcin_Romanowski"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Marcin Romanowski",
+    "opis": "polski polityk i prawnik",
+    "tekst": "Marcin Romanowski – polski prawnik, polityk i urzędnik państwowy, doktor nauk prawnych, w latach 2019–2023 podsekretarz stanu, a w 2023 sekretarz stanu w Ministerstwie Sprawiedliwości, poseł na Sejm X kadencji. Od stycznia 2024 zastępca przedstawiciela Sejmu RP w Zgromadzeniu Parlamentarnym Rady Europy.",
+    "url": "https://pl.wikipedia.org/wiki/Marcin_Romanowski",
+    "język": "pl"
+   },
+   "tagi": [
+    "Polski",
+    "Romanowski",
+    "Waldemar Żurek",
+    "Żurek"
+   ],
+   "emotki": [
+    "⚖️",
+    "⚽",
+    "🏛️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Fakty",
+     "tytuł": "Waldemar Żurek o Marcinie Romanowskim. Chciał \"strzelić gola\" prokuraturze",
+     "url": "https://wydarzenia.interia.pl/kraj/news-waldemar-zurek-o-marcinie-romanowskim-chcial-strzelic-gola-p,nId,23552229"
+    },
+    {
+     "nazwa": "Notes from Poland",
+     "tytuł": "Fugitive opposition politician granted safe passage to return to Poland against prosecutors’ wishes",
+     "url": "https://notesfrompoland.com/2026/09/30/fugitive-opposition-politician-granted-safe-passage-to-return-to-poland-against-prosecutors-wishes/"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.426,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.135,
+     "eksponowanie": 0.63,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.436,
+     "treściwość": 0.475,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "swiat",
+    "nazwa": "Świat",
+    "emoji": "🌍",
+    "opis": "polityka międzynarodowa, dyplomacja, handel globalny"
+   },
+   "nagłówek": "Christa Pike przeżyła własną egzekucję. „Słychać było jej chrapanie”",
+   "lead": "Christa Pike została skazana na karę śmierci w 1996 roku za zabójstwo Colleen Slemmer, którego dopuściła się w wieku 18 lat. Choć przez lata jej obrona podnosiła argument historii przemocy, której Amerykanka doświadczyła w dzieciństwie, ostateczny wyrok sądu się nie zmienił - Pike miała zostać stracona.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-01T15:54:00+00:00",
+   "źródło": {
+    "nazwa": "RMF24 Świat",
+    "url": "https://www.rmf24.pl/fakty/swiat/news-christa-pike-przezyla-wlasna-egzekucje-slychac-bylo-jej-chra,nIdn,1020066",
+    "domena": "rmf24.pl"
+   },
+   "obraz": "https://rmf.rmffm.pl/news/attachments/5a/27/east-news-636x421-5a27254d.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Wykonanie kary stało jednak pod znakiem zapytania aż do samego końca.",
+      "Na godzinę przed podaniem śmiertelnego zastrzyku sąd wstrzymał egzekucję ze względu na wnioski obrony.",
+      "Tę decyzję jednak uchylono i rozpoczęto przeprowadzanie procedury.",
+      "Wtedy wydarzyło się jednak coś zaskakującego.",
+      "Amerykanka przeżyła podanie obu dawek trucizny.",
+      "Po podaniu pierwszej dawki, która już powinna spowodować śmierć skazanej, takiego momentu nie zdiagnozowano.",
+      "Z tego powodu podano drugą.",
+      "Christa dalej oddychała i słychać było jej chrapanie , w związku z czym zdecydowano, że zostanie przewieziona do szpitala – powiedziała rozmówczyni Jakuba Śliwińskiego.",
+      "Monika Prześlakowska wyjaśniła, co teraz może czekać Amerykankę."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "Raczej wróci do więzienia, jeżeli jej stan zdrowia na to pozwoli.",
+   "liczby": [
+    "18 lat",
+    "200 lat"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Pike",
+    "Tennessee",
+    "Jakuba Śliwińskiego",
+    "Colleen Slemmer"
+   ],
+   "emotki": [
+    "⚖️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "RMF24 Świat",
+     "tytuł": "Christa Pike przeżyła własną egzekucję. „Słychać było jej chrapanie”",
+     "url": "https://www.rmf24.pl/fakty/swiat/news-christa-pike-przezyla-wlasna-egzekucje-slychac-bylo-jej-chra,nIdn,1020066"
+    },
+    {
+     "nazwa": "BBC News",
+     "tytuł": "What we know about Christa Pike’s condition after failed execution",
+     "url": "https://www.bbc.co.uk/news/videos/cwe8e82jgm8po?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "BBC News",
+     "tytuł": "What happened in the failed execution of Christa Pike - and what next?",
+     "url": "https://www.bbc.co.uk/news/articles/ckge4eql4q7eo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.24,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.71,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.577,
+     "treściwość": 0.203,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "swiat",
+    "nazwa": "Świat",
+    "emoji": "🌍",
+    "opis": "polityka międzynarodowa, dyplomacja, handel globalny"
+   },
+   "nagłówek": "Wychwalał Hitlera, miał zagrać w Rosji. Co z koncertem Kanye Westa?",
+   "lead": "West, którego koncerty zostały zakazane w kilku europejskich miastach z powodu jego antysemickich wypowiedzi, miał wystąpić z dwoma koncertami na Gazprom Arenie. Obiekt poinformował jednak kilka tygodni po ogłoszeniu koncertów w połowie sierpnia, że wydarzenia nie odbędą się na jego terenie.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-01T18:27:00+00:00",
+   "źródło": {
+    "nazwa": "RMF24 Świat",
+    "url": "https://www.rmf24.pl/fakty/swiat/news-wychwalal-hitlera-mial-zagrac-w-rosji-co-z-koncertem-kanye-w,nIdn,1020078",
+    "domena": "rmf24.pl"
+   },
+   "obraz": "https://rmf.rmffm.pl/news/attachments/1c/98/kanye-west-636x421-1c984e99.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Jak zauważył portal BBC, miał to być największy koncert zachodniego artysty od czasu inwazji Rosji na Ukrainę w 2022 roku.",
+      "Według rosyjskich mediów, cytowanych przez agencję AFP, decyzja o odwołaniu wydarzenia miała zapaść na szczeblu władz, po „telefonie z Moskwy”.",
+      "Przyjazd amerykańskiego muzyka wywołał w Rosji skrajne reakcje: niektórzy z zadowoleniem przyjmowali zapowiedź występu zachodniej gwiazdy, inni zwracali uwagę na antysemickie wypowiedzi Westa, w tym wychwalanie Adolfa Hitlera.",
+      "West spotkał się z ogromną krytyką m.in. za utwór „Heil Hitler” z 2025 roku, promujący nazizm.",
+      "Odwołano jego koncerty w Wielkiej Brytanii, Francji, Polsce, Czechach i we Włoszech, ale występy w Hiszpanii, Portugalii, Holandii, Turcji i Albanii odbyły się zgodnie z planem.",
+      "Raper próbuje odbudować swój wizerunek.",
+      "W styczniu zamieścił reklamę w „Wall Street Journal”, przepraszając za swoje zachowanie, w tym za pochwały pod adresem Hitlera , które przypisał niezdiagnozowanemu urazowi mózgu i nieleczonej chorobie afektywnej dwubiegunowej."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Malarstwo Adolfa Hitlera – Adolf Hitler, przywódca partii nazistowskiej w Niemczech w latach poprzedzających oraz podczas II wojny światowej, był także malarzem. Wyprodukował setki prac i sprzedał swoje obrazy oraz pocztówki, aby zarobić na życie w okresie swojego zamieszkiwania w Wiedniu (1908–1913). Mimo niewielkich sukcesów zawodowych malował przez całe życie. Po II wojnie światowej wiele jego obrazów zostało sprzedanych na aukcjach za dziesiątki tysięcy dolarów. Inne zostały zajęte przez armię Stanów Zjednoczonych i nadal są w posiadaniu rządu amerykańskiego."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Malarstwo Adolfa Hitlera",
+     "url": "https://pl.wikipedia.org/wiki/Malarstwo_Adolfa_Hitlera"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "10",
+    "11",
+    "12"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Malarstwo Adolfa Hitlera",
+    "opis": "twórczość malarska Adolfa Hitlera",
+    "tekst": "Malarstwo Adolfa Hitlera – Adolf Hitler, przywódca partii nazistowskiej w Niemczech w latach poprzedzających oraz podczas II wojny światowej, był także malarzem. Wyprodukował setki prac i sprzedał swoje obrazy oraz pocztówki, aby zarobić na życie w okresie swojego zamieszkiwania w Wiedniu (1908–1913). Mimo niewielkich sukcesów zawodowych malował przez całe życie. Po II wojnie światowej wiele jego obrazów zostało sprzedanych na aukcjach za dziesiątki tysięcy dolarów. Inne zostały zajęte przez armię Stanów Zjednoczonych i nadal są w posiadaniu rządu amerykańskiego.",
+    "url": "https://pl.wikipedia.org/wiki/Malarstwo_Adolfa_Hitlera",
+    "język": "pl"
+   },
+   "tagi": [
+    "Rosji",
+    "Hitlera",
+    "Wielkiej Brytanii Francji Polsce Czechach",
+    "Hiszpanii Portugalii Holandii Turcji"
+   ],
+   "emotki": [
+    "🎵"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "RMF24 Świat",
+     "tytuł": "Wychwalał Hitlera, miał zagrać w Rosji. Co z koncertem Kanye Westa?",
+     "url": "https://www.rmf24.pl/fakty/swiat/news-wychwalal-hitlera-mial-zagrac-w-rosji-co-z-koncertem-kanye-w,nIdn,1020078"
+    },
+    {
+     "nazwa": "The Guardian",
+     "tytuł": "Kanye West’s sold-out Russia concerts cancelled, organisers confirm",
+     "url": "https://www.theguardian.com/music/2026/oct/02/kanye-west-russia-concerts-cancelled-ntwnfb"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.166,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.357,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.559,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "sport-pl",
+    "nazwa": "Sport w Polsce",
+    "emoji": "🏅",
+    "opis": "badminton, tenis, piłka nożna, siatkówka, lekkoatletyka i reszta"
+   },
+   "nagłówek": "0:6, 1:6 w Paryżu z Chwalińską. Znów wpadła na Polkę. Sześć minut dłużej",
+   "lead": "W czerwcu 2023 roku Maja Chwalińska wróciła na korty w Londynie - rok wcześniej w Wimbledonie przebrnęła trzystopniowe kwalifikacje, po raz pierwszy znalazła się w głównej drabince. Ograła Katerinę Siniakovą, wygrała pierwszego seta w potyczce z rozstawioną Alison Riske, na resztę meczu zabrakło już sił.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-02T02:55:02+00:00",
+   "źródło": {
+    "nazwa": "Interia Sport",
+    "url": "https://sport.interia.pl/tenis/news-0-6-1-6-w-paryzu-z-chwalinska-znow-wpadla-na-polke-szesc-min,nId,23552344",
+    "domena": "sport.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000NCTFI4SLON88F-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Dwa miesiące później przeszła operację kolana, wracając na kwalifikacje Wimbledonu korzystała z zamrożonego rankingu.",
+      "I wtedy Monnet pokazała Polce, że z dyspozycji sprzed kilkunastu miesięcy niewiele już zostało - w zaledwie 54 minuty wygrała 6:1, 6:3 , otwiera się w nowym oknie .",
+      "A jakby tego było, kilka miesięcy później w dwóch setach ograła ją w turnieju ITF w Larnace.",
+      "Chwalińska nie zdołała przebić się do najlepszej setki na świecie, musiała grać w kwalifikacjach.",
+      "Maja została kandydatką do miana \"Sportowca Roku 2026\" - wygrała dziewięć spotkań, zagrała w wielkim finale z Mirrą Andriejewą.",
+      "I choć od 19-letniej Rosjanki okazała się gorsza, zyskała wielką sympatię na całym świecie.",
+      "Tamta przygoda skończyła się meczami na Court Philippe Chatrier - największym obiekcie w stolicy Francji.",
+      "A zaczęła, dość nieoczekiwanie, od dwóch spotkań na Court Suzanne Lenglen - drugim co do wielkości.",
+      "Z uwagi na fakt, że Maja trafiła najpierw na dwie reprezentantki Francji , jej mecze rozegrane zostały właśnie tam."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Maja Ewa Chwalińska – polska tenisistka, reprezentantka kraju w rozgrywkach Pucharu Federacji. Finalistka French Open 2026."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Maja Chwalińska",
+     "url": "https://pl.wikipedia.org/wiki/Maja_Chwali%C5%84ska"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "54",
+    "1, 6",
+    "19",
+    "0, 6",
+    "22",
+    "500"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Maja Chwalińska",
+    "opis": "polska tenisistka",
+    "tekst": "Maja Ewa Chwalińska – polska tenisistka, reprezentantka kraju w rozgrywkach Pucharu Federacji. Finalistka French Open 2026.",
+    "url": "https://pl.wikipedia.org/wiki/Maja_Chwali%C5%84ska",
+    "język": "pl"
+   },
+   "tagi": [
+    "Monnet",
+    "Adanie",
+    "Francji",
+    "Chwalińska"
+   ],
+   "emotki": [
+    "🎾"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "0:6, 1:6 w Paryżu z Chwalińską. Znów wpadła na Polkę. Sześć minut dłużej",
+     "url": "https://sport.interia.pl/tenis/news-0-6-1-6-w-paryzu-z-chwalinska-znow-wpadla-na-polke-szesc-min,nId,23552344"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.336,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.05,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.586,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "sport-pl",
+    "nazwa": "Sport w Polsce",
+    "emoji": "🏅",
+    "opis": "badminton, tenis, piłka nożna, siatkówka, lekkoatletyka i reszta"
+   },
+   "nagłówek": "Tomasz Dylak podsumował mistrzostwa Europy w boksie [WIDEO]",
+   "lead": "Reprezentanci Polski w boksie olimpijskim wywalczyli cztery medale na zakończonych niedawno mistrzostwach Europy w Sofii. Do Polski z brązowymi krążkami wróciłu Angelika Krysztoforska (48 kg), Natalia Kuczewska (51 kg), Kinga Krówka (65 kg) i Elżbieta Wójcik (80 kg).",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-01T21:02:00+00:00",
+   "źródło": {
+    "nazwa": "TVP Sport",
+    "url": "https://sport.tvp.pl/95704307/tomasz-dylak-podsumowal-mistrzostwa-europy-w-boksie-wideo",
+    "domena": "sport.tvp.pl"
+   },
+   "obraz": null,
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Trener Tomasz Dylak w magazynie RIng TVP Sport podsumował występ Biało-Czerwonych."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "48 kg",
+    "51 kg",
+    "65 kg",
+    "80 kg"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Europy",
+    "Angelika Krysztoforska",
+    "Reprezentanci Polski",
+    "Natalia Kuczewska"
+   ],
+   "emotki": [
+    "🏅",
+    "🥊"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "TVP Sport",
+     "tytuł": "Tomasz Dylak podsumował mistrzostwa Europy w boksie [WIDEO]",
+     "url": "https://sport.tvp.pl/95704307/tomasz-dylak-podsumowal-mistrzostwa-europy-w-boksie-wideo"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.151,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.0,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.513,
+     "treściwość": 0.438,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "sport-swiat",
+    "nazwa": "Sport na świecie",
+    "emoji": "🌐",
+    "opis": "wielkie ligi, turnieje i rekordy poza Polską"
+   },
+   "nagłówek": "Man City zatrzymuje się, aby ubiegać się o remis przeciwko Realowi Madryt",
+   "lead": "Khadija Shaw zdobywa znakomity ekwiwalent, zanim Real Madryt straci późną bramkę, ponieważ strony rozgrywają rozrywkowe remis 1: 1 na stadionie Joie.",
+   "język_źródła": "en",
+   "opublikowano": "2026-10-01T21:11:56+00:00",
+   "źródło": {
+    "nazwa": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cmj4j4zyrg90o?at_medium=RSS&at_campaign=rss",
+    "domena": "bbc.co.uk"
+   },
+   "obraz": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/deda/live/648b1500-bddb-11f1-babe-4199b0e7ccea.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Real Madryt jest zainteresowany Jarell Quansah Bayera Leverkusena, Liverpool monitoruje nastoletniego pomocnika klubu Tijuana, Giberto Mora, i nie tylko.",
+      "Protesty dwukrotnie wstrzymały wydarzenia w Dublinie, zanim Republika Irlandii została zmuszona do wyrównania rachunków po powrocie Austrii w drugiej połowie spotkania z Ligą Narodów na stadionie Aviva.",
+      "Pomimo znacznej obecności bezpieczeństwa, konkurs został dwukrotnie przerwany w pierwszych 45 minutach, najpierw z powodu tego, jaką grupę kampanii Stop the Game nazwano później w oświadczeniu „ograniczonym protestem piłek tenisowych”, kiedy – około 20 minuty – na boisku pojawiły się piłki tenisowe owinięte naklejkami z palestyńską flagą i tekstem „# StopTheGame”.",
+      "Następnie około 35 minuty mężczyzna pobiegł na pole gry z przeciwnej strony niosąc coś, co wyglądało na flagę palestyńską i został natychmiast zaatakowany przez ochronę i porwany.",
+      "Dwa spotkania Ligi Narodów przeciwko Izraelowi doprowadziły do podzielenia opinii w kraju, co wywołało protesty, w tym jeden, który odbył się przed meczem poza stadionem.",
+      "Na niedzielę zaplanowany jest „domowy” mecz Republiki z Izraelem w Backa Topola w Serbii, a menadżer Heimir Hallgrímsson w środę potwierdził, że zamierzają zagrać.",
+      "Troy Parrott rozpoczął pracę z rewelacyjnym 12-minutowym otwieraczem i dodał karę za skok o połowę."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "45",
+    "20",
+    "35",
+    "12",
+    "71",
+    "7.45"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Real Madrid Khadija Shaw",
+    "Joie Stadium",
+    "Real Madrid",
+    "City"
+   ],
+   "emotki": [],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "BBC Sport",
+     "tytuł": "Man City hold on to claim draw against Real Madrid",
+     "url": "https://www.bbc.co.uk/sport/football/videos/cmj4j4zyrg90o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "BBC Sport",
+     "tytuł": "Real Madrid keen on Quansah - Friday's gossip",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cw8r6r0pdkyzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian Sport",
+     "tytuł": "Pro-Palestine protests interrupt game as Ireland pass up 2-0 lead in draw against Austria",
+     "url": "https://www.theguardian.com/football/2026/oct/01/pro-palestine-protests-interrupt-game-ireland-draw-austria-nations-league"
+    },
+    {
+     "nazwa": "The Guardian Sport",
+     "tytuł": "Shaw secures WCL draw against Real Madrid as Manchester City show spirit after week of turmoil",
+     "url": "https://www.theguardian.com/football/2026/oct/01/manchester-city-real-madrid-womens-champions-league-league-stage-match-report"
+    },
+    {
+     "nazwa": "The Guardian Sport",
+     "tytuł": "Wales 2-1 Norway, Denmark 2-4 Portugal, Ireland game interrupted by Palestine protests: Nations League – as it happened",
+     "url": "https://www.theguardian.com/football/live/2026/oct/01/wales-norway-denmark-portugal-germany-serbia-nations-league-live"
+    },
+    {
+     "nazwa": "The Guardian Sport",
+     "tytuł": "Manchester City 1-1 Real Madrid: Women’s Champions League – as it happened",
+     "url": "https://www.theguardian.com/football/live/2026/oct/01/manchester-city-v-real-madrid-womens-champions-league-live"
+    },
+    {
+     "nazwa": "The Guardian Football",
+     "tytuł": "The ultra-rich face … accountability? Manchester City and Clippers verdicts show it’s possible | Leander Schaerlaeckens",
+     "url": "https://www.theguardian.com/football/2026/oct/01/manchester-city-la-clippers-ultra-rich-accountability"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 6.527,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 2.372,
+     "eksponowanie": 0.18,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.525,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Man City hold on to claim draw against Real Madrid",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "sport-swiat",
+    "nazwa": "Sport na świecie",
+    "emoji": "🌐",
+    "opis": "wielkie ligi, turnieje i rekordy poza Polską"
+   },
+   "nagłówek": "Chris Mason: Dlaczego zwrot Andy 'ego Burnhama w sprawie Manchesteru City ma znaczenie",
+   "lead": "Komentarze premiera na temat Man City ujawniły się na kilku poziomach - i podskoczyły przez wielu w piłce nożnej, pisze redaktor polityczny BBC.",
+   "język_źródła": "en",
+   "opublikowano": "2026-10-01T22:22:43+00:00",
+   "źródło": {
+    "nazwa": "BBC Sport",
+    "url": "https://www.bbc.co.uk/news/articles/c5kg0gwwpyx8o?at_medium=RSS&at_campaign=rss",
+    "domena": "bbc.co.uk"
+   },
+   "obraz": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd64/live/f7c74c30-bde5-11f1-9358-01e3cd30f9bf.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Rząd twierdzi, że jest niezadowolony z powodu braku ostrzeżenia Przewodniczący Komisji Skarbu chce zaangażowania HMRC na wypadek, gdyby interwencja Andy 'ego Burnhama w debatę w Manchesterze ożywiła napięcia między Premier League a premierem.",
+      "Urzędnicy państwowi są niezadowoleni, że nie zostali powiadomieni, że obciążający wyrok niezależnej komisji w sprawie manipulacji finansowych i „fikcyjnych kontraktów” na kwotę 900 mln £ zostanie opublikowany wkrótce po wystąpieniu Burnhama na wtorkowej konferencji Partii Pracy, a jego odpowiedź nie została dobrze przyjęta w przypadku kilku klubów Premier League zaniepokojonych jego relacjami z właścicielami miasta.",
+      "W serii wywiadów w środę Burnham powiedział, że byłby „naprawdę zaniepokojony”, gdyby właściciele City zostali zmuszeni do sprzedaży po tym, jak zostaliby uznani za winnych ponad 100 naruszeń zasad finansowych.",
+      "Taka była reakcja, że Downing Street poczuła się zmuszona do wyjaśnienia stanowiska Burnhama w czwartek, a rzecznik nr 10 powiedział, że premier wyjaśnił, że „pierwotny wyrok jest poważny” i „nie może być żadnej sugestii, że ktokolwiek jest ponad zasadami”.",
+      "Gdy City odwołało się od werdyktu, rzecznik zauważył, że proces ten musiał zostać przeprowadzony, ale powiedział: „Jeśli zostanie stwierdzone wykroczenie, osoby odpowiedzialne powinny ponieść odpowiednie konsekwencje.„ To zdanie podniosło brwi, biorąc pod uwagę, że City zostało uznane za winne przez niezależną komisję po 42-dniowym przesłuchaniu, które przyniosło 7000 stron zeznań świadków, osiem lat po tym, jak Premier League rozpoczęła dochodzenie w sprawie klubu.",
+      "Pozorne współczucie Burnhama dla City, z ostrzeżeniem przed wyciąganiem pochwał za inwestycje właścicieli w Manchesterze, zaniepokoiło niektóre kluby, ale Premier League odmówiła odpowiedzi.",
+      "Etihad jest głównym sponsorem klubu od 2009 roku, gdy główny sponsor Manchester City, Etihad Airways, rozważa podjęcie kroków prawnych przeciwko Premier League po opublikowaniu przez nią podstawowej decyzji niezależnej komisji w sprawie ponad 100 ustaleń dotyczących naruszeń zasad finansowych przez klub."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Andrew Murray Burnham to brytyjski polityk, który od lipca 2026 r. pełni funkcję premiera Wielkiej Brytanii i lidera Partii Pracy. Od czerwca 2026 r. był posłem do parlamentu (MP) Makerfield w Greater Manchester, a od 2017 r. do 2026 r. był burmistrzem Greater Manchester; wcześniej był posłem do parlamentu Leigh w latach 2001-2017 i zajmował kilka stanowisk gabinetowych. Burnham identyfikuje się jako socjalista i jest związany z miękką lewicą Partii Pracy; jest również członkiem Partii Spółdzielczej, która jest sprzymierzona z Partią Pracy. Jego ideologia polityczna została nazwana „manchesteryzmem”."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Andy Burnham",
+     "url": "https://en.wikipedia.org/wiki/Andy_Burnham"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "900",
+    "100",
+    "42",
+    "7,000",
+    "77",
+    "25"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Andy Burnham",
+    "opis": "Prime Minister of the United Kingdom since 2026",
+    "tekst": "Andrew Murray Burnham is a British politician who has served as Prime Minister of the United Kingdom and Leader of the Labour Party since July 2026. He has been Member of Parliament (MP) for Makerfield in Greater Manchester since June 2026, and was Mayor of Greater Manchester from 2017 to 2026; before that he was MP for Leigh from 2001 to 2017 and held several Cabinet positions. Burnham identifies as a socialist and is associated with the Labour Party's soft left; he is also a member of the Co-operative Party, which is allied with Labour. His political ideology has been called \"Manchesterism\".",
+    "url": "https://en.wikipedia.org/wiki/Andy_Burnham",
+    "język": "en"
+   },
+   "tagi": [
+    "Mason Why Andy Burnham's",
+    "Manchester City",
+    "Man City",
+    "BBC's"
+   ],
+   "emotki": [
+    "⚽",
+    "🏛️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "BBC Sport",
+     "tytuł": "Chris Mason: Why Andy Burnham's about-turn on Manchester City matters",
+     "url": "https://www.bbc.co.uk/news/articles/c5kg0gwwpyx8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian Sport",
+     "tytuł": "Andy Burnham’s Manchester City comments stir fresh tensions with Premier League",
+     "url": "https://www.theguardian.com/football/2026/oct/01/andy-burnhams-manchester-city-comments-stir-fresh-tensions-with-premier-league"
+    },
+    {
+     "nazwa": "The Guardian Football",
+     "tytuł": "City sponsor Etihad Airways considering legal action against the Premier League",
+     "url": "https://www.theguardian.com/football/2026/sep/30/etihad-airways-considering-legal-action-premier-league-manchester-city"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.267,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.637,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.53,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Chris Mason: Why Andy Burnham's about-turn on Manchester City matters",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "technologia",
+    "nazwa": "Technologia i nauka",
+    "emoji": "🧪",
+    "opis": "AI, inżynieria, medycyna, biologia — co właśnie stało się możliwe"
+   },
+   "nagłówek": "Jest nowe Gemini 4 Argon. Mówią, że to najpotężniejszy model w historii",
+   "lead": "Jest nowe Gemini 4 Argon. Mówią, że to najpotężniejszy model w historii",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-01T05:00:00+00:00",
+   "źródło": {
+    "nazwa": "Spider's Web",
+    "url": "https://spidersweb.pl/2026/10/gemini-4-argon-co-to-jest.html",
+    "domena": "spidersweb.pl"
+   },
+   "obraz": null,
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Google od dłuższego czasu krytykowane było za brak chęci nadążenia za absolutnym topem świata AI i... w końcu jest: Gemini 4 Argon.",
+      "Gemini 4 Argon , jak nakazują obecne trendy, ma być skuteczny w trakcie długich i wymagających zadań składających się z wielu kolejnych działań.",
+      "Google stworzył więc swój najbardziej zaawansowany, czołowy model, po całkiem długim okresie rozwijania szybszych i tańszych wariantów Flash.",
+      "Argon ponoć już pomógł uwolnić setki terabajtów pamięci w centrach danych bez dokupowania sprzętu, a ponadto cieszą się z niego również badacze komputerów kwantowych wewnątrz Alphabetu.",
+      "Branżę zaskoczył wynik na poziomie 77,9 proc. w DeepSWE v1.1."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "77,9 proc.",
+    "113",
+    "91",
+    "23",
+    "68,90 proc.",
+    "5.5"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Antyweb",
+     "ujęcie": "Benchmark obejmuje 113 autorskich zadań związanych z 91 repozytoriami i pięcioma językami programowania.",
+     "url": "https://antyweb.pl/gemini-4-argon-premiera"
+    }
+   ],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Gemini",
+    "Argon"
+   ],
+   "emotki": [],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Spider's Web",
+     "tytuł": "Jest nowe Gemini 4 Argon. Mówią, że to najpotężniejszy model w historii",
+     "url": "https://spidersweb.pl/2026/10/gemini-4-argon-co-to-jest.html"
+    },
+    {
+     "nazwa": "Antyweb",
+     "tytuł": "Google wreszcie wraca z niebytu. Oto Gemini 4 Argon",
+     "url": "https://antyweb.pl/gemini-4-argon-premiera"
+    },
+    {
+     "nazwa": "Ars Technica",
+     "tytuł": "Google announces Gemini 4 Argon AI model, but you can't use it yet",
+     "url": "https://arstechnica.com/google/2026/09/google-announces-gemini-4-argon-ai-model-but-you-cant-use-it-yet/"
+    },
+    {
+     "nazwa": "Phys.org Technology",
+     "tytuł": "Google restricts access to new AI model over safety concerns",
+     "url": "https://techxplore.com/news/2026-10-google-restricts-access-ai-safety.html"
+    },
+    {
+     "nazwa": "The Verge",
+     "tytuł": "Google’s new Guided Vision feature can help you read the fine print",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1003756/google-gemini-live-guided-vision"
+    }
+   ],
+   "liczba_źródeł": 5,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 12.399,
+    "składowe": {
+     "potwierdzenia": 7.6,
+     "ranga_źródła": 1.857,
+     "eksponowanie": 0.81,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.497,
+     "treściwość": 0.435,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "technologia",
+    "nazwa": "Technologia i nauka",
+    "emoji": "🧪",
+    "opis": "AI, inżynieria, medycyna, biologia — co właśnie stało się możliwe"
+   },
+   "nagłówek": "SpaceX opisuje interwencję chirurgiczną przed uruchomieniem najnowszej misji załogi",
+   "lead": "Wraz z załogą Crew-13 Jessica Watkins stała się pierwszą czarnoskórą kobietą, która poprowadziła misję w kosmos.",
+   "język_źródła": "en",
+   "opublikowano": "2026-10-01T22:07:33+00:00",
+   "źródło": {
+    "nazwa": "Ars Technica",
+    "url": "https://arstechnica.com/space/2026/10/spacex-describes-surgical-intervention-before-launch-of-latest-crew-mission/",
+    "domena": "arstechnica.com"
+   },
+   "obraz": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/crewdragon1crew13-1152x648.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Według naukowców z Uniwersytetu w Surrey dane satelitarne mogą pomóc rządom w podjęciu decyzji, gdzie zbudować centra danych stojące za rozwojem sztucznej inteligencji, pokazując, gdzie dostępna jest energia odnawialna, woda i ziemia oraz gdzie zagrożenia związane z suszą i klimatem są największe.",
+      "W artykule opublikowanym w czasopiśmie Nature Reviews Clean Technology zespół twierdzi, że obserwacja Ziemi (informacje o systemach planety gromadzone w dużej mierze przez satelity), która jest często niedostatecznie wykorzystywana, powinna stać się formalną częścią tego, jak rządy, organy regulacyjne i inwestorzy planują, prowadzą i sprawdzają transformację czystej energii.",
+      "Według Ofgem popyt zakontraktowany w tej kolejce wzrósł z 41 gigawatów do 125 gigawatów w okresie od listopada 2024 r. do czerwca 2025 r., głównie dzięki projektom centrów danych.",
+      "Na całym świecie Międzynarodowa Agencja Energetyczna oczekuje, że zużycie energii elektrycznej przez centra danych podwoi się z 485 terawatogodzin w 2025 r. do 950 terawatogodzin do 2030 r., co stanowi mniej więcej ilość energii elektrycznej zużywanej przez Japonię w ciągu roku.",
+      "Ana Andries, starszy wykładowca GIS, teledetekcji i oceny środowiska na Uniwersytecie w Surrey i główny autor komentarza, powiedziała: „Każde nowe centrum danych jest długoterminową decyzją dotyczącą energii, wody i ziemi, a jednocześnie coraz większym źródłem globalnej emisji dwutlenku węgla.",
+      "Prototyp satelity obliczeniowego Google wystartował dziś na pokładzie rakiety SpaceX wystrzelonej z Kalifornii — po raz pierwszy gigant technologiczny wysłał jeden ze swoich zaawansowanych chipów w kosmos.",
+      "Zbudowany przez Planet Labs satelita udowodni, że jednostka przetwarzająca Google Tensor, jej konkurent w stosunku do procesorów graficznych Nvidia, może funkcjonować w kosmosie."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "13",
+    "41",
+    "125",
+    "485",
+    "950",
+    "0.03 tonnes"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Crew-13 Jessica Watkins",
+    "Black"
+   ],
+   "emotki": [
+    "🚀"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Ars Technica",
+     "tytuł": "SpaceX describes surgical intervention before launch of latest crew mission",
+     "url": "https://arstechnica.com/space/2026/10/spacex-describes-surgical-intervention-before-launch-of-latest-crew-mission/"
+    },
+    {
+     "nazwa": "Phys.org Technology",
+     "tytuł": "Require satellite checks before approving AI data centers, researchers urge",
+     "url": "https://techxplore.com/news/2026-10-require-satellite-ai-centers-urge.html"
+    },
+    {
+     "nazwa": "TechCrunch",
+     "tytuł": "Google thinks SpaceX’s Starship has to launch 1,800 times before space data centers get off the ground",
+     "url": "https://techcrunch.com/2026/10/01/google-thinks-spacexs-starship-has-to-launch-1600-times-before-space-data-centers-get-off-the-ground/"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 7.655,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 1.565,
+     "eksponowanie": 1.08,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.527,
+     "treściwość": 0.333,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "SpaceX describes surgical intervention before launch of latest crew mission",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "fizyka",
+    "nazwa": "Fizyka",
+    "emoji": "⚛️",
+    "opis": "cząstki, materia, energia, kwanty — świat na najgłębszym poziomie"
+   },
+   "nagłówek": "Nowa metoda generuje prawie nierozróżnialne fotony do komunikacji kwantowej",
+   "lead": "Pracując w ścisłej współpracy, naukowcy z Paderborn University, University of Basel i Ruhr University Bochum dokonali przełomu w komunikacji kwantowej. W swoim niedawno opublikowanym artykule w czasopiśmie Physical Review Letters pokazują, w jaki sposób można wykorzystać specjalne nanostruktury półprzewodnikowe do…",
+   "język_źródła": "en",
+   "opublikowano": "2026-10-01T21:40:10+00:00",
+   "źródło": {
+    "nazwa": "Phys.org",
+    "url": "https://phys.org/news/2026-10-method-generates-indistinguishable-photons-quantum.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/quantum-communication-2.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Te „nierozróżnialne” cząstki stanowią podstawę splątania kwantowego i interferencji kwantowej.",
+      "W kwantowym przetwarzaniu informacji fotony są idealnymi nośnikami informacji.",
+      "Jednak aby wykorzystać te lekkie cząstki do złożonych obliczeń, muszą one mieć dokładnie te same właściwości - aspekt znany jako „nierozróżnialność”. „Do tej pory takie źródła cierpiały z powodu tego, że generowane fotony były czasowo skorelowane lub nieostre, co znacznie zmniejszało ich nierozróżnialność, a tym samym jakość.",
+      "Zespół doktorantów z Bazylei i Paderborn rozwiązał ten problem za pomocą procesu znanego jako „rozpad biekscytonu” w półprzewodnikowych kropkach kwantowych w rezonatorze optycznym.",
+      "Jest to proces, w którym cząsteczka składająca się z dwóch związanych ekscytonów (z których każdy jest parą zawierającą elektron i dziurę elektronową) rozpada się, pozostawiając po sobie pojedynczy ekscyton i foton.",
+      "„Tak zwana„ kaskada biekscytonów ”w półprzewodnikowej kropce kwantowej emituje fotony za naciśnięciem przycisku, co jest bardzo interesujące w nowoczesnych zastosowaniach.",
+      "Jest to proces, w którym kropka kwantowa jest podwójnie wzbudzana, a następnie wzbudzanie ulega rozpadowi.",
+      "Generuje to dwa fotony, jeden po drugim ” - wyjaśnia autor naczelny Timon Baltisberger z Uniwersytetu w Bazylei.",
+      "„Kropka kwantowa jest często opisywana jako sztuczny atom w półprzewodniku, który może generować pojedyncze cząstki światła."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Bazylea to miasto w północno-zachodniej Szwajcarii nad Renem, na przejściu z Wysokiego Renu do Górnego Renu. Bazylea jest trzecim najbardziej zaludnionym miastem Szwajcarii, z 177 595 mieszkańcami w granicach miasta."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Basel",
+     "url": "https://en.wikipedia.org/wiki/Basel"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "90%",
+    "60%",
+    "10.1103",
+    "78"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Basel",
+    "opis": "City in Switzerland",
+    "tekst": "Basel is a city in northwestern Switzerland on the river Rhine, at the transition from the High Rhine to the Upper Rhine. Basel is Switzerland's third most populous city, with 177,595 inhabitants within the city municipality limits.",
+    "url": "https://en.wikipedia.org/wiki/Basel",
+    "język": "en"
+   },
+   "tagi": [
+    "Basel",
+    "Paderborn University",
+    "University",
+    "Photonic Quantum Systems PhoQS"
+   ],
+   "emotki": [
+    "⚛️",
+    "🔬"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org",
+     "tytuł": "New method generates nearly indistinguishable photons for quantum communication",
+     "url": "https://phys.org/news/2026-10-method-generates-indistinguishable-photons-quantum.html"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 4.171,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.2,
+     "eksponowanie": 0.9,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.521,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "New method generates nearly indistinguishable photons for quantum communication",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "fizyka",
+    "nazwa": "Fizyka",
+    "emoji": "⚛️",
+    "opis": "cząstki, materia, energia, kwanty — świat na najgłębszym poziomie"
+   },
+   "nagłówek": "Fizycy Caltech w końcu mierzą drabinę energii kwantowej przewidywaną 40 lat temu",
+   "lead": "Kiedy materiały ulegają poważnym zmianom, takim jak wrzenie wody lub utrata magnetyzmu przez magnes, bardzo różne systemy mogą czasami zacząć zachowywać się zgodnie z tymi samymi zasadami matematycznymi. „Fizycy nazywają tę cechę uniwersalnością - niechlujne, mikroskopijne szczegóły zmywają się i tylko kilka istotnych cech przetrwało”…",
+   "język_źródła": "en",
+   "opublikowano": "2026-10-01T03:06:56+00:00",
+   "źródło": {
+    "nazwa": "ScienceDaily Physics",
+    "url": "https://www.sciencedaily.com/releases/2026/09/260928100554.htm",
+    "domena": "sciencedaily.com"
+   },
+   "obraz": "https://www.sciencedaily.com/images/1920/universal-pattern-revealed-in-quantum-matter.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Davis Professor of Theoretical Physics.",
+      "Fizycy często opisują to uniwersalne zachowanie za pomocą matematycznych ram znanych jako konforemna teoria pola.",
+      "Symulatory kwantowe testują fizykę fundamentalną W badaniu opublikowanym w czasopiśmie Nature naukowcy przeprowadzili pierwsze eksperymenty tego rodzaju na dwóch różnych konforemnych teoriach pola przy użyciu symulatorów kwantowych.",
+      "Te wyspecjalizowane systemy są prostsze niż komputery kwantowe ogólnego przeznaczenia i są przeznaczone do odtwarzania określonych zachowań kwantowych.",
+      "Współpraca połączyła grupę eksperymentalną Manuela Endresa z Caltech, profesora fizyki, grupę teoretyczną Alicei oraz teoretyków z Université Paris-Saclay i Politechniki Monachijskiej.",
+      "Korzystając z nowo opracowanej technologii symulatora kwantowego, naukowcy dokonali pierwszych bezpośrednich pomiarów poziomów energii w syntetycznej materii kwantowej przewidywanych przez konforemne teorie pola Isinga i trójkrytyczną teorię pola Isinga.",
+      "(Ising odnosi się do Ernsta Isinga, fizyka, który w latach 20. rozwiązał wczesny model magnetyzmu.) Obie teorie opisują uniwersalne zachowanie, które może pojawić się, gdy układ kwantowy o nietypowych właściwościach, takich jak splątanie i superpozycja, osiągnie punkt krytyczny między dwoma stanami, przy czym jeden stan jest bardziej uporządkowany niż drugi.",
+      "Kwantowy punkt krytyczny bliski zera absolutnego W przeciwieństwie do zwykłej przemiany fazowej, takiej jak przemiana wody w parę, przemiana ta nie jest spowodowana temperaturą.",
+      "Zamiast tego powstaje całkowicie z efektów kwantowych w temperaturach bliskich zera absolutnego."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "California Institute of Technology, Kalifornijski Instytut Techniczny – jedna z najlepszych amerykańskich uczelni niepublicznych, położona w Pasadenie w Kalifornii na przedmieściach Los Angeles."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: California Institute of Technology",
+     "url": "https://pl.wikipedia.org/wiki/California_Institute_of_Technology"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "40",
+    "10",
+    "6,100",
+    "35"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "California Institute of Technology",
+    "opis": "prywatny uniwersytet amerykański",
+    "tekst": "California Institute of Technology, Kalifornijski Instytut Techniczny – jedna z najlepszych amerykańskich uczelni niepublicznych, położona w Pasadenie w Kalifornii na przedmieściach Los Angeles.",
+    "url": "https://pl.wikipedia.org/wiki/California_Institute_of_Technology",
+    "język": "pl"
+   },
+   "tagi": [
+    "Caltech",
+    "Ising",
+    "Endres",
+    "Université Paris-Saclay"
+   ],
+   "emotki": [
+    "⚛️",
+    "🔬"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "ScienceDaily Physics",
+     "tytuł": "Caltech physicists finally measure a quantum energy ladder predicted 40 years ago",
+     "url": "https://www.sciencedaily.com/releases/2026/09/260928100554.htm"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.349,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.05,
+     "eksponowanie": 0.81,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.289,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Caltech physicists finally measure a quantum energy ladder predicted 40 years ago",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "astronomia",
+    "nazwa": "Astronomia",
+    "emoji": "🔭",
+    "opis": "kosmos, misje, teleskopy i to, co widać nad głową"
+   },
+   "nagłówek": "Kandydat na planetę w ekosferze gwiazdy typu A. Oto HD 156295 b",
+   "lead": "Większość z ponad 6300 znanych planet pozasłonecznych odkryto wokół chłodniejszych karłów, podczas gdy masywne, gorące gwiazdy typu widmowego A pozostają pod tym względem niemal zupełną białą plamą. Przełom przynosi publikacja w The Astrophysical Journal , w której astronomowie donoszą o wykryciu kandydata na planetę w…",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-30T18:48:37+00:00",
+   "źródło": {
+    "nazwa": "Puls Kosmosu",
+    "url": "https://www.pulskosmosu.pl/2026/09/andydat-na-planete-w-ekosferze-gwiazdy-typu-a-zegar-pulsacyjny-delta-scuti-ujawnia-olbrzyma-wokol-hd-156295/",
+    "domena": "pulskosmosu.pl"
+   },
+   "obraz": null,
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Obiekt oznaczony jako HD 156295 b to gazowy olbrzym krążący wokół biało-błękitnej gwiazdy oddalonej od Ziemi o zaledwie 140 lat świetlnych.",
+      "Gwiazda HD 156295, widoczna na niebie gołym okiem, jest około dwukrotnie masywniejsza i większa od Słońca, osiąga temperaturę rzędu 7500°C (dziewięciokrotnie przewyższając jasność naszej Gwiazdy Dziennej) i liczy sobie zaledwie 700 milionów lat.",
+      "Co kluczowe, obiekt ten należy do gwiazd zmiennych typu Delta Scuti, które charakteryzują się niezwykle regularnymi pulsacjami jasności, działając jak precyzyjny kosmiczny chronometr.",
+      "Badacze przeanalizowali bazę niemal 16 500 gwiazd tego typu obserwowanych przez teleskop kosmiczny TESS należący do NASA, selekcjonując ostatecznie zaledwie dziewięć układów.",
+      "Detekcji dokonano rzadko stosowaną metodą pomiaru czasu pulsacji ( pulsation timing ), która pozwala rejestrować subtelne przesunięcia w czasie dotarcia sygnału świetlnego wywołane grawitacyjnym oddziaływaniem orbitującego towarzysza.",
+      "W ten sposób wokół HD 156295 wyśledzono kandydata na planetę o masie około sześciu mas Jowisza, krążącego w odległości niemal 4 jednostek astronomicznych z okresem orbitalnym wynoszącym około 2200 dni.",
+      "Z powodu ogromnej jasności gwiazdy macierzystej, na tym odległym dystansie planeta otrzymuje około 60 procent promieniowania słonecznego docierającego do Ziemi, co plasuje ją bezpośrednio w strefie nadającej się do zamieszkania.",
+      "Pozostałe osiem wyselekcjonowanych układów kryje kandydatów na brązowe karły – obiekty pośrednie o masach od 25 do 59 mas Jowisza, które krążą po orbitach o okresach od 1100 do 2800 dni.",
+      "Choć badacze szacują prawdopodobieństwo realnego istnienia samej planety HD 156295 b na około 50 procent, podkreślając, że wahania czasowe znajdują się na granicy czułości instrumentów satelity TESS, wyniki te wyznaczają kluczowe ograniczenia dla występowania planet olbrzymów wokół masywnych gwiazd."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Pierścienie Jowisza – układ pierścieni planetarnych wokół największej planety Układu Słonecznego – Jowisza. Pierścienie te po raz pierwszy zostały zaobserwowane w 1979 roku przez sondę kosmiczną Voyager 1; jako trzeci system pierścieni planetarnych w Układzie Słonecznym, po pierścieniach Saturna i Urana. W latach 90. zostały zbadane w czasie misji sondy Galileo, a od lat 80. są obserwowane przez teleskopy naziemne i przy użyciu Kosmicznego Teleskopu Hubble’a. Naziemne obserwacje pierścieni Jowisza są trudne i wymagają użycia największych istniejących teleskopów."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Pierścienie Jowisza",
+     "url": "https://pl.wikipedia.org/wiki/Pier%C5%9Bcienie_Jowisza"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "6300",
+    "156295",
+    "140 lat",
+    "7500°C",
+    "700 milionów",
+    "16 500"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Pierścienie Jowisza",
+    "opis": "pasma materii okrążającej Jowisza",
+    "tekst": "Pierścienie Jowisza – układ pierścieni planetarnych wokół największej planety Układu Słonecznego – Jowisza. Pierścienie te po raz pierwszy zostały zaobserwowane w 1979 roku przez sondę kosmiczną Voyager 1; jako trzeci system pierścieni planetarnych w Układzie Słonecznym, po pierścieniach Saturna i Urana. W latach 90. zostały zbadane w czasie misji sondy Galileo, a od lat 80. są obserwowane przez teleskopy naziemne i przy użyciu Kosmicznego Teleskopu Hubble’a. Naziemne obserwacje pierścieni Jowisza są trudne i wymagają użycia największych istniejących teleskopów.",
+    "url": "https://pl.wikipedia.org/wiki/Pier%C5%9Bcienie_Jowisza",
+    "język": "pl"
+   },
+   "tagi": [
+    "Jowisza",
+    "Ziemi",
+    "Europejskiej Agencji Kosmicznej",
+    "Astrophysical Journal"
+   ],
+   "emotki": [
+    "🪐"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Puls Kosmosu",
+     "tytuł": "Kandydat na planetę w ekosferze gwiazdy typu A. Oto HD 156295 b",
+     "url": "https://www.pulskosmosu.pl/2026/09/andydat-na-planete-w-ekosferze-gwiazdy-typu-a-zegar-pulsacyjny-delta-scuti-ujawnia-olbrzyma-wokol-hd-156295/"
+    },
+    {
+     "nazwa": "Phys.org Astronomy",
+     "tytuł": "Stratospheric observatory Sunrise-III reveals intricate solar magnetic structures",
+     "url": "https://phys.org/news/2026-09-stratospheric-observatory-sunrise-iii-reveals.html"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 6.575,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.335,
+     "eksponowanie": 1.44,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.2,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "astronomia",
+    "nazwa": "Astronomia",
+    "emoji": "🔭",
+    "opis": "kosmos, misje, teleskopy i to, co widać nad głową"
+   },
+   "nagłówek": "Co słychać: październik 2026 Skywatching Wskazówki od NASA",
+   "lead": "Zobacz Saturna w opozycji, złap deszcz meteorytów Orionidów i obserwuj, jak Księżyc mija się blisko Plejad, znanych również jako Siedem Sióstr. Saturn zajmuje centralne miejsce, deszcz meteorytów rozświetla niebo, a Księżyc odwiedza Siedem Sióstr.",
+   "język_źródła": "en",
+   "opublikowano": "2026-10-01T16:58:10+00:00",
+   "źródło": {
+    "nazwa": "NASA",
+    "url": "https://science.nasa.gov/solar-system/skywatching/whats-up-october-2026-skywatching-tips-from-nasa/",
+    "domena": "science.nasa.gov"
+   },
+   "obraz": "https://assets.science.nasa.gov/content/dam/science/psd/solar-system/skywatching/2026/october/Orionid%20Meteor%20Shower%202017_Ben%20Goldstein%20via%20Flickr_CC%20BY-NC-SA.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Tak będzie w październiku.",
+      "4 października Saturn dociera do opozycji, dając widzom jedną z najlepszych okazji do zobaczenia okrążonej planety.",
+      "Sprzeciw pojawia się, gdy Ziemia przechodzi między Słońcem a Saturnem.",
+      "To stawia Saturna naprzeciwko Słońca na naszym niebie, więc wschodzi wokół zachodu słońca i pozostaje widoczny przez większą część nocy.",
+      "Astronomowie od dawna wiedzą o strumieniu odrzutowym w kształcie sześciokąta, który rozciąga się na prawie 20 000 mil przez biegun północny Saturna.",
+      "Ale zaledwie w zeszłym miesiącu obserwacje przy użyciu Kosmicznego Teleskopu Hubble 'a NASA ujawniły dziesięciościenną falę atmosferyczną otaczającą biegun południowy planety.",
+      "Ta cecha półkuli południowej wydaje się wzmacniać, dając naukowcom rzadką możliwość obserwowania rozwoju gigantycznego wzorca atmosferycznego.",
+      "Deszcz meteorów Orionidów osiąga szczyt w nocy z 21 na 22 października rano.",
+      "Orionidy są tworzone przez małe kawałki gruzu pozostawione przez kometę Halleya ."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Planeta o jasności -4,8 z łatwością pokonuje wszystkie inne obiekty nocne z wyjątkiem Księżyca.",
+      "Jeśli podążasz za trajektorią Wenus, czytaj dalej: „Październik 2026: Co jest na niebie półkuli południowej w tym miesiącu?„ Post October 2026: What's in the Southern Hemisphere sky this month? ukazał się po raz pierwszy w Astronomy Magazine ."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Październik to 10 miesiąc roku w kalendarzach juliańskim i gregoriańskim. Ósmy miesiąc w starym kalendarzu Romulusa ok. 750 p.n.e., październik zachował swoją nazwę po styczniu i lutym i został wstawiony do kalendarza, który pierwotnie został stworzony przez Rzymian. W starożytnym Rzymie jeden z trzech patetów Mundus miał odbyć się 5 października, Meditrinalia 11 października, Augustalia 12 października, October Horse 15 października, a Armilustrium 19 października. Daty te nie odpowiadają współczesnemu kalendarzowi gregoriańskiemu. Wśród anglosaskich był on znany jako Winterfylleth (interfylleþ), ponieważ przy tej pełni księżyca miała rozpocząć się zima."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: October",
+     "url": "https://en.wikipedia.org/wiki/October"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "20,000",
+    "21",
+    "22",
+    "27",
+    "28",
+    "4.8"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "October",
+    "opis": "Tenth month in the Julian and Gregorian calendars",
+    "tekst": "October is the 10th month of the year in the Julian and Gregorian calendars. Its length is 31 days. The eighth month in the old calendar of Romulus c. 750 BC, October retained its name after January and February were inserted into the calendar that had originally been created by the Romans. In Ancient Rome, one of three Mundus patet would take place on October 5, Meditrinalia October 11, Augustalia on October 12, October Horse on October 15, and Armilustrium on October 19. These dates do not correspond to the modern Gregorian calendar. Among the Anglo-Saxons, it was known as Winterfylleth (Ƿinterfylleþ), because at this full moon, winter was supposed to begin.",
+    "url": "https://en.wikipedia.org/wiki/October",
+    "język": "en"
+   },
+   "tagi": [
+    "Moon",
+    "October",
+    "Pleiades",
+    "Seven Sisters"
+   ],
+   "emotki": [
+    "🪐",
+    "☄️",
+    "🔭"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "NASA",
+     "tytuł": "What’s Up: October 2026 Skywatching Tips from NASA",
+     "url": "https://science.nasa.gov/solar-system/skywatching/whats-up-october-2026-skywatching-tips-from-nasa/"
+    },
+    {
+     "nazwa": "Astronomy Magazine",
+     "tytuł": "October 2026: What’s in the Southern Hemisphere sky this month?",
+     "url": "https://www.astronomy.com/observing/october-2026-whats-in-the-southern-hemisphere-sky-this-month/"
+    },
+    {
+     "nazwa": "Astronomy Magazine",
+     "tytuł": "October 2026: What’s in the sky this month?",
+     "url": "https://www.astronomy.com/observing/sky-this-month-october-2026/"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 6.607,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.615,
+     "eksponowanie": 1.08,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.462,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "What’s Up: October 2026 Skywatching Tips from NASA",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "geografia",
+    "nazwa": "Geografia",
+    "emoji": "🗺️",
+    "opis": "Ziemia, klimat, oceany, wulkany, mapy i granice"
+   },
+   "nagłówek": "Jak wyglądała Warszawa na początku XIX wieku Dawny plan miasta w Portalu Historycznym Warszawy",
+   "lead": "W niedawno uruchomionym Portalu Historycznym Warszawy, czyli miejskim multimedialnym serwisie internetowym, pojawiła się kolejna nowość tzw. To jedna z najstarszych szczegółowych map stolicy.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-02T00:00:00+00:00",
+   "źródło": {
+    "nazwa": "Geoforum",
+    "url": "https://geoforum.pl/news/37389/jak-wygladala-warszawa-na-poczatku-xix-wieku-dawny-plan-miasta-w-portalu-historycznym-warszawy",
+    "domena": "geoforum.pl"
+   },
+   "obraz": null,
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Autorem pierwotnego opracowania topograficznego tzw.",
+      "Planu Bacha był Johann Georg Lehmann 1808 r. .",
+      "Natomiast mapę na arkusz miedziany przeniósł i wyrył Joseph Bach w 1809 roku w Dreźnie.",
+      "Plan ten szczegółowo odzwierciedla układ przestrzenny Warszawy z czasów Księstwa..."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "1809",
+    "1808",
+    "809",
+    "73",
+    "1.5",
+    "10,000"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Portalu Historycznym Warszawy",
+    "Johann Georg Lehmann",
+    "Joseph Bach",
+    "Warszawa"
+   ],
+   "emotki": [],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Geoforum",
+     "tytuł": "Jak wyglądała Warszawa na początku XIX wieku Dawny plan miasta w Portalu Historycznym Warszawy",
+     "url": "https://geoforum.pl/news/37389/jak-wygladala-warszawa-na-poczatku-xix-wieku-dawny-plan-miasta-w-portalu-historycznym-warszawy"
+    },
+    {
+     "nazwa": "The Guardian Environment",
+     "tytuł": "Matt Kean warns climate crisis ‘isn’t someone else’s problem’ as largest coal project in NSW history greenlit",
+     "url": "https://www.theguardian.com/australia-news/2026/oct/02/hunter-valley-operations-coal-mine-extension-nsw"
+    },
+    {
+     "nazwa": "The Guardian Environment",
+     "tytuł": "The green light for the largest coalmine in NSW history is shocking proof that our governance systems are betraying Australians | Georgina Woods",
+     "url": "https://www.theguardian.com/commentisfree/2026/oct/01/nsw-coalmine-approval-hunter-valley-climate-crisis-lock-the-gate"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.787,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.357,
+     "eksponowanie": 0.63,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.55,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "geografia",
+    "nazwa": "Geografia",
+    "emoji": "🗺️",
+    "opis": "Ziemia, klimat, oceany, wulkany, mapy i granice"
+   },
+   "nagłówek": "Programy współużytkowania rowerów mogą pomóc miastom zmniejszyć emisje i zagęszczenie ruchu",
+   "lead": "vahid Hosseini, Seyed Ali Azimi, The Conversation Transportation odpowiada za prawie jedną czwartą emisji gazów cieplarnianych w Kanadzie. W metrze w Vancouver około 40% emisji pochodzi z transportu.",
+   "język_źródła": "en",
+   "opublikowano": "2026-10-01T18:20:01+00:00",
+   "źródło": {
+    "nazwa": "Phys.org Earth",
+    "url": "https://phys.org/news/2026-10-bikesharing-cities-emissions-congestion.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-row-of-bicycles.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "W kanadyjskich miastach transport budzi obawy wykraczające poza gazy cieplarniane: zanieczyszczenie powietrza w miastach, narażenie przydrożnych populacji na toksyczne zanieczyszczenia, ruch uliczny, zatory komunikacyjne i zagrożenia dla bezpieczeństwa ruchu drogowego.",
+      "W 2015 r. zanieczyszczenie powietrza związane z transportem wiązało się z ponad 1200 przedwczesnymi zgonami w Kanadzie.",
+      "Ponieważ Kanada dąży do zmniejszenia emisji, co mogą zrobić miasta, aby stworzyć system transportu, który jest bardziej ekologiczny, bardziej zrównoważony, kompleksowy i sprawiedliwy?",
+      "Współdzielone systemy mikromobilności, takie jak programy wypożyczania rowerów i hulajnóg, oferują ciekawe rozwiązanie transportowe.",
+      "Użytkownicy nie muszą posiadać własnego pojazdu i nie muszą martwić się o parkowanie, przechowywanie, bezpieczeństwo ani konserwację.",
+      "Programy te są łatwo dostępne i szczególnie dobrze nadają się na krótkie wycieczki po gęstych obszarach miejskich.",
+      "W jakim stopniu współdzielona mikromobilność może zmniejszyć emisje i jaki jest jej szerszy potencjał jako opcji transportu miejskiego?",
+      "Aby odpowiedzieć na te pytania, niedawno przyjrzeliśmy się programowi udostępniania rowerów w Vancouver.",
+      "Skorzystaliśmy z badania dziennika przejazdów przeprowadzonego przez miejskiego operatora transportu publicznego TransLink, aby dowiedzieć się, w jaki sposób ludzie wybierają środki transportu."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Demokratyczna koalicja twierdzi, że wypatroszenie kluczowych zabezpieczeń cofnie USA o dziesięciolecia i pogorszy kryzys klimatyczny Państwa i miasta pozwały administrację Trumpa w czwartek za uchylenie przepisów, które ograniczają emisje gazów cieplarnianych z elektrowni zasilanych węglem i gazem ziemnym.",
+      "Koalicja kierowana przez demokratów obejmuje również gubernatora Pensylwanii, Dystrykt Kolumbii, Nowy Jork, Chicago oraz miasto i hrabstwo Denver.",
+      "Agencja Ochrony Środowiska ogłosiła w zeszłym miesiącu, że uchyla zasadę z epoki Bidena i stwierdziła, że podejmuje oddzielny, ale powiązany krok, aby uniemożliwić przyszłym administracjom regulację zanieczyszczenia klimatu przez elektrownie.",
+      "Prokurator generalna stanu Nowy Jork Letitia James powiedziała, że rząd federalny okazuje „bezduszne lekceważenie” dla zdrowia Amerykanów i środowiska, a przyszłe pokolenia zapłacą za to cenę.",
+      "Elektrownie spalające paliwa kopalne są głównym źródłem zanieczyszczeń powodujących ocieplenie planety. „Demontaż tych zabezpieczeń jest zdradą amerykańskich rodzin, a stawka jest zbyt wysoka, aby ta administracja mogła ponownie przełożyć zyski na ludzi” - powiedział James w oświadczeniu wydanym w czwartek."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Kanada to kraj w Ameryce Północnej. Dziesięć prowincji i trzy terytoria rozciągają się od Oceanu Atlantyckiego do Oceanu Spokojnego i na północ do Oceanu Arktycznego, co czyni go drugim co do wielkości krajem pod względem całkowitej powierzchni, z najdłuższą linią brzegową spośród wszystkich krajów. Jej granica ze Stanami Zjednoczonymi jest najdłuższą międzynarodową granicą lądową. Kraj charakteryzuje się szerokim wachlarzem regionów zarówno meteorologicznych, jak i geologicznych. Z populacją wynoszącą ponad 41 milionów, ma znacznie zróżnicowaną gęstość zaludnienia, przy czym większość zamieszkuje obszary miejskie, a duże obszary są słabo zaludnione. Jego stolicą jest Ottawa, a trzema największymi obszarami metropolitalnymi są Toronto, Montreal i Vancouver."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Canada",
+     "url": "https://en.wikipedia.org/wiki/Canada"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "40%",
+    "1,200",
+    "2 km",
+    "1.2",
+    "10 km",
+    "11%"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Canada",
+    "opis": "Country in North America",
+    "tekst": "Canada is a country in North America. Its ten provinces and three territories extend from the Atlantic Ocean to the Pacific Ocean and northward into the Arctic Ocean, making it the second-largest country by total area, with the longest coastline of any country. Its border with the United States is the longest international land border. The country is characterized by a wide range of both meteorologic and geological regions. With a population of over 41 million, it has widely varying population densities, with the majority residing in its urban areas and large areas being sparsely populated. Its capital is Ottawa and its three largest metropolitan areas are Toronto, Montreal, and Vancouver.",
+    "url": "https://en.wikipedia.org/wiki/Canada",
+    "język": "en"
+   },
+   "tagi": [
+    "Canada",
+    "EVs",
+    "Vancouver",
+    "Canadian"
+   ],
+   "emotki": [
+    "🛒"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org Earth",
+     "tytuł": "Bike‑sharing programs can help cities reduce emissions and congestion",
+     "url": "https://phys.org/news/2026-10-bikesharing-cities-emissions-congestion.html"
+    },
+    {
+     "nazwa": "The Guardian Environment",
+     "tytuł": "US states and cities sue over Trump EPA’s repeal of emissions rules",
+     "url": "https://www.theguardian.com/environment/2026/oct/01/us-states-cities-trump-epa-climate-emissions"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.577,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.307,
+     "eksponowanie": 0.99,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.53,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Bike‑sharing programs can help cities reduce emissions and congestion",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "popkultura",
+    "nazwa": "Popkultura",
+    "emoji": "🎬",
+    "opis": "film, seriale, muzyka, gry i to, o czym mówi internet"
+   },
+   "nagłówek": "Tom Cruise powinien już odpuścić? Najnowszy film zbiera kiepskie recenzje",
+   "lead": "Wielki budżet, oscarowy reżyser i Tom Cruise, który jest nie do poznania. \"Digger\" zbiera fatalne recenzje, a krytycy wieszczą mu się gigantyczną stratę finansową.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-01T08:31:48+00:00",
+   "źródło": {
+    "nazwa": "Interia Film",
+    "url": "https://film.interia.pl/wiadomosci/news-tom-cruise-powinien-juz-odpuscic-najnowszy-film-zbiera-kieps,nId,23551932",
+    "domena": "film.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000ADAD4WCYWOPH9-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "\"Digger\" to najnowszy projekt Alejandro Gonzáleza Iñárritu - wybitnego twórcy nagrodzonego Oscarami \"Birdmana\" i \"Zjawy\".",
+      "Produkcja opowiada o najpotężniejszym człowieku na świecie, który sprowadza na ludzkość śmiertelne niebezpieczeństwo, a następnie postanawia samodzielnie ocalić wszystkich ludzi na planecie.",
+      "W głównego bohatera wcielił się Tom Cruise.",
+      "Choć aktor ma na koncie dziesiątki kultowych ról, wygląda na to, że jego karta w Hollywood zaczyna się odwracać.",
+      "Film od miesięcy był zapowiadany jako nietypowe, kreatywne i ambitne dzieło, które miało przypomnieć światu o talencie Cruise'a z czasów sprzed jego skupienia na kinie akcji.",
+      "Niestety, rzeczywistość okazuje się brutalna.",
+      "Film trafi na ekrany polskich kin już 2 października, jednak w internecie już teraz roi się od recenzji - a te są wyjątkowo bezlitosne.",
+      "W serwisie Rotten Tomatoes produkcja ma obecnie zaledwie 52% pozytywnych opinii od krytyków.",
+      "Wszystko wskazuje na to, że mroczna komedia Iñárritu zamiast przynieść gigantyczne zyski, stanie się jedną z najbardziej bolesnych i kosztownych wpadek finansowych tego roku."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Thomas Cruise Mapother IV – amerykański aktor i producent filmowy, odtwórca roli Ethana Hunta w serii filmów akcji Mission: Impossible."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Tom Cruise",
+     "url": "https://pl.wikipedia.org/wiki/Tom_Cruise"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "52%",
+    "125 mln",
+    "180 mln",
+    "300 mln",
+    "10 mln"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Tom Cruise",
+    "opis": "amerykański aktor",
+    "tekst": "Thomas Cruise Mapother IV – amerykański aktor i producent filmowy, odtwórca roli Ethana Hunta w serii filmów akcji Mission: Impossible.",
+    "url": "https://pl.wikipedia.org/wiki/Tom_Cruise",
+    "język": "pl"
+   },
+   "tagi": [
+    "Tom Cruise",
+    "Alejandro Gonzáleza Iñárritu",
+    "Hollywood Reporter",
+    "Oscarami Birdmana"
+   ],
+   "emotki": [
+    "🎬",
+    "💰"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Film",
+     "tytuł": "Tom Cruise powinien już odpuścić? Najnowszy film zbiera kiepskie recenzje",
+     "url": "https://film.interia.pl/wiadomosci/news-tom-cruise-powinien-juz-odpuscic-najnowszy-film-zbiera-kieps,nId,23551932"
+    },
+    {
+     "nazwa": "The Guardian Film",
+     "tytuł": "Don’t hate the movie, hate the critic! Digger’s new PR push is a risky bet for film that was never meant to be divisive",
+     "url": "https://www.theguardian.com/film/2026/oct/01/digger-ad-tom-cruise-movie"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.274,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.292,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.382,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "popkultura",
+    "nazwa": "Popkultura",
+    "emoji": "🎬",
+    "opis": "film, seriale, muzyka, gry i to, o czym mówi internet"
+   },
+   "nagłówek": "Oasis wkracza na drogę sądową! Nie chcieli, aby ich taśmy zostały sprzedane",
+   "lead": "Za kilka dni pod młotek miały trafić taśmy z ponad setką archiwalnych nagrań Oasis, wśród których można znaleźć materiały z koncertów i prób, a także prywatne rozmowy Liama i Noela Gallagherów. Licytacja brytyjskiego domu aukcyjnego wywołała niemałe poruszenie wśród kolekcjonerów, ale jednocześnie zdenerwowała słynnych…",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-01T11:26:54+00:00",
+   "źródło": {
+    "nazwa": "Interia Muzyka",
+    "url": "https://muzyka.interia.pl/rock/news-ponad-100-godzin-archiwalnych-nagran-oasis-mialo-trafic-na-a,nId,23552050",
+    "domena": "muzyka.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000NCRW890AD100Y-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Zagraniczne media informują, że wszczęcie postępowania zawiesiło aukcję.",
+      "Wieści o muzycznym zbiorze archiwalnym Oasis , który 3 października miał trafić na licytację brytyjskiego domu aukcyjnego Littleton Auctions, obiegły zagraniczne media na początku września.",
+      "Według \"The Times\" miało chodzić o 63 nagrania koncertowe , a także ponad 100 godzin materiałów z prób i nieformalnych rozmów między braćmi Gallagherami oraz ekipą techniczną.",
+      "Kolekcję nazwano \"The Desk Tapes\" , a zarejestrowana została ona na przełomie lat 90. i 2000., kiedy to Oasis zdobywali międzynarodową popularność i umacniali swoją pozycję na rodzimej scenie.",
+      "Kolekcja w całości składa się z 209 kaset DAT, 73 kaset analogowych i trzech płyt MiniDisc.",
+      "Materiały zebrał główny inżynier dźwięku Oasis, Huw Richards , który współpracował z zespołem w latach 1994-2001, od czasu premiery ich debiutanckiego krążka \"Definitely Maybe\".",
+      "Spieniężyć chciał je jego syn, Owain .",
+      "Gallagherowie powrócili na scenę po wielu latach przerwy, a ich notowania wyraźnie wzrosły.",
+      "Licytacja trafiła więc na dobry czas i miała szansę zostać prawdziwą gratką dla muzycznych kolekcjonerów oraz wiernych fanów Brytyjczyków."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "63",
+    "100 godzin",
+    "90",
+    "209",
+    "73",
+    "1,6 mln"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Oasis",
+    "Littleton Auctions",
+    "Owainowi Richardsowi",
+    "Oasis Huw Richards"
+   ],
+   "emotki": [
+    "🎵"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Muzyka",
+     "tytuł": "Oasis wkracza na drogę sądową! Nie chcieli, aby ich taśmy zostały sprzedane",
+     "url": "https://muzyka.interia.pl/rock/news-ponad-100-godzin-archiwalnych-nagran-oasis-mialo-trafic-na-a,nId,23552050"
+    },
+    {
+     "nazwa": "The Guardian Culture",
+     "tytuł": "Oasis take legal action to stop sale of unheard recordings valued at more than £1m",
+     "url": "https://www.theguardian.com/music/2026/oct/01/oasis-legal-action-sale-of-unheard-recordings"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.008,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.185,
+     "eksponowanie": 0.18,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.393,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  }
+ ],
+ "braki": [],
+ "statystyki": {
+  "kanały_ok": 71,
+  "kanały_błędne": 1,
+  "znaki_tłumaczone": 15533,
+  "niedziałające_kanały": [
+   {
+    "url": "https://earthobservatory.nasa.gov/feeds/earth-observatory.rss",
+    "powód": "brak wpisów / nieznany format"
+   }
+  ],
+  "działy": 18,
+  "artykuły_w_oknie": 48
+ }
+}

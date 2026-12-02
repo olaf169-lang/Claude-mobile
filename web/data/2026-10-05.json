@@ -1,0 +1,1657 @@
+{
+ "wersja": "1.0.0",
+ "wydanie": "2026-10-05",
+ "dotyczy_dnia": "2026-10-04",
+ "wygenerowano": "2026-10-05T13:22:41+00:00",
+ "strefa": "Europe/Warsaw",
+ "tryb": "ekstrakcyjny",
+ "demo": false,
+ "pozycje": [
+  {
+   "dział": {
+    "id": "polska",
+    "nazwa": "Polska",
+    "emoji": "🇵🇱",
+    "opis": "polityka, gospodarka, handel, sprawy krajowe"
+   },
+   "nagłówek": "Alarm na wschodzie kraju. Operowało polskie lotnictwo, uruchomiono alert RCB",
+   "lead": "RCB przekazało, że sytuacja jest monitorowana, a w przestrzeni RP operuje polskie lotnictwo. „Oczekuj dalszych komunikatów\" - dodano w poprzednim komunikacie.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-05T03:27:00+00:00",
+   "źródło": {
+    "nazwa": "RMF24",
+    "url": "https://www.rmf24.pl/fakty/polska/news-alarm-na-wschodzie-kraju-operowalo-polskie-lotnictwo-uruchom,nIdn,1020398",
+    "domena": "rmf24.pl"
+   },
+   "obraz": "https://rmf.rmffm.pl/news/attachments/0d/a5/zdjecie-pogladowe-636x421-0da594c7.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Decyzją dyrektora Rządowego Centrum Bezpieczeństwa informacja o zakończeniu się ataku powietrznego Rosji w Ukrainie została rozesłana do użytkowników sieci telefonii komórkowych w powiatach na terenie województwa lubelskiego.",
+      "Otrzymały go osoby przebywające w powiecie: puławskim, opolskim, Lublinie, lubelskim, kraśnickim, janowskim, włodawskim, łęczyńskim, świdnickim, Chełmie, chełmskim, krasnostawskim, hrubieszowskim, Zamościu, zamojskim, tomaszowskim, biłgorajskim, łukowskim, Białej Podlasce, bialskim, ryckim, radzyńskim, parczewskim i lubartowskim.",
+      "RCB zaznaczyło, że wiadomość wysłano również w języku angielskim."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "\"W przestrzeni RP operuje polskie lotnictwo\" - przekazało mieszkańcom województwa lubelskiego Rządowe Centrum Bezpieczeństwa.",
+      "Oczekuj dalszych komunikatów\" - przekazano w komunikacie, który w poniedziałek nad ranem trafił do odbiorców na wschodzie Polski .",
+      "Decyzją dyrektora RCB, został on rozesłany do użytkowników sieci telefonii komórkowych w powiatach na terenie województwa lubelskiego , również w języku angielskim."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Interia Fakty",
+     "ujęcie": "Alert RCB został wysłany w związku z atakiem Rosji na Ukrainę.",
+     "url": "https://wydarzenia.interia.pl/kraj/news-alarm-na-wschodzie-kraju-alert-rcb-operuje-polskie-lotnictwo,nId,23553437"
+    }
+   ],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Rządowego Centrum Bezpieczeństwa",
+    "Białej Podlasce",
+    "Ukrainie",
+    "Lublinie"
+   ],
+   "emotki": [
+    "🧬"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "RMF24",
+     "tytuł": "Alarm na wschodzie kraju. Operowało polskie lotnictwo, uruchomiono alert RCB",
+     "url": "https://www.rmf24.pl/fakty/polska/news-alarm-na-wschodzie-kraju-operowalo-polskie-lotnictwo-uruchom,nIdn,1020398"
+    },
+    {
+     "nazwa": "Interia Fakty",
+     "tytuł": "Alarm na wschodzie kraju, alert RCB. \"Operuje polskie lotnictwo\"",
+     "url": "https://wydarzenia.interia.pl/kraj/news-alarm-na-wschodzie-kraju-alert-rcb-operuje-polskie-lotnictwo,nId,23553437"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 4.94,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.3,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.593,
+     "treściwość": 0.297,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "polska",
+    "nazwa": "Polska",
+    "emoji": "🇵🇱",
+    "opis": "polityka, gospodarka, handel, sprawy krajowe"
+   },
+   "nagłówek": "Akt wandalizmu w Sosnowcu. Pomnik ofiar getta w gruzach",
+   "lead": "Pomnik, który od 1995 roku przypominał o tragicznych losach Żydów zamordowanych przez Niemców podczas II wojny światowej, został rozbity. Informację o dewastacji przekazał prezydent Sosnowca Arkadiusz Chęciński, wyrażając swoje oburzenie i zdecydowanie potępiając ten czyn.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-04T20:37:00+00:00",
+   "źródło": {
+    "nazwa": "RMF24",
+    "url": "https://www.rmf24.pl/regiony/slaskie/news-akt-wandalizmu-w-sosnowcu-pomnik-ofiar-getta-w-gruzach,nIdn,1020395",
+    "domena": "rmf24.pl"
+   },
+   "obraz": "https://rmf.rmffm.pl/news/attachments/d7/6a/zdjecie-ilustracyjne-636x421-d76a8643.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Trwają intensywne poszukiwania osób odpowiedzialnych za zniszczenie pomnika.",
+      "Prezydent miasta zaapelował do wszystkich, którzy mogą posiadać informacje na temat zdarzenia, o kontakt z policją.",
+      "Zapowiedział także, że oczekuje szybkiego ustalenia i ukarania sprawców.",
+      "Arkadiusz Chęciński zadeklarował, że pomnik zostanie odbudowany i ponownie stanie na placu Braci Kożuchów .",
+      "„Nie ma i nie będzie mojej zgody na bezczeszczenie miejsc pamięci” – podkreślił prezydent."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Chęciński przekazał w mediach społecznościowych, że jest oburzony zniszczeniem pomnika i stanowczo potępił akt dewastacji.",
+      "Pomnik stanął w 1995 r. i upamiętnia Żydów zamordowanych przez Niemców na terenie getta na Środuli.",
+      "Podczas likwidacji getta latem 1943 r. tysiące osób wywieziono do niemieckiego nazistowskiego obozu koncentracyjnego i zagłady Auschwitz-Birkenau.",
+      "Patronami placu, na którym znajduje się pomnik, są Józef i Bolesław Kożuchowie (właściwie Azriel i Bencjon Kożuchowie), organizatorzy żydowskiego oporu w getcie."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Sosnowca Arkadiusz Chęciński",
+    "Braci Kożuchów",
+    "Chęciński",
+    "Sosnowcu"
+   ],
+   "emotki": [
+    "🏛️",
+    "⚔️",
+    "🚑"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "RMF24",
+     "tytuł": "Akt wandalizmu w Sosnowcu. Pomnik ofiar getta w gruzach",
+     "url": "https://www.rmf24.pl/regiony/slaskie/news-akt-wandalizmu-w-sosnowcu-pomnik-ofiar-getta-w-gruzach,nIdn,1020395"
+    },
+    {
+     "nazwa": "Gazeta.pl",
+     "tytuł": "Zdewastowano pomnik upamiętniający ofiary getta sosnowieckiego. \"Podeptanie ich godności\"",
+     "url": "https://wiadomosci.gazeta.pl/polska/7,198072,33059837,zdewastowano-pomnik-upamietniajacy-ofiary-getta-sosnowieckiego.html"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 4.884,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.3,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.597,
+     "treściwość": 0.237,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "swiat",
+    "nazwa": "Świat",
+    "emoji": "🌍",
+    "opis": "polityka międzynarodowa, dyplomacja, handel globalny"
+   },
+   "nagłówek": "Prawicowiec Flávio Bolsonaro wygrywa pierwszą rundę wyborów w Brazylii",
+   "lead": "Ponieważ żaden z kandydatów nie uzyskał więcej niż 50% głosów, wybory odbędą się 25 października.",
+   "język_źródła": "en",
+   "opublikowano": "2026-10-05T03:16:16+00:00",
+   "źródło": {
+    "nazwa": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/ck1l34ed592no?at_medium=RSS&at_campaign=rss",
+    "domena": "bbc.co.uk"
+   },
+   "obraz": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e4ea/live/56a0e6c0-c053-11f1-babe-4199b0e7ccea.png",
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Skrajnie prawicowy pretendent i syn zhańbionego byłego prezydenta Jaira Bolsonaro pokazali więcej niż oczekiwano, a Lula nazwał wynik „nieoczekiwanym” brazylijskim wyścigiem prezydenckim, który przejdzie do drugiej rundy po tym, jak skrajnie prawicowy kandydat Flávio Bolsonaro pokonał urzędującego lewicowego prezydenta Luiza Inácio Luli da Silvę , ale nie zdołał zapewnić sobie zdecydowanej większości, której potrzebował, aby uniknąć drugiej rundy.",
+      "Licząc 99,9% głosów, 45-letni syn zhańbionego byłego prezydenta, Jaira Bolsonaro, wygrał 47% głosów, co oznacza, że 25 października zmierzy się ze swoim 80-letnim rywalem.",
+      "Bolsonaro otrzymał 56,1 mln głosów do 53,8 mln głosów Luli.",
+      "Bolsonaro przejdzie do drugiej rundy jako silny faworyt i prawdopodobnie zostanie wzmocniony przez migrację głosów innych prawicowych kandydatów, w tym Ronaldo Caiado, który zdobył 2,1%, i Renan Santos, który wygrał 2,2%.",
+      "Spośród 54 wybranych senatorów 34 pochodziło z prawicy lub skrajnej prawicy.",
+      "Flávio Bolsonaro powiedział zwolennikom w stolicy, Brazylii, że wynik oznaczał „koniec ery” partii robotniczej Luli. - Lula przeprowadziła siedem wyborów prezydenckich.",
+      "Luiz Inácio Lula da Silva występuje przeciwko Flávio Bolsonaro w pierwszej turze wyścigu prezydenckiego Prezydent Brazylii jest wybierany bezpośrednio: głosy wyborców liczą się jednakowo i nie ma kolegium wyborczego."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "50%",
+    "25",
+    "99.9%",
+    "45",
+    "47%",
+    "80"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Flávio Bolsonaro",
+    "October",
+    "Brazil"
+   ],
+   "emotki": [],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "BBC News",
+     "tytuł": "Right-wing Flávio Bolsonaro wins first round of Brazil election",
+     "url": "https://www.bbc.co.uk/news/articles/ck1l34ed592no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian",
+     "tytuł": "Brazil’s presidential race goes to second round as Flávio Bolsonaro leads incumbent Lula",
+     "url": "https://www.theguardian.com/world/2026/oct/05/brazil-presidential-race-election-result-second-round-lula-flavio-bolsonaro"
+    },
+    {
+     "nazwa": "The Guardian",
+     "tytuł": "Brazil presidential election 2026: first-round live results",
+     "url": "https://www.theguardian.com/world/ng-interactive/2026/oct/04/brazil-presidential-election-2026-first-round-live-results"
+    },
+    {
+     "nazwa": "Deutsche Welle",
+     "tytuł": "Brazil election: Bolsonaro and Lula head to runoff",
+     "url": "https://www.dw.com/en/brazil-election-bolsonaro-and-lula-head-to-runoff/a-79533857?maca=en-rss-en-world-4025-rdf"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 9.339,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 1.868,
+     "eksponowanie": 1.53,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.591,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Right-wing Flávio Bolsonaro wins first round of Brazil election",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "swiat",
+    "nazwa": "Świat",
+    "emoji": "🌍",
+    "opis": "polityka międzynarodowa, dyplomacja, handel globalny"
+   },
+   "nagłówek": "Noblowski sen Donalda Trumpa. Rusza ogłaszanie laureatów",
+   "lead": "W każdej z sześciu dziedzin, w których przyznawane są Nagrody Nobla, wypłaconych zostanie po 12 mln koron, czyli ponad 1 mln euro - o 1 mln koron więcej niż w 2025 roku. Nagroda Nobla to tradycyjnie również złoty medal z wizerunkiem Alfreda Nobla oraz kaligrafowany dyplom.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-04T04:58:00+00:00",
+   "źródło": {
+    "nazwa": "RMF24 Świat",
+    "url": "https://www.rmf24.pl/fakty/swiat/news-noblowski-sen-donalda-trumpa-rusza-oglaszanie-laureatow,nIdn,1020323",
+    "domena": "rmf24.pl"
+   },
+   "obraz": "https://rmf.rmffm.pl/news/attachments/a5/bf/fot-636x421-a5bf8f9a.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "W 2019 roku nasza noblistka Olga Tokarczuk otrzymała czek na 9 mln koron, czyli ok.",
+      "W Muzeum Nagrody Nobla w Sztokholmie trwają ostatnie przygotowania przed prezentacją tegorocznych noblistów.",
+      "Ich wizerunki pojawią się na ekranach zaraz po ogłoszeniu ich nazwisk, a za kilka tygodni ekspozycja powiększy się o przekazane przez nich osobiste pamiątki.",
+      "W przymuzealnej kawiarni krzesła czekają na autografy kolejnych noblistów.",
+      "Nagrody Nobla w poszczególnych godzinach zostaną ogłoszone: Ogłoszenie laureatów w każdej z dziedzin jest uroczystością, która w ostatnich latach ze względów bezpieczeństwa była dostępna jedynie dla dziennikarzy i zaproszonych gości.",
+      "Jeszcze kilkanaście lat temu mógł na nie przyjść każdy.",
+      "W ostatnim czasie znacznym ułatwieniem są transmisje internetowe dostępne na stronie Fundacji Noblowskiej - www.nobelprize.org .",
+      "W ostatnich latach nagroda trafiała na przemian do kobiety i mężczyzny.",
+      "Jeśli ta nieformalna zasada się utrzyma, w tym roku należy spodziewać się noblistki."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Zamach na Donalda Trumpa w Pensylwanii – usiłowanie zabójstwa 45. prezydenta Stanów Zjednoczonych oraz kandydata w kampanii prezydenckiej Donalda Trumpa, które miało miejsce 13 lipca 2024 roku w mieście Butler w stanie Pensylwania."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Zamach na Donalda Trumpa w Pensylwanii",
+     "url": "https://pl.wikipedia.org/wiki/Zamach_na_Donalda_Trumpa_w_Pensylwanii"
+    }
+   ],
+   "dlaczego_to_ważne": "W czwartek 8 października nowa sekretarz Akademii Szwedzkiej Ingrid Carlberg po raz pierwszy w tej roli ogłosi nazwisko pisarza, poety lub dramaturga w Sali Giełdy na sztokholmskim starym mieście.",
+   "liczby": [
+    "12 mln",
+    "1 mln eur",
+    "9 mln",
+    "3,5 mln zł",
+    "208",
+    "79"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Zamach na Donalda Trumpa w Pensylwanii",
+    "opis": "zamach na 45. prezydenta Stanów Zjednoczonych oraz kandydata w trwającej kampanii prezydenckiej Donalda Trumpa, który miał miejsce 13 lipca 2024 roku w mieście Butler w stanie Pensylwania",
+    "tekst": "Zamach na Donalda Trumpa w Pensylwanii – usiłowanie zabójstwa 45. prezydenta Stanów Zjednoczonych oraz kandydata w kampanii prezydenckiej Donalda Trumpa, które miało miejsce 13 lipca 2024 roku w mieście Butler w stanie Pensylwania.",
+    "url": "https://pl.wikipedia.org/wiki/Zamach_na_Donalda_Trumpa_w_Pensylwanii",
+    "język": "pl"
+   },
+   "tagi": [
+    "Pokojowej Nagrody Nobla",
+    "Alfreda Nobla",
+    "Trumpa",
+    "Nobla"
+   ],
+   "emotki": [
+    "🏅",
+    "🏛️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "RMF24 Świat",
+     "tytuł": "Noblowski sen Donalda Trumpa. Rusza ogłaszanie laureatów",
+     "url": "https://www.rmf24.pl/fakty/swiat/news-noblowski-sen-donalda-trumpa-rusza-oglaszanie-laureatow,nIdn,1020323"
+    },
+    {
+     "nazwa": "Deutsche Welle",
+     "tytuł": "AI giants 'not being nearly careful enough,' warns outgoing OpenAI safety engineer",
+     "url": "https://www.dw.com/en/ai-giants-not-being-nearly-careful-enough-warns-outgoing-openai-safety-engineer/a-79533080?maca=en-rss-en-world-4025-rdf"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.132,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.208,
+     "eksponowanie": 0.27,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.312,
+     "treściwość": 0.242,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "sport-pl",
+    "nazwa": "Sport w Polsce",
+    "emoji": "🏅",
+    "opis": "badminton, tenis, piłka nożna, siatkówka, lekkoatletyka i reszta"
+   },
+   "nagłówek": "Apator Toruń znów mistrzem Polski. Sparta rozbita na OIimpijskim",
+   "lead": "Betard Sparta szanse na złoto straciła już po pierwszym meczu. Wygrana Apatora różnicą 20 punktów była sporym zaskoczeniem.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-04T19:18:11+00:00",
+   "źródło": {
+    "nazwa": "Interia Sport",
+    "url": "https://sport.interia.pl/zuzel/ekstraliga/news-apator-torun-znow-mistrzem-polski-sparta-rozbita-na-oiimpijs,nId,23553406",
+    "domena": "sport.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000ND3E0UC3EQLQY-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "W końcu to Sparta wygrała rundę zasadniczą i wtedy jej bilans z Toruniem był dodatni (52:38 we Wrocławiu i 42:48 na wyjeździe).",
+      "Jednak w tym pierwszym spotkaniu finałowym w Sparcie niemal nic nie zagrało.",
+      "Fatalnie pojechali Maciej Janowski (tylko 4 punkty z bonusem), a jeszcze gorzej Brady Kurtz (6+2 w sześciu biegach, przy czym dwa ostatnie na zero).",
+      "Zawodnicy Sparty skarżyli się w Toruniu na tor.",
+      "Artiom Łaguta mówił, że do połowy zawodów było dobrze, a potem stało się coś złego.",
+      "Wrocławianom miały kompletnie uciec regulacje.",
+      "Nawet jeśli jechali śladem miejscowych zawodników, to nie mieli tej szybkości, co żużlowcy Apatora.",
+      "Wspomniany Łaguta zarzekał się jednak, że teraz będą z kolegami trenować, tyle ile będzie trzeba, żeby sytuacja się nie powtórzyła.",
+      "Bojowych nastrojów we Wrocławiu nie zmącił nawet fakt , że nie udało się doprowadzić do pełni zdrowia Bartłomieja Kowalskiego."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "20 punktów",
+    "52",
+    "38",
+    "42",
+    "48",
+    "4 punkty"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "TVP Sport",
+     "ujęcie": "PRES Grupa Deweloperska Toruń obroniła mistrzostwo Polski",
+     "url": "https://sport.tvp.pl/95753634/pge-ekstraliga-pres-grupa-deweloperska-torun-obronila-mistrzostwo-polski"
+    }
+   ],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Wrocławiu",
+    "Apatora",
+    "Sparty",
+    "Łaguta"
+   ],
+   "emotki": [],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Apator Toruń znów mistrzem Polski. Sparta rozbita na OIimpijskim",
+     "url": "https://sport.interia.pl/zuzel/ekstraliga/news-apator-torun-znow-mistrzem-polski-sparta-rozbita-na-oiimpijs,nId,23553406"
+    },
+    {
+     "nazwa": "TVP Sport",
+     "tytuł": "PGE Ekstraliga. PRES Grupa Deweloperska Toruń obroniła mistrzostwo Polski",
+     "url": "https://sport.tvp.pl/95753634/pge-ekstraliga-pres-grupa-deweloperska-torun-obronila-mistrzostwo-polski"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 4.526,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.2,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.0,
+     "świeżość": 0.499,
+     "treściwość": 0.427,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "sport-pl",
+    "nazwa": "Sport w Polsce",
+    "emoji": "🏅",
+    "opis": "badminton, tenis, piłka nożna, siatkówka, lekkoatletyka i reszta"
+   },
+   "nagłówek": "Alex De Minaur - Hubert Hurkacz w półfinale turnieju ATP w Pekinie. Relacja na żywo",
+   "lead": "Hubert Hurkacz wyśmienicie radzi sobie w tegorocznym turnieju ATP w Pekinie. Polak wygrał już trzy mecze i dotarł do półfinału azjatyckich zawodów.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-04T18:12:01+00:00",
+   "źródło": {
+    "nazwa": "Interia Sport",
+    "url": "https://sport.interia.pl/tenis/na-zywo-alex-de-minaur-hubert-hurkacz-w-polfinale-turnieju-atp-w-pek,nzId,9247",
+    "domena": "sport.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000NCYERXXVLFA61-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Tam jednak czeka go bardzo poważny sprawdzian.",
+      "Jego rywalem będzie Alex De Minour, którego gra wyglada równie świetnie.",
+      "Kto zatem wywalczy awans do finału?",
+      "Zapraszamy na relację na żywo."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Hubert Hurkacz – polski tenisista, reprezentant kraju w Pucharze Davisa, triumfator profesjonalnych turniejów rangi ATP Tour, ATP Challenger Tour i ITF Men’s Circuit, finalista Australian Open 2015 w grze podwójnej chłopców, medalista mistrzostw Polski i halowych mistrzostw Polski juniorów. Pierwszy polski triumfator turnieju ATP Tour Masters 1000 – w Miami w 2021; drugi polski półfinalista Wimbledonu w grze pojedynczej mężczyzn."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Hubert Hurkacz",
+     "url": "https://pl.wikipedia.org/wiki/Hubert_Hurkacz"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Hubert Hurkacz",
+    "opis": "polski tenisista",
+    "tekst": "Hubert Hurkacz – polski tenisista, reprezentant kraju w Pucharze Davisa, triumfator profesjonalnych turniejów rangi ATP Tour, ATP Challenger Tour i ITF Men’s Circuit, finalista Australian Open 2015 w grze podwójnej chłopców, medalista mistrzostw Polski i halowych mistrzostw Polski juniorów. Pierwszy polski triumfator turnieju ATP Tour Masters 1000 – w Miami w 2021; drugi polski półfinalista Wimbledonu w grze pojedynczej mężczyzn.",
+    "url": "https://pl.wikipedia.org/wiki/Hubert_Hurkacz",
+    "język": "pl"
+   },
+   "tagi": [
+    "Pekinie",
+    "De Minaur Hubert Hurkacz",
+    "Hubert Hurkacz",
+    "Alex De Minour"
+   ],
+   "emotki": [
+    "🎾"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Alex De Minaur - Hubert Hurkacz w półfinale turnieju ATP w Pekinie. Relacja na żywo",
+     "url": "https://sport.interia.pl/tenis/na-zywo-alex-de-minaur-hubert-hurkacz-w-polfinale-turnieju-atp-w-pek,nzId,9247"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.845,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.05,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 1.4,
+     "świeżość": 0.478,
+     "treściwość": 0.417,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "sport-swiat",
+    "nazwa": "Sport na świecie",
+    "emoji": "🌐",
+    "opis": "wielkie ligi, turnieje i rekordy poza Polską"
+   },
+   "nagłówek": "Real Madryt zdemolowany. 5:0 do przerwy. Ewa Pajor bohaterką Barcy",
+   "lead": "Już w 4. minucie tego spotkania FC Barcelona zdobyła pierwszego gola. Na listę strzelczyń wpisała się Claudia Pina - dla Hiszpanki było to już ósme trafienie w bieżącym sezonie, biorąc pod uwagę wszystkie rozgrywki.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-04T18:55:30+00:00",
+   "źródło": {
+    "nazwa": "Interia Sport",
+    "url": "https://sport.interia.pl/pilka-nozna/la-liga/news-real-madryt-zdemolowany-5-0-do-przerwy-trzy-zdobycze-ewy-paj,nId,23553389",
+    "domena": "sport.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000ND3HIEOACT447-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Claudia Pina dopiero się rozkręcała.",
+      "Hiszpanka tego dnia była znakomicie dysponowana i już w 32. minucie meczu miała na koncie hat-tricka.",
+      "Zaledwie minutę później Caroline Graham strzeliła gola na 4:0.",
+      "Asystę przy tym trafeniu zaliczyła Ewa Pajor.",
+      "Ewa Pajor , mimo że w pierwszej połowie obserwowaliśmy strzelecki festiwal, nie zanotowała trafienia.",
+      "Po zmianie stron natomiast zrobiła to bardzo szybko.",
+      "Polska napastniczka trafiła w 55. minucie.",
+      "Był to dopiero jej drugi gol w tym sezonie ligowym.",
+      "Ewa Pajor w tym sezonie skupiła się bardziej na asystach - tych do tej pory uzbierała już 7."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "2:0, 4:0, 6:2, 3:0, 6:0 - to wyniki żeńskich El Clasico z 2026 roku.",
+      "Gdy do przerwy było 5:0, pewnie niektórzy się zastanawiali, dlaczego Ewa Pajor ma na koncie dwie asysty, a jeszcze żadnego gola.",
+      "Sprawa ta zmieniła się w 55. minucie."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Ewa Barbara Pajor – polska piłkarka, występująca na pozycji napastniczki, od sezonu 2024/25 zawodniczka FC Barcelony Femeni. Od 2009 r. reprezentantka kraju, a od 2013 r. członkini seniorskiej kadry narodowej."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Ewa Pajor",
+     "url": "https://pl.wikipedia.org/wiki/Ewa_Pajor"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "32",
+    "55",
+    "19",
+    "18 punktów",
+    "13 punktów",
+    "0, 4"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Interia Sport",
+     "ujęcie": "Po raz kolejny FC Barcelona Femeni z Ewą Pajor w składzie nie pozostawiła wątpliwości i aż 7:0 ograła Real Madryt.",
+     "url": "https://sport.interia.pl/pilka-nozna/la-liga/news-barcelona-znow-to-zrobila-pajor-juz-na-jezykach-hiszpanie-wy,nId,23553428"
+    }
+   ],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Ewa Pajor",
+    "opis": "polska piłkarka",
+    "tekst": "Ewa Barbara Pajor – polska piłkarka, występująca na pozycji napastniczki, od sezonu 2024/25 zawodniczka FC Barcelony Femeni. Od 2009 r. reprezentantka kraju, a od 2013 r. członkini seniorskiej kadry narodowej.",
+    "url": "https://pl.wikipedia.org/wiki/Ewa_Pajor",
+    "język": "pl"
+   },
+   "tagi": [
+    "Madryt",
+    "Pajor",
+    "Barca Femeni",
+    "Barcelona"
+   ],
+   "emotki": [
+    "⚽"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Real Madryt zdemolowany. 5:0 do przerwy. Ewa Pajor bohaterką Barcy",
+     "url": "https://sport.interia.pl/pilka-nozna/la-liga/news-real-madryt-zdemolowany-5-0-do-przerwy-trzy-zdobycze-ewy-paj,nId,23553389"
+    },
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Hiszpanie już piszą o tym, co zrobiła Pajor. Tak nazwali ją po klasyku",
+     "url": "https://sport.interia.pl/pilka-nozna/la-liga/news-barcelona-znow-to-zrobila-pajor-juz-na-jezykach-hiszpanie-wy,nId,23553428"
+    },
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Cios za ciosem w El Clásico. 6:0 po godzinie. Oto co zrobiła Pajor",
+     "url": "https://sport.interia.pl/pilka-nozna/news-cios-za-ciosem-w-el-clasico-6-0-po-godzinie-oto-co-zrobila-e,nId,23553415"
+    },
+    {
+     "nazwa": "BBC Sport",
+     "tytuł": "Real Madrid join race for Scott - Monday's gossip",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cke8r1v3jndlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian Sport",
+     "tytuł": "Clàudia Pina hits four as Barcelona score seven goals to demolish Real Madrid",
+     "url": "https://www.theguardian.com/football/2026/oct/04/claudia-pina-hits-four-as-barcelona-demolish-real-madrid"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 8.311,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 1.93,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.531,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "sport-swiat",
+    "nazwa": "Sport na świecie",
+    "emoji": "🌐",
+    "opis": "wielkie ligi, turnieje i rekordy poza Polską"
+   },
+   "nagłówek": "Izrael „próbował zastraszyć” Irlandczyków pośród kłótni - Hallgrimsson",
+   "lead": "Główny trener Republiki Irlandii Heimir Hallgrimsson mówi, że czuł, że Izrael „próbuje zastraszyć” swoją drużynę w związku z zarzutami o plucie podczas niedzielnego losowania Ligi Narodów.",
+   "język_źródła": "en",
+   "opublikowano": "2026-10-04T22:51:49+00:00",
+   "źródło": {
+    "nazwa": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cw4g14eg5p22o?at_medium=RSS&at_campaign=rss",
+    "domena": "bbc.co.uk"
+   },
+   "obraz": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/95e2/live/2ac00d80-c042-11f1-b3e5-8557f7e62bde.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Menadżer Republiki Irlandii, Heimir Hallgrímsson, wezwał Uefę, aby w przyszłości trzymał się z dala od Izraela po tym, jak powiedział, że para spotkań „była dla nas wszystkich trudna”.",
+      "Irlandia została ponownie przypięta do losowania w kolejnym drażliwym spotkaniu w niedzielę, rozgrywanym bez fanów na stadionie TSC Arena w Backa Topola w Serbii.",
+      "Hallgrímsson nie chciał komentować półgodzinnej konfrontacji, po której członek jego personelu na zapleczu twierdził, że został opluty przez izraelskiego zawodnika.",
+      "Islandzki menedżer powiedział, że lepiej zostawić to komisji dyscyplinarnej. - Potrzebujemy teraz trochę czasu na zastanowienie się i pójście naprzód - powiedział. „To również najlepszy czas, aby znaleźć wrogów, gdy leżysz na ziemi, a ludzie cię kopią.",
+      "Łatwo zauważyć, kto próbował cię kopnąć. Zapytany w RTÉ, czy obie strony powinny grać w przyszłości, odpowiedział: „Nie, nie powinny.",
+      "Uefa musi wkroczyć i coś zrobić.\"Pierwsza połowa kary Troya Parrotta została anulowana po przerwie w grze Grupy B3.",
+      "Opaski z napisem „7.10” miały upamiętnić atak Hamasu na południowy Izrael z 7 października 2023 r., ich oficjalna relacja X została potwierdzona."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "10",
+    "39",
+    "4,500",
+    "7.10",
+    "7, 2023"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Sunday's Nations League",
+    "Hallgrimsson Republic",
+    "Heimir Hallgrimsson",
+    "Ireland"
+   ],
+   "emotki": [],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "BBC Sport",
+     "tytuł": "Israel 'tried to intimidate' Irish amid spitting row - Hallgrimsson",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cw4g14eg5p22o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian Sport",
+     "tytuł": "Hallgrímsson calls on Uefa to keep Ireland and Israel apart in future after bad-tempered draw",
+     "url": "https://www.theguardian.com/football/2026/oct/04/republic-of-ireland-israel-nations-league-match-report"
+    },
+    {
+     "nazwa": "Sky Sports",
+     "tytuł": "Republic of Ireland draw with Israel in second Nations League meeting",
+     "url": "https://www.skysports.com/football/republic-of-ireland-vs-israel/report/554064"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 6.916,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 1.63,
+     "eksponowanie": 0.45,
+     "słowa_kluczowe": 0.0,
+     "świeżość": 0.536,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Israel 'tried to intimidate' Irish amid spitting row - Hallgrimsson",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "technologia",
+    "nazwa": "Technologia i nauka",
+    "emoji": "🧪",
+    "opis": "AI, inżynieria, medycyna, biologia — co właśnie stało się możliwe"
+   },
+   "nagłówek": "40 godz. albo 12 dni. Pixel Watch 5 kontra HUAWEI WATCH GT 7 PRO",
+   "lead": "Pixel Watch 5 kontra HUAWEI WATCH GT 7 PRO",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-04T05:17:00+00:00",
+   "źródło": {
+    "nazwa": "Spider's Web",
+    "url": "https://spidersweb.pl/2026/10/pixel-watch-5-huawei-watch-gt-7-pro-porownanie.html",
+    "domena": "spidersweb.pl"
+   },
+   "obraz": null,
+   "sekcje": [],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "40",
+    "12 dni",
+    "150",
+    "200",
+    "99.99",
+    "399.99"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Watch"
+   ],
+   "emotki": [],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Spider's Web",
+     "tytuł": "40 godz. albo 12 dni. Pixel Watch 5 kontra HUAWEI WATCH GT 7 PRO",
+     "url": "https://spidersweb.pl/2026/10/pixel-watch-5-huawei-watch-gt-7-pro-porownanie.html"
+    },
+    {
+     "nazwa": "The Verge",
+     "tytuł": "The new Fitbit Edge leaks",
+     "url": "https://www.theverge.com/gadgets/1004616/the-new-fitbit-edge-leaks"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.131,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.2,
+     "eksponowanie": 0.63,
+     "słowa_kluczowe": 0.0,
+     "świeżość": 0.513,
+     "treściwość": 0.388,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "technologia",
+    "nazwa": "Technologia i nauka",
+    "emoji": "🧪",
+    "opis": "AI, inżynieria, medycyna, biologia — co właśnie stało się możliwe"
+   },
+   "nagłówek": "Tesla wprowadza poprawki do Modeli 3 i Y. Większy ekran i zasięg",
+   "lead": "Tesla po raz kolejny zaskakuje, wprowadzając po cichu szereg usprawnień do swoich dwóch najpopularniejszych samochodów elektrycznych, Modelu 3 oraz Y. Nowa specyfikacja zadebiutowała w pierwszej kolejności na rynku północnoamerykańskim, obejmując Stany Zjednoczone, Portoryko oraz Meksyk.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-04T11:00:01+00:00",
+   "źródło": {
+    "nazwa": "Antyweb",
+    "url": "https://antyweb.pl/tesla-wprowadza-poprawki-do-modeli-3-i-y-wiekszy-ekran-i-zasieg",
+    "domena": "antyweb.pl"
+   },
+   "obraz": "https://static.antyweb.pl/img/w_full/wp-content/uploads/2026/10/Tesla-Model-3-and-Model-Y.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Choć kierowcy na innych rynkach muszą jeszcze chwilę poczekać, dotychczasowa praktyka producenta wskazuje, że premiera tych nowości w Europie i na pozostałych rynkach jest wyłącznie kwestią czasu.",
+      "Modyfikacje nie ograniczyły się jedynie do detali wizualnych w kabinie, lecz przyniosły również wyraźny skok wydajności układów napędowych.",
+      "Najbardziej widoczną zmianą we wnętrzu odświeżonego Modelu 3 jest nowy, centralny ekran dotykowy o przekątnej 16 cali, który zastąpił stosowaną dotąd 15-calową jednostkę.",
+      "Zmiany w obszarze dynamiki jazdy są równie imponujące.",
+      "Model 3 Premium AWD skrócił czas przyspieszenia od 0 do 60 mph (ok.",
+      "96 km/h) z 4,2 do zaledwie 3,8 sekundy.",
+      "Tak wysoka wydajność znacząco podnosi atrakcyjność wersji z napędem na wszystkie koła i mocno zmniejsza różnicę do droższej wersji Performance (czas 0 do 100 km/h to 3,1 s).",
+      "Jednak aby zachować wyraźny podział w gamie, Tesla zadbała również o odpowiedni upgrade flagowej wersji Performance.",
+      "Jej zasięg według normy EPA wzrósł z 309 do 316 mil (ok."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Canal+ Premium – pierwszy polski płatny kanał telewizyjny. Rozpoczął oficjalnie nadawanie 21 marca 1995, choć wcześniej 2 grudnia 1994 rozpoczęto emisję pierwszych programów z Paryża za pośrednictwem satelity Eutelsat."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Canal+ Premium",
+     "url": "https://pl.wikipedia.org/wiki/Canal%2B_Premium"
+    }
+   ],
+   "dlaczego_to_ważne": "Wyświetlacz trafił do wszystkich wersji wyposażenia, w tym do podstawowego wariantu RWD, nie wpływając przy tym na cenę końcową pojazdu.",
+   "liczby": [
+    "16",
+    "15",
+    "60",
+    "96 km/h",
+    "4,2",
+    "3,8"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Canal+ Premium",
+    "opis": "polskojęzyczna stacja telewizyjna",
+    "tekst": "Canal+ Premium – pierwszy polski płatny kanał telewizyjny. Rozpoczął oficjalnie nadawanie 21 marca 1995, choć wcześniej 2 grudnia 1994 rozpoczęto emisję pierwszych programów z Paryża za pośrednictwem satelity Eutelsat.",
+    "url": "https://pl.wikipedia.org/wiki/Canal%2B_Premium",
+    "język": "pl"
+   },
+   "tagi": [
+    "Performance",
+    "Premium",
+    "Modelu",
+    "Tesla"
+   ],
+   "emotki": [
+    "📈"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Antyweb",
+     "tytuł": "Tesla wprowadza poprawki do Modeli 3 i Y. Większy ekran i zasięg",
+     "url": "https://antyweb.pl/tesla-wprowadza-poprawki-do-modeli-3-i-y-wiekszy-ekran-i-zasieg"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 2.676,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 0.9,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.388,
+     "treściwość": 0.188,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "fizyka",
+    "nazwa": "Fizyka",
+    "emoji": "⚛️",
+    "opis": "cząstki, materia, energia, kwanty — świat na najgłębszym poziomie"
+   },
+   "nagłówek": "Odczytywanie ukrytej topologii w świetle, nawet gdy energia wycieka",
+   "lead": "Kiedy wyjaśniam topologię uczniom, zaczynam od węzła w linie. Możesz go rozciągnąć, przekręcić lub potrząsnąć, ale węzeł pozostaje, dopóki nie przetniesz liny.",
+   "język_źródła": "en",
+   "opublikowano": "2026-10-03T17:40:01+00:00",
+   "źródło": {
+    "nazwa": "Phys.org",
+    "url": "https://phys.org/news/2026-10-hidden-topology-energy-leaks.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/reading-hidden-topolog.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Fizycy odkryli, że niektóre materiały i urządzenia mają podobne „węzły” w sposobie, w jaki poruszają się przez nie fale.",
+      "Są to właściwości topologiczne, oznaczone liczbami całkowitymi, które nie zmieniają się przy małych niedoskonałościach.",
+      "Ta odporność jest powodem, dla którego topologia stała się jedną z głównych idei współczesnej fizyki.",
+      "Obiecuje elektronikę, fotonikę i urządzenia kwantowe, które tolerują defekty i hałas.",
+      "Te liczby topologiczne żyją w tym, co fizycy nazywają przestrzenią pędu.",
+      "Jest to abstrakcyjna przestrzeń, która opisuje, jak porusza się fala, a nie gdzie się znajduje.",
+      "To działa, ale to trochę jak ustalenie, czy lina jest zawiązana, patrząc tylko na jej końce.",
+      "Problem staje się jeszcze trudniejszy w układach „nieheermickich”, które tracą energię na rzecz otoczenia.",
+      "Każde prawdziwe urządzenie jest takie, a stratne systemy okazują się gościć jedne z najbogatszych i najdziwniejszych fizyk."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Fotonika jest gałęzią optyki, która obejmuje stosowanie generowania, wykrywania i manipulowania światłem w postaci fotonów poprzez emisję, transmisję, modulację, przetwarzanie sygnału, przełączanie, wzmacnianie i wykrywanie. Chociaż fotonika jest terminem powszechnie stosowanym, nie ma powszechnej zgody co do jasnej definicji tego terminu ani co do różnicy między fotoniką a dziedzinami pokrewnymi, takimi jak optyka."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Photonics",
+     "url": "https://en.wikipedia.org/wiki/Photonics"
+    }
+   ],
+   "dlaczego_to_ważne": "Zamiast tego wnioskujemy topologię z jej konsekwencji, takich jak specjalne stany pojawiające się na krawędziach starannie wytworzonej próbki.",
+   "liczby": [
+    "1.02",
+    "10.1103",
+    "64",
+    "2609.38352"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Photonics",
+    "opis": "Technical applications of optics",
+    "tekst": "Photonics is a branch of optics that involves the application of generation, detection, and manipulation of light in the form of photons through emission, transmission, modulation, signal processing, switching, amplification, and sensing. Even though photonics is a commonly used term, there is no widespread agreement on a clear definition of the term or on the difference between photonics and related fields, such as optics.",
+    "url": "https://en.wikipedia.org/wiki/Photonics",
+    "język": "en"
+   },
+   "tagi": [
+    "Technology",
+    "Royal Institute",
+    "Physical Review Letters",
+    "Quantum Nano Photonics"
+   ],
+   "emotki": [
+    "💻"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org",
+     "tytuł": "Reading hidden topology in light, even when energy leaks away",
+     "url": "https://phys.org/news/2026-10-hidden-topology-energy-leaks.html"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 2.941,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.2,
+     "eksponowanie": 0.72,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.171,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Reading hidden topology in light, even when energy leaks away",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "fizyka",
+    "nazwa": "Fizyka",
+    "emoji": "⚛️",
+    "opis": "cząstki, materia, energia, kwanty — świat na najgłębszym poziomie"
+   },
+   "nagłówek": "Olbrzymie fluktuacje skupionego światła ujawniają ukryte korelacje w materiałach nieprzezroczystych",
+   "lead": "Kiedy światło przemieszcza się przez silnie rozpraszający się materiał, taki jak tkanka biologiczna lub inne nieuporządkowane nieprzezroczyste ośrodki, podąża wieloma różnymi ścieżkami i tworzy pozornie przypadkowy wzór plamki. Kształtowanie fal umożliwia kontrolowanie tych złożonych zakłóceń i skupianie światła za pomocą takich materiałów.",
+   "język_źródła": "en",
+   "opublikowano": "2026-10-04T12:00:01+00:00",
+   "źródło": {
+    "nazwa": "Phys.org",
+    "url": "https://phys.org/news/2026-09-giant-fluctuations-focused-reveal-hidden.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/giant-fluctuations-of-1.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Powodzenie tego procesu ogniskowania zwykle charakteryzuje się współczynnikiem wzmocnienia - miarą tego, o ile jaśniejsze staje się zoptymalizowane ognisko w porównaniu z rozproszonym tłem.",
+      "Chociaż powtarzalne wzmocnienie jest niezbędne w zastosowaniach, znacznie mniej uwagi poświęcono temu, w jaki sposób współczynnik wzmocnienia zmienia się z jednej realizacji lub pozycji docelowej na inną.",
+      "W badaniu opublikowanym w Nature Communications , badania prowadzone przez dr Hasana Yilmaza, adiunkta na Wydziale Inżynierii Elektrycznej i Komputerowej w Szkole Nauki i Inżynierii Uniwersytetu Saint Louis (SSE), we współpracy z profesorem Grégory Schehrem z francuskiego Narodowego Centrum Badań Naukowych (CNRS) i Sorbonne Université we Francji, ujawniają, że wahania te zawierają informacje o samym ośrodku rozpraszającym.",
+      "Łącząc eksperymenty optyczne, symulacje numeryczne i teorię macierzy losowej, badacze odkrywają gigantyczne fluktuacje współczynnika wzmocnienia wytwarzane przez mezoskopowe korelacje dalekiego zasięgu.",
+      "Odkrycia określają współczynnik wzmocnienia nie tylko jako miarę wydajności ogniskowania, ale także jako fizyczną i statystyczną obserwowalną, której wahania zapewniają prostą i eksperymentalnie dostępną sondę podstawowych korelacji w złożonych ośrodkach rozpraszających.",
+      "- Możesz myśleć o złożonym materiale rozpraszającym jako labiryncie dla światła - powiedział Yilmaz.",
+      "„W naszym eksperymencie labirynt ten jest tworzony przez warstwę nanocząstek tlenku cynku, podobnych do cząstek, które sprawiają, że farba wygląda na białą.",
+      "„Im silniejsze rozproszenie lub im grubszy materiał, tym więcej światła wędruje przez ten labirynt, zanim ucieknie.",
+      "Te gigantyczne wahania niosą ze sobą odcisk palca tej podróży, pozwalając nam dowiedzieć się o samym materiale ze sposobu, w jaki waha się skupione światło.„ Współpraca łączy wiedzę Yilmaz w zakresie kształtowania czoła fali i złożonej fotoniki z wiedzą Schehra w zakresie statystyki ekstremalnych wartości, mechaniki statystycznej i nieuporządkowanych systemów."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Nature Communications to recenzowane, ogólnodostępne czasopismo naukowe wydawane przez Nature Portfolio od 2010 roku. Jest to interdyscyplinarne czasopismo, które obejmuje nauki przyrodnicze, w tym fizykę, chemię, nauki o Ziemi, medycynę i biologię. Czasopismo posiada redakcje w Londynie, Berlinie, Nowym Jorku i Szanghaju."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Nature Communications",
+     "url": "https://en.wikipedia.org/wiki/Nature_Communications"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "100,000",
+    "200",
+    "10.1038",
+    "026",
+    "77933"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Nature Communications",
+    "opis": "Scientific journal",
+    "tekst": "Nature Communications is a peer-reviewed, open access, scientific journal published by Nature Portfolio since 2010. It is a multidisciplinary journal that covers the natural sciences, including physics, chemistry, earth sciences, medicine, and biology. The journal has editorial offices in London, Berlin, New York City, and Shanghai.",
+    "url": "https://en.wikipedia.org/wiki/Nature_Communications",
+    "język": "en"
+   },
+   "tagi": [
+    "Nature Communications",
+    "Yilmaz",
+    "Nature Communications BSc Life Sciences",
+    "Saint Louis University's School"
+   ],
+   "emotki": [
+    "🔬"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org",
+     "tytuł": "Giant fluctuations of focused light reveal hidden correlations in opaque materials",
+     "url": "https://phys.org/news/2026-09-giant-fluctuations-focused-reveal-hidden.html"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 2.8,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.2,
+     "eksponowanie": 0.81,
+     "słowa_kluczowe": 0.0,
+     "świeżość": 0.4,
+     "treściwość": 0.39,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Giant fluctuations of focused light reveal hidden correlations in opaque materials",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "astronomia",
+    "nazwa": "Astronomia",
+    "emoji": "🔭",
+    "opis": "kosmos, misje, teleskopy i to, co widać nad głową"
+   },
+   "nagłówek": "Niebo w październiku 2026 - Mars w Żłóbku",
+   "lead": "Skończyło się lato, a zaczął się jesienny \"szał niebieskich ciał\"! Zaczynamy od Saturna, którego opozycja wypada na początku października.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-04T20:24:11+00:00",
+   "źródło": {
+    "nazwa": "Urania",
+    "url": "https://www.urania.edu.pl/wiadomosci/niebo-w-pazdzierniku-2026-mars-w-zlobku",
+    "domena": "urania.edu.pl"
+   },
+   "obraz": null,
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Jest on zarazem świetną wskazówką dla odnalezienia Neptuna - najdalszej planety Układu Słonecznego.",
+      "By ją zobaczyć, potrzebna jest lornetka lub teleskop.",
+      "Sprzęt optyczny przyda się też do ujrzenia najjaśniejszej planetoidy na ziemskim niebie - Westy.",
+      "Za to gołym okiem zobaczymy prawdziwy hit: wędrówkę Marsa na tle gwiezdnego Żłóbka - tego nie wolno przegapić!",
+      "Z pomocą śpieszy nasz filmowy kalendarz astronomiczny - polecamy."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Mars – czwarta od Słońca planeta Układu Słonecznego. Krąży między orbitą Ziemi a pasem planetoid dzielącym go od orbity Jowisza. Planeta została nazwana od imienia rzymskiego boga wojny – Marsa, ze względu na barwę, która przy obserwacji z Ziemi wydaje się rdzawo-czerwona i kojarzyła się starożytnym Rzymianom z pożogą wojenną. Odcień ten bierze się od tlenków żelaza pokrywających powierzchnię. Mars jest planetą wewnętrzną z cienką atmosferą, o powierzchni usianej kraterami uderzeniowymi, podobnie jak powierzchnia Księżyca i wielu innych ciał Układu Słonecznego. Powierzchnia wykazuje formy podobne do ziemskich: wulkany, doliny, kaniony, pustynie i polarne czapy lodowe. Okres obrotu wokół własnej osi jest niewiele dłuższy niż ziemski i wynosi 24,6229 godziny. Na Marsie znajduje się najwyższe wzniesienie w Układzie Słonecznym – Olympus Mons i największy kanion – Valles Marineris. Gładki…"
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Mars",
+     "url": "https://pl.wikipedia.org/wiki/Mars"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Mars",
+    "opis": "czwarta od Słońca planeta Układu Słonecznego",
+    "tekst": "Mars – czwarta od Słońca planeta Układu Słonecznego. Krąży między orbitą Ziemi a pasem planetoid dzielącym go od orbity Jowisza. Planeta została nazwana od imienia rzymskiego boga wojny – Marsa, ze względu na barwę, która przy obserwacji z Ziemi wydaje się rdzawo-czerwona i kojarzyła się starożytnym Rzymianom z pożogą wojenną. Odcień ten bierze się od tlenków żelaza pokrywających powierzchnię. Mars jest planetą wewnętrzną z cienką atmosferą, o powierzchni usianej kraterami uderzeniowymi, podobnie jak powierzchnia Księżyca i wielu innych ciał Układu Słonecznego. Powierzchnia wykazuje formy podobne do ziemskich: wulkany, doliny, kaniony, pustynie i polarne czapy lodowe. Okres obrotu wokół własnej osi jest niewiele dłuższy niż ziemski i wynosi 24,6229 godziny. Na Marsie znajduje się najwyższe wzniesienie w Układzie Słonecznym – Olympus Mons i największy kanion – Valles Marineris. Gładki…",
+    "url": "https://pl.wikipedia.org/wiki/Mars",
+    "język": "pl"
+   },
+   "tagi": [
+    "Układu Słonecznego",
+    "Żłóbku Skończyło",
+    "Saturna",
+    "Neptuna"
+   ],
+   "emotki": [
+    "🪐"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Urania",
+     "tytuł": "Niebo w październiku 2026 - Mars w Żłóbku",
+     "url": "https://www.urania.edu.pl/wiadomosci/niebo-w-pazdzierniku-2026-mars-w-zlobku"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 4.775,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.15,
+     "eksponowanie": 0.72,
+     "słowa_kluczowe": 1.4,
+     "świeżość": 0.505,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "astronomia",
+    "nazwa": "Astronomia",
+    "emoji": "🔭",
+    "opis": "kosmos, misje, teleskopy i to, co widać nad głową"
+   },
+   "nagłówek": "Niebo dzisiaj w niedzielę, 4 października: Saturn dociera do opozycji",
+   "lead": "Szukasz wydarzenia na niebie w tym tygodniu? Sprawdź naszą pełną kolumnę „Niebo w tym tygodniu”.",
+   "język_źródła": "en",
+   "opublikowano": "2026-10-04T08:00:00+00:00",
+   "źródło": {
+    "nazwa": "Astronomy Magazine",
+    "url": "https://www.astronomy.com/observing/the-sky-today-sunday-october-4-2026/",
+    "domena": "astronomy.com"
+   },
+   "obraz": null,
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "3 października: Dione tranzytuje Saturna Dziś wieczorem wracamy na Saturna z planetą jako główną atrakcją, gdy otoczony pierścieniami świat dociera dziś do opozycji O 8 RANO.",
+      "Wschodzący o zachodzie i zachodzący o wschodzie słońca, jest widoczny przez całą noc w Kontynuuj czytanie \"Niebo dzisiaj w niedzielę, 4 października: Saturn osiąga opozycję\". Post Niebo dzisiaj w niedzielę, 4 października: Saturn osiąga opozycję pojawił się jako pierwszy w Astronomy Magazine ."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Ziemia przelatuje między Słońcem a Saturnem 4 października 2026 roku.",
+      "Podczas opozycji w 2026 roku Saturn jest oddalony o około 784 miliony mil.",
+      "Gwiazdozbiór przy opozycji : Saturn będzie przed Wielorybem Wielorybem Wielorybem podczas opozycji w 2026 roku.",
+      "W swoim największym, Saturn pojawi się przez teleskopy w odległości 19,7 sekundy kątowej.",
+      "Obrót pierścienia przy opozycji : Przeszliśmy przez płaszczyznę pierścieni Saturna w marcu 2025 roku."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "4, 2026",
+    "12",
+    "0.3",
+    "784 million",
+    "1.26 billion",
+    "8.43"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Saturn",
+    "Sunday October",
+    "Sky Today",
+    "Astronomy Magazine"
+   ],
+   "emotki": [
+    "🪐"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Astronomy Magazine",
+     "tytuł": "The Sky Today on Sunday, October 4: Saturn reaches opposition",
+     "url": "https://www.astronomy.com/observing/the-sky-today-sunday-october-4-2026/"
+    },
+    {
+     "nazwa": "EarthSky",
+     "tytuł": "We fly between the sun and Saturn. At opposition today",
+     "url": "https://earthsky.org/astronomy-essentials/saturn-at-opposition-closest-brightest-best/"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 6.041,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.193,
+     "eksponowanie": 1.35,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.398,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "The Sky Today on Sunday, October 4: Saturn reaches opposition",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "geografia",
+    "nazwa": "Geografia",
+    "emoji": "🗺️",
+    "opis": "Ziemia, klimat, oceany, wulkany, mapy i granice"
+   },
+   "nagłówek": "Powiat tatrzański ogłosił przetarg na aktualizację bazy danych EGiB",
+   "lead": "Do 2 listopada br. można składać oferty w przetargu Starostwa Powiatowego w Zakopanem na aktualizację bazy danych ewidencji gruntów i budynków wraz z przetworzeniem hybrydowej mapy ewidencyjnej do postaci wektorowej dla 4 obrębów ewidencyjnych na terenie powiatu tatrzańskiego. Przedmiotem zamówienia są m.in…",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-05T00:00:00+00:00",
+   "źródło": {
+    "nazwa": "Geoforum",
+    "url": "https://geoforum.pl/news/37395/powiat-tatrzanski-oglosil-przetarg-na-aktualizacje-bazy-danych-egib",
+    "domena": "geoforum.pl"
+   },
+   "obraz": null,
+   "sekcje": [],
+   "dlaczego_to_ważne": "",
+   "liczby": [],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "EGiB",
+    "Starostwa Powiatowego",
+    "Zakopanem"
+   ],
+   "emotki": [],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Geoforum",
+     "tytuł": "Powiat tatrzański ogłosił przetarg na aktualizację bazy danych EGiB",
+     "url": "https://geoforum.pl/news/37395/powiat-tatrzanski-oglosil-przetarg-na-aktualizacje-bazy-danych-egib"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.62,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.0,
+     "eksponowanie": 0.72,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.55,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "geografia",
+    "nazwa": "Geografia",
+    "emoji": "🗺️",
+    "opis": "Ziemia, klimat, oceany, wulkany, mapy i granice"
+   },
+   "nagłówek": "Zagrożenie klimatyczne może czaić się pod ostatnią wielką nieznaną Antarktydą",
+   "lead": "Region Antarktydy o największym potencjale do przekształcania świata przyrody i społeczeństwa ludzkiego jest również najmniej naukowo rozumiany i badany. Nowy globalny artykuł przeglądowy opublikowany w Nature Reviews Earth & Environment wzywa do skoordynowanej globalnej kampanii mającej na celu zbadanie Wilkes na Antarktydzie Wschodniej…",
+   "język_źródła": "en",
+   "opublikowano": "2026-10-04T23:00:01+00:00",
+   "źródło": {
+    "nazwa": "Phys.org Earth",
+    "url": "https://phys.org/news/2026-09-climate-threat-lurk-beneath-antarctica.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/international-scientis.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Jeden z najważniejszych regionów na Ziemi do przewidywania przyszłego wzrostu poziomu morza, zawiera wystarczającą ilość lodu, aby podnieść globalny średni poziom morza o około 3 do 4 metrów (10–13 stóp).",
+      "Przegląd, prowadzony przez Matta Kinga, profesora na Uniwersytecie w Tasmanii i głównego badacza w Australijskim Centrum Doskonałości w Nauce o Antarktyce, syntetyzuje odkrycia z geologii, oceanografii, nauki o klimacie, obserwacji satelitarnych i modelowania pokrywy lodowej, aby ocenić, co naukowcy wiedzą, a czego nie wiedzą o rozległym basenie wypełnionym lodem.",
+      "W przeglądzie stwierdzono, że poważne luki w obserwacjach oznaczają, że naukowcy nadal nie mogą z pewnością przewidzieć, jak szybko mogą nastąpić zmiany lub jakie progi klimatyczne mogą spowodować wycofanie się na dużą skalę.",
+      "„Basen Podlodowcowy Wilkesa jest prawdopodobnie ostatnim niezbadanym miejscem na Antarktydzie” - powiedział King.",
+      "\"Żaden statek nigdy nie znajdował się w promieniu 150 kilometrów (93 mil) od czoła jednego z kluczowych lodowców, lodowca Cooka.",
+      "Nie ma danych do mapowania dna morskiego in situ, a mamy bardzo ograniczone informacje na temat warunków oceanicznych, które mogą napędzać przyszłe topnienie.\" Pomimo tych poważnych luk w wiedzy, dowody z zapisów geologicznych sugerują, że dorzecze, położone w dużej mierze na Australijskim Terytorium Antarktycznym, uległo znacznemu wycofaniu w ostatnich ciepłych okresach , co rodzi pytania o to, jak może reagować na przyszłe zmiany klimatyczne.",
+      "„Dowody z minionych ciepłych okresów wystarczą, aby wywołać alarm, że jest to region, który musimy zrozumieć znacznie lepiej, ale trudno jest znaleźć żywego naukowca, który tam był” - powiedział King.",
+      "„Jeśli będziemy w stanie lepiej zrozumieć ten region i jego trajektorię, będziemy lepiej przygotowani na przyszły wzrost poziomu morza, wpływ klimatu i konsekwencje dla społeczności przybrzeżnych i wrażliwej infrastruktury w Australii, na Pacyfiku i na całym świecie” - powiedział King.",
+      "DOI: 10.1038/s43017-026-00827-6 Informacje o czasopiśmie: Nature Reviews Earth & Environment BSc Life Sciences & Ecology."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Antarktyda jest najdalej na południe wysuniętym i najsłabiej zaludnionym kontynentem Ziemi. Położony prawie w całości na południe od koła antarktycznego i otoczony Oceanem Południowym, zawiera geograficzny biegun południowy. Antarktyda jest piątym co do wielkości kontynentem, około 40% większym od Europy, o powierzchni 14 200 000 km2. Większość Antarktydy pokryta jest pokrywą lodową Antarktydy, o średniej grubości 1,9 km (1,2 mili)."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Antarctica",
+     "url": "https://en.wikipedia.org/wiki/Antarctica"
+    }
+   ],
+   "dlaczego_to_ważne": "Przegląd był współtworzony przez naukowców z 14 krajów i wzywa do pilnej międzynarodowej reakcji w celu zmapowania regionu, poprawy obserwacji oceanów i pokrywy lodowej oraz zmniejszenia niepewności co do przyszłego wpływu na klimat i poziom morza.",
+   "liczby": [
+    "10",
+    "13",
+    "150",
+    "93",
+    "14",
+    "026"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Antarctica",
+    "opis": "Earth's southernmost continent",
+    "tekst": "Antarctica is Earth's southernmost and least-populated continent. Situated almost entirely south of the Antarctic Circle and surrounded by the Southern Ocean, it contains the geographic South Pole. Antarctica is the fifth-largest continent, being about 40% larger than Europe, and has an area of 14,200,000 km2 (5,500,000 sq mi). Most of Antarctica is covered by the Antarctic ice sheet, with an average thickness of 1.9 km (1.2 mi).",
+    "url": "https://en.wikipedia.org/wiki/Antarctica",
+    "język": "en"
+   },
+   "tagi": [
+    "Nature Reviews Earth",
+    "Environment",
+    "King",
+    "Wilkes Subglacial Basin Ice Sheet East Antarctica Nature Reviews Earth"
+   ],
+   "emotki": [
+    "🌊"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org Earth",
+     "tytuł": "A climate threat may lurk beneath Antarctica's last great unknown",
+     "url": "https://phys.org/news/2026-09-climate-threat-lurk-beneath-antarctica.html"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.752,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.15,
+     "eksponowanie": 0.81,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.538,
+     "treściwość": 0.204,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "A climate threat may lurk beneath Antarctica's last great unknown",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "popkultura",
+    "nazwa": "Popkultura",
+    "emoji": "🎬",
+    "opis": "film, seriale, muzyka, gry i to, o czym mówi internet"
+   },
+   "nagłówek": "Wielcy reżyserzy stają w obronie Iñárritu i jego filmu \"Digger\"",
+   "lead": "Do amerykańskich kin trafił już nowy film Alejandra G. Po mieszanych recenzjach przyszedł czas na werdykt widzów.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-04T09:22:00+00:00",
+   "źródło": {
+    "nazwa": "Filmweb",
+    "url": "https://www.filmweb.pl/news/Wielcy+re%C5%BCyserzy+staj%C4%85+w+obronie+I%C3%B1%C3%A1rritu+i+jego+filmu+%22Digger%22-168922",
+    "domena": "filmweb.pl"
+   },
+   "obraz": "https://fwcdn.pl/nph/867323/2026/77611_1.16.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Dane box office'u są brutalne. \" Digger \" omijany jest przez widzów szerokim"
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Alejandro González Iñárritu – meksykański reżyser, scenarzysta i producent filmowy. Od 2014 roku występuje jako Alejandro G. Iñárritu. W 2007 roku za film Babel Iñárritu jako pierwszy meksykański reżyser został nominowany do Oscara za najlepszą reżyserię, z kolei osiem lat później na 87. ceremonii rozdania Oscarów za film Birdman otrzymał trzy statuetki – dla najlepszego filmu, najlepszego reżysera i najlepszego scenariusza oryginalnego."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Alejandro González Iñárritu",
+     "url": "https://pl.wikipedia.org/wiki/Alejandro_Gonz%C3%A1lez_I%C3%B1%C3%A1rritu"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "20",
+    "150",
+    "100",
+    "12",
+    "74",
+    "32.6"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Alejandro González Iñárritu",
+    "opis": "reżyser meksykański",
+    "tekst": "Alejandro González Iñárritu – meksykański reżyser, scenarzysta i producent filmowy. Od 2014 roku występuje jako Alejandro G. Iñárritu. W 2007 roku za film Babel Iñárritu jako pierwszy meksykański reżyser został nominowany do Oscara za najlepszą reżyserię, z kolei osiem lat później na 87. ceremonii rozdania Oscarów za film Birdman otrzymał trzy statuetki – dla najlepszego filmu, najlepszego reżysera i najlepszego scenariusza oryginalnego.",
+    "url": "https://pl.wikipedia.org/wiki/Alejandro_Gonz%C3%A1lez_I%C3%B1%C3%A1rritu",
+    "język": "pl"
+   },
+   "tagi": [
+    "Digger",
+    "Alejandra",
+    "Iñárritu"
+   ],
+   "emotki": [
+    "🎬"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Filmweb",
+     "tytuł": "Wielcy reżyserzy stają w obronie Iñárritu i jego filmu \"Digger\"",
+     "url": "https://www.filmweb.pl/news/Wielcy+re%C5%BCyserzy+staj%C4%85+w+obronie+I%C3%B1%C3%A1rritu+i+jego+filmu+%22Digger%22-168922"
+    },
+    {
+     "nazwa": "The Guardian Film",
+     "tytuł": "Digger may lose $150m after Tom Cruise film bombs at the box office",
+     "url": "https://www.theguardian.com/film/2026/oct/05/digger-may-lose-150m-after-tom-cruise-film-bombs-at-the-box-office"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 6.086,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.315,
+     "eksponowanie": 0.63,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.541,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "popkultura",
+    "nazwa": "Popkultura",
+    "emoji": "🎬",
+    "opis": "film, seriale, muzyka, gry i to, o czym mówi internet"
+   },
+   "nagłówek": "Amerykanie mają swoją \"Lalkę\"? Recenzja \"Na wschód od Edenu\"",
+   "lead": "Na Netfliksie możecie już oglądać \" Na wschód od Edenu \" – nową adaptację słynnej powieści Johna Steinbecka . Przed jakimi wyzwaniami stanęli twórcy?",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-04T11:37:00+00:00",
+   "źródło": {
+    "nazwa": "Filmweb",
+    "url": "https://www.filmweb.pl/news/%22Na+wsch%C3%B3d+od+Edenu%22%3A+Recenzujemy+serial+Netfliksa.+Wywo%C5%82a+dyskusj%C4%99+jak+%22Lalka%22-168926",
+    "domena": "filmweb.pl"
+   },
+   "obraz": "https://fwcdn.pl/nph/2025458/2026/77620_1.16.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Elia Kazan , adaptując w latach 50. powieść Johna Steinbecka , miał pełną świadomość swoich ograniczeń."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Na wschód od Edenu – utwór amerykańskiego noblisty Johna Steinbecka, opublikowany po raz pierwszy we wrześniu 1952 roku, dziesięć lat przed tym, jak Steinbeck otrzymał Literacką Nagrodę Nobla."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Na wschód od Edenu",
+     "url": "https://pl.wikipedia.org/wiki/Na_wsch%C3%B3d_od_Edenu"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "50",
+    "30",
+    "90"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Filmweb",
+     "ujęcie": "Po pierwsze, kodeks Hayesa.",
+     "url": "https://www.filmweb.pl/reviews/recenzja-serialu-Na+wsch%C3%B3d+od+Edenu-27703"
+    }
+   ],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Na wschód od Edenu",
+    "opis": "saga rodzinna Johna Steinbecka (1952)",
+    "tekst": "Na wschód od Edenu – utwór amerykańskiego noblisty Johna Steinbecka, opublikowany po raz pierwszy we wrześniu 1952 roku, dziesięć lat przed tym, jak Steinbeck otrzymał Literacką Nagrodę Nobla.",
+    "url": "https://pl.wikipedia.org/wiki/Na_wsch%C3%B3d_od_Edenu",
+    "język": "pl"
+   },
+   "tagi": [
+    "Edenu",
+    "Johna Steinbecka",
+    "Netfliksie",
+    "Lalkę"
+   ],
+   "emotki": [
+    "📖"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Filmweb",
+     "tytuł": "Amerykanie mają swoją \"Lalkę\"? Recenzja \"Na wschód od Edenu\"",
+     "url": "https://www.filmweb.pl/news/%22Na+wsch%C3%B3d+od+Edenu%22%3A+Recenzujemy+serial+Netfliksa.+Wywo%C5%82a+dyskusj%C4%99+jak+%22Lalka%22-168926"
+    },
+    {
+     "nazwa": "Filmweb",
+     "tytuł": "Księga Lilith - Recenzja filmu Na wschód od Edenu (2 026)",
+     "url": "https://www.filmweb.pl/reviews/recenzja-serialu-Na+wsch%C3%B3d+od+Edenu-27703"
+    },
+    {
+     "nazwa": "The Guardian Music",
+     "tytuł": "The Undertones review – silver-haired fans get Teenage Kicks once more",
+     "url": "https://www.theguardian.com/music/2026/oct/04/the-undertones-review-corn-exchange-edinburgh-derry"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.795,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.423,
+     "eksponowanie": 0.72,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.402,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  }
+ ],
+ "braki": [],
+ "statystyki": {
+  "kanały_ok": 71,
+  "kanały_błędne": 1,
+  "znaki_tłumaczone": 11137,
+  "niedziałające_kanały": [
+   {
+    "url": "https://earthobservatory.nasa.gov/feeds/earth-observatory.rss",
+    "powód": "brak wpisów / nieznany format"
+   }
+  ],
+  "działy": 18,
+  "artykuły_w_oknie": 36
+ }
+}

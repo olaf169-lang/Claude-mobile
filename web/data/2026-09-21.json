@@ -1,0 +1,1712 @@
+{
+ "wersja": "1.0.0",
+ "wydanie": "2026-09-21",
+ "dotyczy_dnia": "2026-09-20",
+ "wygenerowano": "2026-09-21T11:46:46+00:00",
+ "strefa": "Europe/Warsaw",
+ "tryb": "ekstrakcyjny",
+ "demo": false,
+ "pozycje": [
+  {
+   "dział": {
+    "id": "polska",
+    "nazwa": "Polska",
+    "emoji": "🇵🇱",
+    "opis": "polityka, gospodarka, handel, sprawy krajowe"
+   },
+   "nagłówek": "Groźby wobec premiera w sieci. Policja zatrzymała 56-latka",
+   "lead": "Policjanci z Przemyśla zatrzymali 56-letniego mężczyznę, który w piątek opublikował w mediach społecznościowych film, w którym groził premierowi Donaldowi Tuskowi. Jak poinformowała oficer prasowa Komendy Miejskiej Policji w Przemyślu podkom.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-20T12:42:00+00:00",
+   "źródło": {
+    "nazwa": "RMF24",
+    "url": "https://www.rmf24.pl/regiony/rzeszow/news-grozby-wobec-premiera-w-sieci-policja-zatrzymala-56-latka,nIdn,1018434",
+    "domena": "rmf24.pl"
+   },
+   "obraz": "https://rmf.rmffm.pl/news/attachments/ce/08/zdjecie-ilustracyjne-636x421-ce08fc39.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Karolina Kowalik, z zatrzymanym „prowadzone są dalsze czynności”.",
+      "Do zatrzymania doszło w sobotę, dzień po publikacji nagrania.",
+      "Funkcjonariusze zabezpieczyli zarówno materiał wideo, jak i sprzęt elektroniczny należący do podejrzanego .",
+      "Obecnie śledczy analizują dowody, które mają posłużyć do sformułowania zarzutów wobec 56-latka.",
+      "Zarzuty mają zostać przedstawione już w poniedziałek.",
+      "Policja stanowczo podkreśla, że publikowanie w internecie treści naruszających prawo nie zapewnia anonimowości.",
+      "„W sieci nikt nie jest bezkarny.",
+      "Policjanci reagują na takie przypadki i podejmują zdecydowane działania zmierzające do ustalenia autorów tego typu materiałów oraz pociągnięcia ich do odpowiedzialności zgodnie z obowiązującymi przepisami” – napisali funkcjonariusze na platformie X."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "56-letni mieszkaniec Przemyśla został zatrzymany przez podkarpackich policjantów po tym, jak w mediach społecznościowych opublikował film z groźbami wobec premiera Donalda Tuska.",
+      "Policjantka dodała, że mężczyzna w piątek opublikował film z groźbami wobec premiera na jednej z platform społecznościowych.",
+      "Policjanci zatrzymali 56-latka następnego dnia, w sobotę."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "56",
+    "52"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Interia Fakty",
+     "ujęcie": "Jak powiedziała PAP w niedzielę oficer prasowa Komendy Miejskiej Policji w Przemyślu podkom.",
+     "url": "https://wydarzenia.interia.pl/podkarpackie/news-grozby-wobec-premiera-tuska-akcja-sluzb-w-przemyslu,nId,23546293"
+    },
+    {
+     "źródło": "Gazeta.pl",
+     "ujęcie": "Mężczyzna w piątek opublikował film z groźbami wobec premiera Donalda Tuska na jednej z platform społecznościowych.",
+     "url": "https://wiadomosci.gazeta.pl/polityka/7,198012,33034315,grozil-tuskowi-zostal-zatrzymany-juz-nastepnego-dnia-w-sieci.html"
+    }
+   ],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Komendy Miejskiej Policji",
+    "Donaldowi Tuskowi",
+    "Policjanci",
+    "Przemyśla"
+   ],
+   "emotki": [
+    "🎬"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "RMF24",
+     "tytuł": "Groźby wobec premiera w sieci. Policja zatrzymała 56-latka",
+     "url": "https://www.rmf24.pl/regiony/rzeszow/news-grozby-wobec-premiera-w-sieci-policja-zatrzymala-56-latka,nIdn,1018434"
+    },
+    {
+     "nazwa": "Interia Fakty",
+     "tytuł": "Groźby wobec premiera Tuska. Akcja służb w Przemyślu",
+     "url": "https://wydarzenia.interia.pl/podkarpackie/news-grozby-wobec-premiera-tuska-akcja-sluzb-w-przemyslu,nId,23546293"
+    },
+    {
+     "nazwa": "Gazeta.pl",
+     "tytuł": "Groził Tuskowi, został zatrzymany już następnego dnia. \"W sieci nikt nie jest bezkarny\"",
+     "url": "https://wiadomosci.gazeta.pl/polityka/7,198012,33034315,grozil-tuskowi-zostal-zatrzymany-juz-nastepnego-dnia-w-sieci.html"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 6.799,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 1.45,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.419,
+     "treściwość": 0.28,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "polska",
+    "nazwa": "Polska",
+    "emoji": "🇵🇱",
+    "opis": "polityka, gospodarka, handel, sprawy krajowe"
+   },
+   "nagłówek": "Wybory w Rosji. Wrzuciła dodatkowe karty do urny. Wszystko nagrała kamera",
+   "lead": "Przedstawicielka komisji wyborczej w Rosji wrzuciła do urny dodatkowy plik kart, co nagrała kamera monitoringu. \"Wygląda na to, że prawdziwi wrogowie zasiadają w komisjach wyborczych\" - stwierdził deputowany do Dumy Państwowej Siergiej Kazankow.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-20T19:16:07+00:00",
+   "źródło": {
+    "nazwa": "Interia Fakty",
+    "url": "https://wydarzenia.interia.pl/zagranica/news-wybory-w-rosji-wrzucila-dodatkowe-karty-do-urny-wszystko-nag,nId,23546334",
+    "domena": "wydarzenia.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000NB3QO083U0GA2-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Jak dodał, sprawę zgłoszono do Komitetu Śledczego.",
+      "Nagranie opublikował na Telegramie deputowany do Dumy Państwowej z ramienia Partii Komunistycznej Federacji Rosyjskiej Siergiej Kazankow.",
+      "Jak dodał, do incydentu - zarejestrowanego przez kamerę monitoringu - doszło w lokalu wyborczym nr 343 w Azanowie w Republice Mari El.",
+      "\"Wykorzystując moment, w którym obserwatorzy wyszli z sali, członkini komisji wyborczej wrzuciła do urny dwa pliki kart do głosowania \" - napisał Kazankow, dodając, że widocznej na nagraniu kobiety nie powstrzymała nawet kamera transmitująca przebieg głosowania na żywo.",
+      "\"Wiele mówi się ostatnio o wrogach naszego kraju, którzy chcą zdyskredytować wybory.",
+      "Partia Komunistyczna Federacji Rosyjskiej ma domagać się \"pociągnięcia sprawców fałszerstwa do odpowiedzialności karnej\" .",
+      "Artykuły na podstawie których zgłoszono incydent, mówią o fałszowaniu wyników głosowania i nielegalnym wydaniu i otrzymaniu karty do głosowania.",
+      "Przewodnicząca Centralnej Komisji Wyborczej Ella Pamfiłowa w rozmowie z rosyjskim Interfaxem potwierdziła, że otrzymała informację o możliwym fałszowaniu głosów w tym lokalu.",
+      "W niedzielę wieczorem rosyjska Centralna Komisja Wyborcza podała, że sprawujące władzę ugrupowanie Jedna Rosja otrzymało 57,54 proc. głosów."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Według częściowych wyników partia władzy Jedna Rosja otrzymała 57,54 proc. głosów w krytykowanych przez ekspertów i zachodnich polityków wyborach do Dumy Państwowej, niższej izby rosyjskiego parlamentu - poinformowała w niedzielę Centralna Komisja Wyborcza.",
+      "20.55 (czasu moskiewskiego) wyniosła 56,66 proc.",
+      "Według badań exit poll państwowego ośrodka WCIOM i instytutu INSOMAR, do Dumy wejdą również lojalne wobec Kremla ugrupowania: Komunistyczna Partia Federacji Rosyjskiej (KPRF), Liberalno-Demokratyczna Partia Rosji (LDPR), Sprawiedliwa Rosja i Nowi Ludzie.",
+      "Wybory do 450-osobowej Dumy - pierwsze od agresji Rosji na Ukrainę na pełną skalę w lutym 2022 r. - rozpoczęły się już w piątek.",
+      "225 deputowanych wybrano w jednomandatowych okręgach wyborczych; druga połowa mandatów obsadzana jest z kolei w głosowaniu proporcjonalnym na federalne listy partii politycznych.",
+      "Lider Jabłoka Nikołaj Rybakow demonstracyjnie unieważnił swoją kartę do głosowania, wpisując na niej nazwę swojej partii oraz hasło \"Za pokojem\".",
+      "Wybory do Dumy odbyły się przy dużej, niemal 55-procentowej frekwencji - podała rosyjska Centralna Komisja Wyborcza."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "Grozi za to do pięciu lat pozbawienia wolności.",
+   "liczby": [
+    "343",
+    "57,54 proc.",
+    "15 km",
+    "20.55",
+    "56,66 proc.",
+    "49,82 proc."
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Gazeta.pl",
+     "ujęcie": "Według działającej przy prezydencie rady ds. praw człowieka wybory przebiegły \"niemal wzorowo\".",
+     "url": "https://wiadomosci.gazeta.pl/swiat/7,198075,33034491,wybory-w-rosji-kreml-mowi-o-rekordowej-frekwencji-i-niemal.html"
+    }
+   ],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Ukrainy",
+    "Komitetu Śledczego",
+    "Dumy Państwowej",
+    "Abchazji"
+   ],
+   "emotki": [
+    "🗳️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Fakty",
+     "tytuł": "Wybory w Rosji. Wrzuciła dodatkowe karty do urny. Wszystko nagrała kamera",
+     "url": "https://wydarzenia.interia.pl/zagranica/news-wybory-w-rosji-wrzucila-dodatkowe-karty-do-urny-wszystko-nag,nId,23546334"
+    },
+    {
+     "nazwa": "Gazeta.pl",
+     "tytuł": "Wybory w Rosji. Centralna Komisja Wyborcza podała wyniki. Partia Putina \"poprawiła\" wynik",
+     "url": "https://wiadomosci.gazeta.pl/swiat/7,198075,33034825,wybory-w-rosji-centralna-komisja-wyborcza-podala-wyniki-partia.html"
+    },
+    {
+     "nazwa": "Gazeta.pl",
+     "tytuł": "Wybory w Rosji. Kreml mówi o rekordowej frekwencji i \"niemal wzorowym\" przebiegu",
+     "url": "https://wiadomosci.gazeta.pl/swiat/7,198075,33034491,wybory-w-rosji-kreml-mowi-o-rekordowej-frekwencji-i-niemal.html"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 4.911,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.3,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.491,
+     "treściwość": 0.37,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "swiat",
+    "nazwa": "Świat",
+    "emoji": "🌍",
+    "opis": "polityka międzynarodowa, dyplomacja, handel globalny"
+   },
+   "nagłówek": "Nagły powrót Donalda Trumpa do Białego Domu. Departament Stanu wydał komunikat",
+   "lead": "Donald Trump, prezydent Stanów Zjednoczonych, niespodziewanie skrócił swój weekendowy pobyt w Camp David i w sobotni wieczór wrócił do Białego Domu . Administracja nie podała oficjalnego powodu tej decyzji, choć wcześniej zapowiadano, że prezydent pozostanie w prezydenckim ośrodku w Maryland do niedzieli.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-20T07:17:00+00:00",
+   "źródło": {
+    "nazwa": "RMF24 Świat",
+    "url": "https://www.rmf24.pl/fakty/swiat/news-nagly-powrot-donalda-trumpa-do-bialego-domu-departament-stan,nIdn,1018410",
+    "domena": "rmf24.pl"
+   },
+   "obraz": "https://rmf.rmffm.pl/news/attachments/fe/fe/donald-trump-zdj-636x421-fefea97e.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Według relacji dziennikarzy Trump wylądował w Waszyngtonie tuż przed godziną 20:00, a Biały Dom opublikował nagranie z jego powrotu.",
+      "Zmiana planów prezydenta zbiegła się w czasie z nową eskalacją konfliktu na Bliskim Wschodzie .",
+      "W sobotę koalicja pod wodzą Arabii Saudyjskiej poinformowała, że wspierani przez Iran rebelianci Huti z Jemenu wystrzelili pocisk balistyczny w kierunku Rijadu .",
+      "Koalicja, w której skład wchodzą m.in.",
+      "Zjednoczone Emiraty Arabskie, Egipt, Jordania, Kuwejt, Bahrajn, Sudan i Katar, zapewniła, że atak został udaremniony.",
+      "Jak przekazano, Huti próbowali również zaatakować infrastrukturę cywilną w porcie Janbu nad Morzem Czerwonym oraz w miastach Taif, Baish i Farasan.",
+      "Wszystkie te ataki miały zostać powstrzymane, choć nie podano szczegółów.",
+      "Rebelianci twierdzili, że ich celem były „wrażliwe obiekty” w Rijadzie oraz instalacje naftowe Aramco w Janbu, co miało spowodować „potężne pożary”.",
+      "Największa na świecie firma naftowa Aramco nie odniosła się do tych doniesień."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Zamach na Donalda Trumpa w Pensylwanii – usiłowanie zabójstwa 45. prezydenta Stanów Zjednoczonych oraz kandydata w kampanii prezydenckiej Donalda Trumpa, które miało miejsce 13 lipca 2024 roku w mieście Butler w stanie Pensylwania."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Zamach na Donalda Trumpa w Pensylwanii",
+     "url": "https://pl.wikipedia.org/wiki/Zamach_na_Donalda_Trumpa_w_Pensylwanii"
+    }
+   ],
+   "dlaczego_to_ważne": "Był to pierwszy taki atak na stolicę Arabii Saudyjskiej od czasu wznowienia walk z Huti.",
+   "liczby": [
+    "20",
+    "00"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Zamach na Donalda Trumpa w Pensylwanii",
+    "opis": "zamach na 45. prezydenta Stanów Zjednoczonych oraz kandydata w trwającej kampanii prezydenckiej Donalda Trumpa, który miał miejsce 13 lipca 2024 roku w mieście Butler w stanie Pensylwania",
+    "tekst": "Zamach na Donalda Trumpa w Pensylwanii – usiłowanie zabójstwa 45. prezydenta Stanów Zjednoczonych oraz kandydata w kampanii prezydenckiej Donalda Trumpa, które miało miejsce 13 lipca 2024 roku w mieście Butler w stanie Pensylwania.",
+    "url": "https://pl.wikipedia.org/wiki/Zamach_na_Donalda_Trumpa_w_Pensylwanii",
+    "język": "pl"
+   },
+   "tagi": [
+    "Bliskim Wschodzie",
+    "Iran",
+    "Huti",
+    "Arabii Saudyjskiej"
+   ],
+   "emotki": [
+    "🏛️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "RMF24 Świat",
+     "tytuł": "Nagły powrót Donalda Trumpa do Białego Domu. Departament Stanu wydał komunikat",
+     "url": "https://www.rmf24.pl/fakty/swiat/news-nagly-powrot-donalda-trumpa-do-bialego-domu-departament-stan,nIdn,1018410"
+    },
+    {
+     "nazwa": "BBC News",
+     "tytuł": "Burnham hails Greenland deal ahead of expected first Trump meeting",
+     "url": "https://www.bbc.co.uk/news/articles/c8207255rq5lo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian",
+     "tytuł": "Macron and Carney announce closer France-Canada ties amid Trump tensions",
+     "url": "https://www.theguardian.com/world/2026/sep/21/france-canada-relations-eu-europe-macron-carney"
+    },
+    {
+     "nazwa": "BBC Europe",
+     "tytuł": "Nato welcomes Greenland deal as Trump says it will give US 'permanent security control'",
+     "url": "https://www.bbc.co.uk/news/articles/c63d7lexyym1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "Deutsche Welle",
+     "tytuł": "Peter Thiel: Power, Palantir, and the antichrist",
+     "url": "https://www.dw.com/en/peter-thiel-power-palantir-and-the-antichrist/a-79313426?maca=en-rss-en-world-4025-rdf"
+    }
+   ],
+   "liczba_źródeł": 4,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 12.392,
+    "składowe": {
+     "potwierdzenia": 5.7,
+     "ranga_źródła": 2.018,
+     "eksponowanie": 1.71,
+     "słowa_kluczowe": 1.4,
+     "świeżość": 0.564,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "swiat",
+    "nazwa": "Świat",
+    "emoji": "🌍",
+    "opis": "polityka międzynarodowa, dyplomacja, handel globalny"
+   },
+   "nagłówek": "Zetrzeć z powierzchni ziemi, pozwolić „gnić” lub zawrzeć umowę. Trump ws. Iranu",
+   "lead": "Donald Trump nie wyklucza spotkania z prezydentem Iranu Masudem Pezeszkianem. Gospodarz Białego Domu stwierdził w rozmowie z telewizją Fox News, że „prawdopodobnie” byłby otwarty na takie spotkanie podczas Zgromadzenia Ogólnego ONZ w przyszłym tygodniu.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-20T16:36:00+00:00",
+   "źródło": {
+    "nazwa": "RMF24 Świat",
+    "url": "https://www.rmf24.pl/fakty/swiat/news-zetrzec-z-powierzchni-ziemi-pozwolic-gnic-lub-zawrzec-umowe-,nIdn,1018449",
+    "domena": "rmf24.pl"
+   },
+   "obraz": "https://rmf.rmffm.pl/news/attachments/6e/b0/donald-trump-fot-636x421-6eb05bac.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Jak dotąd ogłoszono jedynie spotkania Trumpa z p.o. prezydentką Wenezueli Delcy Rodriguez, premierem Wielkiej Brytanii Andym Burnhamem i premierką Japonii Sanae Takaichi oraz przywódcami państw Zatoki Perskiej.",
+      "Trump przyznał również, że jest na etapie podejmowania decyzji w sprawie Iranu i zapowiedział „bardzo wielkie rzeczy”.",
+      "Trump wielokrotnie wcześniej groził niszczycielskimi atakami m.in. na elektrownie i mosty, które miałyby zniszczyć cały kraj lub „całą cywilizację”.",
+      "Agencja Reutera informowała wczoraj, że Iran przekazał mediatorom swoje warunki ponownego zaangażowania się w negocjacje.",
+      "Teheran żąda zakończenia wojny na wszystkich frontach , odmrożenia irańskich funduszy oraz zniesienia blokady morskiej.",
+      "Co więcej, dowództwo irańskich sił zbrojnych poinformowało, że posiada informacje o przygotowaniach Stanów Zjednoczonych do wznowienia działań przeciwko Iranowi.",
+      "W związku z tym Teheran zapowiedział gotowość do ataku na amerykańskie bazy w regionie, a także ostrzegł inne państwa Zatoki Perskiej, które mogłyby udzielić wsparcia USA.",
+      "Konflikt rozpoczął się 28 lutego od amerykańsko-izraelskich ataków na Iran.",
+      "W odpowiedzi Teheran przeprowadził uderzenia na cele w Izraelu oraz na amerykańskie bazy i państwa Zatoki Perskiej."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Iran, pełna nazwa Islamska Republika Iranu, w Europie dawniej znany jako Persja – państwo na Bliskim Wschodzie, leżące między Morzem Kaspijskim na północy a Zatoką Perską i Zatoką Omańską na południu."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Iran",
+     "url": "https://pl.wikipedia.org/wiki/Iran"
+    }
+   ],
+   "dlaczego_to_ważne": "Prezydent przedstawił trzy opcje: zetrzeć Iran z powierzchni ziemi, pozwolić im „gnić” gospodarczo albo zawrzeć umowę.",
+   "liczby": [
+    "28",
+    "318",
+    "10",
+    "18",
+    "75"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Iran",
+    "opis": "państwo w Azji",
+    "tekst": "Iran, pełna nazwa Islamska Republika Iranu, w Europie dawniej znany jako Persja – państwo na Bliskim Wschodzie, leżące między Morzem Kaspijskim na północy a Zatoką Perską i Zatoką Omańską na południu.",
+    "url": "https://pl.wikipedia.org/wiki/Iran",
+    "język": "pl"
+   },
+   "tagi": [
+    "Iran",
+    "Zatoki Perskiej",
+    "Teheran",
+    "Wielkiej Brytanii Andym Burnhamem"
+   ],
+   "emotki": [
+    "🏛️",
+    "📺"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "RMF24 Świat",
+     "tytuł": "Zetrzeć z powierzchni ziemi, pozwolić „gnić” lub zawrzeć umowę. Trump ws. Iranu",
+     "url": "https://www.rmf24.pl/fakty/swiat/news-zetrzec-z-powierzchni-ziemi-pozwolic-gnic-lub-zawrzec-umowe-,nIdn,1018449"
+    },
+    {
+     "nazwa": "The Guardian",
+     "tytuł": "Middle East braces for more violence as Iran claims US is planning to renew bombing campaign",
+     "url": "https://www.theguardian.com/world/2026/sep/20/middle-east-braces-for-more-violence-as-iran-claims-us-is-planning-to-renew-bombing-campaign"
+    },
+    {
+     "nazwa": "BBC Business",
+     "tytuł": "Ed Davey calls for immediate 10p cut to fuel duty",
+     "url": "https://www.bbc.co.uk/news/articles/cr89j514dly2o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 7.787,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 1.53,
+     "eksponowanie": 0.27,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.487,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "sport-pl",
+    "nazwa": "Sport w Polsce",
+    "emoji": "🏅",
+    "opis": "badminton, tenis, piłka nożna, siatkówka, lekkoatletyka i reszta"
+   },
+   "nagłówek": "Wójcik podbija mistrzostwa Europy. Medal już pewny, demolka w ćwierćfinale",
+   "lead": "Pierwszą rundę Ela Wójcik zaczęła bardzo mocno i szybko zameldowała się swojej rywale lewymi prostymi. Zaczęła punktować Irlandkę, aby od samego początku narzucić tempo pojedynku i dać swojej rywalce do zrozumienia, że nie będzie on łatwy.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-20T15:29:44+00:00",
+   "źródło": {
+    "nazwa": "Interia Sport",
+    "url": "https://sport.interia.pl/boks/news-jest-pierwszy-polski-polfinal-elzbieta-wojcik-ma-juz-medal-m,nId,23546304",
+    "domena": "sport.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000NB3KXVQ4B89J1-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Pierwszą rundę Polka zdecydowanie wygrała.",
+      "Jeden z sędziów wypunktował ją nawet na 10:8.",
+      "Drugą również zaczęła bardzo szybko i intensywnie.",
+      "Reprezentantka Polski ani przez chwilę nie dopuściła do tego, aby pojedynek stracił swoje tempo.",
+      "Zaskakujący werdykt w Sofii.",
+      "Sędziowie nie mieli litości dla mistrza Polski Irlandka wyprowadzała pojedyncze ciosy, ale nie robiły one żadnego wrażenia na Elżbiecie Wójcik, która była znakomicie przygotowana.",
+      "W drugiej rundzie Polka wyprowadziła jeden cios, po którym odskoczyła głowa Cliony Darcy.",
+      "Trudno uwierzyć w to, że Elżbieta Wójcik niedawno wróciła z urlopu macierzyńskiego.",
+      "Polka wygląda, jakby właśnie teraz była w swojej życiowej dyspozycji."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Mistrzostwa Europy w boksie olimpijskim (Elite European Boxing Championships) w Sofii – eliminacje, 1/8 finału i ćwierćfinały w kategoriach +80 kg kobiet oraz 50, 65 i +90 kg mężczyzn."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "10",
+    "+75 kg",
+    "+80 kg",
+    "50, 65",
+    "+90 kg"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "TVP Sport",
+     "ujęcie": "Walki stoczyli reprezentanci Polski – Elżbieta Wójcik, Bartłomiej Rośkowicz i Oskar Safarjan.",
+     "url": "https://sport.tvp.pl/95435101/me-w-boksie-eliminacje-18-finalu-i-cwiercfinaly-transmisja-na-zywo-online-live-stream-20092026"
+    }
+   ],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Polka",
+    "Ela Wójcik",
+    "Europy",
+    "Wójcik"
+   ],
+   "emotki": [
+    "🏅"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Wójcik podbija mistrzostwa Europy. Medal już pewny, demolka w ćwierćfinale",
+     "url": "https://sport.interia.pl/boks/news-jest-pierwszy-polski-polfinal-elzbieta-wojcik-ma-juz-medal-m,nId,23546304"
+    },
+    {
+     "nazwa": "TVP Sport",
+     "tytuł": "Mistrzostwa Europy w boksie – eliminacje, 1/8 finału i ćwierćfinały W+80 kg, M50 kg, M65 kg, M+90 kg [ZAPIS]",
+     "url": "https://sport.tvp.pl/95435101/me-w-boksie-eliminacje-18-finalu-i-cwiercfinaly-transmisja-na-zywo-online-live-stream-20092026"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.978,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.2,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 1.4,
+     "świeżość": 0.478,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "sport-pl",
+    "nazwa": "Sport w Polsce",
+    "emoji": "🏅",
+    "opis": "badminton, tenis, piłka nożna, siatkówka, lekkoatletyka i reszta"
+   },
+   "nagłówek": "Oskar Pietuszewski inauguruje sezon. Porto z wygraną w szlagierze kolejki",
+   "lead": "To był absolutny szlagier w Portugalii, a dla wielu obserwatorów - hit weekendu w Europie. Lider kontra wicelider, zderzenie gigantów .",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-20T21:32:05+00:00",
+   "źródło": {
+    "nazwa": "Interia Sport",
+    "url": "https://sport.interia.pl/pilka-nozna/news-zderzenie-gigantow-polacy-triumfuja-w-hicie-weekendu-absolut,nId,23546468",
+    "domena": "sport.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000NB41QU55C867F-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Porto miało przed tym spotkaniem komplet zwycięstw na koncie, co przekładało się na dwa punkty przewagi nad drugą w tabeli Benficą.",
+      "W wyjściowej jedenastce gospodarzy znaleźli się Jan Bednarek i Jakub Kiwior .",
+      "Wracający po kontuzji Oskar Pietuszewski usiadł na ławce rezerwowych.",
+      "W zespole gości podobna rola spotkała Jakuba Kamińskiego .",
+      "Dyrektor sportowy Legii wprost o zachowaniu Papszuna.",
+      "\"Za dużo mówi\" , otwiera się w nowym oknie Premierowy kwadrans obie strony poświęciły na zabezpieczenie dostępu do własnej bramki.",
+      "Nikt nie chciał zostać trafiony w pierwszych fragmentach meczu.",
+      "Dopiero po półgodzinie gry uwidoczniła się przewaga Porto .",
+      "Gospodarze objęli prowadzenie w 31. minucie ."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Oskar Pietuszewski – polski piłkarz, występujący na pozycji pomocnika i lewego napastnika w portugalskim klubie FC Porto."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Oskar Pietuszewski",
+     "url": "https://pl.wikipedia.org/wiki/Oskar_Pietuszewski"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "31"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "TVP Sport",
+     "ujęcie": "Oskar Pietuszewski wrócił do gry po kontuzji.",
+     "url": "https://sport.tvp.pl/95495759/oskar-pietuszewski-wrocil-do-gry-po-kontuzji-pojawil-sie-na-boisku-w-meczu-z-benfica"
+    }
+   ],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Oskar Pietuszewski",
+    "opis": "polski piłkarz",
+    "tekst": "Oskar Pietuszewski – polski piłkarz, występujący na pozycji pomocnika i lewego napastnika w portugalskim klubie FC Porto.",
+    "url": "https://pl.wikipedia.org/wiki/Oskar_Pietuszewski",
+    "język": "pl"
+   },
+   "tagi": [
+    "Pietuszewski",
+    "Portugalii",
+    "Bednarek",
+    "Porto"
+   ],
+   "emotki": [
+    "⚽"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Oskar Pietuszewski inauguruje sezon. Porto z wygraną w szlagierze kolejki",
+     "url": "https://sport.interia.pl/pilka-nozna/news-zderzenie-gigantow-polacy-triumfuja-w-hicie-weekendu-absolut,nId,23546468"
+    },
+    {
+     "nazwa": "TVP Sport",
+     "tytuł": "Oskar Pietuszewski wrócił do gry po kontuzji. Pojawił się na boisku w meczu z Benficą",
+     "url": "https://sport.tvp.pl/95495759/oskar-pietuszewski-wrocil-do-gry-po-kontuzji-pojawil-sie-na-boisku-w-meczu-z-benfica"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 4.62,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.2,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.0,
+     "świeżość": 0.52,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "sport-swiat",
+    "nazwa": "Sport na świecie",
+    "emoji": "🌐",
+    "opis": "wielkie ligi, turnieje i rekordy poza Polską"
+   },
+   "nagłówek": "Real Madryt poza podium La Liga. Koszmar Mbappe i spółki się nie kończy",
+   "lead": "Przed startem sezonu w La Liga tradycyjnie mamy dwóch faworytów. Tymi są oczywiście Real Madryt i FC Barcelona.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-20T18:29:34+00:00",
+   "źródło": {
+    "nazwa": "Interia Sport",
+    "url": "https://sport.interia.pl/pilka-nozna/la-liga/news-real-madryt-poza-podium-la-liga-koszmar-mbappe-i-spolki-sie,nId,23546338",
+    "domena": "sport.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000NB3THA9HLL8D4-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Wydawało się, że na papierze mocniejszy może być Real, który zdawał się działać z głową na rynku transferowym.",
+      "Z kolei \"Blaugrana\" ciągle musiała poszukiwać zastępcy dla Roberta Lewandowskiego i Ferrana Torresa.",
+      "Miał zadebiutować w reprezentacji Polski.",
+      "Koszmar dzień przed zgrupowaniem , otwiera się w nowym oknie Ten był \"w domu\".",
+      "Hansi Flick postawił na Raphinhę i ten pomysł, jak na razie sprawdza się lepiej, niż bardzo dobrze.",
+      "Brazylijczyk prezentuje formę zjawiskową, a Barcelona kroczy od zwycięstwa do zwycięstwa.",
+      "Po siedmiu kolejkach La Liga \"Blaugrana\" ma na swoim koncie komplet - 21 punktów.",
+      "Z kolei Real już przechodził turbulencje.",
+      "Kolejne pojawiły się podczas derbów Madrytu rozgrywanych w ramach siódmej serii gier La Liga."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Zespół prowadzony przez Jose Mourinho przed derbami Madrytu rozgrywanymi w ramach siódmej kolejki La Liga, tracił do \"Blaugrany\" aż sześć oczek."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Primera División – najwyższa w hierarchii klasa męskich ligowych rozgrywek piłkarskich w Hiszpanii, będąca jednocześnie najwyższym szczeblem centralnym, utworzona w 1929 i zarządzana przez Liga de Fútbol Profesional (LFP), a wcześniej przez Królewską Hiszpańską Federację Piłki Nożnej (RFEF). Zmagania w jej ramach toczą się cyklicznie i przeznaczone są dla 20 najlepszych krajowych klubów piłkarskich. Jej triumfator zostaje Mistrzem Hiszpanii, zaś najsłabsze drużyny są relegowane do Segunda División."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Primera División",
+     "url": "https://pl.wikipedia.org/wiki/Primera_Divisi%C3%B3n"
+    }
+   ],
+   "dlaczego_to_ważne": "Wygrana lub remis ekipy z Andaluzji oznaczała, że Real wrześniową przerwę na mecze reprezentacji narodowych spędzi na czwartym miejscu w tabeli hiszpańskiej La Liga.",
+   "liczby": [
+    "21 punktów",
+    "43",
+    "25",
+    "19",
+    "13",
+    "16"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Interia Sport",
+     "ujęcie": "Real Madryt już przed wrześniową przerwą na mecze reprezentacyjne musi gonić FC Barcelona.",
+     "url": "https://sport.interia.pl/pilka-nozna/la-liga/news-mbappe-i-spolka-rozbici-w-derbach-madrytu-real-poslany-na-de,nId,23546300"
+    }
+   ],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Primera División",
+    "opis": "1. poziom rozgrywek ligowych w piłce nożnej w Hiszpanii",
+    "tekst": "Primera División – najwyższa w hierarchii klasa męskich ligowych rozgrywek piłkarskich w Hiszpanii, będąca jednocześnie najwyższym szczeblem centralnym, utworzona w 1929 i zarządzana przez Liga de Fútbol Profesional (LFP), a wcześniej przez Królewską Hiszpańską Federację Piłki Nożnej (RFEF). Zmagania w jej ramach toczą się cyklicznie i przeznaczone są dla 20 najlepszych krajowych klubów piłkarskich. Jej triumfator zostaje Mistrzem Hiszpanii, zaś najsłabsze drużyny są relegowane do Segunda División.",
+    "url": "https://pl.wikipedia.org/wiki/Primera_Divisi%C3%B3n",
+    "język": "pl"
+   },
+   "tagi": [
+    "La Liga",
+    "Real",
+    "Deportivo",
+    "Betis"
+   ],
+   "emotki": [
+    "⚽"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Real Madryt poza podium La Liga. Koszmar Mbappe i spółki się nie kończy",
+     "url": "https://sport.interia.pl/pilka-nozna/la-liga/news-real-madryt-poza-podium-la-liga-koszmar-mbappe-i-spolki-sie,nId,23546338"
+    },
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Mbappe i spółka rozbici w derbach Madrytu. Real posłany na deski",
+     "url": "https://sport.interia.pl/pilka-nozna/la-liga/news-mbappe-i-spolka-rozbici-w-derbach-madrytu-real-poslany-na-de,nId,23546300"
+    },
+    {
+     "nazwa": "BBC Sport",
+     "tytuł": "Mourinho prints out 'red card' incidents after Real lose derby",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c6m27p9e24zno?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 6.047,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.6,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.497,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "sport-swiat",
+    "nazwa": "Sport na świecie",
+    "emoji": "🌐",
+    "opis": "wielkie ligi, turnieje i rekordy poza Polską"
+   },
+   "nagłówek": "GB Backstedt wygrywa światowy test czasu srebrny",
+   "lead": "21-letnia brytyjska Zoe Backstedt zdobywa srebro w damskiej próbie na czas, a belgijski Remco Evenepoel zdobywa czwarty tytuł męski na mistrzostwach świata w kolarstwie szosowym UCI w Montrealu.",
+   "język_źródła": "en",
+   "opublikowano": "2026-09-20T19:49:02+00:00",
+   "źródło": {
+    "nazwa": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/cycling/articles/c6pwlp5wd7n7o?at_medium=RSS&at_campaign=rss",
+    "domena": "bbc.co.uk"
+   },
+   "obraz": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04f8/live/fc873ad0-b509-11f1-91cc-c5691e33b858.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Angielski Ross Smith szokuje Gerwyna Price 'a z Walii, wygrywając finały World Series of Darts, gdy marzenie Luke' a Littlera o czystym zamiataniu kończy się na ostatnich ośmiu w Amsterdamie.",
+      "Remco Evenepoel dominuje w konkurencji mężczyzn w Montrealu, Marlen Reusser zaprzecza, że Zoe Backstedt w wyścigu kobiet Remco Evenepoel wyryła jego imię w książkach historycznych z dominującym czwartym z rzędu zwycięstwem mężczyzn w niedzielnym procesie na świecie w Montrealu.",
+      "Mistrz olimpijski z 2024 roku pojawił się w wyścigu jako przytłaczający faworyt i nie zawiódł go.",
+      "Evenepoel był już ponad 30 sekund przed resztą przy drugiej kontroli pośredniej, nieco ponad połowę trasy 39,2 km (24,4 mili).",
+      "Zanim dotarł do mety, 26-letni Belg poświęcił prawie minutę na zajęcie drugiego miejsca we Włoszech, Filippo Ganna, a francuski jeździec Paul Seixas cofnął się o kolejne 15 sekund.",
+      "Evenepoel nie stracił próby na czas od czasu Tour de France w 2025 roku.",
+      "Evenepoel staje się pierwszym człowiekiem, który czterokrotnie z rzędu zdobył tytuł mistrza świata na czas, jednocześnie dorównując rekordowej liczbie tytułów niemieckiego Tony 'ego Martina i szwajcarskiego jeźdźca Fabiana Cancellary."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "21",
+    "30",
+    "39.2km",
+    "24.4",
+    "26",
+    "15"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Belgium's Remco Evenepoel",
+    "World Road Championships",
+    "Britain's Zoe Backstedt",
+    "Backstedt"
+   ],
+   "emotki": [],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "BBC Sport",
+     "tytuł": "GB's Backstedt wins world time-trial silver",
+     "url": "https://www.bbc.co.uk/sport/cycling/articles/c6pwlp5wd7n7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "BBC Sport",
+     "tytuł": "Smith wins World Series of Darts Finals as Littler run ends",
+     "url": "https://www.bbc.co.uk/sport/darts/articles/cmx2z19n25w7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian Sport",
+     "tytuł": "Evenepoel wins fourth world time trial title in a row, Reusser retains her crown",
+     "url": "https://www.theguardian.com/sport/2026/sep/20/cycling-world-time-trial-marlen-reusser-zoe-backstedt-evenepoel-montreal"
+    },
+    {
+     "nazwa": "Sky Sports",
+     "tytuł": "The moment Littler's clean sweep bid ended at the World Series Finals!",
+     "url": "https://www.skysports.com/watch/video/13590158/world-series-of-darts-final-the-moment-luk-littlers-clean-sweep-bid-ended"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 7.34,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 1.825,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.515,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "GB's Backstedt wins world time-trial silver",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "technologia",
+    "nazwa": "Technologia i nauka",
+    "emoji": "🧪",
+    "opis": "AI, inżynieria, medycyna, biologia — co właśnie stało się możliwe"
+   },
+   "nagłówek": "Jasne lampy z Lidla: Parkside ma oświetlenie do każdego warsztatu",
+   "lead": "Parkside ma w swojej ofercie lampy do warsztatu, garażu i pracy na zewnątrz. Wśród nich znajdziemy niewielkie modele akumulatorowe, lampy współpracujące z systemami X 12 V Team i X 20 V Team oraz mocne reflektory robocze.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-21T03:45:30+00:00",
+   "źródło": {
+    "nazwa": "Antyweb",
+    "url": "https://antyweb.pl/oswietlenie-parkside-lampy-do-warsztatu-i-garazu",
+    "domena": "antyweb.pl"
+   },
+   "obraz": "https://static.antyweb.pl/img/w_full/wp-content/uploads/2026/08/Akumulatorowy-reflektor-LED-PAS-2200-D5.jpeg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Dobre oświetlenie stanowiska pracy potrafi być równie ważne jak odpowiednie narzędzia – szczególnie gdy trzeba zajrzeć pod samochód, znaleźć śrubę, która niepopatrznie wpadła nam gdzieś pod maskę albo dokończyć pracę na zewnątrz po zmroku.",
+      "Zacznijmy od klasycznego przenośnego reflektora.",
+      "Parkside PAS 2200 D5 ma moc do 10 W i zapewnia strumień świetlny 600 lm.",
+      "Za oświetlenie odpowiada dziewięć diod LED, a możliwość płynnej regulacji nachylenia pozwala skierować światło dokładnie tam, gdzie jest potrzebne.",
+      "Wbudowany akumulator pozwala korzystać z reflektora bez dostępu do gniazdka.",
+      "Deklarowany czas świecenia wynosi około 1,5 godziny, a do ładowania służy port USB-C.",
+      "Obudowa spełnia wymagania stopnia ochrony IP54, dzięki czemu reflektora można używać również na zewnątrz.",
+      "Jeżeli korzystamy już z narzędzi Parkside X 12 V Team, ciekawą propozycją jest lampa Parkside PLLA 12 D3, która współpracuje z akumulatorami z tej samej serii (bateria i ładowarka nie znajdują się w zestawie).",
+      "Dziesięć diod LED zapewnia strumień świetlny do 480 lm, a do wyboru są dwa poziomy jasności: 50 i 100 proc."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "12",
+    "20",
+    "2200",
+    "10",
+    "600",
+    "1,5 godziny"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Parkside",
+    "Team",
+    "Lidla Parkside"
+   ],
+   "emotki": [
+    "🔋",
+    "🗳️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Antyweb",
+     "tytuł": "Jasne lampy z Lidla: Parkside ma oświetlenie do każdego warsztatu",
+     "url": "https://antyweb.pl/oswietlenie-parkside-lampy-do-warsztatu-i-garazu"
+    },
+    {
+     "nazwa": "The Verge",
+     "tytuł": "No Dogs in Space is back to feed your need for obsessive music history",
+     "url": "https://www.theverge.com/report/997948/no-dogs-in-space-is-back-punk-2-0-music-history-podcast"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.883,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.185,
+     "eksponowanie": 0.63,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.597,
+     "treściwość": 0.371,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "technologia",
+    "nazwa": "Technologia i nauka",
+    "emoji": "🧪",
+    "opis": "AI, inżynieria, medycyna, biologia — co właśnie stało się możliwe"
+   },
+   "nagłówek": "Zęby T. rex wskazują, że był ciepły jak słoń",
+   "lead": "Współczynniki izotopowe dają wskazówkę, że giganci aktywnie zarządzali temperaturami.",
+   "język_źródła": "en",
+   "opublikowano": "2026-09-20T09:00:11+00:00",
+   "źródło": {
+    "nazwa": "Ars Technica",
+    "url": "https://arstechnica.com/science/2026/09/t-rex-teeth-indicate-it-ran-as-warm-as-an-elephant/",
+    "domena": "arstechnica.com"
+   },
+   "obraz": "https://cdn.arstechnica.net/wp-content/uploads/2026/09/GettyImages-1485364132-1152x648-1789756447.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Od ponad wieku naukowcy próbują zrekonstruować biologię tyranozaura z kości, zębów, śladów stóp i innych śladów pozostawionych ponad 60 milionów lat temu.",
+      "Skamieniałości odkryte na północy Alaski sugerują, że T. rex może tolerować zimne warunki, co dodatkowo dowodzi, że gigantyczny dinozaur odchodzi od zimnokrwistej fizjologii wielu gadów w kierunku ciepłokrwistego metabolizmu obserwowanego u ptaków.",
+      "Naukowcy z UCLA opracowali metodę szacowania temperatury ciała na podstawie skamieniałych zębów i zastosowali ją do próbek przechowywanych przez Natural History Museum of Los Angeles County.",
+      "Ich wyniki wskazują, że T. rex utrzymywał temperaturę ciała około 97 stopni Fahrenheita, niezwykle zbliżoną do temperatury człowieka.",
+      "Termometr kopalny udoskonalony w ciągu dekady Naukowcy z UCLA po raz pierwszy opracowali swoją prehistoryczną metodę termometru około dekady temu.",
+      "Naukowcy zmniejszyli ilość materiału potrzebnego do testowania starożytnych zębów o około 90%."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "60 million",
+    "97",
+    "90%",
+    "16",
+    "36",
+    "28"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Isotope"
+   ],
+   "emotki": [],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Ars Technica",
+     "tytuł": "T. rex teeth indicate it ran as warm as an elephant",
+     "url": "https://arstechnica.com/science/2026/09/t-rex-teeth-indicate-it-ran-as-warm-as-an-elephant/"
+    },
+    {
+     "nazwa": "ScienceDaily",
+     "tytuł": "A 66-million-year-old tooth reveals T. rex was nearly as warm as a human",
+     "url": "https://www.sciencedaily.com/releases/2026/09/260919031020.htm"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 4.815,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.4,
+     "eksponowanie": 0.72,
+     "słowa_kluczowe": 0.0,
+     "świeżość": 0.363,
+     "treściwość": 0.432,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "T. rex teeth indicate it ran as warm as an elephant",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "fizyka",
+    "nazwa": "Fizyka",
+    "emoji": "⚛️",
+    "opis": "cząstki, materia, energia, kwanty — świat na najgłębszym poziomie"
+   },
+   "nagłówek": "„Upiorne działanie” Einsteina właśnie przetrwało jeden z najbardziej ekstremalnych testów fizyki",
+   "lead": "Fizycy z Uniwersytetu Oksfordzkiego pomogli wykazać, że jedno z najdziwniejszych zjawisk fizyki kwantowej, splątanie kwantowe, może utrzymywać się nawet wśród najcięższych i najkrótszych cząstek, jakie kiedykolwiek powstały. Odkrycie, dokonane za pomocą potężnego Wielkiego Zderzacza Hadronów CERN, zostało opublikowane w czasopiśmie Physical…",
+   "język_źródła": "en",
+   "opublikowano": "2026-09-20T05:16:00+00:00",
+   "źródło": {
+    "nazwa": "ScienceDaily Physics",
+    "url": "https://www.sciencedaily.com/releases/2026/09/260919031023.htm",
+    "domena": "sciencedaily.com"
+   },
+   "obraz": "https://www.sciencedaily.com/images/1920/first-atlas-inner-detector-end-cap.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Splątanie kwantowe występuje, gdy dwie cząstki mają wspólne właściwości w taki sposób, że pomiary jednej mogą ujawnić informacje o drugiej, nawet gdy cząstki są oddzielone.",
+      "Połączenie to jest jedną z najbardziej sprzecznych z intuicją cech mechaniki kwantowej i od dziesięcioleci kwestionuje rozumienie rzeczywistości przez fizyków.",
+      "Albert Einstein znany jako splątanie „upiorne działanie na odległość”, a naukowcy wcześniej zaobserwowali ten efekt w układach obejmujących fotony, elektrony i uwięzione jony.",
+      "Uwikłanie stało się również centralnym elementem kilku nowych technologii, w tym komputerów kwantowych, ultrabezpiecznych sieci komunikacji kwantowej i zaawansowanych czujników.",
+      "Na przykład w obliczeniach kwantowych splątanie pozwala na manipulowanie wieloma kubitami razem, a nie pojedynczo, co umożliwia jednoczesne przeprowadzanie wielu obliczeń.",
+      "Testowanie splątania kwantowego przy ekstremalnych energiach Pozostawało mniej jasne, czy splątanie może przetrwać w znacznie bardziej ekstremalnych warunkach, w tym gwałtowne, wysokoenergetyczne zderzenia cząstek wytwarzane w CERN.",
+      "Aby zbadać to pytanie, międzynarodowy zespół wykorzystał eksperyment ATLAS w Wielkim Zderzaczu Hadronów (LHC) CERN w pobliżu Genewy w Szwajcarii.",
+      "Zamiast badać fotony lub inne stosunkowo długotrwałe układy kwantowe, naukowcy szukali splątania między parami bozonów Z, masywnych cząstek, które istnieją tylko przez ułamek sekundy przed rozpadem.",
+      "Bozony Z badane w eksperymencie pochodziły z rozpadu bozonu Higgsa, cząstki odkrytej w LHC w 2012 roku."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Physical Review Letters (PRL), założone w 1958 roku, jest recenzowanym, naukowym czasopismem, które jest publikowane 52 razy w roku przez Amerykańskie Towarzystwo Fizyczne. Czasopismo uważane jest za jedno z najbardziej prestiżowych w dziedzinie fizyki. W latach 1995-2017 ukazała się w nim ponad jedna czwarta prac nagrodzonych Nagrodą Nobla w dziedzinie fizyki."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Physical Review Letters",
+     "url": "https://en.wikipedia.org/wiki/Physical_Review_Letters"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "99.99%"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Physical Review Letters",
+    "opis": "Academic journal in physics",
+    "tekst": "Physical Review Letters (PRL), established in 1958, is a peer-reviewed, scientific journal that is published 52 times per year by the American Physical Society. The journal is considered one of the most prestigious in the field of physics. Over a quarter of Physics Nobel Prize-winning papers between 1995 and 2017 were published in it.",
+    "url": "https://en.wikipedia.org/wiki/Physical_Review_Letters",
+    "język": "en"
+   },
+   "tagi": [
+    "Higgs",
+    "Oxford",
+    "Physical Review Letters",
+    "University"
+   ],
+   "emotki": [
+    "⚛️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "ScienceDaily Physics",
+     "tytuł": "Einstein’s “spooky action” just survived one of physics’ most extreme tests",
+     "url": "https://www.sciencedaily.com/releases/2026/09/260919031023.htm"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.78,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.05,
+     "eksponowanie": 0.63,
+     "słowa_kluczowe": 1.4,
+     "świeżość": 0.316,
+     "treściwość": 0.384,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Einstein’s “spooky action” just survived one of physics’ most extreme tests",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "fizyka",
+    "nazwa": "Fizyka",
+    "emoji": "⚛️",
+    "opis": "cząstki, materia, energia, kwanty — świat na najgłębszym poziomie"
+   },
+   "nagłówek": "Płyny chłodzące ujawniają samoograniczające się skupiska cząstek za przejściem przez szkło",
+   "lead": "nicole Testerink, Politechnika w Eindhoven Przed zagłębieniem się w tajemnicę szkła, fizyk teoretyczny Corentin Laudicina zabiera nas na chwilę z powrotem do fizyki w liceum. Chociaż spędził lata na badaniu dokładnie tego, co dzieje się w materiale podczas przejścia przez szkło, rozumie również, że jego…",
+   "język_źródła": "en",
+   "opublikowano": "2026-09-20T21:30:01+00:00",
+   "źródło": {
+    "nazwa": "Phys.org",
+    "url": "https://phys.org/news/2026-09-cooling-liquids-reveal-limiting-particle.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/when-liquids-get-stuck.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Według podręczników szkolnych materia może istnieć w trzech różnych stanach: gazowym, ciekłym i stałym.",
+      "Pomyśl o parze wodnej, wodzie w stanie ciekłym i lodzie.",
+      "Cząsteczki, z których składa się materiał, są takie same, ale sposób, w jaki mogą się poruszać, znacznie się różni, wyjaśnia Laudicina.",
+      "Wyciąga rozprawę i pokazuje postać z rozdziału wprowadzającego.",
+      "„Im wyższa temperatura, tym swobodniej cząsteczki mogą się poruszać.",
+      "W stanie stałym są one rozmieszczone w sieci krystalicznej w ustalonym położeniu, w ustalonej odległości od siebie - ale w cieczy mogą się poruszać bez posiadania ustalonego położenia względem siebie.",
+      "W fazie gazowej ruchy te są jeszcze swobodniejsze.\" Ale oprócz tych trzech znanych faz, istnieje również czwarta faza, do której materiał może wejść, gdy zostanie wystarczająco szybko schłodzony: faza szklana.",
+      "„Dziwną rzeczą w materiale w fazie szkła jest to, że zachowuje się on jak ciało stałe, podczas gdy jego wewnętrzna struktura jest bardziej podobna do cieczy.",
+      "W pewnym sensie szklanka jest płynna.„ Aby lepiej zrozumieć fazę szkła, Laudicina i jego koledzy z grupy Soft Matter & Biological Physics badają, co się dzieje, gdy ciecz jest chłodzona."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "10",
+    "0456"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Laudicina",
+    "Technology",
+    "Corentin Laudicina Simple Fluctuations",
+    "Nicole Testerink Eindhoven University"
+   ],
+   "emotki": [
+    "⚛️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org",
+     "tytuł": "Cooling liquids reveal self-limiting particle clusters behind glass transition",
+     "url": "https://phys.org/news/2026-09-cooling-liquids-reveal-limiting-particle.html"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.309,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.2,
+     "eksponowanie": 0.81,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.519,
+     "treściwość": 0.43,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Cooling liquids reveal self-limiting particle clusters behind glass transition",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "astronomia",
+    "nazwa": "Astronomia",
+    "emoji": "🔭",
+    "opis": "kosmos, misje, teleskopy i to, co widać nad głową"
+   },
+   "nagłówek": "180. rocznica odkrycia Neptuna",
+   "lead": "Mija 180 lat od odkrycia Neptuna. Jednym z odkrywców jest niemiecki astronom, który przez długi czas był dyrektorem obserwatorium astronomicznego i profesorem uniwersytetu we Wrocławiu.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-20T08:34:35+00:00",
+   "źródło": {
+    "nazwa": "Urania",
+    "url": "https://www.urania.edu.pl/index.php/wiadomosci/180-rocznica-odkrycia-neptuna",
+    "domena": "urania.edu.pl"
+   },
+   "obraz": null,
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Z okazji rocznicy zostanie odsłonięta tablica pamiątkowa poświęcona Johannowi Gallemu i jego odkryciu."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "180 lat"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Johannowi Gallemu",
+    "Neptuna Mija",
+    "Wrocławiu",
+    "Neptuna"
+   ],
+   "emotki": [
+    "🔭"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Urania",
+     "tytuł": "180. rocznica odkrycia Neptuna",
+     "url": "https://www.urania.edu.pl/index.php/wiadomosci/180-rocznica-odkrycia-neptuna"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.177,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.15,
+     "eksponowanie": 0.81,
+     "słowa_kluczowe": 0.0,
+     "świeżość": 0.357,
+     "treściwość": 0.36,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "astronomia",
+    "nazwa": "Astronomia",
+    "emoji": "🔭",
+    "opis": "kosmos, misje, teleskopy i to, co widać nad głową"
+   },
+   "nagłówek": "20, 2016: Zauważenie wybuchu wstrząsu supernowej",
+   "lead": "20, 2016, Victor Buso testował nową kamerę w swoim obserwatorium na dachu. Astronom-amator z Rosario w Argentynie, Buso, wykonał serię zdjęć galaktyki spiralnej NGC 613, która znajduje się w odległości od około 70 milionów do 80 milionów lat świetlnych.",
+   "język_źródła": "en",
+   "opublikowano": "2026-09-20T13:00:00+00:00",
+   "źródło": {
+    "nazwa": "Astronomy Magazine",
+    "url": "https://www.astronomy.com/today-in-the-history-of-astronomy/sept-20-2016-spotting-a-supernova-shock-breakout/",
+    "domena": "astronomy.com"
+   },
+   "obraz": null,
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Sprawdzając, jak działa nowa kamera, Buso przejrzał Kontynuuj czytanie \"Wrzesień",
+      "20, 2016: Spotting a supernova shock breakout\" The post Sept."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "20, 2016",
+    "613",
+    "70 million",
+    "80 million"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Spotting",
+    "Sept",
+    "Rosario Argentina Buso",
+    "Astronomy Magazine"
+   ],
+   "emotki": [
+    "🌌"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Astronomy Magazine",
+     "tytuł": "Sept. 20, 2016: Spotting a supernova shock breakout",
+     "url": "https://www.astronomy.com/today-in-the-history-of-astronomy/sept-20-2016-spotting-a-supernova-shock-breakout/"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.473,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.05,
+     "eksponowanie": 0.81,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.413,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Sept. 20, 2016: Spotting a supernova shock breakout",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "geografia",
+    "nazwa": "Geografia",
+    "emoji": "🗺️",
+    "opis": "Ziemia, klimat, oceany, wulkany, mapy i granice"
+   },
+   "nagłówek": "Satelity pokazują, że Ziemia straciła ponad 12 bilionów ton lodu z Grenlandii i Antarktydy w ciągu 47 lat",
+   "lead": "Według ważnego raportu naukowego około 12,5 biliona ton (11,3 biliona ton metrycznych) lodu z lodowców na Grenlandii i Antarktydzie stopiło się od 1979 roku, co jest wystarczającą ilością zamarzniętej wody, aby ułożyć lód na głębokości 1,5 metra w kontynentalnych Stanach Zjednoczonych. Rozgrzewająca się Ziemia przyspiesza topnienie…",
+   "język_źródła": "en",
+   "opublikowano": "2026-09-20T13:30:01+00:00",
+   "źródło": {
+    "nazwa": "Phys.org Earth",
+    "url": "https://phys.org/news/2026-09-satellites-earth-lost-trillion-tons.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/satellites-show-earth-1.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Autorzy badania twierdzą, że to zła wiadomość dla przyszłego wzrostu poziomu morza.",
+      "„Lody szybko się topią” - powiedział współautor badania Eric Rignot, naukowiec zajmujący się lodem na Uniwersytecie Kalifornijskim w Irvine.",
+      "- Topimy regiony polarne, poziom morza podnosi się na całym świecie i zwiększy wrażliwość regionów przybrzeżnych. „Liczby stojące za stopem są zarówno oszałamiająco ogromne, jak i zwodniczo małe.",
+      "Raport stwierdza, że stopiony lód zamienił się w prawie 3 biliardy galonów wody (11,3 biliarda litrów), co podniosło globalny poziom mórz o około cal (3,1 centymetra) od 1979 roku, oprócz innych czynników klimatycznych podnoszących wysokość oceanów.",
+      "Jeden cal może nie wydawać się duży, ale na każdą jedną trzecią cala (lub centymetra) wzrostu poziomu morza co najmniej raz w roku zalewa się kolejne 2 do 3 milionów ludzi, powiedziała naczelna autorka badania Ines Otosaka, badaczka lodu na Uniwersytecie Northumbrii w Anglii.",
+      "Lodowiec Jakobshavn na Grenlandii wycofuje się obecnie do 164 stóp (50 metrów) dziennie, powiedział Otosaka.",
+      "Międzynarodowa współpraca naukowców polarnych, kierowanych przez Europejską Agencję Kosmiczną, w przeszłości zajmowała się topnieniem pokrywy lodowej dopiero od lat 90. w oparciu o europejskie dane satelitarne.",
+      "Jednak dzięki włączeniu satelitów NASA naukowcy byli w stanie zobrazować objętość pokrywy lodowej na Antarktydzie od 1979 roku i na Grenlandii od 1972 roku.",
+      "„Istnieje wyraźna tendencja, że pokrywy lodowe tracą coraz większą masę i rośnie ona z dekady na dekadę, zwłaszcza jeśli spojrzymy na lód odprowadzany do oceanu” - powiedział Otosaka."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Grenlandia jest autonomicznym terytorium Królestwa Danii i jest największą z trzech części składowych królestwa pod względem obszaru lądowego, pozostałe to właściwa Dania i Wyspy Owcze. Obywatele Grenlandii są obywatelami Danii. Są więc obywatelami Unii Europejskiej (UE), choć Grenlandia nie jest częścią UE. Jest największą wyspą na świecie i leży między Arktyką a Oceanem Atlantyckim, na wschód od Kanadyjskiego Archipelagu Arktycznego. Na wyspie Hans znajduje się niewielka 1,2-kilometrowa granica z Kanadą. Stolicą i największym miastem jest Nuuk. Wyspa Kaffeklubben u północnego wybrzeża jest najbardziej wysuniętym na północ niekwestionowanym punktem lądowym na świecie – Cape Morris Jesup na głównej wyspie uważano za taki do lat 60. XX wieku. Pod względem gospodarczym Grenlandia jest w dużym stopniu uzależniona od pomocy Danii, która w latach 2019-2023 wynosiła średnio 5,4 mld kr. rocznie, co stanowi ponad…"
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Greenland",
+     "url": "https://en.wikipedia.org/wiki/Greenland"
+    }
+   ],
+   "dlaczego_to_ważne": "„Jest to powód do niepokoju, ponieważ pokazuje, że zmiany śledzą dziesięciolecia za globalnym ociepleniem, co oznacza, że możemy oczekiwać, że będą one trwać jeszcze przez dziesięciolecia - nawet jeśli będziemy w stanie przestać ogrzewać planetę” - powiedział współautor badania Andrew Shepherd, również z Northumbrii.",
+   "liczby": [
+    "12.5 trillion",
+    "11.3 trillion",
+    "1.5",
+    "3.1",
+    "3 million",
+    "164"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Greenland",
+    "opis": "Autonomous territory of Denmark",
+    "tekst": "Greenland is an autonomous territory of the Kingdom of Denmark and is the largest of the kingdom's three constituent parts by land area, the others being Denmark proper and the Faroe Islands. Citizens of Greenland are citizens of Denmark. They are thus citizens of the European Union (EU), although Greenland is not part of the EU. It is the world's largest island and lies between the Arctic and Atlantic oceans, east of the Canadian Arctic Archipelago. It shares a small 1.2-kilometre (0.75 mi) border with Canada on Hans Island. The capital and largest city is Nuuk. Kaffeklubben Island off the northern coast is the world's northernmost undisputed point of land – Cape Morris Jesup on the main island was thought to be so until the 1960s. Economically, Greenland is heavily reliant on aid from Denmark, which has averaged 5.4 billion kr. annually in the period 2019–2023, amounting to more than…",
+    "url": "https://en.wikipedia.org/wiki/Greenland",
+    "język": "en"
+   },
+   "tagi": [
+    "Antarctica",
+    "Greenland",
+    "Otosaka",
+    "Scientific Data"
+   ],
+   "emotki": [
+    "🧊",
+    "🌊"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org Earth",
+     "tytuł": "Satellites show Earth lost more than 12 trillion tons of ice from Greenland, Antarctica in 47 years",
+     "url": "https://phys.org/news/2026-09-satellites-earth-lost-trillion-tons.html"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.407,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.15,
+     "eksponowanie": 0.45,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.419,
+     "treściwość": 0.338,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Satellites show Earth lost more than 12 trillion tons of ice from Greenland, Antarctica in 47 years",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "geografia",
+    "nazwa": "Geografia",
+    "emoji": "🗺️",
+    "opis": "Ziemia, klimat, oceany, wulkany, mapy i granice"
+   },
+   "nagłówek": "Niedźwiedzi dobrzy sąsiedzi: ludzie i zwierzęta uczą się żyć razem w rozwijającym się LA",
+   "lead": "Ludzie coraz częściej krzyżują ścieżki z dzikimi zwierzętami, ponieważ domy otaczają obrzeża lasów, wywołując nową erę koegzystencji. Każdego roku, gdy lato zbliża się ku końcowi i zaczyna się jesień, kalifornijskie niedźwiedzie stają się głodne. Czarne niedźwiedzie od dawna wędrują po stanie, polując na żołędzie, mrówki i orzeszki sosnowe przy wiadrach…",
+   "język_źródła": "en",
+   "opublikowano": "2026-09-20T14:00:17+00:00",
+   "źródło": {
+    "nazwa": "The Guardian Environment",
+    "url": "https://www.theguardian.com/us-news/2026/sep/20/los-angeles-bear-coexistence",
+    "domena": "theguardian.com"
+   },
+   "obraz": "https://i.guim.co.uk/img/media/17bcb82ac8452599951cef98f1343ee5763f7c44/49_0_725_580/master/725.jpg?width=140&quality=85&auto=format&fit=max&s=eb9fc4457ba896542755a46d184e1fb7",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Ale coraz częściej, dla każdej jagody i korzenia, istnieje jeszcze większa pokusa: nasze śmieci i resztki ludzkiej egzystencji.",
+      "Ta dynamika rozgrywa się być może w zaskakującym miejscu: Los Angeles .",
+      "W miarę jak społeczności na obrzeżach metropolii rosną, niedźwiedzie walczą z ludzkością, przyciągają je baseny mieszkańców, kurniki, drzewa owocowe i śmietniki. „Czarne niedźwiedzie są niesamowicie adaptowalne, wszechstronne, wszystkożerne” - powiedział Wilson Sherman, doktorant na Uniwersytecie Kalifornijskim w Los Angeles, który studiuje interakcje człowiek-dzikie życie. - Mogą zjeść wszystko, co my możemy zjeść. „Interakcje człowiek-niedźwiedź wzrosły od lat 90. w miarę jak społeczności się powiększają, a stan jest teraz domem dla około 50 000 do 70 000 czarnych niedźwiedzi.",
+      "Kilkaset z nich mieszka w lesie narodowym Angeles, na północ od miasta i jego milionów głodnych gospodarstw domowych.",
+      "Brian Gordon i jego partner przenieśli się do stolicy stanu – Monrowii w Kalifornii – cztery lata temu.",
+      "Ich dom jest ostatnim przed rozpoczęciem lasu narodowego w Angeles, a gdy kupowali dom, rodzina niedźwiedzi wędrowała przez ogród z tyłu.",
+      "Teraz para regularnie dzieli się swoim basenem z rodziną niedźwiedzi i dokumentuje swoje wyczyny na koncie na Instagramie o nazwie PoolBearLife.",
+      "Filmy przedstawiają niedźwiedzie z pyskami bulgoczącymi w wodzie, wspinające się i spadające z drzew i powodujące uroczy, młody niedźwiedzi chaos. „Miałem tylko wykształcenie, dopóki nie kupiłem tego domu niedźwiedzi od tego, co widziałem online.",
+      "Właściwie myślałem, że ludzie są często zjadani przez niedźwiedzie ”- powiedział Gordon. -Ale po tym, jak kupiliśmy dom, przechodziły przez niego niedźwiedzie."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Los Angeles, oficjalnie City of Los Angeles, często skracane do L.A. – najludniejsze miasto amerykańskiego stanu Kalifornia, a zarazem drugie pod względem liczby mieszkańców miasto w Stanach Zjednoczonych, za sprawą populacji liczącej ok. 4 mln mieszkańców. Los Angeles zajmuje powierzchnię 1302 km² i położone jest w regionie Kalifornii Południowej. Miasto stanowi centrum aglomeracji Los Angeles-Long Beach-Santa Ana, którą w 2010 roku zamieszkiwało 12 828 837 osób, czyniąc z tego regionu 2. pod względem populacji obszar metropolitalny Stanów Zjednoczonych i jednocześnie jedną z najludniejszych metropolii świata. Wielkie Los Angeles to połączony obszar statystyczny z liczbą mieszkańców wynoszącą 18,8 mln. Los Angeles jest siedzibą hrabstwa Los Angeles, czyli najbardziej zaludnionego i jednego z najbardziej zróżnicowanych etnicznie hrabstw w Stanach Zjednoczonych. Z kolei obszar samego Los…"
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Los Angeles",
+     "url": "https://pl.wikipedia.org/wiki/Los_Angeles"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "50,000",
+    "70,000"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Los Angeles",
+    "opis": "amerykańskie miasto w Kalifornii",
+    "tekst": "Los Angeles, oficjalnie City of Los Angeles, często skracane do L.A. – najludniejsze miasto amerykańskiego stanu Kalifornia, a zarazem drugie pod względem liczby mieszkańców miasto w Stanach Zjednoczonych, za sprawą populacji liczącej ok. 4 mln mieszkańców. Los Angeles zajmuje powierzchnię 1302 km² i położone jest w regionie Kalifornii Południowej. Miasto stanowi centrum aglomeracji Los Angeles-Long Beach-Santa Ana, którą w 2010 roku zamieszkiwało 12 828 837 osób, czyniąc z tego regionu 2. pod względem populacji obszar metropolitalny Stanów Zjednoczonych i jednocześnie jedną z najludniejszych metropolii świata. Wielkie Los Angeles to połączony obszar statystyczny z liczbą mieszkańców wynoszącą 18,8 mln. Los Angeles jest siedzibą hrabstwa Los Angeles, czyli najbardziej zaludnionego i jednego z najbardziej zróżnicowanych etnicznie hrabstw w Stanach Zjednoczonych. Z kolei obszar samego Los…",
+    "url": "https://pl.wikipedia.org/wiki/Los_Angeles",
+    "język": "pl"
+   },
+   "tagi": [
+    "Sherman",
+    "Gordon",
+    "Heeran",
+    "Los Angeles"
+   ],
+   "emotki": [],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "The Guardian Environment",
+     "tytuł": "Bear-y good neighbors: humans and animals are learning to live together in an expanding LA",
+     "url": "https://www.theguardian.com/us-news/2026/sep/20/los-angeles-bear-coexistence"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 2.875,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.05,
+     "eksponowanie": 0.9,
+     "słowa_kluczowe": 0.0,
+     "świeżość": 0.425,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Bear-y good neighbors: humans and animals are learning to live together in an expanding LA",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "popkultura",
+    "nazwa": "Popkultura",
+    "emoji": "🎬",
+    "opis": "film, seriale, muzyka, gry i to, o czym mówi internet"
+   },
+   "nagłówek": "Ed Sheeran bał się stanąć na scenie po aferze. \"Nie wiedziałem, czy nie zostanę czymś obrzucony\"",
+   "lead": "— Bałem się tego, co mogłoby się stać, gdybym stanął na samym środku — powiedział Ed Sheeran na koncercie w Filadelfii. Obawiał się reakcji publiczności po zamieszaniu wokół usunięcia Macklemore'a z jego trasy koncertowej za wspieranie Palestyny i zrezygnował z występu na jednej ze scen.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-20T14:57:58+00:00",
+   "źródło": {
+    "nazwa": "Onet Kultura",
+    "url": "https://kultura.onet.pl/wiadomosci/afera-z-trasa-eda-sheerana-piosenkarz-boi-sie-o-swoje-bezpieczenstwo/rcj91tv",
+    "domena": "kultura.onet.pl"
+   },
+   "obraz": "https://cdn.kultura.onet.pl/1/Boak9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9iZWI1ZjlkZDRmN2RhNTQxNmU0YWY0NWNhNjBmNmE4Zi5qcGeSlQMAcM0OAs0H4ZMFzQlgzQZA3gACoTAHoTEE",
+   "sekcje": [],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "73",
+    "34",
+    "100",
+    "49",
+    "59",
+    "14"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Macklemore'a",
+    "Ed Sheeran",
+    "Filadelfii",
+    "Palestyny"
+   ],
+   "emotki": [
+    "🎵"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Onet Kultura",
+     "tytuł": "Ed Sheeran bał się stanąć na scenie po aferze. \"Nie wiedziałem, czy nie zostanę czymś obrzucony\"",
+     "url": "https://kultura.onet.pl/wiadomosci/afera-z-trasa-eda-sheerana-piosenkarz-boi-sie-o-swoje-bezpieczenstwo/rcj91tv"
+    },
+    {
+     "nazwa": "BBC Kultura",
+     "tytuł": "Ed Sheeran admits 'mistakes' at first show since Macklemore controversy",
+     "url": "https://www.bbc.co.uk/news/articles/cm780ll1de18o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "BBC Kultura",
+     "tytuł": "Everything we know about the Ed Sheeran and Macklemore controversy",
+     "url": "https://www.bbc.co.uk/news/articles/c64gvqg0k27po?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian Music",
+     "tytuł": "‘I feel betrayed’: inside Ed Sheeran’s controversial return to the stage",
+     "url": "https://www.theguardian.com/music/2026/sep/20/ed-sheeran-return-to-stage-philadelphia-tour"
+    },
+    {
+     "nazwa": "Pitchfork",
+     "tytuł": "Ed Sheeran Clarifies Gaza Stance, Again Blames Venues for Kicking Macklemore Off Tour",
+     "url": "https://pitchfork.com/story/ed-sheeran-clarifies-gaza-stance-again-blames-venues-for-kicking-macklemore-off-tour/"
+    }
+   ],
+   "liczba_źródeł": 4,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 11.495,
+    "składowe": {
+     "potwierdzenia": 5.7,
+     "ranga_źródła": 1.845,
+     "eksponowanie": 2.16,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.44,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "popkultura",
+    "nazwa": "Popkultura",
+    "emoji": "🎬",
+    "opis": "film, seriale, muzyka, gry i to, o czym mówi internet"
+   },
+   "nagłówek": "Ponad 20 lat temu triumfowała w \"Idolu\". Teraz wróciła do \"The Voice of Poland\"",
+   "lead": "Trwa kolejna edycja \"The Voice of Poland\". Jedną z uczestniczek jest Gosia Stępień, która szerszej publiczności dała się poznać w 2002 roku, w pierwszej odsłonie programu \"Idol\".",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-20T09:46:46+00:00",
+   "źródło": {
+    "nazwa": "Interia Muzyka",
+    "url": "https://muzyka.interia.pl/the-voice-of-poland/news-ponad-20-lat-temu-triumfowala-w-idolu-teraz-wrocila-do-the-v,nId,23546247",
+    "domena": "muzyka.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000NB2FXOCLX072L-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Co działo się z nią przez ostatnie 20 lat?",
+      "W pierwszej edycji \"Idola\" Gosia Stępień zajęła czwarte miejsce, pokonując m.in.",
+      "Tomasza Makowieckiego i Annę Dąbrowską .",
+      "Widzowie zapamiętali ją dzięki emocjonalnym wykonaniom utworów i charakterystycznej barwie głosu.",
+      "Przypomnijmy, że pierwszego \"Idola\" wygrała Alicja Janosz , na drugim miejscu znalazła się Ewelina Flinta , a podium zamykał Szymon Wydra .",
+      "Jednak po sukcesie w telewizji Małgorzata Stępień zniknęła z życia medialnego.",
+      "Powodem miało być to, że nie dostała od środowiska muzycznego swobody artystycznej - porównywano ją do zagranicznych gwiazd i doradzano zmianę wizerunku.",
+      "\"W momencie, kiedy masz mnóstwo suflerów w swoim życiu, a ty chcesz być sobą, nie możesz walczyć z wiatrakami.",
+      "Po prostu się wycofałam\" - mówiła w rozmowie z \"Dzień Dobry TVN\"."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "20 lat",
+    "14",
+    "10",
+    "13",
+    "182",
+    "11"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Interia Muzyka",
+     "ujęcie": "Podczas najnowszych przesłuchań w ciemno na scenie \"The Voice of Poland\" stanęła Magda Hanausek.",
+     "url": "https://muzyka.interia.pl/the-voice-of-poland/news-widzowie-oburzeni-decyzja-trenerow-the-voice-of-poland-nie-w,nId,23546323"
+    }
+   ],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Voice",
+    "Gosia Stępień",
+    "Poland",
+    "Idola"
+   ],
+   "emotki": [
+    "🗳️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Muzyka",
+     "tytuł": "Ponad 20 lat temu triumfowała w \"Idolu\". Teraz wróciła do \"The Voice of Poland\"",
+     "url": "https://muzyka.interia.pl/the-voice-of-poland/news-ponad-20-lat-temu-triumfowala-w-idolu-teraz-wrocila-do-the-v,nId,23546247"
+    },
+    {
+     "nazwa": "Interia Muzyka",
+     "tytuł": "Widzowie oburzeni decyzją trenerów \"The Voice of Poland\". \"Nie wierzę w to\"",
+     "url": "https://muzyka.interia.pl/the-voice-of-poland/news-widzowie-oburzeni-decyzja-trenerow-the-voice-of-poland-nie-w,nId,23546323"
+    },
+    {
+     "nazwa": "The Guardian Music",
+     "tytuł": "Singer Becky Hill looks back: ‘Aside from the music I was making, I hated every minute of my 20s’",
+     "url": "https://www.theguardian.com/lifeandstyle/2026/sep/20/singer-becky-hill-looks-back-album-rebecca"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.911,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.32,
+     "eksponowanie": 0.54,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.451,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  }
+ ],
+ "braki": [],
+ "statystyki": {
+  "kanały_ok": 72,
+  "kanały_błędne": 0,
+  "znaki_tłumaczone": 11919,
+  "niedziałające_kanały": [],
+  "działy": 18,
+  "artykuły_w_oknie": 43
+ }
+}

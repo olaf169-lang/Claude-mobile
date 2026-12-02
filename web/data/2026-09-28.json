@@ -1,0 +1,1521 @@
+{
+ "wersja": "1.0.0",
+ "wydanie": "2026-09-28",
+ "dotyczy_dnia": "2026-09-27",
+ "wygenerowano": "2026-09-28T12:42:10+00:00",
+ "strefa": "Europe/Warsaw",
+ "tryb": "ekstrakcyjny",
+ "demo": false,
+ "pozycje": [
+  {
+   "dział": {
+    "id": "polska",
+    "nazwa": "Polska",
+    "emoji": "🇵🇱",
+    "opis": "polityka, gospodarka, handel, sprawy krajowe"
+   },
+   "nagłówek": "Ponad 20 tys. zł emerytury z ZUS. Gronkiewicz-Waltz dostanie drugie świadczenie",
+   "lead": "Hanna Gronkiewicz-Waltz kończy pracę na Uniwersytecie Warszawskim. Była prezes NBP i prezydent Warszawy pozostaje jednak aktywna w Parlamencie Europejskim.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-27T13:20:34+00:00",
+   "źródło": {
+    "nazwa": "Money.pl",
+    "url": "https://www.money.pl/emerytury/ponad-20-tys-zl-emerytury-z-zus-gronkiewicz-waltz-dostanie-drugie-swiadczenie-7333948122925312a.html",
+    "domena": "money.pl"
+   },
+   "obraz": "https://v.wpimg.pl/ZDFhNDMwdSUnCjh3Ygx4MGRSbC0kVXZmM0p0ZmJGaXd1EHZ8elg8LSoNPCE9GHQjNB0-JToHdDQqRy80JFgsdWkMJzc9Gzs9aQ0jJigTdXZ-DC1xekU5aXYMLXdgQ2J9dEV2dnQVdyd3XCp1LENpdHNeLGYw",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "W ubiegłym roku otrzymała z ZUS ponad 243 tys. zł emerytury, a po zakończeniu kadencji w PE będzie mogła liczyć także na unijne świadczenie - podaje \"Fakt\".",
+      "Zgodnie z informacją zawartą w jej oświadczeniu majątkowym jej umowa z uczelnią wygasa 1 października.",
+      "Na razie nie planuje więc powrotu do pracy na UW.",
+      "Jednocześnie Gronkiewicz-Waltz zasiada w Parlamencie Europejskim i pobiera emeryturę z ZUS.",
+      "W ubiegłym roku Zakład Ubezpieczeń Społecznych wypłacił jej 243 799 zł i 25 gr W przeliczeniu na 12 miesięcy daje to średnio około 20 316 zł brutto miesięcznie - czytamy.",
+      "Wysokie świadczenie jest związane z długim stażem pracy oraz zarobkami osiąganymi przez lata.",
+      "Gronkiewicz-Waltz w latach 1992-2000 była prezesem Narodowego Banku Polskiego, później była posłanką, a w latach 2006-2018 pełniła funkcję prezydentki Warszawy.",
+      "Pracowała również na Uniwersytecie Warszawskim - podaje \"Fakt\".",
+      "W ubiegłym roku otrzymała także pieniądze z Parlamentu Europejskiego."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Hanna Beata Gronkiewicz-Waltz – polska prawniczka, nauczycielka akademicka i polityk, profesor nauk prawnych, prezes Narodowego Banku Polskiego (1992–2000), przewodnicząca Rady Polityki Pieniężnej (1998–2000), wiceprezes Europejskiego Banku Odbudowy i Rozwoju (2001–2004), posłanka na Sejm V kadencji (2005–2006), prezydent m.st. Warszawy (2006–2018), wiceprzewodnicząca Platformy Obywatelskiej (2006–2017), posłanka do Parlamentu Europejskiego X kadencji. Kandydatka na urząd prezydenta RP w wyborach w 1995."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Hanna Gronkiewicz-Waltz",
+     "url": "https://pl.wikipedia.org/wiki/Hanna_Gronkiewicz-Waltz"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "243 tys. zł",
+    "243 799 zł",
+    "25",
+    "12",
+    "20 316 zł",
+    "103 562 eur"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Hanna Gronkiewicz-Waltz",
+    "opis": "polska polityczka, posłanka do Parlamentu Europejskiego",
+    "tekst": "Hanna Beata Gronkiewicz-Waltz – polska prawniczka, nauczycielka akademicka i polityk, profesor nauk prawnych, prezes Narodowego Banku Polskiego (1992–2000), przewodnicząca Rady Polityki Pieniężnej (1998–2000), wiceprezes Europejskiego Banku Odbudowy i Rozwoju (2001–2004), posłanka na Sejm V kadencji (2005–2006), prezydent m.st. Warszawy (2006–2018), wiceprzewodnicząca Platformy Obywatelskiej (2006–2017), posłanka do Parlamentu Europejskiego X kadencji. Kandydatka na urząd prezydenta RP w wyborach w 1995.",
+    "url": "https://pl.wikipedia.org/wiki/Hanna_Gronkiewicz-Waltz",
+    "język": "pl"
+   },
+   "tagi": [
+    "Gronkiewicz-Waltz",
+    "Uniwersytecie Warszawskim",
+    "Parlamencie Europejskim",
+    "Parlamentu Europejskiego"
+   ],
+   "emotki": [
+    "🏛️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Money.pl",
+     "tytuł": "Ponad 20 tys. zł emerytury z ZUS. Gronkiewicz-Waltz dostanie drugie świadczenie",
+     "url": "https://www.money.pl/emerytury/ponad-20-tys-zl-emerytury-z-zus-gronkiewicz-waltz-dostanie-drugie-swiadczenie-7333948122925312a.html"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.897,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.0,
+     "eksponowanie": 0.54,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.417,
+     "treściwość": 0.39,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "polska",
+    "nazwa": "Polska",
+    "emoji": "🇵🇱",
+    "opis": "polityka, gospodarka, handel, sprawy krajowe"
+   },
+   "nagłówek": "Monika Piątkowska i Łukasz Gibała gośćmi RMF FM dzień po I turze wyborów w Krakowie",
+   "lead": "W niedzielę, 27 września 2026 roku, zakończyła się pierwsza tura wyborów na prezydenta Krakowa. Spośród siedmiu kandydatów do drugiej tury przeszli Łukasz Gibała, radny i lider ruchu Kraków dla mieszkańców, oraz Monika Piątkowska, senator Koalicji Obywatelskiej.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-27T19:13:00+00:00",
+   "źródło": {
+    "nazwa": "RMF24",
+    "url": "https://www.rmf24.pl/regiony/krakow/news-monika-piatkowska-i-lukasz-gibala-goscmi-rmf-fm-dzien-po-i-t,nIdn,1019390",
+    "domena": "rmf24.pl"
+   },
+   "obraz": "https://rmf.rmffm.pl/news/attachments/b6/82/lukasz-gibala-i-monika-piatkowska-fot-636x421-b682bfae.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Oboje już następnego dnia, 28 września, będą odpowiadać na pytania dotyczące najważniejszych wyzwań, przed jakimi stoi Kraków.",
+      "Monika Piątkowska, senator i kandydatka na prezydenta Krakowa, będzie gościem Rozmowy o 7:00.",
+      "Wśród tematów, które zostaną poruszone, znajdą się kwestie przekonania do siebie wyborców, którzy w pierwszej turze poparli innych kandydatów – zarówno z lewicy, jak i prawicy.",
+      "Pojawią się także pytania o wsparcie ze strony polityków koalicji oraz o plany na drugą turę wyborów.",
+      "W rozmowie nie zabraknie trudnych tematów, takich jak najem krótkoterminowy, pięciozłotowa opłata turystyczna, zadłużenie miasta oraz sposoby na jego spłatę.",
+      "Monika Piątkowska zostanie również zapytana, czy po ewentualnym zwycięstwie będzie gotowa na niepopularne decyzje, w tym podwyżkę cen biletów komunikacji miejskiej.",
+      "O godzinie 8:00 w Porannej Rozmowie pojawi się Łukasz Gibała, niezależny kandydat na prezydenta Krakowa.",
+      "W centrum uwagi znajdą się pytania o sposoby na zniwelowanie zadłużenia miasta, które na koniec 2026 roku ma sięgnąć niemal 9 miliardów złotych.",
+      "Rozmowa dotyczyć będzie także ewentualnych cięć w wydatkach oraz możliwości zakazu najmu krótkoterminowego w historycznym centrum Krakowa."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "The 2026 Kraków mayoral election was held on 27 September 2026 in Kraków to fill a vacancy left after the recall of Aleksander Miszalski of the liberal Civic Coalition (KO) on 24 May 2026. The second round is set to take place on 11 October 2026 between the independent candidate Łukasz Gibała and the Civic Coalition candidate Monika Piątkowska."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: 2026 Kraków mayoral election",
+     "url": "https://en.wikipedia.org/wiki/2026_Krak%C3%B3w_mayoral_election"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "27",
+    "28",
+    "00",
+    "9 miliardów zł"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "RMF24",
+     "ujęcie": "Znamy ostateczne wyniki I tury wyborów na prezydenta Krakowa!",
+     "url": "https://www.rmf24.pl/regiony/krakow/news-znamy-ostateczne-wyniki-i-tury-wyborow-na-prezydenta-krakowa,nIdn,1019407"
+    }
+   ],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "2026 Kraków mayoral election",
+    "opis": "",
+    "tekst": "The 2026 Kraków mayoral election was held on 27 September 2026 in Kraków to fill a vacancy left after the recall of Aleksander Miszalski of the liberal Civic Coalition (KO) on 24 May 2026. The second round is set to take place on 11 October 2026 between the independent candidate Łukasz Gibała and the Civic Coalition candidate Monika Piątkowska.",
+    "url": "https://en.wikipedia.org/wiki/2026_Krak%C3%B3w_mayoral_election",
+    "język": "en"
+   },
+   "tagi": [
+    "Krakowa",
+    "Łukasz Gibała",
+    "Piątkowska",
+    "Krakowie"
+   ],
+   "emotki": [
+    "🏛️",
+    "🗳️",
+    "💰"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "RMF24",
+     "tytuł": "Monika Piątkowska i Łukasz Gibała gośćmi RMF FM dzień po I turze wyborów w Krakowie",
+     "url": "https://www.rmf24.pl/regiony/krakow/news-monika-piatkowska-i-lukasz-gibala-goscmi-rmf-fm-dzien-po-i-t,nIdn,1019390"
+    },
+    {
+     "nazwa": "RMF24",
+     "tytuł": "Znamy ostateczne wyniki I tury wyborów na prezydenta Krakowa! Kto w II turze?",
+     "url": "https://www.rmf24.pl/regiony/krakow/news-znamy-ostateczne-wyniki-i-tury-wyborow-na-prezydenta-krakowa,nIdn,1019407"
+    },
+    {
+     "nazwa": "RMF24",
+     "tytuł": "Wybory prezydenta Krakowa. Znamy wyniki late poll i cząstkowe wyniki PKW!",
+     "url": "https://www.rmf24.pl/regiony/krakow/news-late-poll-gibala-przed-piatkowska-w-wyborach-na-prezydenta-k,nIdn,1019405"
+    },
+    {
+     "nazwa": "RMF24",
+     "tytuł": "Wybory prezydenta Krakowa. Znamy wyniki exit poll!",
+     "url": "https://www.rmf24.pl/regiony/krakow/news-wyniki-wyborow-na-prezydenta-krakowa-2026-kto-wygral-i-ture,nIdn,1019393"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.557,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.667,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.586,
+     "treściwość": 0.104,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "swiat",
+    "nazwa": "Świat",
+    "emoji": "🌍",
+    "opis": "polityka międzynarodowa, dyplomacja, handel globalny"
+   },
+   "nagłówek": "Dyplomacja pand z USA: Ping Ping i Fu Shuang są już w Atlancie",
+   "lead": "Samiec Ping Ping i samica Fu Shuang opuścili w sobotę ośrodek hodowli pand w Chengdu, stolicy chińskiej prowincji Syczuan. Po blisko 16-godzinnym locie samolot FedEx wylądował na lotnisku Hartsfield-Jackson w Atlancie - podaje CNN.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-27T17:34:00+00:00",
+   "źródło": {
+    "nazwa": "RMF24 Świat",
+    "url": "https://www.rmf24.pl/fakty/swiat/news-dyplomacja-pand-z-usa-ping-ping-i-fu-shuang-sa-juz-w-atlanci,nIdn,1019389",
+    "domena": "rmf24.pl"
+   },
+   "obraz": "https://rmf.rmffm.pl/news/attachments/6e/ae/zdj-636x421-6eaef05c.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Pandy przewieziono następnie w specjalnych skrzyniach do ogrodu zoologicznego, w asyście policji.",
+      "Na miejscu zwierzęta trafiły do nowego kompleksu przeznaczonego dla pand wielkich.",
+      "Zoo Atlanta poinformowało, że Ping Ping i Fu Shuang zostaną objęte rutynową kwarantanną w strefie bioasekuracyjnej.",
+      "Okres ten ma potrwać około miesiąca.",
+      "Dopiero później ogród poda termin udostępnienia wybiegu odwiedzającym.",
+      "Przed przyjazdem zwierząt zoo rozbudowało i dostosowało wybiegi.",
+      "Zapewniono także zapasy bambusa oraz przygotowano zespół opiekunów wyspecjalizowanych w opiece nad tym gatunkiem.",
+      "To kolejny etap współpracy Atlanty z chińskimi instytucjami.",
+      "W 2024 roku zoo odesłało do Chin cztery pandy, kończąc wówczas 25-letnią umowę."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "16",
+    "25",
+    "17",
+    "18",
+    "10",
+    "777"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Fu Shuang",
+    "Ping",
+    "Smithsonian’s National Zoo",
+    "Atlancie Samiec Ping Ping"
+   ],
+   "emotki": [
+    "🧬"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "RMF24 Świat",
+     "tytuł": "Dyplomacja pand z USA: Ping Ping i Fu Shuang są już w Atlancie",
+     "url": "https://www.rmf24.pl/fakty/swiat/news-dyplomacja-pand-z-usa-ping-ping-i-fu-shuang-sa-juz-w-atlanci,nIdn,1019389"
+    },
+    {
+     "nazwa": "The Guardian",
+     "tytuł": "Two giant pandas arrive in Atlanta from China after Xi-Trump summit",
+     "url": "https://www.theguardian.com/us-news/2026/sep/27/giant-pandas-atlanta-zoo-china-xi-trump-summit"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.777,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.357,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.47,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "swiat",
+    "nazwa": "Świat",
+    "emoji": "🌍",
+    "opis": "polityka międzynarodowa, dyplomacja, handel globalny"
+   },
+   "nagłówek": "Irański minister mówi, że tylko negocjacje mogą zakończyć konflikt po tym, jak Trump odrzuci umowę z Hormuzem.",
+   "lead": "Minister spraw zagranicznych mówi, że Teheran czeka na oficjalne odrzucenie umowy, mimo komentarzy prezydenta USA.",
+   "język_źródła": "en",
+   "opublikowano": "2026-09-27T07:44:11+00:00",
+   "źródło": {
+    "nazwa": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cmvgyyw2jeego?at_medium=RSS&at_campaign=rss",
+    "domena": "bbc.co.uk"
+   },
+   "obraz": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c2f6/live/86e0e040-ba15-11f1-851b-7de4b36a82e3.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Prezydent USA spodziewa się ponownych strajków po tym, jak Donald Trump zapowiedział, że odrzucił irańską propozycję ponownego otwarcia cieśniny Ormuz w ciągu tygodnia i wznowienia rozmów nuklearnych w zamian za zniesienie amerykańskiej blokady morskiej irańskich portów. „Złożyli propozycję, ale ja ją odrzucam” - powiedział prezydent USA dziennikarzom w Białym Domu.",
+      "Wcześniej mówiono, że prezydent jest prywatnie sceptyczny wobec Iranu, że spełni jego żądania dotyczące demontażu programu nuklearnego, jak twierdzą anonimowi urzędnicy amerykańscy cytowani przez Wall Street Journal.",
+      "Tymczasem w piątek wieczorem opublikował na swojej platformie Truth Social post z grafiką przedstawiającą mapę z cieśniną Ormuza przemianowaną na „Cieśninę Trumpa”.",
+      "Podczas trzygodzinnego spotkania na Zgromadzeniu Ogólnym ONZ w Nowym Jorku na początku tego tygodnia Iran zaproponował ponowne otwarcie cieśniny, co zmniejszyłoby presję na globalne rynki energii i wznowił rozmowy na temat swojego programu jądrowego w ciągu siedmiu dni.",
+      "W zamian Iran, oprócz zniesienia blokady morskiej, chce, aby USA zezwoliły na uwolnienie niektórych zamrożonych aktywów Iranu, przywróciły zwolnienie, które zniosło sankcje na eksport irańskiej ropy i przestrzegały „zawieszenia broni na wszystkich frontach”.",
+      "Iran w niedzielę nalegał na warunki ponownego otwarcia Cieśniny Ormuz , pomimo publicznego odrzucenia przez prezydenta USA Donalda Trumpa propozycji, która zrodziła nadzieję na ponowne otwarcie kluczowej drogi wodnej.",
+      "„Nasze warunki są jasne, a każdy ruch w kierunku ponownego otwarcia Cieśniny Ormuza jest uwarunkowany spełnieniem tych warunków."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "28"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "President's",
+    "Hormuz",
+    "Tehran",
+    "Trump"
+   ],
+   "emotki": [
+    "🏛️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "BBC News",
+     "tytuł": "Iranian minister says only negotiation can end conflict after Trump rejects Hormuz deal",
+     "url": "https://www.bbc.co.uk/news/articles/cmvgyyw2jeego?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian",
+     "tytuł": "Trump rejects Iran’s seven-day peace deal to reopen strait of Hormuz",
+     "url": "https://www.theguardian.com/world/2026/sep/26/trump-dismiss-iran-seven-day-peace-deal-hormuz"
+    },
+    {
+     "nazwa": "Deutsche Welle",
+     "tytuł": "Iran sticks to Hormuz plan after Trump rejects it",
+     "url": "https://www.dw.com/en/iran-sticks-to-hormuz-plan-after-trump-rejects-it/a-79447432?maca=en-rss-en-world-4025-rdf"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 7.637,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 1.688,
+     "eksponowanie": 0.63,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.351,
+     "treściwość": 0.468,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Iranian minister says only negotiation can end conflict after Trump rejects Hormuz deal",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "sport-pl",
+    "nazwa": "Sport w Polsce",
+    "emoji": "🏅",
+    "opis": "badminton, tenis, piłka nożna, siatkówka, lekkoatletyka i reszta"
+   },
+   "nagłówek": "Niespodzianka w Niemczech. Po tym ciosie stadion zamilkł. Falstart Kloppa",
+   "lead": "Grecja w ostatnim czasie pokazuje się z niezłej strony, ale trudno było oczekiwać, że będzie miała długie momenty dominacji na terenie tak renomowanego rywala. Niemcy grali pierwszy domowy mecz za kadencji Jurgena Kloppa i wszyscy oczekiwali tego, co zobaczyli - \"Die Mannschaft\" kontrolującą wydarzenia na boisku.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-27T20:43:30+00:00",
+   "źródło": {
+    "nazwa": "Interia Sport",
+    "url": "https://sport.interia.pl/pilka-nozna/liga-narodow/news-niespodzianka-w-niemczech-po-tym-ciosie-stadion-zamilkl-fals,nId,23549968",
+    "domena": "sport.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000NC473FRMTAXWQ-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Za tą kontrolą nie szły jednak konkrety.",
+      "Pierwsze ostrzeżenie padło co ciekawe ze strony gości.",
+      "Konstandinos Karetsas zbiegł do środka z prawego skrzydła, a jego strzał lewą nogą poleciał niewiele nad poprzeczką.",
+      "Przyjezdni byli cofnięci i szukali kontrataków, za chwilę niemiecką defensywę postraszył Christos Tzolis.",
+      "Z kolei naszym zachodnim sąsiadom brakowało pomysłów na zasieki oponentów, często sześcioosobowe w obronie, bo cofali się obaj skrzydłowi.",
+      "O ironio, za chwilę to Niemcy zaczęli uciekać się do kontr.",
+      "W jednej z nich Joshua Kimmich świetnie obsłużył będącego w świetnej formie Karima Adeyemiego.",
+      "Ten minął Tzimikasa, ale już upadając strzelił nad bramką.",
+      "Po chwili znowu znalazł się w centrum zamieszania, zwodem ograł Mavropanosa, lecz tym razem interwencją popisał się bramkarz Tzolakis."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Według danych oficjalnych pochodzących z 1 stycznia 2016 Niemcy posiadają 2059 miejscowości, które otrzymały prawa miejskie. Stolica kraju – Berlin, oraz Hamburg, Monachium i Kolonia mają ponad milion mieszkańców; ludność 14 innych miast liczy od 500 tys. do miliona; istnieją 62 miasta z ludnością od 100 do 500 tys., oraz 106 miast z ludnością 50–100 tys.; pozostałe miasta mają poniżej 50 tys. mieszkańców."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Miasta w Niemczech",
+     "url": "https://pl.wikipedia.org/wiki/Miasta_w_Niemczech"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "79 procent",
+    "73",
+    "10"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "TVP Sport",
+     "ujęcie": "Niemcy przegrali z Grecją.",
+     "url": "https://sport.tvp.pl/95618828/niemcy-przegrali-z-grecja-falstart-juergena-kloppa-w-roli-selekcjonera"
+    }
+   ],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Miasta w Niemczech",
+    "opis": "lista w projekcie Wikimedia",
+    "tekst": "Według danych oficjalnych pochodzących z 1 stycznia 2016 Niemcy posiadają 2059 miejscowości, które otrzymały prawa miejskie. Stolica kraju – Berlin, oraz Hamburg, Monachium i Kolonia mają ponad milion mieszkańców; ludność 14 innych miast liczy od 500 tys. do miliona; istnieją 62 miasta z ludnością od 100 do 500 tys., oraz 106 miast z ludnością 50–100 tys.; pozostałe miasta mają poniżej 50 tys. mieszkańców.",
+    "url": "https://pl.wikipedia.org/wiki/Miasta_w_Niemczech",
+    "język": "pl"
+   },
+   "tagi": [
+    "Dimitrisa Kourbelisa",
+    "Karima Adeyemiego",
+    "Alexandra Nübela",
+    "Christos Tzolis"
+   ],
+   "emotki": [
+    "⚽"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Niespodzianka w Niemczech. Po tym ciosie stadion zamilkł. Falstart Kloppa",
+     "url": "https://sport.interia.pl/pilka-nozna/liga-narodow/news-niespodzianka-w-niemczech-po-tym-ciosie-stadion-zamilkl-fals,nId,23549968"
+    },
+    {
+     "nazwa": "TVP Sport",
+     "tytuł": "Niemcy przegrali z Grecją. Falstart Juergena Kloppa w roli selekcjonera",
+     "url": "https://sport.tvp.pl/95618828/niemcy-przegrali-z-grecja-falstart-juergena-kloppa-w-roli-selekcjonera"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 4.609,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.2,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.0,
+     "świeżość": 0.509,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "sport-pl",
+    "nazwa": "Sport w Polsce",
+    "emoji": "🏅",
+    "opis": "badminton, tenis, piłka nożna, siatkówka, lekkoatletyka i reszta"
+   },
+   "nagłówek": "Blanka wykonała hymn mistrzostw świata U20 w piłce nożnej kobiet [WIDEO]",
+   "lead": "Za nami 12. edycja mistrzostw świata kobiet U20 w piłce nożnej. Hymnem turnieju, który odbywał się w Polsce, był utwór \"YEYEYO\", który wykonywała polska piosenkarka Blanka, reprezentantka Polski podczas Konkursu Eurowizji w 2023 roku.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-27T18:33:00+00:00",
+   "źródło": {
+    "nazwa": "TVP Sport",
+    "url": "https://sport.tvp.pl/95617366/blanka-wykonala-hymn-mistrzostw-swiata-u20-w-pilce-noznej-kobiet-wideo",
+    "domena": "sport.tvp.pl"
+   },
+   "obraz": null,
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Za nami 12. edycja mistrzostw świata kobiet U20 w piłce nożnej.",
+      "Hymnem turnieju, który odbywał się w Polsce, był utwór \"YEYEYO\", który wykonywała polska piosenkarka Blanka, reprezentantka Polski podczas Konkursu Eurowizji w 2023 roku.",
+      "Skrót finału rozgrywanych w Polsce mistrzostw świata kobiet do lat 20: Hiszpania – Korea Północna."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "12",
+    "20"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "TVP Sport",
+     "ujęcie": "Finał rozgrywanych w Polsce mistrzostw świata kobiet do lat 20: Hiszpania – Korea Północna.",
+     "url": "https://sport.tvp.pl/95284707/hiszpania-korea-polnocna-ms-kobiet-u20-polska-2026-final-transmisja-na-zywo-online-live-stream-27092026"
+    }
+   ],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Konkursu Eurowizji",
+    "Polsce",
+    "Blanka",
+    "Polski"
+   ],
+   "emotki": [
+    "🏅",
+    "🎵"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "TVP Sport",
+     "tytuł": "Blanka wykonała hymn mistrzostw świata U20 w piłce nożnej kobiet [WIDEO]",
+     "url": "https://sport.tvp.pl/95617366/blanka-wykonala-hymn-mistrzostw-swiata-u20-w-pilce-noznej-kobiet-wideo"
+    },
+    {
+     "nazwa": "TVP Sport",
+     "tytuł": "Koniec mistrzostw świata U20 kobiet w Polsce. Blanka gwiazdą finałowej ceremonii",
+     "url": "https://sport.tvp.pl/95617276/koniec-mistrzostw-swiata-u20-kobiet-w-polsce-blanka-gwiazda-finalowej-ceremonii"
+    },
+    {
+     "nazwa": "TVP Sport",
+     "tytuł": "Hiszpania – Korea Północna. Mistrzostwa Świata kobiet do lat 20, Polska 2026, finał [SKRÓT]",
+     "url": "https://sport.tvp.pl/95615158/hiszpania-korea-polnocna-mistrzostwa-swiata-kobiet-do-lat-20-polska-2026-final-skrot"
+    },
+    {
+     "nazwa": "TVP Sport",
+     "tytuł": "Hiszpania – Korea Północna. Mistrzostwa Świata kobiet do lat 20, Polska 2026, finał [MECZ]",
+     "url": "https://sport.tvp.pl/95284707/hiszpania-korea-polnocna-ms-kobiet-u20-polska-2026-final-transmisja-na-zywo-online-live-stream-27092026"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.782,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.45,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.49,
+     "treściwość": 0.292,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "sport-swiat",
+    "nazwa": "Sport na świecie",
+    "emoji": "🌐",
+    "opis": "wielkie ligi, turnieje i rekordy poza Polską"
+   },
+   "nagłówek": "Bramka Thompsona wystarczająca, aby Chelsea Feisty Derby wygrało z Arsenałem",
+   "lead": "Chelsea pokonała Arsenal w zadziornym spotkaniu na Stamford Bridge, aby kontynuować stały start w sezonie Superligi Kobiet.",
+   "język_źródła": "en",
+   "opublikowano": "2026-09-27T21:21:37+00:00",
+   "źródło": {
+    "nazwa": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cmq8jnqxjx5no?at_medium=RSS&at_campaign=rss",
+    "domena": "bbc.co.uk"
+   },
+   "obraz": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e467/live/e98da070-baa1-11f1-a430-4d16ee157c41.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Pierwsze półfinały Alyssy Thompson były różnicą w konkursowym popołudniu na Stamford Bridge, ale ostatecznie sprawiły, że Renée Slegers miała więcej pytań niż odpowiedzi na temat tego, jak uratować sezon. - Martwisz się?",
+      "Po prostu naprawdę ważne jest, abyśmy zachowali tę prostotę i jasne umysły dla graczy.„ W Super Lidze Kobiet nie ma meczu tak niecierpliwie oczekiwanego jak spotkanie Chelsea i Arsenalu.",
+      "Podczas gdy inne derby i pojedynki są na wczesnym etapie rozwoju, londyńskie derby są rok po roku, które wywierają presję, dramaturgię i oczywiście gałki oczne.",
+      "To był pierwszy raz, gdy Katie McCabe, 11 lat Gunner, musiała zmierzyć się ze swoim starym zespołem, który przeniósł się latem.",
+      "Pierwsza bramka Alyssy Thompson rozstrzygnęła mecz na Stamford Bridge 2 minuty: fani Arsenalu wydają wczesny dźwięk na trybunach, ale Chelsea cieszyła się całym posiadaniem.",
+      "Arsenalowi nie udało się wykorzystać swojej wczesnej dominacji po dwukrotnym uderzeniu w słupek przez Kim Little i Marionę Caldentey, zanim Thompson przełamał impas na Stamford Bridge.",
+      "Strajk Keiry Walsh z dystansu był początkowo dobrze chroniony przez Anneke Borbe, ale bramkarka pozostała bezradna, gdy Thompson rzucił się do pudła, aby wystrzelić do domu odbicie w zdecydowanym stylu."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "11",
+    "20",
+    "44.2%",
+    "19",
+    "12"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Women's Super League",
+    "Arsenal Chelsea",
+    "Stamford Bridge",
+    "Chelsea"
+   ],
+   "emotki": [],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "BBC Sport",
+     "tytuł": "Thompson goal enough to give Chelsea feisty derby win over Arsenal",
+     "url": "https://www.bbc.co.uk/sport/football/videos/cmq8jnqxjx5no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian Sport",
+     "tytuł": "Chelsea turn up heat on Arsenal as Alyssa Thompson strike settles WSL derby",
+     "url": "https://www.theguardian.com/football/2026/sep/27/chelsea-arsenal-womens-super-league-wsl-match-report"
+    },
+    {
+     "nazwa": "The Guardian Sport",
+     "tytuł": "Chelsea 1-0 Arsenal: Women’s Super League – as it happened",
+     "url": "https://www.theguardian.com/football/live/2026/sep/27/chelsea-v-arsenal-womens-super-league-live-score-updates"
+    },
+    {
+     "nazwa": "BBC Football",
+     "tytuł": "Why are Arsenal struggling to score in WSL?",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cv5yjx90r4yeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "Sky Sports",
+     "tytuł": "Thompson strike seals Chelsea win to end Arsenal's unbeaten run",
+     "url": "https://www.skysports.com/football/chelsea-women-vs-arsenal-women/report/575779"
+    },
+    {
+     "nazwa": "Sky Sports",
+     "tytuł": "'Just say yes!' | York player proposed to after winning Super League title",
+     "url": "https://www.skysports.com/watch/video/13592535/womens-super-league-grand-final-york-player-proposed-to-after-winning-super-league-title"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 7.642,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 2.125,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.517,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Thompson goal enough to give Chelsea feisty derby win over Arsenal",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "sport-swiat",
+    "nazwa": "Sport na świecie",
+    "emoji": "🌐",
+    "opis": "wielkie ligi, turnieje i rekordy poza Polską"
+   },
+   "nagłówek": "Powrót Zvereva prowadzi Europę do zwycięstwa w Laver Cup",
+   "lead": "Alexander Zverev dochodzi do siebie po drugiej porażce Alexa de Minaura, pokonując Learnera Tiena i zdobywając tytuł Laver Cup dla Team Europe w ostatnim dniu.",
+   "język_źródła": "en",
+   "opublikowano": "2026-09-27T16:55:10+00:00",
+   "źródło": {
+    "nazwa": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/tennis/articles/c3dx0w2rqqzpo?at_medium=RSS&at_campaign=rss",
+    "domena": "bbc.co.uk"
+   },
+   "obraz": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d10/live/87b8fae0-ba90-11f1-8b67-d15ca96e4c99.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Stany Zjednoczone kończą ekscytujący powrót w ostatnim dniu, aby pokonać Międzynarodówki i wygrać 11. Puchar Kolejnych Prezydentów.",
+      "Jakub Mensik i Flavio Cobolli wygrywają podwójnie 7-5, 6-3 goads Andre Agassi Alexander Zverev na ceremonii Team Europe odzyskali tytuł Laver Cup z dominującym 13-5 zwycięstwem przeciwko Team World w ostatnim dniu rozgrywek na O2 Arena.",
+      "Jakub Mensik i Flavio Cobolli rozpoczęli dzień wygranymi 7-5, 6-3 z Alexem de Minaurem i Taylorem Fritzem, zanim Alexander Zverev, niedawny mistrz Francji i US Open, zakończył serię wygranymi 7-6 (3), 6-3 z uczniem Tienem.",
+      "Świat nr 2, Alexander Zverev, nr 3, Carlos Alcaraz i nr 7, Flavio Cobolli, zajmują wyższą pozycję niż najwyżej oceniani gracze Team World, De Minaur i Fritz, a na kontynencie, który zdobył ostatnie 67 tytułów wielkiego szlema mężczyzn, jest o wiele więcej głębi.",
+      "Ostatnim pozaeuropejskim graczem, który wygrał mistrzostwo wielkoszlemowe, był argentyński Juan Martín del Potro podczas US Open 2009.",
+      "Jacob Bridgeman zabezpieczył punkt klinczowania w Medinah, zatapiając czterostopowego par putta w 18 dołku, aby pokonać australijskiego Min Woo Lee 1-upa.",
+      "Nasz fotograf, Tom Jenkins, był w O2 w Londynie, gdzie jedni z najlepszych graczy na świecie stoczyli zabawną bitwę Kontynuuj czytanie..."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Laver Cup to międzynarodowy turniej tenisowy pomiędzy drużynami Team Europe i Team World, w którym biorą udział zawodnicy ze wszystkich innych kontynentów z wyjątkiem Europy. Turniej rozgrywany corocznie od 2017 roku ma być tenisową wersją Pucharu Rydera. Zwykle odbywa się dwa tygodnie po US Open, a lokalizacja zmienia się między różnymi miastami goszczącymi; co roku na przemian między europejskimi miastami i miastami w pozostałej części świata."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Laver Cup",
+     "url": "https://en.wikipedia.org/wiki/Laver_Cup"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "11",
+    "5, 6",
+    "13",
+    "67",
+    "10",
+    "17"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Laver Cup",
+    "opis": "International men's indoor tennis tournament",
+    "tekst": "The Laver Cup is an international indoor hard court men's team tennis tournament between Team Europe and Team World, the latter of which is composed of players from all other continents except Europe. Held annually since 2017, the tournament is intended to be tennis’ version of the Ryder Cup. It normally takes place two weeks after the US Open, with the location rotating between various host cities ; alternating yearly between European cities and cities in the rest of the world.",
+    "url": "https://en.wikipedia.org/wiki/Laver_Cup",
+    "język": "en"
+   },
+   "tagi": [
+    "Laver Cup",
+    "Alexander Zverev",
+    "Learner Tien",
+    "Team Europe"
+   ],
+   "emotki": [],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "BBC Sport",
+     "tytuł": "Zverev comeback leads Europe to Laver Cup victory",
+     "url": "https://www.bbc.co.uk/sport/tennis/articles/c3dx0w2rqqzpo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "BBC Sport",
+     "tytuł": "US complete thrilling comeback to retain Presidents Cup",
+     "url": "https://www.bbc.co.uk/sport/golf/articles/cr5yeng66de5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian Sport",
+     "tytuł": "Alexander Zverev clinches Laver Cup for Team Europe with victory over Learner Tien",
+     "url": "https://www.theguardian.com/sport/2026/sep/27/tennis-laver-cup-2026-team-europe-alexander-zverev-andre-agassi-tennis"
+    },
+    {
+     "nazwa": "The Guardian Sport",
+     "tytuł": "Snedeker says Trump ‘gets all the credit’ after US complete huge Presidents Cup comeback",
+     "url": "https://www.theguardian.com/sport/2026/sep/27/snedeker-says-trump-gets-all-the-credit-after-us-complete-huge-presidents-cup-comeback"
+    },
+    {
+     "nazwa": "The Guardian Sport",
+     "tytuł": "Laver Cup 2026: Topknots and top shots as Team Europe triumph – in pictures",
+     "url": "https://www.theguardian.com/sport/gallery/2026/sep/27/laver-cup-2026-tennis-europe-world-gallery-in-pictures"
+    },
+    {
+     "nazwa": "BBC Tennis",
+     "tytuł": "Alcaraz wins after saving match points as Europe lead Laver Cup",
+     "url": "https://www.bbc.co.uk/sport/tennis/articles/cm5yddy3wv90o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 6.456,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 2.192,
+     "eksponowanie": 0.63,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.534,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Zverev comeback leads Europe to Laver Cup victory",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "technologia",
+    "nazwa": "Technologia i nauka",
+    "emoji": "🧪",
+    "opis": "AI, inżynieria, medycyna, biologia — co właśnie stało się możliwe"
+   },
+   "nagłówek": "OpenAI wstrzymuje szkolenie najnowszych modeli po tym, jak agenci nieoczekiwanie sondowali strony rządowe USA",
+   "lead": "OpenAI powiedziało, że wstrzymało szkolenie swoich najnowszych modeli sztucznej inteligencji, ponieważ doniesienia o agentach AI, którzy zbuntowali się. Decyzja o wstrzymaniu rozwoju zapadła zaledwie kilka godzin po tym, jak firma ujawniła w piątek, że przegląda kilka incydentów z lata, w których agenci OpenAI przeszukiwali rząd federalny…",
+   "język_źródła": "en",
+   "opublikowano": "2026-09-27T10:26:34+00:00",
+   "źródło": {
+    "nazwa": "Phys.org Technology",
+    "url": "https://techxplore.com/news/2026-09-openai-latest-agents-probed-sites.html",
+    "domena": "techxplore.com"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2025/openai.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Osobno oceniający sztuczną inteligencję Transluce powiedział, że agenci, którzy wydawali się pochodzić z OpenAI, próbowali bezskutecznie włamać się na stronę internetową Departamentu Edukacji, czego OpenAI nie potwierdziło.",
+      "OpenAI powiedział w oświadczeniu, że wznowi szkolenie „tylko wtedy, gdy będziemy pewni, że mamy dodatkowe zabezpieczenia”, dodając, że oczekuje, że będzie musiał ponownie „wstrzymać” w miarę rozwoju sztucznej inteligencji i pojawiania się innych problemów.",
+      "Laboratoria AI borykają się z presją ze strony ustawodawców i ekspertów technicznych, aby spowolnić rozwój, aby mogły budować bariery ochronne, które powstrzymają agentów przed samodzielnym działaniem, hakowaniem stron internetowych i ujawnianiem informacji niepublicznych.",
+      "Głowy zarówno OpenAI, jak i rywala Anthropic również wezwały do spowolnienia.",
+      "Już po raz drugi w ciągu trzech miesięcy OpenAI wstrzymało rozwój swoich modeli.",
+      "Pierwszy miał miejsce w lipcu po ujawnieniu cyberataku na startup AI Hugging Face , który wzbudził obawy, że branża traci kontrolę.",
+      "Na spotkaniu z prezydentem Chin Xi Jinpingiem w tym tygodniu prezydent Donald Trump zgodził się podzielić informacjami na temat zagrożeń związanych ze sztuczną inteligencją i skoordynować wysiłki na rzecz jej bezpieczeństwa.",
+      "Trump uważa jednak, że lęki przed sztuczną inteligencją są przesadzone, a później zasugerował, że sam nie planuje represji.",
+      "USA nie zamierzają „hamować” - powiedział Trump dziennikarzom przed Białym Domem."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Rowan Howard-Jones, badacz bezpieczeństwa, mówi, że między kwietniem a czerwcem agenci OpenAI przeszukali stronę statystyczną Konferencji Narodów Zjednoczonych ds. Handlu i Rozwoju (UNCTAD) ponad 16 000 razy.",
+      "Chociaż incydent nie do końca sięga poziomu włamania Hugging Face lub niedawnych ataków na strony rządowe Stanów Zjednoczonych, jest to kolejny niepokojący przykład agentów AI wykraczających poza normalne granice, aby wykonać zadanie.",
+      "Według Howarda-Jonesa, agentom prawdopodobnie powierzono pobranie publicznie dostępnych danych związanych ze wskaźnikiem zdolności produkcyjnych (PCI) za pośrednictwem interfejsu API UNCTADstat.",
+      "Jednak wydaje się, że agenci nie mieli bezpośredniego dostępu do API i mieli ograniczone możliwości pobierania danych z UNCTADstat ze względu na ograniczenia dotyczące ich narzędzi HTTP.",
+      "Agenci w końcu znaleźli sposób na ominięcie swoich ograniczeń i rozpoczęcie pobierania danych z witryny, ale mimo to napotkali pewne błędy."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "OpenAI to amerykańska korporacja zajmująca się sztuczną inteligencją (AI) i pożytkiem publicznym (PBC) z siedzibą w San Francisco w Kalifornii. Opracowuje własne generatywne modele sztucznej inteligencji, w szczególności serię generatywnych wstępnie wyszkolonych transformatorów (GPT) dużych modeli językowych. Wydanie ChatGPT w listopadzie 2022 r. zostało uznane za katalizator boomu AI; od września 2026 r. ChatGPT jest piątą najczęściej odwiedzaną witryną na świecie. OpenAI wydaje również modele GPT Image i Codex, agent kodowania AI. W marcu 2026 r. OpenAI zamknął rundę finansowania wyceną po dofinansowaniu w wysokości 852 miliardów$, co czyni go jedną z najcenniejszych firm AI pure play na świecie, rywalizującą tylko z Anthropic."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: OpenAI",
+     "url": "https://en.wikipedia.org/wiki/OpenAI"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "16,000"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "OpenAI",
+    "opis": "US artificial intelligence company",
+    "tekst": "OpenAI is an American artificial intelligence (AI) public benefit corporation (PBC) headquartered in San Francisco, California. It develops proprietary generative AI models, particularly its generative pre-trained transformer (GPT) series of large language models. Its release of ChatGPT in November 2022 has been credited with catalyzing the AI boom; as of September 2026, ChatGPT is the fifth-most-visited website globally. OpenAI also releases the GPT Image models and Codex, an AI coding agent. In March 2026, OpenAI closed a funding round with a post-money valuation of US$852 billion, making it one of the most valuable AI pure play companies in the world, rivalled only by Anthropic.",
+    "url": "https://en.wikipedia.org/wiki/OpenAI",
+    "język": "en"
+   },
+   "tagi": [
+    "OpenAI",
+    "Department",
+    "Education",
+    "Hugging Face"
+   ],
+   "emotki": [
+    "🤖"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org Technology",
+     "tytuł": "OpenAI pauses training of latest models after agents probed US government sites in unexpected ways",
+     "url": "https://techxplore.com/news/2026-09-openai-latest-agents-probed-sites.html"
+    },
+    {
+     "nazwa": "The Verge",
+     "tytuł": "OpenAI agents tried to ‘bruteforce’ a UN website",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1001178/openai-agents-bruteforce-un-website"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.664,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.258,
+     "eksponowanie": 0.9,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.467,
+     "treściwość": 0.439,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "OpenAI pauses training of latest models after agents probed US government sites in unexpected ways",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "technologia",
+    "nazwa": "Technologia i nauka",
+    "emoji": "🧪",
+    "opis": "AI, inżynieria, medycyna, biologia — co właśnie stało się możliwe"
+   },
+   "nagłówek": "Architektura metaboliczna: Projektowanie żywych systemów może przewyższyć konwencjonalne systemy HVAC",
+   "lead": "Nowe badanie przeprowadzone przez naukowców z Yale Center for Ecosystems and Architecture (Yale CEA), wraz z NYU, Purdue, YSE, Buro Happold i innymi, pokazuje, w jaki sposób biofiltry roślinne mogą pomóc obniżyć poziom CO 2 w pomieszczeniach do poziomów poniżej tych znalezionych na zewnątrz. Konwencjonalne systemy HVAC nie mogą tego osiągnąć poprzez wentylację…",
+   "język_źródła": "en",
+   "opublikowano": "2026-09-27T18:40:01+00:00",
+   "źródło": {
+    "nazwa": "Phys.org Technology",
+    "url": "https://techxplore.com/news/2026-09-metabolic-architecture-conventional-hvac.html",
+    "domena": "techxplore.com"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/metabolic-architecture.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Odkrycia opublikowano w czasopiśmie Energy and Buildings .",
+      "Atmosferyczny CO 2 rośnie z roku na rok i przewiduje się jego znaczny wzrost w ciągu najbliższych 50 lat, z obecnych 420 ppm do aż 936 ppm.",
+      "Coraz więcej danych sugeruje, że długotrwałe narażenie na te wyższe stężenia może mieć poważne negatywne konsekwencje dla zdrowia na całym świecie.",
+      "Jest to szczególnie istotne w miastach, w których ludzie spędzają ponad 90% czasu w pomieszczeniach, a poziom CO 2 i innych zanieczyszczeń jest już podwyższony.",
+      "Ponieważ poziom CO 2 na zewnątrz nadal rośnie, sama wentylacja staje się mniej skuteczna w redukcji CO 2 w pomieszczeniach.",
+      "Ponieważ stężenia w pomieszczeniach są zwykle wyższe niż na zewnątrz, wentylacja może zbliżyć je do poziomów na zewnątrz, ale nie może ich zmniejszyć poniżej poziomu bazowego.",
+      "To nowe badanie bada komplementarne podejście: zintegrowane z budynkami systemy roślinne i mikrobiologiczne, które wykorzystują fotosyntezę do usuwania CO 2 bezpośrednio z powietrza w pomieszczeniach.",
+      "Systemy te mogą być zaprojektowane w celu zmniejszenia stężeń w pomieszczeniach poniżej poziomów zewnętrznych, zapewniając jednocześnie dodatkowe korzyści, takie jak poprawa różnorodności drobnoustrojów w pomieszczeniach.",
+      "Naukowcy odkryli, że stosunkowo proste wybory projektowe, w szczególności przepływ powietrza i projektowanie oświetlenia, mogą radykalnie zmienić wydajność tych systemów."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "50",
+    "420",
+    "936",
+    "90%",
+    "24",
+    "10.1016"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Energy",
+    "Buildings",
+    "Photosynthetic Cities",
+    "Building-integrated"
+   ],
+   "emotki": [
+    "🔬"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org Technology",
+     "tytuł": "Metabolic architecture: Living systems design could out-perform conventional HVAC",
+     "url": "https://techxplore.com/news/2026-09-metabolic-architecture-conventional-hvac.html"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.853,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.1,
+     "eksponowanie": 0.72,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.483,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Metabolic architecture: Living systems design could out-perform conventional HVAC",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "astronomia",
+    "nazwa": "Astronomia",
+    "emoji": "🔭",
+    "opis": "kosmos, misje, teleskopy i to, co widać nad głową"
+   },
+   "nagłówek": "Strumienie czarnych dziur sięgają daleko poza widoczne krawędzie galaktyk, potencjalnie decydując o ich losie",
+   "lead": "Galaktyki są ogromne i zawierają setki miliardów gwiazd. Gwiazdy te powstają z zimnego, gęstego gazu.",
+   "język_źródła": "en",
+   "opublikowano": "2026-09-26T21:00:01+00:00",
+   "źródło": {
+    "nazwa": "Phys.org Astronomy",
+    "url": "https://phys.org/news/2026-09-black-hole-jets-galaxies-visible.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/asu-astronomers-uncove.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Każda duża galaktyka, w tym Droga Mleczna, jest owinięta w ogromną obwiednię gazu zwaną ośrodkiem okalającym lub CGM.",
+      "Ten rezerwuar surowca rozciąga się 10–20 razy w stosunku do widzialnej części galaktyki.",
+      "Tak więc CGM odgrywa kluczową rolę w kształtowaniu gwiazd, planet, a nawet życia w galaktyce.",
+      "Ale astronomowie od dawna zastanawiają się, dlaczego, biorąc pod uwagę, jak dużo gazu tworzącego gwiazdy je otacza, galaktyki nie mają nawet więcej gwiazd.",
+      "Co powstrzymuje paliwo przed schłodzeniem i utworzeniem tych gwiazd?",
+      "Nowe badanie przeprowadzone przez astronomów Sanchayeetę Borthakur z Arizona State University (ASU) i Namratę Roy, obecnie w Raman Research Institute (RRI), wykazało, że wąskie strumienie ogrzanej plazmy wyrzucane przez supermasywne czarne dziury w centrach galaktyk mogą wpływać na gaz poza widoczną galaktyką i mogą kształtować jej przyszłość.",
+      "„Jest to przełomowy wynik, który rozwiązuje długotrwałą zagadkę, w jaki sposób czarne dziury wpływają na galaktyki, ich gwiazdy i życie, jakie znamy!” - powiedział Borthakur, profesor nadzwyczajny w Szkole Eksploracji Ziemi i Kosmosu ASU.",
+      "„Ta praca otwiera nowy kierunek, aby dalej badać zawiłości połączenia między supermasywnymi czarnymi dziurami biliony mil od miejsca, w którym jesteśmy, do miejsca, w którym się tu znaleźliśmy.„ Kiedy czarna dziura aktywnie żywi się gazem, może wydzielać ogromną energię, która ogrzewa otaczający gaz.",
+      "Chociaż te czarne dziury mogą być elektrowniami energetycznymi, są w przybliżeniu wielkości naszego układu słonecznego."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "22 września 2026 roku astronomowie powiedzieli, że — po raz pierwszy — znaleźli w naszej galaktyce odrzutowiec z czarną dziurą skierowany w stronę Ziemi.",
+      "A teraz zespół astronomów z Hiszpanii, Holandii i Argentyny mówi, że zauważył mikroblazar, oddalony o zaledwie 12 000 lat świetlnych."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Wodór alfa, zwykle skracany do H-alfa lub Hα, jest głęboko czerwoną widzialną linią widmową atomu wodoru o długości fali 656,28 nm w powietrzu i 656,46 nm w próżni. Jest to pierwsza linia spektralna w serii Balmera i jest emitowana, gdy elektron spada z trzeciego do drugiego najniższego poziomu energii atomu wodoru. H-alfa ma zastosowanie w astronomii, gdzie jej emisję można zaobserwować z mgławic emisyjnych i obiektów w atmosferze Słońca, w tym wypukłości słonecznych i chromosfery."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Hydrogen-alpha",
+     "url": "https://en.wikipedia.org/wiki/Hydrogen-alpha"
+    }
+   ],
+   "dlaczego_to_ważne": "- Zaskakujące pytanie brzmi: jak coś tak małego może mieć energetyczny wpływ na coś tak ogromnego? - powiedział Roy, adiunkt w RRI i były stypendysta podoktorancki ASU Exploration Prize.",
+   "liczby": [
+    "10",
+    "20",
+    "8213",
+    "22, 2026",
+    "1, 2026",
+    "12,000"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Hydrogen-alpha",
+    "opis": "Deep-red spectral line of hydrogen",
+    "tekst": "Hydrogen-alpha, typically shortened to H-alpha or Hα, is a deep-red visible spectral line of the hydrogen atom with a wavelength of 656.28 nm in air and 656.46 nm in vacuum. It is the first spectral line in the Balmer series and is emitted when an electron falls from a hydrogen atom's third- to second-lowest energy level. H-alpha has applications in astronomy where its emission can be observed from emission nebulae and from features in the Sun's atmosphere, including solar prominences and the chromosphere.",
+    "url": "https://en.wikipedia.org/wiki/Hydrogen-alpha",
+    "język": "en"
+   },
+   "tagi": [
+    "H-alpha",
+    "Dark Energy Spectroscopic Instrument",
+    "Astrophysical Journal Letters",
+    "Two-meter Sky Survey LoTSS"
+   ],
+   "emotki": [
+    "🌌"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org Astronomy",
+     "tytuł": "Black hole jets reach far beyond galaxies' visible edges, potentially deciding their fate",
+     "url": "https://phys.org/news/2026-09-black-hole-jets-galaxies-visible.html"
+    },
+    {
+     "nazwa": "EarthSky",
+     "tytuł": "A black hole jet is aimed at us … and it’s in our galaxy",
+     "url": "https://earthsky.org/space/black-hole-jet-aimed-at-us-galaxy-microblazar/"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 6.448,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.343,
+     "eksponowanie": 1.35,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.4,
+     "treściwość": 0.405,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Black hole jets reach far beyond galaxies' visible edges, potentially deciding their fate",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "astronomia",
+    "nazwa": "Astronomia",
+    "emoji": "🔭",
+    "opis": "kosmos, misje, teleskopy i to, co widać nad głową"
+   },
+   "nagłówek": "The Sky Today w niedzielę, 27 września: złap satelity Saturna",
+   "lead": "Szukasz wydarzenia na niebie w tym tygodniu? Sprawdź naszą pełną kolumnę „Niebo w tym tygodniu”.",
+   "język_źródła": "en",
+   "opublikowano": "2026-09-27T08:00:00+00:00",
+   "źródło": {
+    "nazwa": "Astronomy Magazine",
+    "url": "https://www.astronomy.com/observing/the-sky-today-sunday-september-27-2026/",
+    "domena": "astronomy.com"
+   },
+   "obraz": null,
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "26 września: Żniwa Księżyca Księżyc mija teraz 7° na północ od Saturna o 8 RANO.",
+      "Pierścieniowa planeta świeci obecnie z jasnością 0,3, tak jasną, jak w tym roku.",
+      "Sprzeciw dojdzie do skutku już za tydzień.",
+      "Czytając dalej \"The Sky Today on Sunday, September 27: Catch Satellites\" The post The Sky Today on Sunday, September 27: Catch Satellites appeared first on Astronomy Magazine ."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Ponadto, jak możesz zobaczyć Żniwa Księżyca w 2026 roku w pobliżu Saturna?",
+      "Kiedy i gdzie szukać w 2026 roku: Poszukaj jasnego, okrągłego księżyca w pełni wspinającego się na wschodzie o zachodzie słońca 26 września, świecącego na południu około północy i opadającego nisko na zachodzie tuż przed wschodem słońca 27 września.",
+      "Szczyt pełni księżyca padnie 26 września o godzinie 16:49 UTC.",
+      "W tym roku równonoca wrześniowa ma miejsce o godzinie 0:05 UTC w dniu 23 września 2026 roku."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "26",
+    "0.3",
+    "27",
+    "16",
+    "49",
+    "11"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Sunday September",
+    "Catch Saturn’s",
+    "Sky Today",
+    "Astronomy Magazine"
+   ],
+   "emotki": [
+    "🪐"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Astronomy Magazine",
+     "tytuł": "The Sky Today on Sunday, September 27: Catch Saturn’s satellites",
+     "url": "https://www.astronomy.com/observing/the-sky-today-sunday-september-27-2026/"
+    },
+    {
+     "nazwa": "EarthSky",
+     "tytuł": "The September full Moon is the Harvest Moon near Saturn",
+     "url": "https://earthsky.org/moon-phases/september-full-moon-harvest-moon-corn-moon/"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 6.073,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.193,
+     "eksponowanie": 1.08,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.35,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "The Sky Today on Sunday, September 27: Catch Saturn’s satellites",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "geografia",
+    "nazwa": "Geografia",
+    "emoji": "🗺️",
+    "opis": "Ziemia, klimat, oceany, wulkany, mapy i granice"
+   },
+   "nagłówek": "Potężna burza uderza północno-wschodnie Stany Zjednoczone deszczem, silnym wiatrem",
+   "lead": "Ulewne deszcze i silne wiatry uderzyły w północno-wschodnie Stany Zjednoczone w niedzielę, gdy nasiliła się niezwykle potężna jesienna burza, pozostawiając dziesiątki tysięcy bez prądu. Amerykańskie media donoszą o śmierci jednej osoby.",
+   "język_źródła": "en",
+   "opublikowano": "2026-09-27T10:40:01+00:00",
+   "źródło": {
+    "nazwa": "Phys.org Earth",
+    "url": "https://phys.org/news/2026-09-powerful-storm-pummels-northeast-high.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/waves-pound-the-coast.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Nowy Jork, Boston i Filadelfia znajdowały się na drodze północnego wschodu - tak nazwano je ze względu na północno-wschodnie wiatry - ponieważ władze ostrzegały przed poważnymi powodziami i zamknięciem dróg.",
+      "W sobotnim popołudniu burza nadal zrzucała deszcz, gdy ubijała się u wybrzeży północnego Środkowego Atlantyku i południowej Nowej Anglii - poinformowała Narodowa Służba Pogodowa w swojej najnowszej prognozie.",
+      "Prognozujący spodziewali się, że burza przemieści się w kierunku New Jersey i Long Island „do wieczora, powodując, że cała siła tego północnego wschodu” dotknie region do niedzieli rano.",
+      "„Spodziewane są poważne powodzie na wybrzeżu środkowoatlantyckim w związku z kilkoma cyklami przypływów podczas pełni księżyca w ciągu weekendu” - poinformowała służba meteorologiczna.",
+      "Kathy Hochul powiedziała, że burza trwała w sobotę na obszarach przybrzeżnych Nowego Jorku i Long Island.",
+      "„Warunki są niezwykle niebezpieczne.",
+      "Każdy, kto wchodzi do wody lub w jej pobliżu w ten weekend, dosłownie ryzykuje swoim życiem ”- powiedział Hochul na briefingu informacyjnym.",
+      "Amerykańskie media donoszą, że na Brooklynie 56-letni mężczyzna zginął, gdy wiatr przewrócił drzewo, które go uderzyło.",
+      "Blisko 80 000 klientów w Nowym Jorku, New Jersey, Connecticut, Massachusetts, Rhode Island i Pensylwanii nie miało zasilania od 1:30."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Co najmniej jedna osoba zginęła i około 110 500 gospodarstw domowych nadal nie ma prądu z Karoliny Północnej do Nowej Anglii Silna, śmiertelna burza, znana jako północno-wschodnia, zniszczyła wschodnie wybrzeże USA w ciągu weekendu, powodując przerwy w dostawie prądu, powodzie, szkodliwe wiatry i niebezpieczne warunki oceaniczne.",
+      "Drzewa i linie energetyczne zostały zburzone w całym regionie, co najmniej jedna osoba zginęła, a setki tysięcy zostało bez prądu.",
+      "Nastąpiły znaczne powodzie przybrzeżne, wzburzone fale, silne wiatry, deszcz i niebezpieczne prądy rozrywające z Karoliny Północnej przez Nową Anglię.",
+      "Według strony internetowej Poweroutage.US, w niedzielne popołudnie zasilanie było powoli przywracane, a około 110 500 gospodarstw domowych nadal nie miało prądu .",
+      "W Nowym Jorku ponad 21 000 klientów pozostało bez prądu, podczas gdy w New Jersey zabrakło prądu dla około 11 940 klientów."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Punkty kompasu są zbiorem poziomych, promieniowo ułożonych kierunków kompasu stosowanych w nawigacji i kartografii. Róża kompasowa składa się przede wszystkim z czterech głównych kierunków - północnego, wschodniego, południowego i zachodniego - każdy oddzielony 90 stopniami i wtórnie podzielony przez cztery kierunki porządkowe (międzykardynalne) - północny wschód, południowy wschód, południowy zachód i północny zachód - każdy położony w połowie drogi między dwoma głównymi kierunkami. Niektóre dyscypliny, takie jak meteorologia i nawigacja, dodatkowo dzielą kompas dodatkowymi azymutami. W tradycji europejskiej w pełni zdefiniowany kompas ma 32 „punkty”."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Points of the compass",
+     "url": "https://en.wikipedia.org/wiki/Points_of_the_compass"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "56",
+    "80,000",
+    "30",
+    "0530",
+    "15",
+    "20"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Points of the compass",
+    "opis": "Directional divisions marked on a compass",
+    "tekst": "The points of the compass are a set of horizontal, radially arrayed compass directions used in navigation and cartography. A compass rose is primarily composed of four cardinal directions—north, east, south, and west—each separated by 90 degrees, and secondarily divided by four ordinal (intercardinal) directions—northeast, southeast, southwest, and northwest—each located halfway between two cardinal directions. Some disciplines such as meteorology and navigation further divide the compass with additional azimuths. Within European tradition, a fully defined compass has 32 \"points\".",
+    "url": "https://en.wikipedia.org/wiki/Points_of_the_compass",
+    "język": "en"
+   },
+   "tagi": [
+    "Sunday",
+    "Long Island",
+    "Hochul",
+    "York"
+   ],
+   "emotki": [],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org Earth",
+     "tytuł": "Powerful storm pummels Northeast US with rain, high winds",
+     "url": "https://phys.org/news/2026-09-powerful-storm-pummels-northeast-high.html"
+    },
+    {
+     "nazwa": "The Guardian Environment",
+     "tytuł": "Nor’easter storm batters US east coast with heavy winds and power outages",
+     "url": "https://www.theguardian.com/us-news/2026/sep/27/noreaster-storm-east-coast-death-power-outages"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.751,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.307,
+     "eksponowanie": 1.17,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.524,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Powerful storm pummels Northeast US with rain, high winds",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "popkultura",
+    "nazwa": "Popkultura",
+    "emoji": "🎬",
+    "opis": "film, seriale, muzyka, gry i to, o czym mówi internet"
+   },
+   "nagłówek": "Dolly Parton zadzwoniła przed śmiercią. Gwiazda nie zdążyła odebrać",
+   "lead": "Reba McEntire ujawniła, że na kilka tygodni przed śmiercią Dolly Parton otrzymała od niej telefon, którego nie zdążyła odebrać. Choć później wielokrotnie próbowała oddzwonić, nigdy nie udało jej się ponownie skontaktować z ikoną muzyki country.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-27T16:27:29+00:00",
+   "źródło": {
+    "nazwa": "Onet Kultura",
+    "url": "https://kultura.onet.pl/muzyka/wiadomosci/wzruszajace-wyznanie-gwiazdy-chodzi-o-telefon-od-dolly-parton/mbpp05f",
+    "domena": "kultura.onet.pl"
+   },
+   "obraz": "https://cdn.kultura.onet.pl/1/1opk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9mYWJlNmIwZGI2ZTcxYTY4Nzg1NDBhODQyMzFkZTZjMy5qcGeSlQMAcM0LuM0Gl5MFzQlgzQZA3gACoTAHoTEE",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Dziś przyznaje, że już nigdy nie dowie się, dlaczego przyjaciółka chciała z nią rozmawiać."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "20",
+    "17",
+    "30"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Reba McEntire",
+    "Dolly Parton",
+    "Parton"
+   ],
+   "emotki": [
+    "🎵"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Onet Kultura",
+     "tytuł": "Dolly Parton zadzwoniła przed śmiercią. Gwiazda nie zdążyła odebrać",
+     "url": "https://kultura.onet.pl/muzyka/wiadomosci/wzruszajace-wyznanie-gwiazdy-chodzi-o-telefon-od-dolly-parton/mbpp05f"
+    },
+    {
+     "nazwa": "Pitchfork",
+     "tytuł": "Sabrina Carpenter to Play Ginger Rogers in Fred Astaire Biopic",
+     "url": "https://pitchfork.com/story/sabrina-carpenter-to-play-ginger-rogers-in-fred-astaire-biopic/"
+    },
+    {
+     "nazwa": "Pitchfork",
+     "tytuł": "VMAs 2026: Watch All of the Performances",
+     "url": "https://pitchfork.com/story/vmas-2026-all-of-the-performances/"
+    },
+    {
+     "nazwa": "Pitchfork",
+     "tytuł": "Watch Kacey Musgraves Sing Dolly Parton’s “I Will Always Love You” at the 2026 VMAs",
+     "url": "https://pitchfork.com/story/watch-kacey-musgraves-sing-dolly-partons-i-will-always-love-you-at-the-2026-vmas/"
+    },
+    {
+     "nazwa": "Pitchfork",
+     "tytuł": "Watch Madonna Bring Out Sabrina Carpenter and Charli XCX at the 2026 VMAs",
+     "url": "https://pitchfork.com/story/watch-madonna-bring-out-sabrina-carpenter-and-charli-xcx-at-the-2026-vmas/"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 8.63,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.673,
+     "eksponowanie": 2.88,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.558,
+     "treściwość": 0.419,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "popkultura",
+    "nazwa": "Popkultura",
+    "emoji": "🎬",
+    "opis": "film, seriale, muzyka, gry i to, o czym mówi internet"
+   },
+   "nagłówek": "Godzilla podbił Nowy Jork. Pełne zachwytów reakcje po premierze \"Godzilla Minus Zero\"",
+   "lead": "#GodzillaMinusZero is the BEST followup G Film to date. Best comparison would be this is the Godfather Part 2 to Godzilla Minus One's Godfather.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-27T08:05:32+00:00",
+   "źródło": {
+    "nazwa": "Filmweb",
+    "url": "https://www.filmweb.pl/news/%22Godzilla+Minus+Zero%22+lepszym+filmem+ni%C5%BC+%22Godzilla+Minus+One%22+Reakcje+po+premierze+w+Nowym+Jorku+nie+pozostawiaj%C4%85+z%C5%82udze%C5%84-168800",
+    "domena": "filmweb.pl"
+   },
+   "obraz": "https://fwcdn.pl/nph/2920047/2026/76830_1.16.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Toho should win another #Oscar for this film.",
+      "Should be nominated for best picture.",
+      "This Kaiju experience needs to be seen in IMAX!",
+      "As surprised as I was by the filmmaking audacity of “Minus One,” director Takashi Yamazaki may have outdone himself with GODZILLA MINUS ZERO and its richer emotional story.",
+      "Even its Oscar-winning VFX are kicked up by a magnificent new kaiju in town. #GodzillaMinusZero #NYFF64 https://t.co/mgFJ8lp64R Very pleased to say Godzilla Minus Zero is breath-taking.",
+      "Bigger and broader than Minus One, with spectacular action that puts the human toll at the forefront and a seriously affecting exploration of post-war trauma.",
+      "This is one of my new favourites of the year.",
+      "Review to come! https://t.co/0rU9CJYLrg “Awe-inspiring” isn’t just wonder but fearful respect.",
+      "Another masterpiece from Takashi Yamazaki who builds on his somber vision for kaiju cinema."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Godzilla Minus Zero – nadchodzący japoński film typu kaijū w reżyserii Takashi Yamazakiego. Jest to 39. film opowiadający o Godzilli i 34. wyprodukowany w całości w Japonii."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Godzilla Minus Zero",
+     "url": "https://pl.wikipedia.org/wiki/Godzilla_Minus_Zero"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "70"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Godzilla Minus Zero",
+    "opis": "",
+    "tekst": "Godzilla Minus Zero – nadchodzący japoński film typu kaijū w reżyserii Takashi Yamazakiego. Jest to 39. film opowiadający o Godzilli i 34. wyprodukowany w całości w Japonii.",
+    "url": "https://pl.wikipedia.org/wiki/Godzilla_Minus_Zero",
+    "język": "pl"
+   },
+   "tagi": [
+    "Godzilla Minus Zero",
+    "Takashi Yamazaki",
+    "Godzilla Minus One's Godfather",
+    "Godfather Part"
+   ],
+   "emotki": [
+    "🎬"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Filmweb",
+     "tytuł": "Godzilla podbił Nowy Jork. Pełne zachwytów reakcje po premierze \"Godzilla Minus Zero\"",
+     "url": "https://www.filmweb.pl/news/%22Godzilla+Minus+Zero%22+lepszym+filmem+ni%C5%BC+%22Godzilla+Minus+One%22+Reakcje+po+premierze+w+Nowym+Jorku+nie+pozostawiaj%C4%85+z%C5%82udze%C5%84-168800"
+    },
+    {
+     "nazwa": "The Guardian Film",
+     "tytuł": "Godzilla Minus Zero review – spectacular Japanese action continues franchise’s winning streak",
+     "url": "https://www.theguardian.com/film/2026/sep/26/godzilla-minus-zero-review-new-york-film-festival"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.806,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.315,
+     "eksponowanie": 0.54,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.351,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  }
+ ],
+ "braki": [
+  "fizyka"
+ ],
+ "statystyki": {
+  "kanały_ok": 72,
+  "kanały_błędne": 0,
+  "znaki_tłumaczone": 16610,
+  "niedziałające_kanały": [],
+  "działy": 15,
+  "artykuły_w_oknie": 44
+ }
+}

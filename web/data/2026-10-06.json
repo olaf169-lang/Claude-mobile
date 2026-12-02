@@ -1,0 +1,1708 @@
+{
+ "wersja": "1.0.0",
+ "wydanie": "2026-10-06",
+ "dotyczy_dnia": "2026-10-05",
+ "wygenerowano": "2026-10-06T12:38:38+00:00",
+ "strefa": "Europe/Warsaw",
+ "tryb": "ekstrakcyjny",
+ "demo": false,
+ "pozycje": [
+  {
+   "dział": {
+    "id": "polska",
+    "nazwa": "Polska",
+    "emoji": "🇵🇱",
+    "opis": "polityka, gospodarka, handel, sprawy krajowe"
+   },
+   "nagłówek": "Trump zapytany o bazę w Polsce. Wspomniał o drugim kraju",
+   "lead": "Donald Trump powtórzył, że może dojść do otwarcia amerykańskiej bazy w Polsce. - Oni tego chcą, a ja lubię ich prezydenta - powiedział prezydent USA w rozmowie z mediami. Jak dodał, rozważa także podobną inwestycję na Litwie.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-05T20:57:20+00:00",
+   "źródło": {
+    "nazwa": "Interia Fakty",
+    "url": "https://wydarzenia.interia.pl/zagranica/news-trump-zapytany-o-baze-w-polsce-wspomnial-o-drugim-kraju,nId,23553977",
+    "domena": "wydarzenia.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000NDBZMIML4RJEG-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Prezydent USA Donald Trump został zapytany przez reportera TVN24, co dalej z bazą USA w Polsce . - Może do tego dojść, bardzo tego chcą - odparł przywódca.",
+      "Dopytywany, jak osobiście zapatruje się na ten pomysł, Trump zaczął odpowiedź od pochwalenia Karola Nawrockiego . - Oni chcą tego, a ja lubię ich prezydenta .",
+      "Jak wiecie, poparłem go i wygrał zdecydowaną większością.",
+      "Odniósł wspaniałe zwycięstwo.",
+      "Mamy w Polsce wspaniałego prezydenta, więc tak, myślę, że tak - podkreślił Trump przed Białym Domem .",
+      "Amerykański przywódca dodał, że rozważy możliwość utworzenia bazy także na Litwie . - To moi przyjaciele.",
+      "To wspaniali ludzie, więc z pewnością przyjrzymy się temu - wyjaśnił.",
+      "Polska oficjalnie zgłosiła gotowość do utworzenia stałej bazy wojsk amerykański w maju 2026 roku, natomiast w czerwcu minister obrony narodowej Władysław Kosiniak-Kamysz poinformował, że otrzymał pozytywną odpowiedź ze strony Stanów Zjednoczonych po spotkaniu z sekretarzem wojny Pete'em Hegsethem .",
+      "Prezydencki minister zastrzegł, że \"definitywnie o tym, czy baza powstała, czy nie, będziemy wiedzieć wtedy, kiedy prezydent Trump kiedyś przyjedzie po to, aby otworzyć tę bazę w Polsce\"."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Republikanin zrobi to po przeglądzie, z którego wnioski mogą pojawić się pod koniec tego roku. - Wtedy poznamy więcej szczegółów - poinformował w poniedziałek (5 października) minister obrony narodowej Władysław Kosiniak-Kamysz.",
+      "Trump tego samego dnia powiedział dziennikarzowi TVN24 Michałowi Sznajderowi, że w Polsce może zostać utworzona stała baza USA. - Oni chcą tego, a ja lubię ich prezydenta.",
+      "Prezydent USA na początku września 2025 roku - podczas spotkania z Karolem Nawrockim - zapewniał, że liczba amerykańskich żołnierzy może zostać zwiększona. - Umieścimy tam więcej, jeśli będą chcieli - powiedział.",
+      "Informował o tym później prezydent Nawrocki. - Rozmawialiśmy z panem prezydentem i z ministrami o rozszerzeniu komponentu żołnierzy amerykańskich w Polsce, co cieszy mnie w sposób szczególny."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "Szef MON podkreślił jednak, że nie oznacza to ostatecznej decyzji. - Zielone światło ze strony Białego Domu jest , prezydent Trump wprost napisał to 17 września, natomiast wykonawczo muszą to wykonać i Pentagon, i Ministerstwo Obrony Narodowej, i polskie wojsko - powiedział w piątek szef prezydenckiego Biura Polityki Międzynarodowej Marcin Przydacz .",
+   "liczby": [
+    "17",
+    "29"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Gazeta.pl",
+     "ujęcie": "Decyzję o rozmieszczeniu amerykańskich wojsk w Europie podejmie prezydent USA Donald Trump.",
+     "url": "https://wiadomosci.gazeta.pl/polityka/7,198013,33061919,trump-jest-przychylny-stalej-bazie-usa-w-polsce-oni-tego-chca.html"
+    }
+   ],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Polsce",
+    "Trump",
+    "Litwie",
+    "USA"
+   ],
+   "emotki": [
+    "🏛️",
+    "⚔️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Fakty",
+     "tytuł": "Trump zapytany o bazę w Polsce. Wspomniał o drugim kraju",
+     "url": "https://wydarzenia.interia.pl/zagranica/news-trump-zapytany-o-baze-w-polsce-wspomnial-o-drugim-kraju,nId,23553977"
+    },
+    {
+     "nazwa": "Gazeta.pl",
+     "tytuł": "Trump jest przychylny stałej bazie USA w Polsce. \"Oni tego chcą, a ja lubię ich prezydenta\"",
+     "url": "https://wiadomosci.gazeta.pl/polityka/7,198013,33061919,trump-jest-przychylny-stalej-bazie-usa-w-polsce-oni-tego-chca.html"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 4.694,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.15,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.513,
+     "treściwość": 0.281,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "polska",
+    "nazwa": "Polska",
+    "emoji": "🇵🇱",
+    "opis": "polityka, gospodarka, handel, sprawy krajowe"
+   },
+   "nagłówek": "\"Przestroga dla wszystkich\". Hiszpanie mają dość, będą wybory",
+   "lead": "Premier Hiszpanii Pedro Sánchez zapowiedział na 29 listopada przyspieszone wybory parlamentarne. Decyzję podjął po porażce rządu w głosowaniu w Kongresie Deputowanych nad większą ochroną najemców, której domagały się setki tysięcy manifestantów w całym kraju.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-05T19:06:45+00:00",
+   "źródło": {
+    "nazwa": "Money.pl",
+    "url": "https://www.money.pl/polityka/kryzys-mieszkaniowy-polozyl-rzad-wielka-burza-w-hiszpanii-7336860932331968a.html",
+    "domena": "money.pl"
+   },
+   "obraz": "https://v.wpimg.pl/MjNlZGJjYgsvDix0ZRFvHmxWeC4jSGFIO05gZWVbdFh-FHUhIwYoGCscNWktGDgaLxsqaToGYgs-BXUxe0UpAz0cNiYzRSgHLAk-aHtafFMsD2x-Z1wuWHlBbncoX2BTegk8aihZKFh9CT4lKVp6CGwR",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Właśnie niepowodzeniem swojego mniejszościowego rządu w głosowaniach nad dekretami mieszkaniowymi Sanchez uzasadnił w krótkim wystąpieniu decyzję o skróceniu kadencji parlamentu, podkreślając potrzebę uzyskania nowego mandatu społecznego.",
+      "Dekrety mieszkaniowe przewidywały m.in. wydłużenie obowiązujących obecnie umów wraz z zamrożeniem czynszu i ograniczenie możliwości obrotu mieszkaniami przez fundusze spekulacyjne. – Żeby zrobić więcej, potrzebujemy odnowić i poszerzyć poparcie obywateli – powiedział premier.",
+      "Przypomniał, że jego rząd przekazał wspólnotom autonomicznym najwięcej środków w historii, a gospodarka hiszpańska rozwija się najszybciej spośród krajów strefy euro.",
+      "Profesor SGH Adam Czerniak skomentował na portalu X, że \"kryzys mieszkaniowy położył rząd w Hiszpanii\".",
+      "\"To przestroga dla wszystkich tych, co myślą, że polityka mieszkaniowa w kraju z przeważającą większością mieszkań własnościowych może ograniczyć się do dopłat do tejże własności\" – czytamy.",
+      "Hiszpańscy komentatorzy podkreślali z kolei, że część prominentnych przedstawicieli Partii Socjalistycznej, której przewodzi Sanchez, naciskała na niego w sprawie ogłoszenia wcześniejszych wyborów, aby wykorzystać \"okienko możliwości\", jakie stworzył trwający kryzys mieszkaniowy.",
+      "Wielu uczestników manifestacji domagało się przyjęcia dekretów, ale zostały one odrzucone głosami opozycji i niepodległościowej katalońskiej partii Junts, która wcześniej często współpracowała z rządem.",
+      "Manifestanci w Madrycie zareagowali na to okrzykami \"Hańba!\".",
+      "Protesty trwają od 23 września, kiedy doszło do transmitowanej przez media eksmisji 87-letniej Maricarmen Abascal z mieszkania w Madrycie, które zajmowała od 70 lat."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Hiszpania, Królestwo Hiszpanii – państwo w zachodniej części Europy Południowej, położone głównie na Półwyspie Iberyjskim, obejmujące także Baleary na Morzu Śródziemnym, Wyspy Kanaryjskie na Oceanie Atlantyckim oraz mniejsze wysepki i tereny w północnej Afryce."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Hiszpania",
+     "url": "https://pl.wikipedia.org/wiki/Hiszpania"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "29",
+    "23",
+    "87",
+    "70 lat",
+    "37,5 proc.",
+    "21,6 proc."
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Hiszpania",
+    "opis": "państwo w Europie Południowej",
+    "tekst": "Hiszpania, Królestwo Hiszpanii – państwo w zachodniej części Europy Południowej, położone głównie na Półwyspie Iberyjskim, obejmujące także Baleary na Morzu Śródziemnym, Wyspy Kanaryjskie na Oceanie Atlantyckim oraz mniejsze wysepki i tereny w północnej Afryce.",
+    "url": "https://pl.wikipedia.org/wiki/Hiszpania",
+    "język": "pl"
+   },
+   "tagi": [
+    "Hiszpanii",
+    "Madrycie",
+    "Sanchez",
+    "Gazecie Wrocławskiej Gazecie Wyborczej"
+   ],
+   "emotki": [
+    "🏛️",
+    "🗳️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Money.pl",
+     "tytuł": "\"Przestroga dla wszystkich\". Hiszpanie mają dość, będą wybory",
+     "url": "https://www.money.pl/polityka/kryzys-mieszkaniowy-polozyl-rzad-wielka-burza-w-hiszpanii-7336860932331968a.html"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.363,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.0,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.489,
+     "treściwość": 0.324,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "swiat",
+    "nazwa": "Świat",
+    "emoji": "🌍",
+    "opis": "polityka międzynarodowa, dyplomacja, handel globalny"
+   },
+   "nagłówek": "Obejrzyj: Jak przebiegały dramatyczne wybory w Brazylii",
+   "lead": "Miliony Brazylijczyków wzięło udział w niedzielnych wyborach prezydenckich.",
+   "język_źródła": "en",
+   "opublikowano": "2026-10-05T04:51:24+00:00",
+   "źródło": {
+    "nazwa": "BBC News",
+    "url": "https://www.bbc.co.uk/news/videos/cwp9g54v9xjlo?at_medium=RSS&at_campaign=rss",
+    "domena": "bbc.co.uk"
+   },
+   "obraz": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ac5f/live/837994b0-c03c-11f1-8a9a-cff8e8e5b3a9.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Zwołanie przedterminowych wyborów nie było odruchową reakcją Pedro Sáncheza, ale starannie przemyślanym manewrem, relacjonuje Guy Hedgecoe z Madrytu.",
+      "Sánchez mówi, że Hiszpania uda się do urn 29 listopada po niedawnych porażkach w działaniach mających na celu rozwiązanie kryzysu mieszkaniowego w tym kraju.",
+      "Socjaliści ostrzegają, że porażka Sancheza zrazi ich do Rady i nadweręży koalicję przewodniczącej Komisji Ursuli von der Leyen.",
+      "W związku z niedzielnymi wyborami prezydenckimi w Brazylii populistyczny senator Flavio Bolsonaro prowadził wyścig przed lewicowym prezydentem Luizem Inacio Lulą da Silvą.",
+      "Bolsonaro dąży do kontynuacji prawicowego ruchu populistycznego zapoczątkowanego przez jego ojca, Jaira Bolsonaro, podczas gdy Lula stara się o swoją czwartą, nienastępującą po sobie kadencję.",
+      "Z ponad 99% przetworzonych kart do głosowania, Flavio Bolsonaro otrzymał 47,2% głosów, a Lula 45%.",
+      "Ponieważ żaden z kandydatów nie otrzymał wystarczającej liczby głosów, aby wygrać w niedzielę, krajowy sąd wyborczy ogłosił, że Bolsonaro i Lula zmierzą się ze sobą w drugiej turze 25 października."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "29",
+    "99%",
+    "47.2%",
+    "45%",
+    "25",
+    "80"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "How Brazil's",
+    "Brazilians",
+    "Millions",
+    "Sunday"
+   ],
+   "emotki": [],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "BBC News",
+     "tytuł": "Watch: How Brazil's dramatic election unfolded",
+     "url": "https://www.bbc.co.uk/news/videos/cwp9g54v9xjlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "BBC Europe",
+     "tytuł": "Spain PM pins hopes on housing crisis to help win snap election",
+     "url": "https://www.bbc.co.uk/news/articles/ck5yn81qqde0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "BBC Europe",
+     "tytuł": "Spanish PM Sánchez calls early election after housing protests",
+     "url": "https://www.bbc.co.uk/news/articles/cmdx39k49xw0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "BBC Europe",
+     "tytuł": "Watch: How Spain's housing crisis has resulted in an early general election",
+     "url": "https://www.bbc.co.uk/news/videos/c83vqk2k2k20o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "Politico Europe",
+     "tytuł": "Spanish election threatens to blow up Brussels’ political balance",
+     "url": "https://www.politico.eu/article/spanish-election-threatens-brussels-political-balance-pedro-sanchez-socialists-european-parliament/"
+    },
+    {
+     "nazwa": "Deutsche Welle",
+     "tytuł": "Brazil election: Bolsonaro and Lula head to runoff",
+     "url": "https://www.dw.com/en/brazil-election-bolsonaro-and-lula-head-to-runoff/a-79533857?maca=en-rss-en-world-4025-rdf"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 8.865,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 2.19,
+     "eksponowanie": 0.99,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.579,
+     "treściwość": 0.256,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Watch: How Brazil's dramatic election unfolded",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "swiat",
+    "nazwa": "Świat",
+    "emoji": "🌍",
+    "opis": "polityka międzynarodowa, dyplomacja, handel globalny"
+   },
+   "nagłówek": "Natychmiastowe odcięcie rynku UE. Merz i Macron domagają się nowych narzędzi",
+   "lead": "Francusko-niemiecka inicjatywa została przedstawiona przed wizytą unijnego komisarza ds. handlu Marosza Szefczovicza w Pekinie. Rozmowy mają być kulminacyjnym punktem dialogu UE z Chinami , rozpoczętego przez Komisję Europejską w marcu, w sprawie rosnącego deficytu handlowego Europy.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-05T16:04:00+00:00",
+   "źródło": {
+    "nazwa": "RMF24 Świat",
+    "url": "https://www.rmf24.pl/fakty/swiat/news-natychmiastowe-odciecie-rynku-ue-merz-i-macron-domagaja-sie-,nIdn,1020540",
+    "domena": "rmf24.pl"
+   },
+   "obraz": "https://rmf.rmffm.pl/news/attachments/f3/88/emmanuel-macron-i-friedrich-merz-636x421-f3889b6f.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Efekty negocjacji mają zostać omówione przez przywódców państw UE podczas szczytu w Brukseli 15 i 16 października.",
+      "W liście skierowanym do Ursuli von der Leyen Merz i Macron podkreślili, że Unia dysponuje już szerokim wachlarzem instrumentów handlowych – od dialogu z partnerami po stosowanie środków ochrony handlu.",
+      "Ich zdaniem dotychczasowe rozwiązania nie są jednak wystarczające.",
+      "„To jednak już nie wystarcza” – ocenili przywódcy w piśmie przekazanym dziennikarzom.",
+      "Kanclerz Niemiec i prezydent Francji opowiedzieli się za stworzeniem nowych narzędzi prawnych, które mogłyby być uruchamiane sprawnie i bez nadmiernych procedur administracyjnych.",
+      "Jak zaznaczyli, UE powinna mieć możliwość reagowania na działania państw trzecich, które – ich zdaniem – celowo podważają równe warunki konkurencji oraz zasady uczciwego rynku.",
+      "Chodzi o środki polityczne lub gospodarcze prowadzące do poważnych, systemowych zakłóceń na rynku wewnętrznym Unii.",
+      "Według Merza i Macrona Komisja Europejska powinna otrzymać instrument pozwalający na „zdecydowaną i systemową reakcję” , włącznie z możliwością zastosowania procedury tzw. odwróconej większości kwalifikowanej.",
+      "W skrajnych przypadkach narzędzie to miałoby umożliwiać natychmiastowe ograniczenie dostępu do wspólnego rynku UE."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Pierwsza Komisja Ursuli von der Leyen – Komisja Europejska, której pięcioletnia kadencja rozpoczęła się 1 grudnia 2019, a skończyła 30 listopada 2024."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Pierwsza Komisja Ursuli von der Leyen",
+     "url": "https://pl.wikipedia.org/wiki/Pierwsza_Komisja_Ursuli_von_der_Leyen"
+    }
+   ],
+   "dlaczego_to_ważne": "„Stanowi ona cenny wkład w toczącą się debatę na temat tego, w jaki sposób UE może najlepiej reagować na ryzyka geoekonomiczne oraz globalne nierównowagi makroekonomiczne” – podkreślił.",
+   "liczby": [
+    "15",
+    "16",
+    "55%",
+    "65%",
+    "360 billion",
+    "400 billion"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Pierwsza Komisja Ursuli von der Leyen",
+    "opis": "Komisja Europejska",
+    "tekst": "Pierwsza Komisja Ursuli von der Leyen – Komisja Europejska, której pięcioletnia kadencja rozpoczęła się 1 grudnia 2019, a skończyła 30 listopada 2024.",
+    "url": "https://pl.wikipedia.org/wiki/Pierwsza_Komisja_Ursuli_von_der_Leyen",
+    "język": "pl"
+   },
+   "tagi": [
+    "Niemiec",
+    "Francji",
+    "Macron",
+    "Ursuli"
+   ],
+   "emotki": [
+    "🤝"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "RMF24 Świat",
+     "tytuł": "Natychmiastowe odcięcie rynku UE. Merz i Macron domagają się nowych narzędzi",
+     "url": "https://www.rmf24.pl/fakty/swiat/news-natychmiastowe-odciecie-rynku-ue-merz-i-macron-domagaja-sie-,nIdn,1020540"
+    },
+    {
+     "nazwa": "Deutsche Welle",
+     "tytuł": "Merz, Macron seek tougher EU measures against unfair trade",
+     "url": "https://www.dw.com/en/merz-macron-seek-tougher-eu-measures-against-unfair-trade/a-79554905?maca=en-rss-en-world-4025-rdf"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.674,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.208,
+     "eksponowanie": 0.63,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.467,
+     "treściwość": 0.269,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "sport-pl",
+    "nazwa": "Sport w Polsce",
+    "emoji": "🏅",
+    "opis": "badminton, tenis, piłka nożna, siatkówka, lekkoatletyka i reszta"
+   },
+   "nagłówek": "Jan Urban o faulu Jana Bednarka: błąd? Chyba sędziego! [WIDEO]",
+   "lead": "Reprezentacja Polski przegrała z Bośnią i Hercegowiną 0:1, a o wszystkim przesądził rzut karny podyktowany za faul Jana Bednarka w 83. minucie meczu. – Nie wiem, czy to jest indywidualny błąd, chyba, że sędziego. Piłka w ogóle nie dochodzi do tego napastnika.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-05T21:20:00+00:00",
+   "źródło": {
+    "nazwa": "TVP Sport",
+    "url": "https://sport.tvp.pl/95770596/jan-urban-o-faulu-jana-bednarka-blad-chyba-sedziego-wideo",
+    "domena": "sport.tvp.pl"
+   },
+   "obraz": null,
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Takich fauli często sędzia nie gwiżdże na środku boiska.",
+      "Nie rozumiem tej decyzji, bo ja wyobrażałem ją sobie zupełnie inaczej z perspektywy ławki rezerwowej – mówił Jan Urban, selekcjoner biało-czerwonych."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "83"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "TVP Sport",
+     "ujęcie": "Liga Narodów: Jan Urban skomentował faul Jana Bednarka.",
+     "url": "https://sport.tvp.pl/95772163/liga-narodow-jan-urban-skomentowal-faul-jana-bednarka-blad-chyba-sedziego"
+    }
+   ],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Jana Bednarka",
+    "Reprezentacja Polski",
+    "Hercegowiną",
+    "Jan Urban"
+   ],
+   "emotki": [
+    "⚽"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "TVP Sport",
+     "tytuł": "Jan Urban o faulu Jana Bednarka: błąd? Chyba sędziego! [WIDEO]",
+     "url": "https://sport.tvp.pl/95770596/jan-urban-o-faulu-jana-bednarka-blad-chyba-sedziego-wideo"
+    },
+    {
+     "nazwa": "TVP Sport",
+     "tytuł": "Liga Narodów: Jan Urban skomentował faul Jana Bednarka. \"Błąd? Chyba sędziego!\" [WIDEO]",
+     "url": "https://sport.tvp.pl/95772163/liga-narodow-jan-urban-skomentowal-faul-jana-bednarka-blad-chyba-sedziego"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.024,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.15,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.524,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "sport-pl",
+    "nazwa": "Sport w Polsce",
+    "emoji": "🏅",
+    "opis": "badminton, tenis, piłka nożna, siatkówka, lekkoatletyka i reszta"
+   },
+   "nagłówek": "Piotr Zieliński po porażce z Bośnią: trzeba było zamienić sytuacje na gole [WIDEO]",
+   "lead": "Piotr Zieliński nie krył rozczarowania po wyjazdowej porażce reprezentacji Polski z Bośnią i Hercegowiną 0:1. Kapitan Biało-Czerwonych zwracał uwagę na niewykorzystane sytuacje, które przy lepszej skuteczności mogły całkowicie odmienić wynik spotkania. – Ta porażka boli.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-05T21:30:00+00:00",
+   "źródło": {
+    "nazwa": "TVP Sport",
+    "url": "https://sport.tvp.pl/95771963/piotr-zielinski-po-porazce-z-bosnia-trzeba-bylo-zamienic-sytuacje-na-gole-wideo",
+    "domena": "sport.tvp.pl"
+   },
+   "obraz": null,
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Mieliśmy swoje sytuacje, na takim boisku, ciężkim do grania, trzeba je wykorzystywać i wtedy moglibyśmy mówić o innym wyniku – powiedział.",
+      "Zieliński odniósł się również do decyzji arbitra, który podyktował rzut karny dla gospodarzy. – Nie wiem jak to wyglądało, jeśli taką decyzję podjął to jakieś argumenty miał, ale co chwilę czegoś szukał – stwierdził w rozmowie z TVP Sport."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Biało-czerwoni ulegli na wyjeździe Bośni i Hercegowinie (0:1), choć w pierwszej połowie mieli kilka okazji do zdobycia bramki. – My naprawdę dobrze gramy w piłkę, tylko brakuje nam skuteczności oraz może trochę chłodnej głowy w wykończeniu.",
+      "Powinniśmy strzelić co najmniej jednego gola i ten mecz miałby zupełnie inny obraz – przyznał Wiktor Nowak przed kamerą TVP Sport."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [],
+   "inne_spojrzenia": [
+    {
+     "źródło": "TVP Sport",
+     "ujęcie": "Reprezentacja Polski przegrała drugie spotkanie w rozgrywkach Ligi Narodów.",
+     "url": "https://sport.tvp.pl/95770600/wiktor-nowak-po-porazce-z-bosniakami-dobrze-gramy-w-pilke-tylko-brakuje-nam-skutecznosci-wideo"
+    }
+   ],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Bośnią",
+    "Biało-Czerwonych",
+    "Piotr Zieliński",
+    "Hercegowiną"
+   ],
+   "emotki": [
+    "⚽"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "TVP Sport",
+     "tytuł": "Piotr Zieliński po porażce z Bośnią: trzeba było zamienić sytuacje na gole [WIDEO]",
+     "url": "https://sport.tvp.pl/95771963/piotr-zielinski-po-porazce-z-bosnia-trzeba-bylo-zamienic-sytuacje-na-gole-wideo"
+    },
+    {
+     "nazwa": "TVP Sport",
+     "tytuł": "Wiktor Nowak po porażce z Bośniakami: dobrze gramy w piłkę, tylko brakuje nam skuteczności [WIDEO]",
+     "url": "https://sport.tvp.pl/95770600/wiktor-nowak-po-porazce-z-bosniakami-dobrze-gramy-w-pilke-tylko-brakuje-nam-skutecznosci-wideo"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.022,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.15,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.522,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "sport-swiat",
+    "nazwa": "Sport na świecie",
+    "emoji": "🌐",
+    "opis": "wielkie ligi, turnieje i rekordy poza Polską"
+   },
+   "nagłówek": "Gauff potępia rasistowskie znęcanie się po wygranej China Open",
+   "lead": "Coco Gauff mówi, że doświadczyła przemocy na tle rasowym w mediach społecznościowych po incydencie podczas wygranej z Sun Xinran na China Open.",
+   "język_źródła": "en",
+   "opublikowano": "2026-10-05T21:41:17+00:00",
+   "źródło": {
+    "nazwa": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/tennis/articles/cqd09z0x9xd8o?at_medium=RSS&at_campaign=rss",
+    "domena": "bbc.co.uk"
+   },
+   "obraz": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78da/live/132516e0-c0fe-11f1-966b-f7b264906ff6.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Zawodnik uderzył odbijającą piłkę w pekiński tłum Djokovic awansuje do finału przeciwko De Minaurowi Daniilowi Miedwiediewowi, który został zdyskwalifikowany z półfinału China Open z Novakiem Djokovicem w poniedziałek po uderzeniu odbijającej piłki w tłum, który uderzył widza w oko.",
+      "Rosyjski świat nr 5 podążał 7-5, 5-3 i stracił punkt, gdy z frustracji uderzył piłkę, która spadła z tylnej ściany.",
+      "Widz, siedząc w pierwszym rzędzie, chwycił się za lewe oko i wyszedł z galerii z bólem, w asyście personelu stadionu. „Przede wszystkim bardzo przepraszamy widza” - powiedział Miedwiediew, dodając, że to „w 100% wypadek” i że chce przeprosić osobiście. - Piłka odbijała się, więc próbowałem uderzyć ją gdziekolwiek, aby nie wyszła z kortu.",
+      "Kiedy zobaczyłem wynik, poczułem się okropnie.„ Incydent ten przyczynił się do zwiększenia reputacji mistrza US Open 2021, trzykrotnie przegranego finalisty Australian Open, zrodzonego z serii incydentów, w których wybuchł temperament Miedwiediewa.",
+      "W kwietniu, na Monte Carlo Open, kilkakrotnie rozbił rakietę i umieścił resztki w koszu na śmieci przy boisku podczas przegranej 6-0, 6-0 z Matteo Berrettinim.",
+      "Na US Open 2025 otrzymał grzywnę w wysokości 42 500 $ po tym, jak stracił panowanie nad sobą, gdy fotograf przerwał służbę Benjamina Bonziego.",
+      "Coco Gauff musiała znieść molestowanie rasowe w Internecie po swoim ostatnim zwycięstwie na China Open; Amerykańska gwiazda pokonała 16-letniego Sun Xinran w prostych setach, chociaż doszło do incydentu w kluczowym momencie, kiedy Gauff musiał przerwać punkt; Gauff wyjaśnił „niefortunną sytuację” Coco Gauff powiedziała, że była molestowana rasowo w mediach społecznościowych po incydencie w jej wygranej z Sun Xinran na China Open."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "5, 5",
+    "100%",
+    "0, 6",
+    "42,500",
+    "54,000",
+    "4, 3"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "China Open",
+    "Coco Gauff",
+    "Sun Xinran"
+   ],
+   "emotki": [],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "BBC Sport",
+     "tytuł": "Gauff condemns racist abuse after China Open win",
+     "url": "https://www.bbc.co.uk/sport/tennis/articles/cqd09z0x9xd8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian Sport",
+     "tytuł": "Daniil Medvedev disqualified from China Open semi after hitting fan with ball",
+     "url": "https://www.theguardian.com/sport/2026/oct/05/daniil-medvedev-disqualified-from-china-open-semi-after-hitting-fan-with-ball"
+    },
+    {
+     "nazwa": "BBC Tennis",
+     "tytuł": "Medvedev disqualified from Djokovic match for hitting spectator with ball",
+     "url": "https://www.bbc.co.uk/sport/tennis/articles/cqkg5npg0r9vo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "Sky Sports",
+     "tytuł": "Gauff receives racist abuse online after China Open incident",
+     "url": "https://www.skysports.com/tennis/news/12040/13595569/coco-gauff-reports-online-racial-abuse-after-incident-during-her-victory-over-sun-xinran-at-china-open"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 7.859,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 1.788,
+     "eksponowanie": 0.9,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.521,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Gauff condemns racist abuse after China Open win",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "sport-swiat",
+    "nazwa": "Sport na świecie",
+    "emoji": "🌐",
+    "opis": "wielkie ligi, turnieje i rekordy poza Polską"
+   },
+   "nagłówek": "Irlandia Północna robi ogromne postępy pomimo frustracji Gruzji",
+   "lead": "Z ośmioma punktami z czterech meczów Irlandia Północna pokazuje prawdziwy postęp poprzez to, co menedżer Michael O'Neill nazywa „jednym z najprzyjemniejszych okien”, jakie miał w międzynarodowym futbolu.",
+   "język_źródła": "en",
+   "opublikowano": "2026-10-05T23:30:24+00:00",
+   "źródło": {
+    "nazwa": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmvg9lp24p1po?at_medium=RSS&at_campaign=rss",
+    "domena": "bbc.co.uk"
+   },
+   "obraz": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/febc/live/ddcf5090-c103-11f1-9ff2-3b6c88884537.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Zobacz, jak Irlandia Północna kończy przedłużone okno remisem 0-0 Ligi Narodów przeciwko Gruzji w Windsor Park.",
+      "Niesamowite, ile turniejów Portugalia mogła być bliska wygranej i nie zrobiła tego głównie dlatego, że menedżerowie byli zbyt tchórzliwi dla bin Ronaldo.",
+      "Belgia grała całkiem nieźle, a De Bruyne i Tielemans mogą zaoferować więcej niż dziś.",
+      "Będą musieli znaleźć sposób, aby zagrać przeciwko Hiszpanii, a ich obrona, nawet w iteracji pierwszego wyboru, może być osiągnięta, ale na Boga, fajnie jest oglądać artystów i zabójców Olise, Doue, Cherki i Dembele.",
+      "Irlandia Północna będzie rozczarowana, że nie wygrała, ale przebijają grupę o punkt z Węgier i mają naprawdę pozytywny obóz.",
+      "Na tle wymagającego międzynarodowego okna czterech gier, BBC Sport Wales ocenia kluczowe punkty z dotychczasowej kampanii Wales 'Nations League A.",
+      "Jest to wskaźnik postępu Irlandii Północnej, że beznadziejny parytet doprowadził do wygranej zarówno ze strony graczy, kierownictwa, jak i fanów."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "90",
+    "25",
+    "10",
+    "84",
+    "28",
+    "70"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Northern Ireland",
+    "Michael O'Neill",
+    "Ireland",
+    "Georgia"
+   ],
+   "emotki": [
+    "⚽"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "BBC Sport",
+     "tytuł": "Northern Ireland make huge strides despite Georgia frustration",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cmvg9lp24p1po?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "BBC Sport",
+     "tytuł": "Highlights: Northern Ireland frustrated by Georgia",
+     "url": "https://www.bbc.co.uk/sport/football/videos/ck5ynp3ej7m8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian Sport",
+     "tytuł": "France 4-1 Belgium, Italy 3-1 Turkey, Northern Ireland 0-0 Georgia: Nations League – as it happened",
+     "url": "https://www.theguardian.com/football/live/2026/oct/05/france-v-belgium-italy-v-turkey-northern-ireland-v-georgia-nations-league-live"
+    },
+    {
+     "nazwa": "BBC Football",
+     "tytuł": "What we learned from Wales' Nations League window",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c6pwg5enxwz8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian Football",
+     "tytuł": "Mamardashvili saves penalty as Georgia hold Northern Ireland in Nations League",
+     "url": "https://www.theguardian.com/football/2026/oct/05/northern-ireland-georgia-nations-league-league-b-group-2-match-report"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.292,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.998,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.544,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Northern Ireland make huge strides despite Georgia frustration",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "technologia",
+    "nazwa": "Technologia i nauka",
+    "emoji": "🧪",
+    "opis": "AI, inżynieria, medycyna, biologia — co właśnie stało się możliwe"
+   },
+   "nagłówek": "PKO BP rozdaje 100 zł na Allegro",
+   "lead": "PKO BP odpala 10% zwrotu za Allegro Days. 100 zł wraca na konto, ale jest limit.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-05T21:13:08+00:00",
+   "źródło": {
+    "nazwa": "Antyweb",
+    "url": "https://antyweb.pl/pko-bp-rozdaje-100-zl-na-allegro",
+    "domena": "antyweb.pl"
+   },
+   "obraz": "https://static.antyweb.pl/img/w_full/wp-content/uploads/2026/02/pko-linki.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Jeżeli lubicie promocje w których można zgarnąć konkretną kasę, to PKO BP ma coś dla was.",
+      "Bank postanowił podkręcić swój cashback we współpracy z Allegro, a do zyskania jest aż 100 złotych i nawet Allegro Smart na pół roku za 1 zł.",
+      "Podpowiadam, jakie warunki trzeba spełnić.",
+      "Chyba wkraczamy nie tylko w sezon jesienny, ale i promocyjny, bo krótko po starcie sławnych Allegro Days największy polski bank postanowił dołożyć co nieco do zakupowych korzyści swoich klientów.",
+      "Do wyrwania jest okrągła stówka, zatem na pewno warto się tym zainteresować.",
+      "Wszystko to dostępne dzięki Allegro Klik , czyli bezpośredniej integracji systemu transakcyjnego PKO BP z największą platformą handlową w naszym kraju.",
+      "Omawiana promocja jest bardzo prosta.",
+      "Oznacz to, że aby zmaksymalizować zysk z oferty PKO BP, należy wydać na promocyjne produkty 1000 zł.",
+      "Co najważniejsze, w przeciwieństwie do promocji z voucherami i kodami na dalsze kupowanie, w tym wypadku bank po prostu oddaje nam kasę na konto, do naszej dyspozycji."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "10%",
+    "100 zł",
+    "1 zł",
+    "18",
+    "1000 zł",
+    "300 000 zł"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Allegro",
+    "Allegro Days",
+    "Allegro Klik",
+    "Allegro Smart"
+   ],
+   "emotki": [
+    "📈"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Antyweb",
+     "tytuł": "PKO BP rozdaje 100 zł na Allegro",
+     "url": "https://antyweb.pl/pko-bp-rozdaje-100-zl-na-allegro"
+    },
+    {
+     "nazwa": "IEEE Spectrum",
+     "tytuł": "6 Guidelines for Governing AI",
+     "url": "https://spectrum.ieee.org/6-guidelines-governing-ai"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 6.46,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.185,
+     "eksponowanie": 0.81,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.515,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "technologia",
+    "nazwa": "Technologia i nauka",
+    "emoji": "🧪",
+    "opis": "AI, inżynieria, medycyna, biologia — co właśnie stało się możliwe"
+   },
+   "nagłówek": "Użytkownicy macOS mają dość. Usuwają Apple Intelligence i odzyskują gigabajty na dysku",
+   "lead": "Użytkownicy macOS, a przynajmniej niektórzy, wściekli się: bowiem nawet po wyłączeniu Apple Intelligence (które umówmy się, jest słabe...), raz zainstalowane modele zostają na dysku i zajmują miejsce: a przecież mogłyby je zwolnić. RemoveMacAI, małe narzędzie dla systemu Apple, usuwa je i blokuje ich ponowne pobranie…",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-05T15:15:26+00:00",
+   "źródło": {
+    "nazwa": "Antyweb",
+    "url": "https://antyweb.pl/removemacai-usuwanie-apple-intelligence",
+    "domena": "antyweb.pl"
+   },
+   "obraz": "https://static.antyweb.pl/img/w_full/wp-content/uploads/2026/10/yudhajit-ghosh-WGFQscKlxgQ-unsplash.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Narzędzie jest projektem opensource'owym i korzysta się z niego w Terminalu: a skorzystacie z niego w macOS 27.",
+      "To rzecz ważna, bowiem tej wersji systemu zniknął przełącznik wyłączający Apple Intelligence.",
+      "Można dezaktywować konkretne funkcje, ale modele i tak zostają na maszynie.",
+      "A jest się o co bić, bowiem w grę wchodzi odzyskanie 12 GB miejsca na dane.",
+      "Szczególnie u osób, które dysponują 256-gigabajtowymi dyskami SSD w swoich Macbookach, może to być oszczędność naprawdę istotna.",
+      "RemoveMacAI stosuje specjalny, własny profil konfiguracyjny, który użytkownik zatwierdza w Ustawieniach systemowych.",
+      "Zasoby rozwiązań AI usuwa za pośrednictwem usługi Apple, pozostawiając aktywne zabezpieczenie ograniczające ingerencję w chronione elementy systemu.",
+      "Jest to więc połączenie możliwości przewidzianych i dostarczanych przez producenta wraz z całkiem zręcznymi, autorskimi mechanizmami.",
+      "Ów profil przekierowuje próby ponownego pobierania modeli AI na zamknięty port lokalny, co uniemożliwia ich powrót, np. wraz z aktualizacją."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Apple Intelligence – system sztucznej inteligencji opracowany przez firmę Apple. System jest oparty na połączeniu przetwarzania na urządzeniu i serwerze i został ogłoszony 10 czerwca 2024 r. podczas konferencji WWDC 2024 jako wbudowana funkcja systemów Apple iOS 18, iPadOS 18 i macOS Sequoia. Usługa Apple Intelligence jest bezpłatna dla wszystkich użytkowników posiadających obsługiwane urządzenia. Lokalne wersje języka angielskiego w Wielkiej Brytanii, Irlandii, Australii, Kanadzie, Nowej Zelandii i Republice Południowej Afryki uzyskały wsparcie 11 grudnia 2024. Od 31 marca 2025 w ramach wydania systemów iOS 18.4, macOS 15.4 i iPadOS 18.4 dodano zlokalizowane wersje w języku chińskim (uproszczonym), angielskim (Indie), angielskim (Singapur), francuskim, niemieckim, włoskim, japońskim, koreańskim, portugalskim, hiszpańskim i wietnamskim. Został on również wprowadzony w Unii Europejskiej i…"
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Apple Intelligence",
+     "url": "https://pl.wikipedia.org/wiki/Apple_Intelligence"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "27",
+    "12",
+    "256"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Apple Intelligence",
+    "opis": "pakiet narzędzi sztucznej inteligencji Apple",
+    "tekst": "Apple Intelligence – system sztucznej inteligencji opracowany przez firmę Apple. System jest oparty na połączeniu przetwarzania na urządzeniu i serwerze i został ogłoszony 10 czerwca 2024 r. podczas konferencji WWDC 2024 jako wbudowana funkcja systemów Apple iOS 18, iPadOS 18 i macOS Sequoia. Usługa Apple Intelligence jest bezpłatna dla wszystkich użytkowników posiadających obsługiwane urządzenia. Lokalne wersje języka angielskiego w Wielkiej Brytanii, Irlandii, Australii, Kanadzie, Nowej Zelandii i Republice Południowej Afryki uzyskały wsparcie 11 grudnia 2024. Od 31 marca 2025 w ramach wydania systemów iOS 18.4, macOS 15.4 i iPadOS 18.4 dodano zlokalizowane wersje w języku chińskim (uproszczonym), angielskim (Indie), angielskim (Singapur), francuskim, niemieckim, włoskim, japońskim, koreańskim, portugalskim, hiszpańskim i wietnamskim. Został on również wprowadzony w Unii Europejskiej i…",
+    "url": "https://pl.wikipedia.org/wiki/Apple_Intelligence",
+    "język": "pl"
+   },
+   "tagi": [
+    "Apple Intelligence",
+    "Terminalu",
+    "Apple",
+    "Genmoji Image Playground"
+   ],
+   "emotki": [
+    "🏛️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Antyweb",
+     "tytuł": "Użytkownicy macOS mają dość. Usuwają Apple Intelligence i odzyskują gigabajty na dysku",
+     "url": "https://antyweb.pl/removemacai-usuwanie-apple-intelligence"
+    },
+    {
+     "nazwa": "Ars Technica",
+     "tytuł": "Command-line tool quickly removes Apple Intelligence from macOS 27",
+     "url": "https://arstechnica.com/apple/2026/10/command-line-tool-quickly-removes-apple-intelligence-from-macos-27/"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.519,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.385,
+     "eksponowanie": 0.45,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.491,
+     "treściwość": 0.443,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "fizyka",
+    "nazwa": "Fizyka",
+    "emoji": "⚛️",
+    "opis": "cząstki, materia, energia, kwanty — świat na najgłębszym poziomie"
+   },
+   "nagłówek": "Systemy kwantowe nigdy nie zapominają, skąd pochodzą",
+   "lead": "Nawet najbardziej chaotyczne systemy kwantowe zachowują trwałe piętno własnej przeszłości - „kwantowe znamię”- które nigdy nie zanika. Naukowcy z Tampere University, Harvard University i TU Dresden odkryli tę cechę w swoich ostatnich badaniach.",
+   "język_źródła": "en",
+   "opublikowano": "2026-10-05T20:00:13+00:00",
+   "źródło": {
+    "nazwa": "Phys.org",
+    "url": "https://phys.org/news/2026-10-quantum.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/quantum-systems-never.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Ich odkrycia rzucają nowe światło na nieuchwytny związek między mechaniką klasyczną a kwantową.",
+      "Patrząc w przyszłość, te kwantowe znamiona, wraz z powiązanymi zjawiskami znanymi jako „blizny”, mogłyby ostatecznie zostać wykorzystane do zasilania nanoelektroniki nowej generacji.",
+      "Dodaj kroplę mleka do filiżanki herbaty, a zniknie na dobre.",
+      "Wir rozmywa się, rozprzestrzenia i wyrównuje, a żadna ilość wpatrywania się w kubek nie powie ci, gdzie po raz pierwszy wylądowała kropla.",
+      "Fizycy odnoszą się do tego rodzaju nieprzewidywalnych, wymazujących pamięć zachowań po prostu jako chaosu i leży to u podstaw wielu sposobów wyjaśniania codziennego świata: ciepła rozprzestrzeniającego się po pokoju, dymu wypełniającego powietrze, grzechotania pinballa z dala od miejsca, w którym został wystrzelony.",
+      "Nowe badanie pokazuje, że sfera kwantowa - świat atomów i elektronów - nie działa zgodnie z tą zasadą.",
+      "Badanie „Quantum Birthmarks: Ergodicity Breaking Beyond Scarring” zostało opublikowane w Physical Review X we wrześniu",
+      "„W codziennym świecie chaos czyści łupki.",
+      "Odkryliśmy, że systemy kwantowe nie mogą ukryć swojego pochodzenia, nawet w środku chaosu ” - mówi dr"
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "10, 2026",
+    "10.1103",
+    "28"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Quantum Birthmarks Ergodicity Breaking Beyond Scarring Physical Review",
+    "Quantum Birthmarks Ergodicity Breaking Beyond Scarring",
+    "Tampere University's Computational Physics Laboratory",
+    "Tampere University Harvard University"
+   ],
+   "emotki": [
+    "⚛️",
+    "🔬"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org",
+     "tytuł": "Quantum systems never quite forget where they came from",
+     "url": "https://phys.org/news/2026-10-quantum.html"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.27,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.2,
+     "eksponowanie": 0.72,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.5,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Quantum systems never quite forget where they came from",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "fizyka",
+    "nazwa": "Fizyka",
+    "emoji": "⚛️",
+    "opis": "cząstki, materia, energia, kwanty — świat na najgłębszym poziomie"
+   },
+   "nagłówek": "Nowatorska droga do zapłonu termojądrowego: najpierw podgrzej, a następnie dodaj paliwa",
+   "lead": "Od ponad 70 lat naukowcy zajmujący się energią termojądrową używają określonego równania, aby ocenić, czy plazma pozostanie wystarczająco gorąca i gęsta - wystarczająco długo, aby osiągnąć punkt, w którym mogłaby się utrzymać bez dodatkowego zasilania zewnętrznego. Chociaż równanie to wyznacza linię mety, znaną również jako zapłon, to jednak mówi...",
+   "język_źródła": "en",
+   "opublikowano": "2026-10-05T19:40:13+00:00",
+   "źródło": {
+    "nazwa": "Phys.org",
+    "url": "https://phys.org/news/2026-10-path-fusion-ignition-fuel.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-novel-path-to-fusion.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Laboratorium Fizyki Plazmowej Departamentu Energii (Doe) Princeton (PPPL) odwzorowuje ścieżkę do warunków zapłonu zużywając znacznie mniej energii niż jakakolwiek inna ścieżka.",
+      "Oryginalne równanie „idealne”, znane jako kryterium Lawsona, zostało po raz pierwszy opracowane w latach 50.",
+      "Teraz fizycy PPPL Luis Delgado-Aparicio, Masayuki Ono i Jonathan Menard przeformułowali to idealne kryterium, dodając cztery inne warunki dotarcia i trzymania palącej się plazmy, aby zaplanować najlepszy proces ogrzewania i zasilania plazmy w systemie energii syntezy jądrowej.",
+      "Plazma jest czwartym stanem materii: gorącym gazem zbudowanym z cząstek naładowanych elektrycznie.",
+      "Posiada wystarczającą ilość ciepła z reakcji termojądrowych, aby utrzymać spalanie plazmy bez dodatkowego ogrzewania zewnętrznego.",
+      "Efektywne osiągnięcie zapłonu jest głównym celem badań nad energią termojądrową.",
+      "Wiele działań związanych z syntezą jądrową planuje wspiąć się prosto na szczyt, najpierw zwiększając gęstość plazmy, a następnie dodając ciepło.",
+      "„Wiele firm chce wspiąć się na górę czołowo i poświęcić ogromną energię, aby się tam dostać” - powiedział Delgado-Aparicio.",
+      "Docierasz do tego samego miejsca w znacznie mądrzejszy sposób i zużywasz znacznie mniej energii.„ Pod względem matematycznym zaktualizowana droga zapłonu przebiega przez obszar znany jako siodło Cordey."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "W termodynamice ciepło jest definiowane jako energia przenoszona między ciałem a jego otoczeniem, inaczej niż poprzez pracę termodynamiczną lub przenoszenie materii."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Heat",
+     "url": "https://en.wikipedia.org/wiki/Heat"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "70",
+    "100,000",
+    "10,000",
+    "10.1103"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Heat",
+    "opis": "Type of energy transfer",
+    "tekst": "In thermodynamics, heat is defined as energy in transfer between a body and its surroundings, other than through thermodynamic work or through transfer of matter.",
+    "url": "https://en.wikipedia.org/wiki/Heat",
+    "język": "en"
+   },
+   "tagi": [
+    "Physical Review Letters",
+    "Lawson",
+    "Cordey",
+    "Ono"
+   ],
+   "emotki": [
+    "🔬"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org",
+     "tytuł": "A novel path to fusion ignition: Heat first, then add fuel",
+     "url": "https://phys.org/news/2026-10-path-fusion-ignition-fuel.html"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.176,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.2,
+     "eksponowanie": 0.63,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.496,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "A novel path to fusion ignition: Heat first, then add fuel",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "astronomia",
+    "nazwa": "Astronomia",
+    "emoji": "🔭",
+    "opis": "kosmos, misje, teleskopy i to, co widać nad głową"
+   },
+   "nagłówek": "Niebo w październiku 2026 - Mars w Żłóbku",
+   "lead": "Skończyło się lato, a zaczął się jesienny \"szał niebieskich ciał\"! Zaczynamy od Saturna, którego opozycja wypada na początku października.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-04T20:24:11+00:00",
+   "źródło": {
+    "nazwa": "Urania",
+    "url": "https://www.urania.edu.pl/wiadomosci/niebo-w-pazdzierniku-2026-mars-w-zlobku",
+    "domena": "urania.edu.pl"
+   },
+   "obraz": null,
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Jest on zarazem świetną wskazówką dla odnalezienia Neptuna - najdalszej planety Układu Słonecznego.",
+      "By ją zobaczyć, potrzebna jest lornetka lub teleskop.",
+      "Sprzęt optyczny przyda się też do ujrzenia najjaśniejszej planetoidy na ziemskim niebie - Westy.",
+      "Za to gołym okiem zobaczymy prawdziwy hit: wędrówkę Marsa na tle gwiezdnego Żłóbka - tego nie wolno przegapić!",
+      "Z pomocą śpieszy nasz filmowy kalendarz astronomiczny - polecamy."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Mars – czwarta od Słońca planeta Układu Słonecznego. Krąży między orbitą Ziemi a pasem planetoid dzielącym go od orbity Jowisza. Planeta została nazwana od imienia rzymskiego boga wojny – Marsa, ze względu na barwę, która przy obserwacji z Ziemi wydaje się rdzawo-czerwona i kojarzyła się starożytnym Rzymianom z pożogą wojenną. Odcień ten bierze się od tlenków żelaza pokrywających powierzchnię. Mars jest planetą wewnętrzną z cienką atmosferą, o powierzchni usianej kraterami uderzeniowymi, podobnie jak powierzchnia Księżyca i wielu innych ciał Układu Słonecznego. Powierzchnia wykazuje formy podobne do ziemskich: wulkany, doliny, kaniony, pustynie i polarne czapy lodowe. Okres obrotu wokół własnej osi jest niewiele dłuższy niż ziemski i wynosi 24,6229 godziny. Na Marsie znajduje się najwyższe wzniesienie w Układzie Słonecznym – Olympus Mons i największy kanion – Valles Marineris. Gładki…"
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Mars",
+     "url": "https://pl.wikipedia.org/wiki/Mars"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "1.2",
+    "15",
+    "1.1",
+    "13",
+    "3,500",
+    "2,160"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Mars",
+    "opis": "czwarta od Słońca planeta Układu Słonecznego",
+    "tekst": "Mars – czwarta od Słońca planeta Układu Słonecznego. Krąży między orbitą Ziemi a pasem planetoid dzielącym go od orbity Jowisza. Planeta została nazwana od imienia rzymskiego boga wojny – Marsa, ze względu na barwę, która przy obserwacji z Ziemi wydaje się rdzawo-czerwona i kojarzyła się starożytnym Rzymianom z pożogą wojenną. Odcień ten bierze się od tlenków żelaza pokrywających powierzchnię. Mars jest planetą wewnętrzną z cienką atmosferą, o powierzchni usianej kraterami uderzeniowymi, podobnie jak powierzchnia Księżyca i wielu innych ciał Układu Słonecznego. Powierzchnia wykazuje formy podobne do ziemskich: wulkany, doliny, kaniony, pustynie i polarne czapy lodowe. Okres obrotu wokół własnej osi jest niewiele dłuższy niż ziemski i wynosi 24,6229 godziny. Na Marsie znajduje się najwyższe wzniesienie w Układzie Słonecznym – Olympus Mons i największy kanion – Valles Marineris. Gładki…",
+    "url": "https://pl.wikipedia.org/wiki/Mars",
+    "język": "pl"
+   },
+   "tagi": [
+    "Układu Słonecznego",
+    "Żłóbku Skończyło",
+    "Saturna",
+    "Neptuna"
+   ],
+   "emotki": [
+    "🪐"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Urania",
+     "tytuł": "Niebo w październiku 2026 - Mars w Żłóbku",
+     "url": "https://www.urania.edu.pl/wiadomosci/niebo-w-pazdzierniku-2026-mars-w-zlobku"
+    },
+    {
+     "nazwa": "Astronomy Magazine",
+     "tytuł": "The Sky Today on Monday, October 5: The Moon, Mars, and M44",
+     "url": "https://www.astronomy.com/observing/the-sky-today-monday-october-5-2026/"
+    },
+    {
+     "nazwa": "Sky & Telescope News",
+     "tytuł": "Rare Sight Ahead! Watch the Moon Occult Jupiter Early October 6th",
+     "url": "https://skyandtelescope.org/astronomy-news/rare-sight-ahead-watch-the-moon-occult-jupiter-on-october-6th/"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 10.121,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 1.465,
+     "eksponowanie": 1.98,
+     "słowa_kluczowe": 1.4,
+     "świeżość": 0.476,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "astronomia",
+    "nazwa": "Astronomia",
+    "emoji": "🔭",
+    "opis": "kosmos, misje, teleskopy i to, co widać nad głową"
+   },
+   "nagłówek": "Neutrony, obracające się czarne dziury i galaktyczny PeVatron w centrum Drogi Mlecznej",
+   "lead": "Galaktyczne czarne dziury to kosmiczne mitochondria, potęgi wszechświata. Większość energii wytwarzanej przez te supermasywne czarne dziury pochodzi z otaczającego je materiału: przegrzanej plazmy w dyskach akrecyjnych oddziałujących z ogromnymi polami magnetycznymi.",
+   "język_źródła": "en",
+   "opublikowano": "2026-10-06T01:20:01+00:00",
+   "źródło": {
+    "nazwa": "Phys.org Astronomy",
+    "url": "https://phys.org/news/2026-10-neutrons-rotating-black-holes-galactic.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/in-this-artists-concep.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Istnieje jednak bardziej bezpośredni sposób pozyskiwania energii z czarnej dziury.",
+      "Znany jest jako proces Penrose 'a, a nowe badanie pyta, czy moglibyśmy odkryć sygnaturę tego procesu.",
+      "Różni się to od zwykłego mechanizmu, w którym czarne dziury wytwarzają energię jako produkt uboczny pochłaniania materii i zwiększania masy.",
+      "Opiera się na cechach wirujących czarnych dziur zwanych ergosferą.",
+      "Gdy czarna dziura się obraca, przeciąga wokół siebie przestrzeń.",
+      "Ten efekt przeciągania ramy jest najpotężniejszy bardzo blisko czarnej dziury.",
+      "Ergosfera to obszar wokół czarnej dziury, w którym przeciąganie ramki jest tak silne, że nie można temu przeciwdziałać.",
+      "Nawet jeśli masz statek kosmiczny zdolny do zbliżenia się do prędkości światła, nie możesz pokonać obracającej się ramy.",
+      "Obrócisz się wokół czarnej dziury bez względu na wszystko."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "4, 1923, Edwin Hubble wziął płytę fotograficzną Mgławicy Andromedy (jak była wtedy znana) za pomocą 100-calowego teleskopu Hookera w Mount Wilson.",
+      "5, 1923: Hubble odkrywa galaktyki poza Drogą Mleczną\" The post Oct.",
+      "Mechanizm zaproponowany po raz pierwszy przez Rogera Penrose 'a w 1969 roku opisuje, w jaki sposób można pobrać energię bezpośrednio z obracającej się czarnej dziury, zmniejszając w ten sposób jej całkowitą masę.",
+      "Różni się to od zwykłego mechanizmu, w którym czarne dziury wytwarzają energię jako produkt uboczny pochłaniania materii i zwiększania masy."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "PeVatron to obiekt astronomiczny zdolny do wytwarzania niezwykle wysokoenergetycznych promieni kosmicznych. W szczególności obiekty te mogą przyspieszać hadrony do energii osiągających skalę petaelektronowoltów (PeV) (1015 eV). Ten poziom energii jest ponad 100 razy większy niż osiągnięty przez Wielki Zderzacz Hadronów."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: PeVatron",
+     "url": "https://en.wikipedia.org/wiki/PeVatron"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "10.48550",
+    "4, 1923",
+    "100",
+    "2609.04051",
+    "229.6",
+    "177"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "PeVatron",
+    "opis": "Ultra-high-energy cosmic ray source",
+    "tekst": "A PeVatron is a astronomical object capable of producing extremely high-energy cosmic rays. Specifically, these objects can accelerate hadrons to energies reaching petaelectronvolt (PeV) scale (1015 eV). This energy level is more than 100 times greater than that achieved by the Large Hadron Collider.",
+    "url": "https://en.wikipedia.org/wiki/PeVatron",
+    "język": "en"
+   },
+   "tagi": [
+    "Penrose",
+    "Sgr",
+    "PeV",
+    "Galactic PeVatron Multimessenger Signatures"
+   ],
+   "emotki": [
+    "⚛️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org Astronomy",
+     "tytuł": "Neutrons, rotating black holes, and a galactic PeVatron at the center of the Milky Way",
+     "url": "https://phys.org/news/2026-10-neutrons-rotating-black-holes-galactic.html"
+    },
+    {
+     "nazwa": "Astronomy Magazine",
+     "tytuł": "Oct. 5th, 1923: Hubble discovers galaxies beyond the Milky Way",
+     "url": "https://www.astronomy.com/today-in-the-history-of-astronomy/oct-5th-1923-hubble-discovers-galaxies-beyond-the-milky-way/"
+    },
+    {
+     "nazwa": "Universe Today",
+     "tytuł": "Neutrons, Rotating Black Holes, and a Galactic PeVatron at the Center of the Milky Way",
+     "url": "https://www.universetoday.com/articles/neutrons-rotating-black-holes-and-a-galactic-pevatron-at-the-center-of-the-milky-way"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 9.314,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 1.507,
+     "eksponowanie": 1.89,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.567,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Neutrons, rotating black holes, and a galactic PeVatron at the center of the Milky Way",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "geografia",
+    "nazwa": "Geografia",
+    "emoji": "🗺️",
+    "opis": "Ziemia, klimat, oceany, wulkany, mapy i granice"
+   },
+   "nagłówek": "Sąd Najwyższy otwiera nową kadencję z poważną sprawą klimatyczną",
+   "lead": "Sąd Najwyższy rozpatrzył sprawę koncernów naftowych Suncor Energy i Exxon Mobil przeciwko rządowi Boulder w Colo. Źródło: Ron Coleman, Flickr , CC BY-NC 2.0",
+   "język_źródła": "en",
+   "opublikowano": "2026-10-05T17:37:34+00:00",
+   "źródło": {
+    "nazwa": "Eos (AGU)",
+    "url": "https://eos.org/research-and-developments/supreme-court-opens-new-term-with-major-climate-case",
+    "domena": "eos.org"
+   },
+   "obraz": "https://eos.org/wp-content/uploads/2026/10/31428626944_32f27aa740_k-resize-1024x576.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Sposób, w jaki sąd będzie się pochylać, jest niejasny, ponieważ Suncor Energy i ExxonMobil próbowały powstrzymać procesy sądowe na szczeblu stanowym. Sąd Najwyższy USA rozpoczął w poniedziałek nową dziewięciomiesięczną kadencję, wysłuchując argumentów w ważnej sprawie, w której duże koncerny naftowe próbowały zadać śmiertelny cios procesom sądowym, które mają na celu pociągnięcie ich do odpowiedzialności za kryzys klimatyczny.",
+      "Po prawie dwugodzinnej rozprawie, choć nie było jeszcze jasne, w którą stronę skłaniają się sędziowie, biegli stwierdzili, że sąd może mieć trudności z napisaniem decyzji większościowej po stronie przemysłu.",
+      "W sprawie Suncor Energy Inc przeciwko Komisarzom Hrabstwa Boulder, lokalni urzędnicy w Boulder pozywają Suncor Energy i ExxonMobil w sądzie stanowym, aby zmusić firmy do podziału części kosztów, które kryzys klimatyczny nałożył na lokalnych podatników.",
+      "Jednak Exxon i Suncor z siedzibą w Kanadzie twierdzą, że prawo federalne uniemożliwia sądom stanowym wysłuchanie pozwu Bouldera o zmianę klimatu.",
+      "Ale jeśli przemysł paliw kopalnych przekona sędziów, decyzja może dotyczyć nie tylko sprawy Boulder, ale także dziesiątek innych spraw klimatycznych wniesionych przez władze stanowe i lokalne w całych Stanach Zjednoczonych.",
+      "Niektórzy zauważyli, że sędziowie koncentrowali swoje pytania przede wszystkim na meritum sprawy, zamiast pytać, czy sąd jest właściwy do jej rozpatrzenia, sugerując, że podejmą decyzję w kwestii tego, czy prawo federalne uprzedza stanową sprawę klimatyczną Bouldera."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "2.0",
+    "37"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Major Climate Case",
+    "Ron Coleman Flickr",
+    "Supreme Court",
+    "Suncor Energy"
+   ],
+   "emotki": [],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Eos (AGU)",
+     "tytuł": "Supreme Court Opens New Term with Major Climate Case",
+     "url": "https://eos.org/research-and-developments/supreme-court-opens-new-term-with-major-climate-case"
+    },
+    {
+     "nazwa": "The Guardian Environment",
+     "tytuł": "US supreme court hears big oil’s bid to block climate damage lawsuits",
+     "url": "https://www.theguardian.com/us-news/2026/oct/05/supreme-court-big-oil-climate-damage-lawsuits"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 6.137,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.357,
+     "eksponowanie": 1.53,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.5,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Supreme Court Opens New Term with Major Climate Case",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "geografia",
+    "nazwa": "Geografia",
+    "emoji": "🗺️",
+    "opis": "Ziemia, klimat, oceany, wulkany, mapy i granice"
+   },
+   "nagłówek": "Zachowanie węgla w glebie poprzez zachowanie dna lasu",
+   "lead": "Nowe badania badają, w jaki sposób różne metody pozyskiwania drewna wpływają na sekwestrację węgla w dnach lasów Kolumbii Brytyjskiej. Źródło: James Wheeler/Flickr , CC BY-NC-SA 2.0",
+   "język_źródła": "en",
+   "opublikowano": "2026-10-05T13:19:16+00:00",
+   "źródło": {
+    "nazwa": "Eos (AGU)",
+    "url": "https://eos.org/research-spotlights/preserving-soil-carbon-by-preserving-the-forest-floor",
+    "domena": "eos.org"
+   },
+   "obraz": "https://eos.org/wp-content/uploads/2026/09/maple-ridge-1024x576.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Szacuje się, że gleby leśne przechowują około 40% ziemskiego węgla na świecie, ale szacunki sugerują, że około 15–30% tego węgla jest tracone podczas zbioru lasu.",
+      "Śledzenie takich strat może być trudne: pożary, owady, choroby i przeszła gospodarka leśna mogą wpływać na zasoby węgla w glebie leśnej, a rodzaj drzewa, klimat i metoda zbioru mogą wpływać na ilość traconego węgla.",
+      "Badanie British Columbia Long-Term Soil Productivity (BC-LTSP) to długoterminowy eksperyment leśny, który naukowcy wykorzystali do zbadania, w jaki sposób usuwanie materii organicznej i zagęszczanie gleby wpłynęły na węgiel w glebie w ciągu ostatnich 20 lat, w jaki sposób węgiel w glebie i dno lasu odzyskują się po intensywnych zbiorach oraz w jaki sposób szerokość geograficzna i klimat wpływają na węgiel w glebie.",
+      "Naukowcy zebrali próbki dna lasu i gleby mineralnej przed zbiorami, a następnie ponownie 5, 10 i 20 lat później, aby zmierzyć zmiany węgla w glebie.",
+      "Całkowity węgiel w glebie spadł o 52% w ciągu pięciu lat i pozostawał o 33% poniżej poziomów przed zbiorami przez 20 lat."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "2.0",
+    "40%",
+    "15",
+    "30%",
+    "20",
+    "12"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "James Wheeler/Flickr",
+    "British Columbia",
+    "Forest Floor",
+    "Soil Carbon"
+   ],
+   "emotki": [],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Eos (AGU)",
+     "tytuł": "Preserving Soil Carbon by Preserving the Forest Floor",
+     "url": "https://eos.org/research-spotlights/preserving-soil-carbon-by-preserving-the-forest-floor"
+    },
+    {
+     "nazwa": "Phys.org Earth",
+     "tytuł": "Long-term logging experiment reveals how protecting the forest floor helps preserve soil carbon",
+     "url": "https://phys.org/news/2026-10-term-reveals-forest-floor-soil.html"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.7,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.372,
+     "eksponowanie": 1.08,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.517,
+     "treściwość": 0.481,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Preserving Soil Carbon by Preserving the Forest Floor",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "popkultura",
+    "nazwa": "Popkultura",
+    "emoji": "🎬",
+    "opis": "film, seriale, muzyka, gry i to, o czym mówi internet"
+   },
+   "nagłówek": "Zdjęcia do \"Batmana 2\" wstrzymane. Co dalej z filmem?",
+   "lead": "Prace nad wyczekiwaną kontynuacją \" Batmana \" zostały niespodziewanie przerwane. Warner Bros. i DC Studios poinformowały, że ekipa \" The Batman Part II \" na razie zawiesiła produkcję, ponieważ reżyser i scenarzysta filmu, <a",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-05T19:00:44+00:00",
+   "źródło": {
+    "nazwa": "Filmweb",
+    "url": "https://www.filmweb.pl/news/Zdj%C4%99cia+do+%22Batmana+2%22+wstrzymane.+Co+dalej+z+filmem-168947",
+    "domena": "filmweb.pl"
+   },
+   "obraz": "https://fwcdn.pl/nph/1032473/2026/77663_1.16.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Produkcja filmu \"The Batman Part II\" została tymczasowo wstrzymana, ponieważ Matt Reeves skupia się na sprawach rodzinnych."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "150",
+    "20",
+    "100",
+    "12",
+    "74"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Onet Kultura",
+     "ujęcie": "Warner Bros. i DC Studios wstrzymują prace nad wyczekiwanym sequelem filmu \"The Batman\".",
+     "url": "https://kultura.onet.pl/film/wiadomosci/czarne-chmury-nad-kontynuacja-batmana-produkcja-zostala-wstrzymana/0pn4264"
+    }
+   ],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Batmana",
+    "Batman Part",
+    "Studios",
+    "Bros"
+   ],
+   "emotki": [
+    "🎬"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Filmweb",
+     "tytuł": "Zdjęcia do \"Batmana 2\" wstrzymane. Co dalej z filmem?",
+     "url": "https://www.filmweb.pl/news/Zdj%C4%99cia+do+%22Batmana+2%22+wstrzymane.+Co+dalej+z+filmem-168947"
+    },
+    {
+     "nazwa": "Onet Kultura",
+     "tytuł": "Czarne chmury nad kontynuacją \"Batmana\". Produkcja została wstrzymana",
+     "url": "https://kultura.onet.pl/film/wiadomosci/czarne-chmury-nad-kontynuacja-batmana-produkcja-zostala-wstrzymana/0pn4264"
+    },
+    {
+     "nazwa": "The Guardian Film",
+     "tytuł": "Tom Cruise’s Digger has flopped spectacularly – but I think it is a misunderstood masterpiece",
+     "url": "https://www.theguardian.com/film/2026/oct/05/digger-tom-cruise-movie-box-office-critics-reviews-misunderstood-masterpiece"
+    },
+    {
+     "nazwa": "The Guardian Film",
+     "tytuł": "Digger may lose $150m after Tom Cruise film bombs at the box office",
+     "url": "https://www.theguardian.com/film/2026/oct/05/digger-may-lose-150m-after-tom-cruise-film-bombs-at-the-box-office"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 8.155,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 1.637,
+     "eksponowanie": 0.18,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.488,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "popkultura",
+    "nazwa": "Popkultura",
+    "emoji": "🎬",
+    "opis": "film, seriale, muzyka, gry i to, o czym mówi internet"
+   },
+   "nagłówek": "Będzie trzecia część \"Supermana\"? Enigmatyczny wpis reżysera",
+   "lead": "Do premiery sequela \"Supermana\" został jeszcze niemal rok, a James Gunn już teraz zapowiedział prace nad kolejnym filmem! \"Man of Tomorrow\" czeka obecnie na finalną wersję montażu, a reżyser pisze scenariusz do nowego, tajemniczego dzieła.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-05T12:06:18+00:00",
+   "źródło": {
+    "nazwa": "Interia Film",
+    "url": "https://film.interia.pl/wiadomosci/news-bedzie-trzecia-czesc-supermana-enigmatyczny-wpis-rezysera,nId,23553649",
+    "domena": "film.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000ND811T9R6KBUF-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Rewolucyjna fuzja Paramount i Warner Bros. nie schodzi z ust przedstawicieli branży filmowej.",
+      "Wynikiem rekordowej transakcji w Hollywood będzie nowy nowa firma o nazwie Skydance, której właścicielem jest David Ellison.",
+      "Jak donosi portal Bloomberg, przedsiębiorca odpowiedzialny za długofalowy rozwój firmy podzielił się z czołowymi przedstawicielami obu spółek wizją, jaką zamierza realizować przez najbliższą dekadę.",
+      "O swoją pozycję w Skydance nie muszą martwić się choćby szefowie DC Studios James Gunn i Peter Safran.",
+      "Według wstępnych umów Gunn ma pełnić swoją funkcję przez kolejne 10 lat.",
+      "Ellison miał przekazać mu tę informację, odwiedzając go na planie filmu \"Man of Tomorrow\" i zapewniając, że \"popiera strategię\" DC.",
+      "Wszystko wskazuje na to, że reżyser \"Legionu samobójców\" już teraz szykuje dla fanów DC coś specjalnego.",
+      "W oczekiwaniu na kompletny montaż sequela \"Supermana\" z 2025 roku, Gunn ujawnił, że zaczął pisać swój następny film.",
+      "Jak donosi magazyn Deadline, producent potwierdził to, odpowiadając na pytanie fana na platformie Threads."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Superman – fikcyjna postać (superbohater), znany z serii komiksów wydawanych przez DC Comics, oraz wszelkich adaptacji związanych z tą postacią. Został stworzony przez Joego Shustera i Jerry’ego Siegela. Po raz pierwszy pojawił się w magazynie Action Comics vol. 1 #1."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Superman",
+     "url": "https://pl.wikipedia.org/wiki/Superman"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "10 lat",
+    "93 dni"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Superman",
+    "opis": "fikcyjny bohater znany z komiksów DC Comics",
+    "tekst": "Superman – fikcyjna postać (superbohater), znany z serii komiksów wydawanych przez DC Comics, oraz wszelkich adaptacji związanych z tą postacią. Został stworzony przez Joego Shustera i Jerry’ego Siegela. Po raz pierwszy pojawił się w magazynie Action Comics vol. 1 #1.",
+    "url": "https://pl.wikipedia.org/wiki/Superman",
+    "język": "pl"
+   },
+   "tagi": [
+    "Supermana",
+    "Tomorrow",
+    "Man",
+    "Skydance"
+   ],
+   "emotki": [
+    "🎬"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Film",
+     "tytuł": "Będzie trzecia część \"Supermana\"? Enigmatyczny wpis reżysera",
+     "url": "https://film.interia.pl/wiadomosci/news-bedzie-trzecia-czesc-supermana-enigmatyczny-wpis-rezysera,nId,23553649"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.38,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 0.95,
+     "eksponowanie": 0.18,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.401,
+     "treściwość": 0.299,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  }
+ ],
+ "braki": [],
+ "statystyki": {
+  "kanały_ok": 71,
+  "kanały_błędne": 1,
+  "znaki_tłumaczone": 12274,
+  "niedziałające_kanały": [
+   {
+    "url": "https://earthobservatory.nasa.gov/feeds/earth-observatory.rss",
+    "powód": "brak wpisów / nieznany format"
+   }
+  ],
+  "działy": 18,
+  "artykuły_w_oknie": 45
+ }
+}

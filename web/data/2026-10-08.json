@@ -1,0 +1,1948 @@
+{
+ "wersja": "1.0.0",
+ "wydanie": "2026-10-08",
+ "dotyczy_dnia": "2026-10-07",
+ "wygenerowano": "2026-10-08T12:41:33+00:00",
+ "strefa": "Europe/Warsaw",
+ "tryb": "ekstrakcyjny",
+ "demo": false,
+ "pozycje": [
+  {
+   "dział": {
+    "id": "polska",
+    "nazwa": "Polska",
+    "emoji": "🇵🇱",
+    "opis": "polityka, gospodarka, handel, sprawy krajowe"
+   },
+   "nagłówek": "Trump zapytany o zmianę rządu w Polsce. „Kocham Polaków, prezydent jest moim przyjacielem”",
+   "lead": "Kocham Polaków, prezydent jest moim wielkim przyjacielem - powiedział w środę Donald Trump, odpowiadając na pytanie o doniesienia na temat domniemanego dążenia przez niego do zmiany rządu w Polsce. - Kocham Polaków, prezydent jest moim wielkim przyjacielem i jak wiecie, poparłem go - powiedział Trump w rozmowie z…",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-07T20:30:00+00:00",
+   "źródło": {
+    "nazwa": "Bankier.pl",
+    "url": "https://www.bankier.pl/wiadomosc/Trump-zapytany-o-zmiane-rzadu-w-Polsce-Kocham-Polakow-prezydent-jest-moim-przyjacielem-9209145.html",
+    "domena": "bankier.pl"
+   },
+   "obraz": "https://galeria.bankier.pl/p/c/a/df222f11665026-948-568-315-494-2512-1507.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Nie jest jasne, czy prezydent zrozumiał zadane mu pytanie.",
+      "O tym, że prezydent Trump miał wyrażać „zainteresowanie” zmianą premiera w Polsce podczas marcowej rozmowy z wicepremierem Władysławem Kosiniakiem-Kamyszem donosiła TV Republika.",
+      "Według Kosiniaka-Kamysza, rozmowa w Białym Domu dotyczyła kwestii obronnych.",
+      "Premier Donald Tusk powiedział z kolei, że dotyczyła „raczej sytuacji wewnętrznej w Polsce”, choć odmówił podania szczegółów.",
+      "Prezydent przywołał też w krótkiej odpowiedzi swoje dobre relacje z polskim prezydentem. - Ma pan świetne relacje z Polską.",
+      "Jednak w Polsce pojawiły się doniesienia, że popiera pan zmianę rządu."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "W poniedziałek pytany o amerykańską bazę w Polsce, stwierdził, że \"bardzo lubi\" polskiego prezydenta. - Jak wiecie, poparłem go i wygrał zdecydowaną większością.",
+      "O tym, że prezydent Trump miał wyrażać \"zainteresowanie\" zmianą premiera w Polsce podczas marcowej rozmowy z wicepremierem Władysławem Kosiniakiem-Kamyszem donosiła TV Republika."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Interia Fakty",
+     "ujęcie": "Kocham Polaków, prezydent jest moim wielkim przyjacielem - powiedział w środę Donald Trump.",
+     "url": "https://wydarzenia.interia.pl/zagranica/news-trump-kocham-polakow-nie-jest-jasne-czy-zrozumial-pytanie,nId,23555090"
+    }
+   ],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Polsce",
+    "Trump",
+    "Kocham Polaków",
+    "Donald Trump"
+   ],
+   "emotki": [
+    "🏛️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Bankier.pl",
+     "tytuł": "Trump zapytany o zmianę rządu w Polsce. „Kocham Polaków, prezydent jest moim przyjacielem”",
+     "url": "https://www.bankier.pl/wiadomosc/Trump-zapytany-o-zmiane-rzadu-w-Polsce-Kocham-Polakow-prezydent-jest-moim-przyjacielem-9209145.html"
+    },
+    {
+     "nazwa": "Interia Fakty",
+     "tytuł": "Trump: Kocham Polaków. \"Nie jest jasne, czy zrozumiał pytanie\"",
+     "url": "https://wydarzenia.interia.pl/zagranica/news-trump-kocham-polakow-nie-jest-jasne-czy-zrozumial-pytanie,nId,23555090"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.119,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.25,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.506,
+     "treściwość": 0.263,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "polska",
+    "nazwa": "Polska",
+    "emoji": "🇵🇱",
+    "opis": "polityka, gospodarka, handel, sprawy krajowe"
+   },
+   "nagłówek": "O czym szef MON rozmawiał z Trumpem? Zaglądamy za kulisy",
+   "lead": "Władysław Kosiniak-Kamysz nie usłyszał od Donalda Trumpa zachęty, by przejść na stronę PiS-u, a przynajmniej tak twierdzi źródło z rządu. Jak słyszymy w \"Politycznym WF-ie\", ważny jest jednak kontekst, czyli co działo się nad Wisłą, gdy wicepremier pojawił się w Białym Domu.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-07T17:23:41+00:00",
+   "źródło": {
+    "nazwa": "Interia Fakty",
+    "url": "https://wydarzenia.interia.pl/kraj/news-o-czym-szef-mon-rozmawial-z-trumpem-zagladamy-za-kulisy,nId,23555039",
+    "domena": "wydarzenia.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000NDRNMCXOOAE7T-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "W podcaście Interii wszystko wyjaśniają Piotr Witwicki i Marcin Fijołek.",
+      "Władysław Kosiniak-Kamysz spotkał się w Gabinecie Owalnym z Donaldem Trumpem na początku marca, lecz do teraz ich rozmowa pozostawała poza większym zainteresowaniem.",
+      "Działo się tak, choć politycy PSL informowali, że coś takiego jest zaplanowane.",
+      "Szef MON - już po fakcie - nie dzielił się też szeroko informacjami , jakie kwestie omówił z liderem Stanów Zjednoczonych.",
+      "Marcin Fijołek pytał polityków koalicji rządowej, dlaczego nie chwali się ona wizytą Kosiniaka-Kamysza w Białym Domu .",
+      "Z odpowiedzią przyszedł poseł Lewicy T omasz Trela . - Ciężko się jest pochwalić, że wicepremier rządu został zaproszony na spotkanie, gdzie chciano ten rząd obalić.",
+      "Według mnie tak było - ocenił.",
+      "\"Polityczny WF\" - nowe odcinki podcastu w serwisie Interia Wydarzenia i na platformach YouTube , otwiera się w nowym oknie , Spotify , otwiera się w nowym oknie oraz Podcasty Apple , otwiera się w nowym oknie .",
+      "Zapraszamy też na nasz kanał nadawczy na WhatsAppie , otwiera się w nowym oknie ."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Władysław Marcin Kosiniak-Kamysz is a Polish physician and politician, who has served as the Deputy Prime Minister of Poland, and Minister of National Defence since 2023. He has also served as the chairman of the Polish People's Party (PSL) since 2015. From 2011 to 2015, he was Minister of Labour and Social Affairs in the governments of Donald Tusk and Ewa Kopacz. He was a candidate for president in 2020."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Władysław Kosiniak-Kamysz",
+     "url": "https://en.wikipedia.org/wiki/W%C5%82adys%C5%82aw_Kosiniak-Kamysz"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Władysław Kosiniak-Kamysz",
+    "opis": "Polish physician and politician (born 1981)",
+    "tekst": "Władysław Marcin Kosiniak-Kamysz is a Polish physician and politician, who has served as the Deputy Prime Minister of Poland, and Minister of National Defence since 2023. He has also served as the chairman of the Polish People's Party (PSL) since 2015. From 2011 to 2015, he was Minister of Labour and Social Affairs in the governments of Donald Tusk and Ewa Kopacz. He was a candidate for president in 2020.",
+    "url": "https://en.wikipedia.org/wiki/W%C5%82adys%C5%82aw_Kosiniak-Kamysz",
+    "język": "en"
+   },
+   "tagi": [
+    "Kosiniak-Kamysz",
+    "Trumpem",
+    "USA",
+    "Politycznym WF-ie"
+   ],
+   "emotki": [
+    "🏛️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Fakty",
+     "tytuł": "O czym szef MON rozmawiał z Trumpem? Zaglądamy za kulisy",
+     "url": "https://wydarzenia.interia.pl/kraj/news-o-czym-szef-mon-rozmawial-z-trumpem-zagladamy-za-kulisy,nId,23555039"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.102,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.0,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.467,
+     "treściwość": 0.435,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "swiat",
+    "nazwa": "Świat",
+    "emoji": "🌍",
+    "opis": "polityka międzynarodowa, dyplomacja, handel globalny"
+   },
+   "nagłówek": "Christa Pike przeżyła nieudaną egzekucję. Obrońcy domagają się zmiany wyroku",
+   "lead": "50-letnia Christa Pike miała zostać stracona 30 września. Wyrok śmierci wykonano za udział w torturowaniu i zamordowaniu 19-letniej Colleen Slemmer w 1996 roku.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-08T03:59:00+00:00",
+   "źródło": {
+    "nazwa": "RMF24 Świat",
+    "url": "https://www.rmf24.pl/fakty/swiat/news-christa-pike-przezyla-nieudana-egzekucje-obroncy-domagaja-si,nIdn,1020947",
+    "domena": "rmf24.pl"
+   },
+   "obraz": "https://rmf.rmffm.pl/news/attachments/e3/51/east-news-636x421-e3514054.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Pike, która w chwili zbrodni miała zaledwie 18 lat, stała się najmłodszą kobietą skazaną na śmierć w tym stanie od dekad.",
+      "Jednak egzekucja zakończyła się dramatycznym fiaskiem.",
+      "Mimo wielokrotnych prób podania śmiertelnego zastrzyku, Pike pozostawała przytomna .",
+      "Po kilku godzinach przewieziono ją do szpitala, gdzie przez sześć dni walczyła o życie, podłączona do respiratora.",
+      "Po przebudzeniu Pike była zdezorientowana, przykuta do łóżka i niezdolna do samodzielnego oddychania czy przyjmowania pokarmów.",
+      "Jej adwokat, Randy Spivey, podkreśla, że kobieta przeżyła coś, czego nie da się opisać słowami.",
+      "Obudziła się w szpitalu, otoczona nieznajomymi ludźmi, z rurką w gardle.",
+      "Według prawników Pike po przebudzeniu jej pierwsze słowa brzmiały: „Gdzie jestem?” i „Kim ty jesteś?”.",
+      "Sędzia I’Ashea Myles nakazała zabezpieczenie wszystkich dowodów związanych z nieudaną egzekucją, w tym dokumentacji medycznej, leków i sprzętu."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "Nie wiemy, jakie będą konsekwencje tego wszystkiego, ale Christa jest osobą, która przetrwała – relacjonował Spivey.",
+   "liczby": [
+    "50",
+    "30",
+    "19",
+    "18 lat"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "RMF24 Świat",
+     "ujęcie": "Christa Pike „odzyskała przytomność i mówi”.",
+     "url": "https://www.rmf24.pl/fakty/swiat/news-christa-pike-odzyskala-przytomnosc-i-mowi-nowe-informacje,nIdn,1020885"
+    }
+   ],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Pike",
+    "Tennessee Bill Lee",
+    "Colleen Slemmer",
+    "I’Ashea Myles"
+   ],
+   "emotki": [
+    "⚖️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "RMF24 Świat",
+     "tytuł": "Christa Pike przeżyła nieudaną egzekucję. Obrońcy domagają się zmiany wyroku",
+     "url": "https://www.rmf24.pl/fakty/swiat/news-christa-pike-przezyla-nieudana-egzekucje-obroncy-domagaja-si,nIdn,1020947"
+    },
+    {
+     "nazwa": "RMF24 Świat",
+     "tytuł": "Christa Pike „odzyskała przytomność i mówi”. Nowe informacje",
+     "url": "https://www.rmf24.pl/fakty/swiat/news-christa-pike-odzyskala-przytomnosc-i-mowi-nowe-informacje,nIdn,1020885"
+    },
+    {
+     "nazwa": "BBC News",
+     "tytuł": "Texas carries out first US execution since Christa Pike's botched lethal injections",
+     "url": "https://www.bbc.co.uk/news/articles/cw4g1j2z5zvzo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.157,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.665,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.6,
+     "treściwość": 0.142,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "swiat",
+    "nazwa": "Świat",
+    "emoji": "🌍",
+    "opis": "polityka międzynarodowa, dyplomacja, handel globalny"
+   },
+   "nagłówek": "Ludzie Trumpa pomogli wygrać Dodikowi. On podziękował Putinowi",
+   "lead": "James Blair i Chris LaCivita – współpracownicy Donalda Trumpa oraz osoby zaangażowane w działalność wspierającego go komitetu MAGA Inc. – odwiedzili Republikę Serbską przed niedzielnymi wyborami. Informację podał dziennik „New York Times”, powołując się na cztery osoby znające szczegóły podróży.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-07T19:39:00+00:00",
+   "źródło": {
+    "nazwa": "RMF24 Świat",
+    "url": "https://www.rmf24.pl/fakty/swiat/news-ludzie-trumpa-pomogli-wygrac-dodikowi-on-podziekowal-putinow,nIdn,1020936",
+    "domena": "rmf24.pl"
+   },
+   "obraz": "https://rmf.rmffm.pl/news/attachments/43/8d/lider-bosniackich-serbow-milorad-dodik-z-wizyta-w-moskwie-fot-636x421-438def7d.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Według gazety obaj mieli doradzać władzom tego autonomicznego podmiotu Bośni i Hercegowiny w sprawach związanych z głosowaniem.",
+      "Za pracę mieli otrzymać po kilkaset tysięcy dolarów za pośrednictwem kancelarii prawnej z Waszyngtonu, wynajętej przez rząd Republiki Serbskiej.",
+      "Władze Republiki Serbskiej nie odpowiedziały na pytania „NYT” dotyczące współpracy i jej finansowania.",
+      "W niedzielnych wyborach zdecydowanie zwyciężyło ugrupowanie kierowane przez Milorada Dodika, od lat dominującą postać polityczną w Republice Serbskiej.",
+      "W swoim wystąpieniu po ogłoszeniu wyników Dodik dziękował za wsparcie Władimirowi Putinowi , a zwycięstwo Trumpa w wyborach prezydenckich w 2024 roku przedstawiał jako czynnik sprzyjający jego obozowi politycznemu.",
+      "Republika Serbska jest jednym z dwóch podmiotów tworzących Bośnię i Hercegowinę.",
+      "Jej obecny kształt polityczny wynika z porozumienia z Dayton z 1995 roku, które zakończyło wojnę w byłej Jugosławii.",
+      "Milorad Dodik przez lata był objęty amerykańskimi sankcjami .",
+      "Waszyngton zarzucał mu działania podważające porozumienie pokojowe z Dayton."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Zamach na Donalda Trumpa w Pensylwanii – usiłowanie zabójstwa 45. prezydenta Stanów Zjednoczonych oraz kandydata w kampanii prezydenckiej Donalda Trumpa, które miało miejsce 13 lipca 2024 roku w mieście Butler w stanie Pensylwania."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Zamach na Donalda Trumpa w Pensylwanii",
+     "url": "https://pl.wikipedia.org/wiki/Zamach_na_Donalda_Trumpa_w_Pensylwanii"
+    }
+   ],
+   "dlaczego_to_ważne": "Konsekwencją wyroku było jego odsunięcie od funkcji prezydenta Republiki Serbskiej oraz zakaz sprawowania urzędów.",
+   "liczby": [
+    "4 mln"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Zamach na Donalda Trumpa w Pensylwanii",
+    "opis": "zamach na 45. prezydenta Stanów Zjednoczonych oraz kandydata w trwającej kampanii prezydenckiej Donalda Trumpa, który miał miejsce 13 lipca 2024 roku w mieście Butler w stanie Pensylwania",
+    "tekst": "Zamach na Donalda Trumpa w Pensylwanii – usiłowanie zabójstwa 45. prezydenta Stanów Zjednoczonych oraz kandydata w kampanii prezydenckiej Donalda Trumpa, które miało miejsce 13 lipca 2024 roku w mieście Butler w stanie Pensylwania.",
+    "url": "https://pl.wikipedia.org/wiki/Zamach_na_Donalda_Trumpa_w_Pensylwanii",
+    "język": "pl"
+   },
+   "tagi": [
+    "Republiki Serbskiej",
+    "Hercegowiny",
+    "Trumpa",
+    "Bośni"
+   ],
+   "emotki": [
+    "🗳️",
+    "🏛️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "RMF24 Świat",
+     "tytuł": "Ludzie Trumpa pomogli wygrać Dodikowi. On podziękował Putinowi",
+     "url": "https://www.rmf24.pl/fakty/swiat/news-ludzie-trumpa-pomogli-wygrac-dodikowi-on-podziekowal-putinow,nIdn,1020936"
+    },
+    {
+     "nazwa": "BBC Europe",
+     "tytuł": "Trump to speak to Putin about plague lab worker's death in Russia",
+     "url": "https://www.bbc.co.uk/news/articles/cqgm0vrl3xp7o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 4.697,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.307,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.496,
+     "treściwość": 0.144,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "sport-pl",
+    "nazwa": "Sport w Polsce",
+    "emoji": "🏅",
+    "opis": "badminton, tenis, piłka nożna, siatkówka, lekkoatletyka i reszta"
+   },
+   "nagłówek": "Kadra Brzęczka przed wyjątkową szansą. Polacy czekają na to od ponad 30 lat",
+   "lead": "W ostatnich tygodniach Jerzy Brzęczek ponownie znalazł się na ustach wszystkich kibiców. To właśnie 55-latek jest wskazywany jako główny kandydat do zastąpienia Jana Urbana na stanowisku selekcjonera reprezentacji Polski.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-07T18:10:19+00:00",
+   "źródło": {
+    "nazwa": "Interia Sport",
+    "url": "https://sport.interia.pl/pilka-nozna/reprezentacja-polski/news-kadra-brzeczka-przed-wyjatkowa-szansa-polacy-czekaja-na-to-o,nId,23555037",
+    "domena": "sport.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000ML7FK4H1SV2M1-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Takie spekulacje są pokłosiem znakomitych eliminacji w wykonaniu naszej młodzieżówki prowadzonej przez Brzęczka.",
+      "Polacy przed decydującym meczem z Włochami wygrali wszystkie dziewięć dotychczasowych spotkań, tracąc w nich zaledwie dwa gole.",
+      "W poniedziałek w Pescarze Polacy przyjęli niezwykle zimny prysznic.",
+      "Porażka 2:6 z Włochami sprawiła, że \"biało-czerwoni\" licząc na bezpośredni awans na mistrzostwa Europy muszą liczyć na łut szczęścia.",
+      "I tak się stało, bowiem Grecja wygrała \"zaledwie\" 1:0 z Irlandią Północną, co dało Polsce promocję jako najlepszej drużynie z drugich miejsc ze wszystkich dziewięciu grup eliminacyjnych .",
+      "Brzęczek już mówi o Euro, ważny głos po awansie , otwiera się w nowym oknie Polacy po raz czwarty w przeciągu ostatniej dekady zagrają na młodzieżowym Euro.",
+      "Trzy ostatnie próby kończyły się pożegnaniem z turniejem już na etapie fazy grupowej.",
+      "W czerwcu i lipcu przyszłego roku w Albanii oraz Serbii w turnieju zagra 1 6 najlepszych drużyny z Europy.",
+      "Prócz gospodarzy i Polski pewne gry na Euro są Anglia (obrońcy tytułu), Belgia, Chorwacja, Francja, Hiszpania, Niemcy, Norwegia, Portugalia oraz Włochy."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Euro – nazwa waluty wprowadzonej w większości państw Unii Europejskiej, a także innych, w miejsce walut krajowych. W formie gotówkowej walutę euro wprowadzono do obiegu dnia 1 stycznia 2002 roku."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Euro",
+     "url": "https://pl.wikipedia.org/wiki/Euro"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "55",
+    "1 6",
+    "26",
+    "16",
+    "12",
+    "23"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Euro",
+    "opis": "nazwa waluty w większości państw Unii Europejskiej",
+    "tekst": "Euro – nazwa waluty wprowadzonej w większości państw Unii Europejskiej, a także innych, w miejsce walut krajowych. W formie gotówkowej walutę euro wprowadzono do obiegu dnia 1 stycznia 2002 roku.",
+    "url": "https://pl.wikipedia.org/wiki/Euro",
+    "język": "pl"
+   },
+   "tagi": [
+    "Euro",
+    "Polski",
+    "Anglia",
+    "Jerzy Brzęczek"
+   ],
+   "emotki": [
+    "🏅"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Kadra Brzęczka przed wyjątkową szansą. Polacy czekają na to od ponad 30 lat",
+     "url": "https://sport.interia.pl/pilka-nozna/reprezentacja-polski/news-kadra-brzeczka-przed-wyjatkowa-szansa-polacy-czekaja-na-to-o,nId,23555037"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.927,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.05,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 1.4,
+     "świeżość": 0.477,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "sport-pl",
+    "nazwa": "Sport w Polsce",
+    "emoji": "🏅",
+    "opis": "badminton, tenis, piłka nożna, siatkówka, lekkoatletyka i reszta"
+   },
+   "nagłówek": "Sportowy wieczór (07.10.2026)",
+   "lead": "Magazyn Sportowy wieczór, a w nim: pożegnanie Leo Messiego z reprezentacją Argentyny, Iga Świątek w ćwierćfinale turnieju WTA 1000 w Pekinie, podsumowanie meczów Ligi Narodów oraz medalowe rozstrzygnięcia kolarskich mistrzostw Europy. Zaprasza Paulina Chylewska.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-07T20:50:00+00:00",
+   "źródło": {
+    "nazwa": "TVP Sport",
+    "url": "https://sport.tvp.pl/95522362/sportowy-wieczor-07102026-transmisja-na-zywo-online-live-stream",
+    "domena": "sport.tvp.pl"
+   },
+   "obraz": null,
+   "sekcje": [],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "1000"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Argentyny Iga Świątek",
+    "Paulina Chylewska",
+    "Magazyn Sportowy",
+    "Leo Messiego"
+   ],
+   "emotki": [
+    "🏅",
+    "🎾"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "TVP Sport",
+     "tytuł": "Sportowy wieczór (07.10.2026)",
+     "url": "https://sport.tvp.pl/95522362/sportowy-wieczor-07102026-transmisja-na-zywo-online-live-stream"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.388,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.0,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.51,
+     "treściwość": 0.328,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "sport-swiat",
+    "nazwa": "Sport na świecie",
+    "emoji": "🌐",
+    "opis": "wielkie ligi, turnieje i rekordy poza Polską"
+   },
+   "nagłówek": "Abdykacja Gauff ratunkiem dla Chwalińskiej. Zatem już oficjalnie ws. Polki",
+   "lead": "W lutym w Dosze Coco Gauff po raz ostatni przegrała mecz w dwóch setach, który nie zakończył się kreczem - sensacyjnie uległa wtedy Włoszce Cocciaretto. Reprezentantak USA, dwukrotna triumfatorka Wielkich Szlemów, miała spore kłopoty, zwłaszcza z serwisem.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-07T17:50:26+00:00",
+   "źródło": {
+    "nazwa": "Interia Sport",
+    "url": "https://sport.interia.pl/tenis/news-abdykacja-gauff-ratunkiem-dla-chwalinskiej-zatem-juz-oficjal,nId,23555054",
+    "domena": "sport.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000NDRNZMRYM5W3P-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "A jednocześnie wielokrotnie potrafiła wygrywać mecze, w których ewidentnie jej nie szło.",
+      "Bardzo często trzysetowe, potrafiła w trudnych momentach ratować się kapitalną defensywą.",
+      "Jak w Miami, gdy cztery pierwsze rundy przeszła po trzysetówkach.",
+      "A dopiero w finale zatrzymała ją Aryna Sabalenka.",
+      "Jak w Rzymie, gdzie też grała o tytuł, w wcześniej trzykrotnie rozgrywała trzecie sety, np. z Solaną Sierrą.",
+      "W Wimbledonie była w półfinale, miała meczbola przy własnym serwisie w starciu o finał z Karoliną Muchovą.",
+      "W US Open też zameldowała się na tym etapie, przegrała z Jeleną Rybakiną.",
+      "W Pekinie była najlepsza dwa sezonu temu, w poprzednim dotarła do pófinału.",
+      "Stąd tak wielkie zaskoczenie po jej spotkaniu z Elise Mertens, skoro wcześniej Belgijkę pięć razy ograła."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Cori Dionne „Coco” Gauff – amerykańska tenisistka, mistrzyni US Open 2023 i French Open 2025 w grze pojedynczej kobiet oraz French Open 2024 w grze podwójnej kobiet, zwyciężczyni WTA Finals 2024 w grze pojedynczej, finalistka French Open 2022 w grze pojedynczej i podwójnej kobiet oraz US Open 2021 w grze podwójnej kobiet, mistrzyni juniorskich turniejów wielkoszlemowych French Open 2018 w grze pojedynczej oraz US Open 2018 w grze podwójnej, druga w historii najmłodsza liderka rankingu WTA deblistek."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Coco Gauff",
+     "url": "https://pl.wikipedia.org/wiki/Coco_Gauff"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "6, 3",
+    "21",
+    "22",
+    "23",
+    "16",
+    "17"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Coco Gauff",
+    "opis": "amerykańska tenisistka",
+    "tekst": "Cori Dionne „Coco” Gauff – amerykańska tenisistka, mistrzyni US Open 2023 i French Open 2025 w grze pojedynczej kobiet oraz French Open 2024 w grze podwójnej kobiet, zwyciężczyni WTA Finals 2024 w grze pojedynczej, finalistka French Open 2022 w grze pojedynczej i podwójnej kobiet oraz US Open 2021 w grze podwójnej kobiet, mistrzyni juniorskich turniejów wielkoszlemowych French Open 2018 w grze pojedynczej oraz US Open 2018 w grze podwójnej, druga w historii najmłodsza liderka rankingu WTA deblistek.",
+    "url": "https://pl.wikipedia.org/wiki/Coco_Gauff",
+    "język": "pl"
+   },
+   "tagi": [
+    "Gauff",
+    "Pekinie",
+    "Wuhanie",
+    "Naomi Osaka Amanda Anisimova Victoria Mboko Madison Keys Emma Navarro Anastazja Potapowa Hailey Baptiste Barbora Krejcikova"
+   ],
+   "emotki": [
+    "🎾"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Abdykacja Gauff ratunkiem dla Chwalińskiej. Zatem już oficjalnie ws. Polki",
+     "url": "https://sport.interia.pl/tenis/news-abdykacja-gauff-ratunkiem-dla-chwalinskiej-zatem-juz-oficjal,nId,23555054"
+    },
+    {
+     "nazwa": "BBC Sport",
+     "tytuł": "'Draining' few days for Gauff after online racist abuse",
+     "url": "https://www.bbc.co.uk/sport/tennis/articles/c6pqgdr4z08xo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian Sport",
+     "tytuł": "Coco Gauff says online racist abuse during China Open was ‘draining’ after loss to Mertens",
+     "url": "https://www.theguardian.com/sport/2026/oct/07/coco-gauff-racist-abuse-online-china-open-disputed-point"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 7.253,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 1.63,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.473,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "sport-swiat",
+    "nazwa": "Sport na świecie",
+    "emoji": "🌐",
+    "opis": "wielkie ligi, turnieje i rekordy poza Polską"
+   },
+   "nagłówek": "Menadżerka Southampton, Tonda Eckert, otrzymała sześciotygodniowy zawieszony zakaz w związku ze skandalem Spygate",
+   "lead": "Niezależna komisja powołuje się na „szczerą skruchę”, ale FA chciała trzymiesięcznego zakazu i może się odwołać. Trenerka Southampton, Tonda Eckert, uniknęła zakazu ze strony Związku Piłki Nożnej z powodu jego udziału w skandalu Spygate, który doprowadził do wydalenia klubu z finału play-offów zeszłego sezonu i odmówiła...",
+   "język_źródła": "en",
+   "opublikowano": "2026-10-07T18:53:31+00:00",
+   "źródło": {
+    "nazwa": "The Guardian Sport",
+    "url": "https://www.theguardian.com/football/2026/oct/07/southampton-manager-tonda-eckert-six-week-suspended-ban-spygate-fa",
+    "domena": "theguardian.com"
+   },
+   "obraz": "https://i.guim.co.uk/img/media/0f0c510558f69480e55e1695e603a5e507469433/304_0_2900_2320/master/2900.jpg?width=140&quality=85&auto=format&fit=max&s=886ba3e02ce4848c552667036252aa5c",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Eckert został oskarżony o niewłaściwe zachowanie w lipcu po tym, jak Southampton przyznało, że w zeszłym sezonie szpiegowało trzy kluby mistrzowskie, naruszając przepisy angielskiej ligi piłki nożnej, w tym ich półfinałowych przeciwników z półfinału Middlesbrough przed pierwszą rozgrywką.",
+      "Southampton pokonało Middlesbrough w dwóch etapach, aby osiągnąć finał, ale następnie zostało uznane za winne „wymyślonego i zdecydowanego planu” szpiegowania Oxfordu, Ipswich i Middlesbrough przez niezależną komisję dyscyplinarną EFL, która usunęła klub z playoffów i nałożyła czteropunktowe potrącenie za ten sezon.",
+      "Podczas gdy Southampton odwołało się od tej kary, została ona podtrzymana przez zespół arbitrażowy ligi dwa dni przed finałem playoffów na Wembley, gdzie Hull pokonał Middlesbrough, aby dotrzeć do Premier League.",
+      "W swoich pisemnych powodach nałożenia zawieszonego zakazu niezależna komisja jasno stwierdza, że nie zgadzała się z wieloma ustaleniami paneli EFL, opisując Eckerta jako „szczególnie imponującego świadka”, który okazał „prawdziwą skruchę”.",
+      "Natomiast pierwotna komisja EFL, która wyrzuciła Southampton z playoffów, potępiła „godne ubolewania” zachowanie Eckerta, wywierając presję na młodszych pracowników, aby szpiegowali sesje treningowe swojego przeciwnika, podczas gdy oni również powiedzieli, że nie byli pod wrażeniem jego zeznań.",
+      "Komisja rozpatrująca zarzuty FA stwierdziła, że nie ma dowodów na to, że Eckert wywiera presję na personel, dodając jednak, że „chociaż istnieją trzy naruszenia zasad, nie uważamy, że miało miejsce systematyczne lub zorganizowane postępowanie”.",
+      "Ponieważ Eckert przyznał się do trzech naruszeń zasady FA E3.1, większość rozprawy, która odbyła się w zeszłym miesiącu, była poświęcona ustaleniu sankcji.",
+      "W swoim zgłoszeniu do komisji prawnicy FA początkowo argumentowali za zakazem gry w piłkę nożną na „co najmniej dziewięć miesięcy”, powołując się na 12-miesięczny zakaz przyznany trenerowi Kanady, Bevowi Priestmanowi, za używanie dronów do szpiegowania Nowej Zelandii podczas Olimpiady w 2024 r., który ograniczyli do sugestii trzech miesięcy pozwalających na złagodzenie.",
+      "Komisja przyjęła zeznania Eckerta dotyczące trzech omawianych incydentów, a mianowicie, że zasugerował on obserwację sesji treningowej Oxfordu przed meczem o mistrzostwo w grudniu ubiegłego roku, przyjął nagrania wideo z sesji w Ipswich pod koniec sezonu bez zlecenia szpiegowania i poprosił, aby ktoś obejrzał pociąg Middlesbrough przed półfinałem playoffów w celu ustalenia, czy Hayden Hackney nadaje się do gry."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Długo oczekiwano na werdykt, a główny trener Southampton odzyskał serca i umysły w St Mary's „H i Tonda, czy jesteś oszustem?„ To proste, zwięzłe pytanie wycięte z sedna sprawy, która irytowała Związek Piłki Nożnej przez całe lato.",
+      "Został on przedstawiony przez Dominika Shawa z Northern Echo po tym, jak Southampton pokonało Middlesbrough w drugim etapie play-offów w maju i udowodniło, że Tonda Eckert może wyjść ze swojej konferencji prasowej w St Mary's.",
+      "Chociaż menedżer Southampton przyznał później, że zezwalał na szpiegowanie przeciwników, angielskie władze piłkarskie miały trudności z podjęciem decyzji, jaka kara najlepiej pasuje do czynu uznanego za haniebny, ale którego inni nie traktują poważnie.",
+      "Teraz, jesienią, w końcu mamy werdykt FA, a Eckert otrzymał sześciotygodniowy zakaz zawieszony do końca sezonu 2027-28, grzywnę w wysokości 28 000 £ i karę nagany.",
+      "Pomimo widocznej pobłażliwości sankcji, jedno jest jasne: lato Eckerta w czyśćcu z pewnością nie dyktuje żadnemu rozsądnemu trenerowi z Anglii, który teraz rozważałby zaangażowanie się w szpiegostwo.",
+      "W przeddzień półfinału playoffów na Teesside William Salt, wówczas analityk pierwszej drużyny z Southampton, został przyłapany na niezręcznym czaieniu się obok drzewa podczas kręcenia sesji treningowej Middlesbrough na swoim iPhonie."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Tonda Eckert to niemiecka trenerka profesjonalnej piłki nożnej, która jest głównym trenerem klubu Mistrzostw Europy w Piłce Nożnej Southampton."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Tonda Eckert",
+     "url": "https://en.wikipedia.org/wiki/Tonda_Eckert"
+    }
+   ],
+   "dlaczego_to_ważne": "Kolejna trzytygodniowa redukcja została zastosowana w uznaniu winy Eckerta, zanim komisja zdecydowała się na zawieszenie sześciotygodniowego zakazu ze względu na szerszy wpływ, jaki taka kara miałaby na Southampton jako klub i ich kibiców.",
+   "liczby": [
+    "28,000",
+    "12",
+    "16",
+    "33",
+    "24",
+    "40"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Tonda Eckert",
+    "opis": "Football coach (born 1993)",
+    "tekst": "Tonda Eckert is a German professional football coach who is the head coach of EFL Championship club Southampton.",
+    "url": "https://en.wikipedia.org/wiki/Tonda_Eckert",
+    "język": "en"
+   },
+   "tagi": [
+    "Southampton",
+    "Middlesbrough",
+    "Eckert’s",
+    "Eckert"
+   ],
+   "emotki": [
+    "⚽"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "The Guardian Sport",
+     "tytuł": "Southampton manager Tonda Eckert given six-week suspended ban for Spygate scandal",
+     "url": "https://www.theguardian.com/football/2026/oct/07/southampton-manager-tonda-eckert-six-week-suspended-ban-spygate-fa"
+    },
+    {
+     "nazwa": "BBC Football",
+     "tytuł": "Eckert free to stay as Southampton boss as Spygate ban suspended",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cqj9knmvm2ryo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian Football",
+     "tytuł": "Eckert’s Spygate ban may be lenient, but no sane manager will try the same trick again",
+     "url": "https://www.theguardian.com/football/2026/oct/07/southampton-spygate-tonda-eckert-suspended-ban"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 3,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.472,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.522,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.5,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Southampton manager Tonda Eckert given six-week suspended ban for Spygate scandal",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "technologia",
+    "nazwa": "Technologia i nauka",
+    "emoji": "🧪",
+    "opis": "AI, inżynieria, medycyna, biologia — co właśnie stało się możliwe"
+   },
+   "nagłówek": "ChatGPT złożył użytkownikom obietnicę. Albo nowe funkcje, albo reset limitów",
+   "lead": "Tibo Sottiaux z OpenAI dwa dni temu zainaugurował festiwal usprawnień w ChatGPT i w ciągu dwóch dni już widać tego efekty. OpenAI przez 28 dni ma codziennie dostarczać odczuwalne usprawnienie dla użytkowników Codexa i ChatGPT Work albo... rozdawać wszystkim resety limitów.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-06T17:30:13+00:00",
+   "źródło": {
+    "nazwa": "Antyweb",
+    "url": "https://antyweb.pl/chatgpt-usprawnienia-reset",
+    "domena": "antyweb.pl"
+   },
+   "obraz": "https://static.antyweb.pl/img/w_full/wp-content/uploads/2026/08/chatgpt-1.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Do 6 października ogłoszono przyspieszenie dwóch modeli i bezpłatne auto-review.",
+      "A skoro usprawnienia są, to resetów nie było.",
+      "Tibo zapowiedział zmiany przydatne dla większości użytkowników Codexa i Work, a pełny reset wskazał jako alternatywę na dzień bez takiego usprawnienia: jeżeli nie da się go, z jakiegoś powodu, dowieźć.",
+      "Zapewne wielu z Was liczy na to, że pojawią się jakieś resety i byłaby to jak najbardziej miła rzecz: aczkolwiek sądzę, że istotne ulepszenia w najpopularniejszym narzędziu AI na świecie też będą rzeczą fajną.",
+      "Pierwszego dnia akcji, 5 października, Sottiaux ogłosił zwiększenie domyślnej szybkości GPT-6 Astra i GPT-6.1 Sol o około 50 proc i to... czuć, uwierzcie.",
+      "Zmiana dotyczy używania modeli w ramach subskrypcji, także w narzędziach partnerów obsługujących logowanie kontem ChatGPT.",
+      "Dzisiejsza zmiana dotyczy mechanizmu Auto-review.",
+      "Według Sottiaux funkcja jest teraz bezpłatna dla użytkowników zalogowanych kontem ChatGPT i nie zużywa limitów ich planu.",
+      "Można ją sobie włączyć w ustawieniach,."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "ChatGPT – chatbot opracowany przez OpenAI, oparty na generatywnej sztucznej inteligencji, służący do generowania odpowiedzi na dane wprowadzane przez użytkownika. Model ten został opracowany na podstawie dużych zbiorów danych, aby mógł prowadzić rozmowę i angażować się w różne tematy, od ogólnych rozmów po określone obszary wiedzy."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: ChatGPT",
+     "url": "https://pl.wikipedia.org/wiki/ChatGPT"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "28 dni",
+    "6.1",
+    "50",
+    "26 dni"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "ChatGPT",
+    "opis": "chatbot firmy OpenAI",
+    "tekst": "ChatGPT – chatbot opracowany przez OpenAI, oparty na generatywnej sztucznej inteligencji, służący do generowania odpowiedzi na dane wprowadzane przez użytkownika. Model ten został opracowany na podstawie dużych zbiorów danych, aby mógł prowadzić rozmowę i angażować się w różne tematy, od ogólnych rozmów po określone obszary wiedzy.",
+    "url": "https://pl.wikipedia.org/wiki/ChatGPT",
+    "język": "pl"
+   },
+   "tagi": [
+    "ChatGPT",
+    "Auto-review",
+    "OpenAI",
+    "Sottiaux"
+   ],
+   "emotki": [
+    "🤖"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Antyweb",
+     "tytuł": "ChatGPT złożył użytkownikom obietnicę. Albo nowe funkcje, albo reset limitów",
+     "url": "https://antyweb.pl/chatgpt-usprawnienia-reset"
+    },
+    {
+     "nazwa": "Ars Technica",
+     "tytuł": "OpenAI will watermark ChatGPT outputs by default—but only in the EU",
+     "url": "https://arstechnica.com/ai/2026/10/openai-will-watermark-chatgpt-outputs-by-default-but-only-in-the-eu/"
+    },
+    {
+     "nazwa": "The Verge",
+     "tytuł": "ChatGPT’s ‘Intelligent UI’ update fills its responses with pictures, charts, and buttons",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1007276/openai-chatgpt-intelligent-ui-gpt-6"
+    },
+    {
+     "nazwa": "TechCrunch",
+     "tytuł": "ChatGPT is getting a lot more visual, with the launch of a new interface",
+     "url": "https://techcrunch.com/2026/10/07/chatgpt-is-getting-a-lot-more-visual-with-the-launch-of-a-new-interface/"
+    }
+   ],
+   "liczba_źródeł": 4,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 9.592,
+    "składowe": {
+     "potwierdzenia": 5.7,
+     "ranga_źródła": 1.692,
+     "eksponowanie": 0.36,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.49,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "technologia",
+    "nazwa": "Technologia i nauka",
+    "emoji": "🧪",
+    "opis": "AI, inżynieria, medycyna, biologia — co właśnie stało się możliwe"
+   },
+   "nagłówek": "Dostępność genomu ujawnia ryzyko choroby, którego brakuje w ekspresji genów",
+   "lead": "Jest to podsumowanie: Kanai, M. i in. Immunologiczny atlas wielomowy w skali populacji ujawnia mechanizmy regulacyjne choroby.",
+   "język_źródła": "en",
+   "opublikowano": "2026-10-07T00:00:00+00:00",
+   "źródło": {
+    "nazwa": "Nature",
+    "url": "https://www.nature.com/articles/d41586-026-03072-5",
+    "domena": "nature.com"
+   },
+   "obraz": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03072-5/d41586-026-03072-5_53808746.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Nature https://doi.org/10.1038/s41586-026-11078-2 (2026) .",
+      "Ceny mogą podlegać lokalnym podatkom, które są obliczane podczas doi płatności: https://doi.org/10.1038/d41586-026-03072-5 „Opinia eksperta” jest publikowana na licencji CC BY 4.0.",
+      "Nature 613 , 508–518 (2023).",
+      "Mostafavi, H., Spence, J.",
+      "P., Naqvi, S. i Pritchard, J.",
+      "Przedruk na stronie bioRxiv https://doi.org/10.1101/2025.03.12.642879 (2025).",
+      "Przywrócenie słuchu u osób z rzadką formą głuchoty Czy eksposomatyka jest kluczem do urzeczywistnienia medycyny spersonalizowanej?",
+      "Przewodnik po najnowszych edytorach genomu Szeroki atlas ekspresji genów komórkowych może zmienić sposób, w jaki naukowcy rozumieją starzenie się mózgu i choroby Celem CMLR jest rozwój badań związanych z uczeniem maszynowym w szerokim zakresie dyscyplin.",
+      "Centrum Badań nad Uczeniem Maszynowym (CMLR), Wydział Biologii Komórki Uniwersytetu Pekińskiego przy University of Virginia School of Medicine zaprasza do składania wniosków o stanowisko asystenta lub profesora nadzwyczajnego biologii komórkowej. Dołącz do globalnego zespołu wydziału HZAU, aby rozwijać badania z korzyścią dla konkurencji."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Nature, Opublikowano online: 07 października 2026 r.; doi: 10.1038/d41586-026-02934-2 Kryształy półprzewodników wyrastają z maleńkich jąder, ale położenie tych jąder jest trudne do precyzyjnej kontroli i może wpływać na właściwości kryształu.",
+      "Obecnie opracowano podejście wykorzystujące „strumień trawienia”, który ogranicza pozycję, w której tworzy się jądro, umożliwiając programowalny przestrzennie wzrost dużych pojedynczych kryształów materiału półprzewodnikowego.",
+      "Nature, Opublikowano online: 07 października 2026 r.; doi: 10.1038/d41586-026-03069-0 Skamieniałość wczesnego przodka ssaków z okresu jurajskiego ujawnia ssakopodobne przejście przez gardło (gardło) i kości gardła (kość gnykowa).",
+      "Wypełnia to lukę w naszej wiedzy na temat cech gardła u zwierząt, z których współczesne ssaki wyewoluowały swoją zdolność do połykania jako dorośli i ssania mleka jako niemowlęta.",
+      "Nature, Published online: 07 October 2026; doi: 10.1038/s41586-026-11067-5 Korzystając z platformy metamateriałów akustycznych, eksperymentalnie demonstruje się krytyczne topologiczne przejście fazowe, tworząc hierarchiczną organizację przejścia fazowego, w której topologia kształtuje krytyczność poza konwencjonalnym paradygmatem Landaua-Ginzburga i standardowymi topologicznymi przejściami fazowymi.",
+      "Nature, Opublikowano online: 07 października 2026 r.; doi: 10.1038/s41586-026-11095-1 Wytrawianie-przepływowe jednoośrodkowe zarodkowanie dwuwymiarowych półprzewodników służy do deterministycznej lokalizacji pojedynczego zdarzenia zarodkowania, rozszerzając osadzanie półprzewodników od kontrolowania miejsca wzrostu materiałów do kontrolowania, gdzie i w jaki sposób kryształy mogą zacząć się tworzyć.",
+      "Nature, Opublikowano online: 07 października 2026 r.; doi: 10.1038/s41586-026-11114-1 Organoidy płucne zawierające endogenne komórki odpornościowe rezydentne pokazują, że zakażenie SARS-CoV-2 wywołuje ochronne, rezydentne tkankowo reakcje limfocytów T pamięci, wykazując lokalną odporność przypominającą i stanowiąc platformę do badania odporności przeciwwirusowej ludzkiej tkanki."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "10.1038",
+    "026",
+    "11078",
+    "03072",
+    "4.0",
+    "613 , 508"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Peking University Department",
+    "Machine Learning Research",
+    "Biological Sciences Build",
+    "Cell Biology Join HZAU's"
+   ],
+   "emotki": [
+    "🧬"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Nature",
+     "tytuł": "Genome accessibility reveals disease risk that gene expression misses",
+     "url": "https://www.nature.com/articles/d41586-026-03072-5"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "How to control where semiconductor crystals start growing",
+     "url": "https://www.nature.com/articles/d41586-026-02934-2"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "An early predecessor to mammals could swim, suckle and swallow",
+     "url": "https://www.nature.com/articles/d41586-026-03069-0"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "Observation of critical topological phase transition",
+     "url": "https://www.nature.com/articles/s41586-026-11067-5"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "Spatially deterministic nucleation of 2D semiconductors by etching flux",
+     "url": "https://www.nature.com/articles/s41586-026-11095-1"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "Human lung organoid modelling of tissue-resident antiviral T cell responses",
+     "url": "https://www.nature.com/articles/s41586-026-11114-1"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "Structural basis for regulating lipopolysaccharide transmembrane transport",
+     "url": "https://www.nature.com/articles/s41586-026-11129-8"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "Observation of relativistic bond weakening in seaborgium hexacarbonyl",
+     "url": "https://www.nature.com/articles/s41586-026-11105-2"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "A split attractor design for rapidly writing a navigational goal",
+     "url": "https://www.nature.com/articles/s41586-026-11144-9"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "Hydrogen bonding in water under extreme confinement",
+     "url": "https://www.nature.com/articles/s41586-026-10858-0"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "A preinvasive regulatory T cell axis for lung cancer interception",
+     "url": "https://www.nature.com/articles/s41586-026-11066-6"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "Experimental observation of critical topology",
+     "url": "https://www.nature.com/articles/s41586-026-11099-x"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "Australia’s current wildfire crisis linked to colonial land-use change",
+     "url": "https://www.nature.com/articles/s41586-026-11097-z"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "Dynamics of human cardiogenesis and its disruption in trisomy 21",
+     "url": "https://www.nature.com/articles/s41586-026-11125-y"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "Cryo-EM structure of a methanogen nitrogenase–PII protein supercomplex",
+     "url": "https://www.nature.com/articles/s41586-026-11116-z"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "5-oxoETE links redox control of epithelial damage detection and resilience",
+     "url": "https://www.nature.com/articles/s41586-026-11121-2"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "A nuclear clock synchronized to 229 Th",
+     "url": "https://www.nature.com/articles/s41586-026-11122-1"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "A 7-eV bandgap semiconductor based on silicon-doped α-(Al x Ga 1− x ) 2 O 3",
+     "url": "https://www.nature.com/articles/s41586-026-11085-3"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "Overcoming key challenges in the evolutionary transition to multicellularity",
+     "url": "https://www.nature.com/articles/s41586-026-11038-w"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "‘When prevention disappears, infections rise’: can the world still end AIDS?",
+     "url": "https://www.nature.com/articles/d41586-026-03127-7"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "A chiral superlattice route to spin-split topological antiferromagnetism",
+     "url": "https://www.nature.com/articles/s41586-026-11073-7"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "Retrofitting language models to operate over bytes",
+     "url": "https://www.nature.com/articles/s41586-026-11111-4"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "Why we must advocate for proper care on the frontlines of the Ebola outbreak",
+     "url": "https://www.nature.com/articles/d41586-026-02983-7"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "RNA catalysis emerges from dynamic structural ensembles",
+     "url": "https://www.nature.com/articles/s41586-026-11140-z"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "A gut microbial odd-chain fatty acid alleviates atherosclerosis in mice",
+     "url": "https://www.nature.com/articles/s41586-026-11142-x"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "A Jurassic mammaliaform swimmer and transformation of the mammalian pharynx",
+     "url": "https://www.nature.com/articles/s41586-026-11107-0"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "Mechanism of spliceosome termination",
+     "url": "https://www.nature.com/articles/s41586-026-11101-6"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "Prehistoric global migration of vanishing gut microbes with humans",
+     "url": "https://www.nature.com/articles/s41586-026-11106-1"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "A thorium-229 optical nuclear clock with feedback loop",
+     "url": "https://www.nature.com/articles/s41586-026-11084-4"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "Gut microbes that trace ancient human journeys",
+     "url": "https://www.nature.com/articles/d41586-026-02969-5"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "Can your brain grow new neurons? How researchers are solving a century-old puzzle",
+     "url": "https://www.nature.com/articles/d41586-026-03132-w"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "Nuclear clocks tick for the first time",
+     "url": "https://www.nature.com/articles/d41586-026-03060-9"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "Semiconductors pushed into insulator territory",
+     "url": "https://www.nature.com/articles/d41586-026-02968-6"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "Retrofitted LLM can count the letter ‘i’s in ‘artificial intelligence’",
+     "url": "https://www.nature.com/articles/d41586-026-03059-2"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "The science of superintelligence and why AI is still a useful word",
+     "url": "https://www.nature.com/articles/d41586-026-03198-6"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "Alveolar stem cells transdifferentiate to drive bronchiolar regeneration",
+     "url": "https://www.nature.com/articles/s41586-026-11127-w"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "tRNA dosage regulates lineage dependency and resistance in prostate cancer",
+     "url": "https://www.nature.com/articles/s41586-026-11153-8"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "Woody ‘blankets’ are being deployed on Arctic permafrost to reduce carbon emissions",
+     "url": "https://www.nature.com/articles/d41586-026-03045-8"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "Revealed: how this common gut microbe protects against heart disease",
+     "url": "https://www.nature.com/articles/d41586-026-03189-7"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "Why sound, strong science alone isn’t enough in pandemic preparedness",
+     "url": "https://www.nature.com/articles/d41586-026-02985-5"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "Australia’s bush fires got worse after British colonization — this is why",
+     "url": "https://www.nature.com/articles/d41586-026-03184-y"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "OpenAI posts 700 maths preprints online: mathematicians are up in arms",
+     "url": "https://www.nature.com/articles/d41586-026-03196-8"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "Blend",
+     "url": "https://www.nature.com/articles/d41586-026-02864-z"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 13.04,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 9.49,
+     "eksponowanie": 1.8,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.55,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Genome accessibility reveals disease risk that gene expression misses",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "fizyka",
+    "nazwa": "Fizyka",
+    "emoji": "⚛️",
+    "opis": "cząstki, materia, energia, kwanty — świat na najgłębszym poziomie"
+   },
+   "nagłówek": "Ultrakrótkie impulsy laserowe pozwalają nowym mikroskopom mapować interakcje elektronów między cienkimi materiałami",
+   "lead": "katolickiego Uniwersytetu Najświętszego Serca Opracowano nowy rodzaj zaawansowanego mikroskopu (szerokopolowa koherentna mikroskopia wielowymiarowa). Wykorzystuje starannie zaprojektowaną sekwencję ultrakrótkich impulsów światła do badania zachowania zaawansowanych technologicznie materiałów, z potencjalnymi praktycznymi zastosowaniami w badaniu…",
+   "język_źródła": "en",
+   "opublikowano": "2026-10-07T21:10:01+00:00",
+   "źródło": {
+    "nazwa": "Phys.org",
+    "url": "https://phys.org/news/2026-10-ultrashort-laser-pulses-microscope-electron.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-microscope-develop.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Badanie jest publikowane w czasopiśmie Optica i koordynowane przez dziekana wydziału, profesora Claudio Giannettiego, dyrektora Interdyscyplinarnych Laboratoriów Fizyki Materiałów Zaawansowanych (ILAMP).",
+      "Nowy mikroskop może śledzić zjawiska zachodzące w niewiarygodnie krótkich przedziałach czasowych, rzędu kilku milionowych części miliardowej sekundy.",
+      "Aby to osiągnąć, mikroskop wykorzystuje niezwykle krótkie impulsy światła laserowego i obserwuje reakcję materiału krok po kroku, aby zrozumieć mechanizmy oddziaływania elektronów w różnych obszarach urządzenia mikroelektronicznego.",
+      "Ten typ mikroskopu został opracowany po raz pierwszy w laboratoriach ILAMP w Brescii we współpracy z Politecnico di Milano, KU Leuven, Uniwersytetem Kolumbii Brytyjskiej i CNR.",
+      "Jego działanie polega na tworzeniu sekwencji identycznych impulsów świetlnych, które oświetlają próbkę umieszczoną wewnątrz mikroskopu.",
+      "Jest to najbardziej delikatna część procesu i została opracowana we współpracy z NIREOS S.r.l., oddziałem Politecnico di Milano, który specjalizuje się w nowych rozwiązaniach fotonicznych.",
+      "Naukowcy przetestowali nowy mikroskop na urządzeniu składającym się z małego arkusza diselenku wolframu o grubości zaledwie kilku warstw atomowych.",
+      "Ten grafenopodobny materiał cieszy się dużym zainteresowaniem w optoelektronice ze względu na swoje unikalne właściwości optyczne i elektroniczne.",
+      "Naukowcy zaobserwowali, jak właściwości materiału zmieniają się w zależności od jego położenia w mikrourządzeniu, zapewniając wgląd w mechanizmy, które zapobiegają swobodnemu przemieszczaniu się elektronów."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Naukowcy wystrzeliwują ultraszybki impuls laserowy w materiał, wybijając atomy z miejsca i pozostawiając po sobie drobne niedoskonałości zwane wakatami."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Politécnico Grancolombiano to prywatna instytucja uniwersytecka w Bogocie w Kolumbii. Jego kampus znajduje się w górach Bogoty. Została założona 23 marca 1980 roku przez bankiera i finansistę Jaime Michelsena Uribe, przy wsparciu Bancolombia i wiodących spółek Grupy Grancolombiano. Obecnym dyrektorem jest Carlos Bernardo Carreño (2020)"
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Politécnico Grancolombiano",
+     "url": "https://en.wikipedia.org/wiki/Polit%C3%A9cnico_Grancolombiano"
+    }
+   ],
+   "dlaczego_to_ważne": "Jest to wynik prac grupy badawczej fizyków z Wydziału Nauk, Matematyki, Fizyki i Nauk Przyrodniczych kampusu Università Cattolica w Brescia, którzy po raz pierwszy opracowali „wielowymiarowy mikroskop”, który w pewnym sensie rejestruje zachowanie materiałów.",
+   "liczby": [
+    "1,000",
+    "10.1364"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Politécnico Grancolombiano",
+    "opis": "",
+    "tekst": "The Politécnico Grancolombiano is a private university institution in Bogotá, Colombia. Its campus is located in the mountains of the city of Bogotá. It was founded on March 23, 1980 by banker and financier Jaime Michelsen Uribe, with support from Bancolombia and leading companies of the Grancolombiano Group. The current principal is Carlos Bernardo Carreño (2020)",
+    "url": "https://en.wikipedia.org/wiki/Polit%C3%A9cnico_Grancolombiano",
+    "język": "en"
+   },
+   "tagi": [
+    "Catholic University",
+    "Politecnico",
+    "Optica",
+    "Milano"
+   ],
+   "emotki": [
+    "🔬"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org",
+     "tytuł": "Ultrashort laser pulses let new microscope map electron interactions across thin materials",
+     "url": "https://phys.org/news/2026-10-ultrashort-laser-pulses-microscope-electron.html"
+    },
+    {
+     "nazwa": "Phys.org",
+     "tytuł": "X-ray technique reveals how quantum materials respond to laser pulses in real time",
+     "url": "https://phys.org/news/2026-10-ray-technique-reveals-quantum-materials.html"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.725,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.38,
+     "eksponowanie": 0.63,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.515,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Ultrashort laser pulses let new microscope map electron interactions across thin materials",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "fizyka",
+    "nazwa": "Fizyka",
+    "emoji": "⚛️",
+    "opis": "cząstki, materia, energia, kwanty — świat na najgłębszym poziomie"
+   },
+   "nagłówek": "Pierwsza obserwacja spinów kwantowych przesuwających obiekt w skali centymetrowej w laboratorium",
+   "lead": "przez Okinawa Institute of Science and Technology Nowoczesne osiągnięcia technologiczne, takie jak lasery, skanery MRI, półprzewodniki i komputery kwantowe, opierają się na badaniach mechaniki kwantowej. Jednak dziedzina ta koncentruje się głównie na (pod) zjawiskach atomowych daleko od naszych ludzkich zmysłów.",
+   "język_źródła": "en",
+   "opublikowano": "2026-10-07T18:00:50+00:00",
+   "źródło": {
+    "nazwa": "Phys.org",
+    "url": "https://phys.org/news/2026-10-quantum-shifting-centimeter-scale-lab.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/first-observation-of-q.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Wykazanie zjawisk kwantowych w obiektach wystarczająco masywnych, aby grawitacja miała na nie znaczący wpływ, okazało się trudne, ponieważ duże obiekty są znacznie trudniejsze do odizolowania od czynników środowiskowych, takich jak ciepło i wibracje, niż cząstki nanoskopowe.",
+      "Ale teraz naukowcy z Okinawa Institute of Science and Technology (OIST) przesunęli lewitujący diament o szerokości centymetra przy użyciu siły generowanej przez sam spin elektronów, po raz pierwszy zaobserwowano efekt kwantowy bezpośrednio manipulujący obiektem podlegającym grawitacji.",
+      "Opublikowane dziś w Science Advances , ich odkrycia wyznaczają nową podstawę do badania granicy między fizyką klasyczną i kwantową, otwierając nowe drogi do odkrywania fundamentalnej natury naszego wszechświata, a także opracowania nowej klasy niezwykle dokładnych czujników do wykrywania ciemnej materii, fal grawitacyjnych i innych egzotycznych zjawisk.",
+      "Profesor Jason Twamley z OIST Quantum Machines Unit wyjaśnia: „Podjęto wiele wysiłków, aby sprawdzić, czy mechanika kwantowa jest w stanie utrzymać coś większego niż kilkadziesiąt nanometrów, do tej pory bezskutecznie.",
+      "Teraz zaobserwowaliśmy klasyczną reakcję mechaniczną na siłę kwantową na obiekcie, który jest od ośmiu do dziewięciu rzędów wielkości masywniejszy niż obecne najnowocześniejsze eksperymenty mechaniki spinowej.„Fizyka klasyczna i kwantowa od dawna są podzielone w kwestiach skali.",
+      "Grawitacja ma kluczowe znaczenie dla ogólnej teorii względności w fizyce klasycznej, ale jej efekty są niezwykle słabe w skali nanometrów, gdzie zaobserwowano zjawiska kwantowe.",
+      "I odwrotnie, superpozycja pozycyjna - zjawisko, w którym cząstka istnieje w wyraźnie różnych miejscach jednocześnie, dopóki nie zostanie zmierzona - została tylko doświadczalnie zademonstrowana na poziomie mikroskopowym.",
+      "„Aby przetestować kwantową naturę grawitacji, musimy ostatecznie umieścić obiekty o wystarczająco dużych masach w superpozycji kwantowej.",
+      "A obiekty te muszą być lewitowane w próżni, aby zminimalizować wpływ hałasu środowiskowego ” - wyjaśnia pierwszy autor Anshuman Nayak, doktorant w jednostce."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Okinawa Institute of Science and Technology to prywatna, interdyscyplinarna szkoła magisterska z siedzibą w Onna, Prefektura Okinawa, Japonia."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Okinawa Institute of Science and Technology",
+     "url": "https://en.wikipedia.org/wiki/Okinawa_Institute_of_Science_and_Technology"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "100,000",
+    "10.1126"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Okinawa Institute of Science and Technology",
+    "opis": "Private university in Onna, Japan",
+    "tekst": "Okinawa Institute of Science and Technology is a private, interdisciplinary graduate school located in Onna, Okinawa Prefecture, Japan.",
+    "url": "https://en.wikipedia.org/wiki/Okinawa_Institute_of_Science_and_Technology",
+    "język": "en"
+   },
+   "tagi": [
+    "Okinawa Institute",
+    "Science",
+    "Science Advances",
+    "Anshuman Nayak"
+   ],
+   "emotki": [
+    "⚛️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org",
+     "tytuł": "First observation of quantum spins shifting a centimeter-scale object in the lab",
+     "url": "https://phys.org/news/2026-10-quantum-shifting-centimeter-scale-lab.html"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.479,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.2,
+     "eksponowanie": 0.45,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.475,
+     "treściwość": 0.304,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "First observation of quantum spins shifting a centimeter-scale object in the lab",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "astronomia",
+    "nazwa": "Astronomia",
+    "emoji": "🔭",
+    "opis": "kosmos, misje, teleskopy i to, co widać nad głową"
+   },
+   "nagłówek": "Start III edycji Olimpiady Astronomicznej Juniorów",
+   "lead": "Rozpoczęły się zapisy do trzeciej edycji Olimpiady Astronomicznej Juniorów – interdyscyplinarnej olimpiady skierowanej do uczniów szkół podstawowych z całej Polski. Ma ona na celu rozwijanie zainteresowań naukowych młodzieży w dziedzinach astronomii i nauk pokrewnych.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-06T18:32:30+00:00",
+   "źródło": {
+    "nazwa": "Urania",
+    "url": "https://www.urania.edu.pl/wiadomosci/start-iii-edycji-olimpiady-astronomicznej-juniorow",
+    "domena": "urania.edu.pl"
+   },
+   "obraz": null,
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Do 14 października 2026 r. można nadsyłać rozwiązania zadań pierwszego etapu Olimpiady Astronomicznej."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "14"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Urania",
+     "ujęcie": "Konkurs przeznaczony jest dla uczniów szkół średnich.",
+     "url": "https://www.urania.edu.pl/wiadomosci/70-olimpiada-astronomiczna-pierwsza-seria-zadan"
+    }
+   ],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Olimpiady Astronomicznej Juniorów Rozpoczęły",
+    "Olimpiady Astronomicznej Juniorów",
+    "Polski"
+   ],
+   "emotki": [],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Urania",
+     "tytuł": "Start III edycji Olimpiady Astronomicznej Juniorów",
+     "url": "https://www.urania.edu.pl/wiadomosci/start-iii-edycji-olimpiady-astronomicznej-juniorow"
+    },
+    {
+     "nazwa": "Urania",
+     "tytuł": "70. Olimpiada Astronomiczna - pierwsza seria zadań",
+     "url": "https://www.urania.edu.pl/wiadomosci/70-olimpiada-astronomiczna-pierwsza-seria-zadan"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 4.219,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.322,
+     "eksponowanie": 1.53,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.182,
+     "treściwość": 0.335,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "astronomia",
+    "nazwa": "Astronomia",
+    "emoji": "🔭",
+    "opis": "kosmos, misje, teleskopy i to, co widać nad głową"
+   },
+   "nagłówek": "Francis Halzen zdobywa Nagrodę Nobla w dziedzinie fizyki w 2026 roku",
+   "lead": "Królewska Szwedzka Akademia Nauk przyznała Francisowi Halzenowi, głównemu badaczowi Obserwatorium Neutrin IceCube i profesorowi fizyki na Uniwersytecie Wisconsin-Madison, Nagrodę Nobla w dziedzinie fizyki za prace Października Halzena nad wysokoenergetycznymi neutrinami ukształtowały nasze rozumienie tajemniczej…",
+   "język_źródła": "en",
+   "opublikowano": "2026-10-06T18:19:48+00:00",
+   "źródło": {
+    "nazwa": "Astronomy Magazine",
+    "url": "https://www.astronomy.com/science/francis-halzen-wins-the-2026-nobel-prize-in-physics/",
+    "domena": "astronomy.com"
+   },
+   "obraz": null,
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Halzen to czytaj dalej „Francis Halzen zdobywa Nagrodę Nobla w dziedzinie fizyki w 2026 r.” Post Francis Halzen zdobywa Nagrodę Nobla w dziedzinie fizyki w 2026 r. Po raz pierwszy pojawił się w Astronomy Magazine ."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Królewska Szwedzka Akademia Nauk przyznała 2026 Nagrodę Nobla w dziedzinie fizyki fizyce cząstek elementarnych Francisowi Halzenowi „za decydujący wkład w Obserwatorium Neutrin IceCube i odkrycie wysokoenergetycznych neutrin pochodzenia astrofizycznego.\" W latach 2011, 2017, 2019 i 2020 nagrodę przyznano również badaniom związanym z astronomią. „Wspaniale jest widzieć, że astrofizyka jest w pełni uznawana za godną Nagrody Nobla” - mówi Heino Falcke (Uniwersytet Radboud, Nijmegen, Holandia), jeden inicjatorów Teleskopu Event Horizon, który uzyskał pierwszy obraz czarnej dziury.",
+      "Francis Halzen (82 lata) urodził się w Belgii, ale pracuje na Uniwersytecie Wisconsin-Madison od 1972 roku.",
+      "Tam pod koniec lat 80. opracował koncepcję IceCube, ogromnego podziemnego detektora neutrin zakopanego w lodzie antarktycznym.",
+      "Sfinansowany przez Narodową Fundację Nauki i ukończony w grudniu 2010 r. IceCube otworzył poszukiwania upiornych neutrin z głębin kosmosu.",
+      "Miliony niskoenergetycznych neutrin przechodzą przez nasze ciała co sekundę, większość z nich to relikty Wielkiego Wybuchu lub produkty uboczne syntezy jądrowej w jądrze Słońca.",
+      "IceCube składa się z 5160 kulistych cyfrowych modułów optycznych (dom), wyposażonych w światłoczułe lampy fotopowielające."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Francis Halzen – belgijski fizyk teoretyk specjalizujący się w fizyce cząstek elementarnych i astrofizyce cząstek, od 1971 roku związany z Uniwersytetem Wisconsin-Madison. Pomysłodawca i główny badacz detektorów neutrin w lodzie Antarktydy: Antarctic Muon and Neutrino Detector Array (AMANDA) i będącego jej następcą obserwatorium IceCube na biegunie południowym. Laureat Nagrody Nobla z fizyki w roku 2026 za decydujący wkład w obserwatorium IceCube oraz odkrycie neutrin wysokiej energii pochodzenia astrofizycznego."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Francis Halzen",
+     "url": "https://pl.wikipedia.org/wiki/Francis_Halzen"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "6, 2026",
+    "2011, 2017, 2019",
+    "82",
+    "5,160",
+    "1,450",
+    "2,450"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Francis Halzen",
+    "opis": "belgijski fizyk cząstek elementarnych",
+    "tekst": "Francis Halzen – belgijski fizyk teoretyk specjalizujący się w fizyce cząstek elementarnych i astrofizyce cząstek, od 1971 roku związany z Uniwersytetem Wisconsin-Madison. Pomysłodawca i główny badacz detektorów neutrin w lodzie Antarktydy: Antarctic Muon and Neutrino Detector Array (AMANDA) i będącego jej następcą obserwatorium IceCube na biegunie południowym. Laureat Nagrody Nobla z fizyki w roku 2026 za decydujący wkład w obserwatorium IceCube oraz odkrycie neutrin wysokiej energii pochodzenia astrofizycznego.",
+    "url": "https://pl.wikipedia.org/wiki/Francis_Halzen",
+    "język": "pl"
+   },
+   "tagi": [
+    "Nobel Prize",
+    "Francis Halzen",
+    "IceCube Neutrino Observatory",
+    "Royal Swedish Academy"
+   ],
+   "emotki": [
+    "⚛️",
+    "📖"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Astronomy Magazine",
+     "tytuł": "Francis Halzen wins the 2026 Nobel Prize in physics",
+     "url": "https://www.astronomy.com/science/francis-halzen-wins-the-2026-nobel-prize-in-physics/"
+    },
+    {
+     "nazwa": "Sky & Telescope News",
+     "tytuł": "Neutrino Hunter Francis Halzen Wins Nobel Prize in Physics",
+     "url": "https://skyandtelescope.org/astronomy-news/neutrino-hunter-francis-halzen-wins-nobel-prize-in-physics/"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.739,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.208,
+     "eksponowanie": 1.35,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.431,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Francis Halzen wins the 2026 Nobel Prize in physics",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "geografia",
+    "nazwa": "Geografia",
+    "emoji": "🗺️",
+    "opis": "Ziemia, klimat, oceany, wulkany, mapy i granice"
+   },
+   "nagłówek": "Traverse maszyny śnieżnej łączy społeczności przybrzeżne Arktyki",
+   "lead": "Badacze spędzili pierwszą noc podróży wzdłuż wybrzeża Alaski, biwakując w pobliżu osady Starego Chevaka, gdzie dreszcze wietrzne wynosiły około −30°C.",
+   "język_źródła": "en",
+   "opublikowano": "2026-10-07T13:22:43+00:00",
+   "źródło": {
+    "nazwa": "Eos (AGU)",
+    "url": "https://eos.org/science-updates/a-snow-machine-traverse-connects-arctic-coastal-communities",
+    "domena": "eos.org"
+   },
+   "obraz": "https://eos.org/wp-content/uploads/2026/10/alaska-snowmobile-traverse-campsite-chevak-moon-1024x576.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "sandra Niemeyer, Centrum Informacyjne Leibniz ds. Nauki i Technologii Adaptacja do zmian klimatycznych wymaga szybkiego, świadomego podejmowania decyzji.",
+      "Jednak wiedza potrzebna do podjęcia tych decyzji jest często trudna do znalezienia, rozproszona po platformach internetowych i opisana za pomocą niespójnej terminologii.",
+      "Nowa wersja Climate Connectivity Taxonomy (CC Taxonomy), opracowana przy wsparciu finansowanego przez UE projektu FAIR2Adapt, stanowi znaczący krok w kierunku rozwiązania tego problemu.",
+      "Badacze, praktycy i decydenci zajmujący się adaptacją do zmian klimatu i zmniejszaniem ryzyka klęsk żywiołowych często używają różnych terminów dla ściśle powiązanych pojęć.",
+      "Taksonomia łączności klimatycznej jest doskonałym przykładem tego, jak SPRAWIEDLIWE zasady mogą pomóc przekształcić rozdrobnioną wiedzę w wiedzę, którą można znaleźć, połączyć i ponownie wykorzystać ” - powiedziała Anne Fouilloux, koordynator projektu FAIR2Adapt i dyrektor ds. technologii w LifeWatch ERIC."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "30°C",
+    "100,000",
+    "20",
+    "10.1007",
+    "026",
+    "04139"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Snow Machine Traverse Connects Arctic Coastal Communities Researchers",
+    "Old Chevak",
+    "Alaskan"
+   ],
+   "emotki": [
+    "🔬"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Eos (AGU)",
+     "tytuł": "A Snow Machine Traverse Connects Arctic Coastal Communities",
+     "url": "https://eos.org/science-updates/a-snow-machine-traverse-connects-arctic-coastal-communities"
+    },
+    {
+     "nazwa": "Phys.org Earth",
+     "tytuł": "New climate connectivity taxonomy reveals how different communities talk about climate risk",
+     "url": "https://phys.org/news/2026-10-climate-taxonomy-reveals-communities.html"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.062,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.372,
+     "eksponowanie": 0.72,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.446,
+     "treściwość": 0.274,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "A Snow Machine Traverse Connects Arctic Coastal Communities",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "geografia",
+    "nazwa": "Geografia",
+    "emoji": "🗺️",
+    "opis": "Ziemia, klimat, oceany, wulkany, mapy i granice"
+   },
+   "nagłówek": "Ekstremalne susze i upały z ostatniego El Niño sygnalizują „nową normalność” dla lasów tropikalnych",
+   "lead": "W latach 2023–2024 w El Niño około 75% obszarów lasów tropikalnych na świecie doświadczyło co najmniej sześciu miesięcy bezprecedensowej jednoczesnej suszy i upałów. Według badania opublikowanego w Earth's Future , scenariusz ten oferuje coś więcej niż tylko migawkę ekstremalnego wydarzenia; oferuje podgląd „nowej normalności” dla…",
+   "język_źródła": "en",
+   "opublikowano": "2026-10-07T13:00:06+00:00",
+   "źródło": {
+    "nazwa": "Phys.org Earth",
+    "url": "https://phys.org/news/2026-10-extreme-drought-el-nio-tropical.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/extreme-drought-and-he.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Amazonia jest regionem najbardziej narażonym na ten nowy wzorzec klimatyczny, co budzi największe obawy.",
+      "Jeśli globalna emisja gazów cieplarnianych będzie nadal rosła, prawdopodobieństwo, że biom doświadczy suszy tak dotkliwej jak w ciągu ostatnich dwóch lat, wzrośnie do końca stulecia dziewięciokrotnie, nawet w latach, na które El Niño nie miało wpływu.",
+      "Potrzeba złagodzenia jest jeszcze pilniejsza w świetle zbliżającego się wydarzenia El Niño w latach 2026–2027.",
+      "Jej skutki są już odczuwalne w Ameryce Południowej, a prognozy wskazują, że do początku lata osiągnie kategorię „bardzo silna” (najwyższa klasyfikacja).",
+      "Napędzany kryzysem klimatycznym El Niño jest na najlepszej drodze, aby być najintensywniejszym w historii.",
+      "W tym scenariuszu, do około 2075 roku, świat wyemituje ilość węgla równoważną temu, co usuwa z atmosfery - jest to stan znany jako zerowa emisja CO2 netto.",
+      "„W latach 2023–2024 El Niño obszar i czas trwania suszy i fal upałów były największymi i najbardziej rozległymi w ciągu ostatnich 25 lat.",
+      "Van Passel jest naukowcem na Uniwersytecie w Gandawie w Belgii i wizytującym naukowcem w Instytucie Biologii na Uniwersytecie Stanowym w Campinas (IB-UNICAMP) w Brazylii.",
+      "El Niño jest naturalnym zjawiskiem charakteryzującym się nieprawidłowym ociepleniem tropikalnych wód Pacyfiku, szczególnie u wybrzeży Ameryki Południowej i w centralnym regionie oceanu."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Naukowcy, którzy uważają, że technologia w dużej mierze rozwiąże problemy spowodowane zmianami klimatycznymi, są o 23% mniej skłonni do zaangażowania się w obywatelskie działania na rzecz klimatu i o 18% mniej skłonni do wywierania wpływu na zmianę stylu życia w porównaniu z naukowcami, którzy nie zgadzają się z tym przekonaniem.",
+      "Naukowcy zidentyfikowali pięć kluczowych sposobów, w jakie kraje na całym świecie mogą być lepiej przygotowane na zbliżający się El Niño- i zmniejszyć jego potencjalnie niszczycielski wpływ na zdrowie ludzi.",
+      "SANTAREM, Brazylia (AP) — poza siecią energia słoneczna rozprzestrzenia się w całej brazylijskiej Amazonii, pomagając odległym społecznościom przygotować się na poważną suszę, jednocześnie zastępując kosztowne, zanieczyszczające środowisko generatory wysokoprężne.",
+      "W Nova Sociedade, gdzie mieszkańcy chodzili do 20 kilometrów po wodę podczas historycznej suszy w 2024 roku, panele słoneczne zasilają obecnie pompy dostarczające czystą wodę 36 rodzinom.",
+      "Systemy gospodarstwa domowego zapewniają oświetlenie i ładowanie telefonu, podczas gdy instalacje w innych miejscach wspierają szkoły, kliniki i lokalne firmy.",
+      "Do 2026 roku działało ponad 100 000 systemów off-grid.",
+      "Zwolennicy twierdzą, że energia odnawialna może wzmocnić rdzenne i tradycyjne społeczności, poprawić odporność na zmiany klimatu i pomóc chronić lasy deszczowe."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "El Niño–Southern Oscillation (ENSO) to globalne zjawisko klimatyczne, które wynika ze zmienności wiatrów i temperatur powierzchni mórz nad tropikalnym Oceanem Spokojnym. Warianty te mają nieregularny wzór, ale mają pewien wygląd cykli. Wystąpienie ENSO nie jest łatwe do przewidzenia. Wpływa na klimat większości tropików i podzwrotników oraz ma powiązania (telepołączenia) z regionami na wyższych szerokościach geograficznych świata. Faza ocieplenia temperatury powierzchni morza jest znana jako „El Niño”, a faza chłodzenia jako „La Niña”. Oscylacja południowa to towarzysząca jej oscylacja atmosferyczna, która jest sprzężona ze zmianą temperatury morza."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: El Niño–Southern Oscillation",
+     "url": "https://en.wikipedia.org/wiki/El_Ni%C3%B1o%E2%80%93Southern_Oscillation"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "75%",
+    "25",
+    "24",
+    "2100",
+    "100,000",
+    "80%"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "El Niño–Southern Oscillation",
+    "opis": "Global climate phenomenon",
+    "tekst": "El Niño–Southern Oscillation (ENSO) is a global climate phenomenon that emerges from variation in winds and sea surface temperatures over the tropical Pacific Ocean. Those variations have an irregular pattern but do have some appearance of cycles. The occurrence of ENSO is not easily predictable. It affects the climate of much of the tropics and subtropics, and has links (teleconnections) to higher-latitude regions of the world. The warming phase of the sea surface temperature is known as \"El Niño\" and the cooling phase as \"La Niña\". The Southern Oscillation is the accompanying atmospheric oscillation, which is coupled with the sea temperature change.",
+    "url": "https://en.wikipedia.org/wiki/El_Ni%C3%B1o%E2%80%93Southern_Oscillation",
+    "język": "en"
+   },
+   "tagi": [
+    "El Niño",
+    "Amazon",
+    "Brazil",
+    "South America"
+   ],
+   "emotki": [
+    "🪐"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org Earth",
+     "tytuł": "Extreme drought and heat from the last El Niño signal a 'new normal' for tropical forests",
+     "url": "https://phys.org/news/2026-10-extreme-drought-el-nio-tropical.html"
+    },
+    {
+     "nazwa": "Phys.org Earth",
+     "tytuł": "Techno-optimistic scientists take fewer climate actions, study finds",
+     "url": "https://phys.org/news/2026-10-techno-optimistic-scientists-climate-actions.html"
+    },
+    {
+     "nazwa": "Phys.org Earth",
+     "tytuł": "Top climate scientists set out five steps to help the world prepare for super El Niño",
+     "url": "https://phys.org/news/2026-10-climate-scientists-world-super-el.html"
+    },
+    {
+     "nazwa": "Mongabay",
+     "tytuł": "Solar power helps Amazon communities ditch diesel and prepare for El Niño drought",
+     "url": "https://news.mongabay.com/short-article/2026/10/solar-power-helps-amazon-communities-ditch-diesel-and-prepare-for-el-nino-drought/"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 3,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 4.836,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.652,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.454,
+     "treściwość": 0.48,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Extreme drought and heat from the last El Niño signal a 'new normal' for tropical forests",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "popkultura",
+    "nazwa": "Popkultura",
+    "emoji": "🎬",
+    "opis": "film, seriale, muzyka, gry i to, o czym mówi internet"
+   },
+   "nagłówek": "Fe i zbuk - Recenzja filmu The Social Reckoning: W sieci konsekwencji (2 026)",
+   "lead": "Powszechna opinia o \" The Social Network \" jest taka, że film był udanym mezaliansem. Oto reżyser \"od teledysków i seryjnych morderców\" spotkał scenarzystę \"od gadania i wymądrzania",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-07T13:00:00+00:00",
+   "źródło": {
+    "nazwa": "Filmweb",
+    "url": "https://www.filmweb.pl/reviews/recenzja-filmu-The+Social+Reckoning%3A+W+sieci+konsekwencji-27724",
+    "domena": "filmweb.pl"
+   },
+   "obraz": "https://fwcdn.pl/nph/1032473/2026/77756_1.16.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Należę do licznego grona widzów, którzy \" Znachora \" obejrzeli po raz pierwszy podczas jednej z wielu telewizyjnych emisji, jeszcze w dzieciństwie.",
+      "Gdy kilka miesięcy temu pisałem recenzję \" Michaela \", zaliczyłem go do pewnego konkretnego typu biografii muzycznych, który nazwałem ekranizacją encyklopedycznego wpisu."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "50",
+    "38"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Filmweb",
+     "ujęcie": "Po kilkunastu latach, kilku",
+     "url": "https://www.filmweb.pl/reviews/recenzja-filmu-Znachor-27709"
+    }
+   ],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Social Reckoning",
+    "Social Network",
+    "Powszechna",
+    "Recenzja"
+   ],
+   "emotki": [
+    "🎬"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Filmweb",
+     "tytuł": "Fe i zbuk - Recenzja filmu The Social Reckoning: W sieci konsekwencji (2 026)",
+     "url": "https://www.filmweb.pl/reviews/recenzja-filmu-The+Social+Reckoning%3A+W+sieci+konsekwencji-27724"
+    },
+    {
+     "nazwa": "Filmweb",
+     "tytuł": "Proszę państwa… Hoffman zrobił najlepszego \"Znachora\" - Recenzja filmu Znachor (1 981)",
+     "url": "https://www.filmweb.pl/reviews/recenzja-filmu-Znachor-27709"
+    },
+    {
+     "nazwa": "Filmweb",
+     "tytuł": "Fabryka biografii - Recenzja filmu Mniej obcy (2 026)",
+     "url": "https://www.filmweb.pl/reviews/recenzja-filmu-Mniej+obcy-27725"
+    },
+    {
+     "nazwa": "The Guardian Film",
+     "tytuł": "Will the Zuckerberg, Musk and Altman movies make a dent on tech giant evangelism?",
+     "url": "https://www.theguardian.com/film/2026/oct/07/the-social-reckoning-musk-and-artificial-zuckerberg-musk-and-altman-movies-tech"
+    },
+    {
+     "nazwa": "The Guardian Film",
+     "tytuł": "The Social Reckoning review – Aaron Sorkin’s jittery sequel with all-new evil puppet Zuckerberg",
+     "url": "https://www.theguardian.com/film/2026/oct/07/the-social-reckoning-review-aaron-sorkin-jeremy-strong-mikey-madison"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 6.829,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.817,
+     "eksponowanie": 0.99,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.422,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "popkultura",
+    "nazwa": "Popkultura",
+    "emoji": "🎬",
+    "opis": "film, seriale, muzyka, gry i to, o czym mówi internet"
+   },
+   "nagłówek": "Co dalej z platformami HBO Max i Paramount+? David Ellison odpowiada",
+   "lead": "W dniu inauguracji działalności Skydance David Ellison , jeden z szefów nowego koncernu, spotkał się z dziennikarzami, by opowiedzieć o jego przyszłości. Wśród pytań, jakie usłyszał, były i te dotyczące przyszłości platform streamingowych, które znalazły się w posiadaniu Skydance.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-07T06:47:00+00:00",
+   "źródło": {
+    "nazwa": "Filmweb",
+    "url": "https://www.filmweb.pl/news/Co+dalej+z+platformami+HBO+Max+i+Paramount%2B+David+Ellison+odpowiada-168967",
+    "domena": "filmweb.pl"
+   },
+   "obraz": "https://fwcdn.pl/nph/867323/2026/77713_1.16.jpg",
+   "sekcje": [],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "60",
+    "25",
+    "20",
+    "39",
+    "30",
+    "32"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Skydance David Ellison",
+    "Paramount+",
+    "Skydance",
+    "Ellison"
+   ],
+   "emotki": [
+    "📺"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Filmweb",
+     "tytuł": "Co dalej z platformami HBO Max i Paramount+? David Ellison odpowiada",
+     "url": "https://www.filmweb.pl/news/Co+dalej+z+platformami+HBO+Max+i+Paramount%2B+David+Ellison+odpowiada-168967"
+    },
+    {
+     "nazwa": "The Guardian Culture",
+     "tytuł": "Goodbye Warner, hello Skydance: how will the major merger really impact Hollywood?",
+     "url": "https://www.theguardian.com/film/2026/oct/07/paramount-warner-bros-skydance-merger-explainer"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 6.021,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.258,
+     "eksponowanie": 0.45,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.363,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  }
+ ],
+ "braki": [],
+ "statystyki": {
+  "kanały_ok": 71,
+  "kanały_błędne": 1,
+  "znaki_tłumaczone": 19337,
+  "niedziałające_kanały": [
+   {
+    "url": "https://earthobservatory.nasa.gov/feeds/earth-observatory.rss",
+    "powód": "brak wpisów / nieznany format"
+   }
+  ],
+  "działy": 18,
+  "artykuły_w_oknie": 83
+ }
+}

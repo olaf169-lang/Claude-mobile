@@ -1,0 +1,2019 @@
+{
+ "wersja": "1.0.0",
+ "wydanie": "2026-09-08",
+ "dotyczy_dnia": "2026-09-07",
+ "wygenerowano": "2026-09-08T06:09:51+00:00",
+ "strefa": "Europe/Warsaw",
+ "tryb": "ekstrakcyjny",
+ "demo": false,
+ "pozycje": [
+  {
+   "dział": {
+    "id": "polska",
+    "nazwa": "Polska",
+    "emoji": "🇵🇱",
+    "opis": "polityka, gospodarka, handel, sprawy krajowe"
+   },
+   "nagłówek": "Polska armia przetestuje drony dalekiego zasięgu. Mieszkańcy dostaną alerty",
+   "lead": "Informację o planowanych testach Cezary Tomczyk przekazał w poniedziałek we wpisie na platformie X. Jak poinformował, armia będzie sprawdzać polskie rozwiązania w obszarze Deep Precision Strike, czyli zdolności do precyzyjnego rażenia na dużych odległościach z wykorzystaniem niskokosztowych bezzałogowych systemów…",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-07T18:00:00+00:00",
+   "źródło": {
+    "nazwa": "RMF24",
+    "url": "https://www.rmf24.pl/fakty/polska/news-polska-armia-przetestuje-drony-dalekiego-zasiegu-mieszkancy-,nIdn,1016792",
+    "domena": "rmf24.pl"
+   },
+   "obraz": "https://rmf.rmffm.pl/news/attachments/66/3d/z-wiceminister-obrony-narodowej-cezary-tomczyk-636x421-663d0e20.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "„Sprawdzimy rozwiązania polskiego przemysłu, w tym ich zdolność do działania na dystansach około 1000 km ” – napisał wiceszef MON.",
+      "Tomczyk podkreślił, że rozwój takich zdolności ma wzmacniać potencjał odstraszania.",
+      "Jak zaznaczył, przeciwnik już na etapie planowania ewentualnej agresji powinien liczyć się z wysokimi kosztami.",
+      "Testy będą prowadzone na podstawie decyzji nr 123/MON z 12 września 2025 roku.",
+      "Dokument ustanowił procedury sprawdzania w Siłach Zbrojnych RP bezzałogowych statków powietrznych, bezzałogowych systemów uzbrojenia oraz środków służących do ich zwalczania.",
+      "Proces koordynuje Inspektorat Wojsk Bezzałogowych Systemów Uzbrojenia.",
+      "Jak wyjaśnił Tomczyk, próby zostaną podzielone na etapy.",
+      "Najpierw drony mają przejść badania na poligonie.",
+      "Jeśli spełnią określone przez wojsko kryteria, kolejnym etapem będą loty w specjalnie wyznaczonych korytarzach powietrznych."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Siły Zbrojne RP rozpoczną w najbliższych dniach testy polskich bezzałogowych systemów uzbrojenia, które mają umożliwiać precyzyjne rażenie celów oddalonych nawet o około 1000 km.",
+      "Mieszkańcy rejonów, nad którymi planowane będą loty, mają zostać wcześniej powiadomieni za pośrednictwem alertów Rządowego Centrum Bezpieczeństwa - przekazał wiceminister obrony Cezary Tomczyk.",
+      "Chodzi o polskie rozwiązania z obszaru Deep Precision Strike, czyli zdolności do precyzyjnego rażenia celów znajdujących się na dużych odległościach z wykorzystaniem stosunkowo tanich bezzałogowych systemów uzbrojenia .",
+      "Jak przekazał wiceszef MON, wojsko zamierza sprawdzić rozwiązania opracowane przez polski przemysł, w tym ich zdolność do działania na dystansach wynoszących około 1000 km ."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "1000 km",
+    "123"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Onet Wiadomości",
+     "ujęcie": "W nocy wojsko poderwało myśliwce w reakcji na działania Rosji w Ukrainie, blisko polskiej granicy.",
+     "url": "https://wiadomosci.onet.pl/swiat/ataki-w-ukrainie-mieszkancy-dwoch-wojewodztw-otrzymali-alerty-podsumowanie-nocy/rnflbrs"
+    }
+   ],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Inspektorat Wojsk Bezzałogowych Systemów Uzbrojenia",
+    "Rządowego Centrum Bezpieczeństwa",
+    "Deep Precision Strike",
+    "Siłach Zbrojnych"
+   ],
+   "emotki": [
+    "⚔️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "RMF24",
+     "tytuł": "Polska armia przetestuje drony dalekiego zasięgu. Mieszkańcy dostaną alerty",
+     "url": "https://www.rmf24.pl/fakty/polska/news-polska-armia-przetestuje-drony-dalekiego-zasiegu-mieszkancy-,nIdn,1016792"
+    },
+    {
+     "nazwa": "Polsat News",
+     "tytuł": "Wojsko przetestuje broń dalekiego zasięgu. Mieszkańcy dostaną alerty RCB",
+     "url": "https://www.polsatnews.pl/wiadomosc/2026-09-07/wojsko-przetestuje-bron-dalekiego-zasiegu-mieszkancy-dostana-alerty-rcb/"
+    },
+    {
+     "nazwa": "Onet Wiadomości",
+     "tytuł": "Ataki w Ukrainie, mieszkańcy dwóch województw otrzymali alerty. Podsumowanie nocy",
+     "url": "https://wiadomosci.onet.pl/swiat/ataki-w-ukrainie-mieszkancy-dwoch-wojewodztw-otrzymali-alerty-podsumowanie-nocy/rnflbrs"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 8.241,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 1.458,
+     "eksponowanie": 0.72,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.598,
+     "treściwość": 0.465,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "polska",
+    "nazwa": "Polska",
+    "emoji": "🇵🇱",
+    "opis": "polityka, gospodarka, handel, sprawy krajowe"
+   },
+   "nagłówek": "Wybuch granatnika w Komendzie Głównej Policji. Gen. Szymczyk stawił się w sądzie",
+   "lead": "Chodzi o zdarzenia z 14 grudnia 2022 roku . Szymczyk wrócił wtedy z Ukrainy.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-07T09:27:00+00:00",
+   "źródło": {
+    "nazwa": "RMF24",
+    "url": "https://www.rmf24.pl/fakty/polska/news-wybuch-granatnika-w-komendzie-glownej-policji-gen-szymczyk-s,nIdn,1016716",
+    "domena": "rmf24.pl"
+   },
+   "obraz": "https://rmf.rmffm.pl/news/attachments/6c/7c/gen-jaroslaw-szymczyk-przed-wejscie-do-sadu-zdj-636x421-6c7c3859.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Jak tłumaczył m.in. w RMF FM, od szefów tamtejszych służb dostał w prezencie zużyte granatniki .",
+      "Szef policji przywiózł je do Polski.",
+      "Jeden z nich wybuchł na zapleczu jego gabinetu.",
+      "Uszkodzona została konstrukcja pomieszczeń Komendy Głównej Policji, a sam Szymczyk został niegroźnie ranny w ucho.",
+      "Proces w tej sprawie toczy się za zamkniętymi drzwiami .",
+      "Jego start był wielokrotnie odraczany – pierwszy termin rozprawy wyznaczony był na 13 listopada 2025 r.",
+      "11.00 strony weszły do sali przeznaczonej do przeprowadzania niejawnych procesów.",
+      "Jarosław Szymczyk stawił się w sądzie wraz ze swoim adwokatem.",
+      "Nie odpowiedział na pytania mediów."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Były szef policji odpowiada m.in. za nielegalne posiadanie i przewiezienie broni z Ukrainy oraz nieumyślne spowodowanie niebezpiecznego zdarzenia.",
+      "Zapytana, czy Szymczyk złożył wyjaśnienia, powiedziała, że \"pierwsza rozprawa trwała długo, to mogę to pozostawić państwa wnioskom\".",
+      "Szymczyk miał status pokrzywdzonego . - Jednak po przejęciu postępowania przez Prokuraturę Okręgową w Warszawie i dołączeniu go do wszystkich zawiadomień złożonych przez MSWiA oskarżony utracił ten status.",
+      "Chwilę przed 15. opuścił budynek i odmówił odpowiadania na pytania, powołując się na tajemnicę śledztwa.",
+      "Sprawa dotyczy wybuchu granatnika w siedzibie KGP, do którego doszło w grudniu 2022 roku.",
+      "Jego start był wielokrotnie odraczany - pierwszy termin rozprawy wyznaczono na 13 listopada 2025 roku.",
+      "11 strony weszły do sali przeznaczonej do przeprowadzania niejawnych procesów."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "14",
+    "13",
+    "11.00",
+    "12",
+    "90",
+    "163"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Polsat News",
+     "ujęcie": "Szymczyk jest oskarżony o posiadanie w dniach 12-14 grudnia 2022 r. granatnika RGW-90 bez wymaganej koncesji , a także o przewiezienie go z Ukrainy do Polski bez zgłoszenia tego funkcjonariuszom Służby Celno-Skarbowej.",
+     "url": "https://www.polsatnews.pl/wiadomosc/2026-09-07/granatnik-eksplodowal-w-kgp-byly-szef-policji-stanal-przed-sadem/"
+    },
+    {
+     "źródło": "Interia Fakty",
+     "ujęcie": "Jarosław Szymczyk, były komendant główny policji, stawił się w poniedziałek w Sądzie Rejonowym dla Warszawy-Mokotowa.",
+     "url": "https://wydarzenia.interia.pl/kraj/news-proces-po-wybuchu-granatnika-w-kgp-general-szymczyk-zjawil-s,nId,23539950"
+    }
+   ],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Szymczyk",
+    "Komendy Głównej Policji",
+    "Warszawie",
+    "Ukrainy"
+   ],
+   "emotki": [
+    "⚖️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "RMF24",
+     "tytuł": "Wybuch granatnika w Komendzie Głównej Policji. Gen. Szymczyk stawił się w sądzie",
+     "url": "https://www.rmf24.pl/fakty/polska/news-wybuch-granatnika-w-komendzie-glownej-policji-gen-szymczyk-s,nIdn,1016716"
+    },
+    {
+     "nazwa": "Polsat News",
+     "tytuł": "Wybuch granatnika w KGP. Były szef policji stanął przed sądem",
+     "url": "https://www.polsatnews.pl/wiadomosc/2026-09-07/granatnik-eksplodowal-w-kgp-byly-szef-policji-stanal-przed-sadem/"
+    },
+    {
+     "nazwa": "Interia Fakty",
+     "tytuł": "Proces po wybuchu granatnika w KGP. Generał Szymczyk zjawił się w sądzie",
+     "url": "https://wydarzenia.interia.pl/kraj/news-proces-po-wybuchu-granatnika-w-kgp-general-szymczyk-zjawil-s,nId,23539950"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 7.027,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 1.458,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.428,
+     "treściwość": 0.491,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "swiat",
+    "nazwa": "Świat",
+    "emoji": "🌍",
+    "opis": "polityka międzynarodowa, dyplomacja, handel globalny"
+   },
+   "nagłówek": "Ofensywa dyplomatyczna USA. Trump odbędzie rozmowy z Putinem i Zełenskim",
+   "lead": "W miniony weekend przedstawiciele Donalda Trumpa – Steve Witkoff oraz Jared Kushner – odbyli serię rozmów w Moskwie i Kijowie . W sobotę spotkali się z prezydentem Rosji Władimirem Putinem, a dzień później z Wołodymyrem Zełenskim.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-07T06:32:00+00:00",
+   "źródło": {
+    "nazwa": "RMF24 Świat",
+    "url": "https://www.rmf24.pl/fakty/swiat/news-ofensywa-dyplomatyczna-usa-trump-odbedzie-rozmowy-z-putinem-,nIdn,1016680",
+    "domena": "rmf24.pl"
+   },
+   "obraz": "https://rmf.rmffm.pl/news/attachments/c1/c0/prezydent-ukrainy-wolodymyr-zelenski-i-specjalni-wyslannicy-usa-steve-witkoff-i-jared-kushnersergey-dolzhenko-636x421-c1c0883b.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Choć po obu spotkaniach nie padły żadne przełomowe deklaracje, atmosfera wokół negocjacji wyraźnie się ożywiła.",
+      "Była to pierwsza wizyta amerykańskich negocjatorów w Kijowie od początku ich zaangażowania w rozmowy pokojowe w 2025 roku.",
+      "Witkoff i Kushner od miesięcy regularnie odwiedzają Moskwę, gdzie prowadzą rozmowy o zakończeniu wojny rozpoczętej przez Rosję z tamtejszymi władzami.",
+      "Prezydent Zełenski określił spotkanie z amerykańskimi wysłannikami jako „bardzo merytoryczne”.",
+      "Jak ujawnił, rozmowy dotyczyły m.in. gwarancji bezpieczeństwa i gospodarczych dla Ukrainy, dostaw pocisków do systemów obrony powietrznej oraz pakietu wsparcia na nadchodzącą zimę .",
+      "Obie strony wyraziły nadzieję na szybkie wznowienie trójstronnych negocjacji z udziałem Ukrainy, Rosji i Stanów Zjednoczonych.",
+      "Ostatnia runda takich rozmów miała miejsce w lutym.",
+      "Od tamtej pory Ukraina i Rosja prowadziły jedynie oddzielne konsultacje z amerykańską delegacją.",
+      "Jared Kushner podkreślił, że Stany Zjednoczone „pracują nad stworzeniem warunków” do zakończenia wojny przed zimą, ale nie ma gwarancji , że taki scenariusz się ziści."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Donald Trump osobiście będzie rozmawiał przez telefon z Władimirem Putinem, a następnie z Wołodymyrem Zełenskim - donosi The Kyiv Independent.",
+      "Łączenia zaplanowano na poniedziałek po przekazaniu prezydentowi USA informacji od specjalnych wysłanników, Jareda Kushnera oraz Steve'a Witkoffa, którzy w weekend udali się z wizytą do Moskwy i Kijowa.",
+      "\"Oczekuje się, że Trump porozmawia z Putinem, a następnie z Zełenskim po tym, jak zostanie poinformowany przez swoich wysłanników o przebiegu ostatniej rundy rozmów \" - powiedziało zaznajomione ze sprawą źródło portalu The Kyiv Independent.",
+      "Była to pierwsza wizyta w Kijowie amerykańskich negocjatorów , którzy od 2025 r. są zaangażowani w rozmowy o pokoju między Rosją a Ukrainą ."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Wołodymyr Ołeksandrowycz Zełenski – ukraiński polityk, satyryk, aktor, scenarzysta, prezenter telewizyjny, producent filmowy i przedsiębiorca, z wykształcenia prawnik. Od 2019 prezydent Ukrainy."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Wołodymyr Zełenski",
+     "url": "https://pl.wikipedia.org/wiki/Wo%C5%82odymyr_Ze%C5%82enski"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "100"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Wołodymyr Zełenski",
+    "opis": "ukraiński polityk, prezydent Ukrainy od 2019 roku, wcześniej aktor i satyryk",
+    "tekst": "Wołodymyr Ołeksandrowycz Zełenski – ukraiński polityk, satyryk, aktor, scenarzysta, prezenter telewizyjny, producent filmowy i przedsiębiorca, z wykształcenia prawnik. Od 2019 prezydent Ukrainy.",
+    "url": "https://pl.wikipedia.org/wiki/Wo%C5%82odymyr_Ze%C5%82enski",
+    "język": "pl"
+   },
+   "tagi": [
+    "Zełenski",
+    "Putinem",
+    "Kijowie",
+    "Kushner"
+   ],
+   "emotki": [
+    "🏛️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "RMF24 Świat",
+     "tytuł": "Ofensywa dyplomatyczna USA. Trump odbędzie rozmowy z Putinem i Zełenskim",
+     "url": "https://www.rmf24.pl/fakty/swiat/news-ofensywa-dyplomatyczna-usa-trump-odbedzie-rozmowy-z-putinem-,nIdn,1016680"
+    },
+    {
+     "nazwa": "Polsat News Świat",
+     "tytuł": "Trump przejmuje inicjatywę. Najpierw rozmowa z Putinem",
+     "url": "https://www.polsatnews.pl/wiadomosc/2026-09-07/wyslannicy-wracaja-do-usa-trzy-rozmowy-w-planie-trumpa/"
+    },
+    {
+     "nazwa": "BBC News",
+     "tytuł": "Peace talks rich in symbolism but fundamental differences between Russia and Ukraine remain",
+     "url": "https://www.bbc.co.uk/news/articles/c980j5m8mpro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "Deutsche Welle",
+     "tytuł": "US envoys Witkoff and Kushner hold Ukraine talks after meeting Putin",
+     "url": "https://www.dw.com/en/us-envoys-witkoff-and-kushner-hold-ukraine-talks-after-meeting-putin/a-79054779?maca=en-rss-en-world-4025-rdf"
+    },
+    {
+     "nazwa": "Al Jazeera",
+     "tytuł": "‘Flamingo Revolution’ enters 100th day against Kushner-linked resort",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/9/8/flamingo-revolution-enters-100th-day-against-kushner-linked-resort?traffic_source=rss"
+    },
+    {
+     "nazwa": "NPR",
+     "tytuł": "U.S. envoys visit Kyiv for first time after meeting Putin in Moscow",
+     "url": "https://www.npr.org/2026/09/06/nx-s1-5959728/u-s-envoys-visit-kyiv-for-first-time-after-meeting-putin-in-moscow"
+    },
+    {
+     "nazwa": "NPR",
+     "tytuł": "Kushner and Witkoff visit Ukraine with hopes of restarting peace talks with Russia",
+     "url": "https://www.npr.org/2026/09/07/nx-s1-5959692/kushner-and-witkoff-visit-ukraine-with-hopes-of-restarting-peace-talks-with-russia"
+    }
+   ],
+   "liczba_źródeł": 6,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 14.414,
+    "składowe": {
+     "potwierdzenia": 9.5,
+     "ranga_źródła": 2.272,
+     "eksponowanie": 0.45,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.562,
+     "treściwość": 0.43,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "swiat",
+    "nazwa": "Świat",
+    "emoji": "🌍",
+    "opis": "polityka międzynarodowa, dyplomacja, handel globalny"
+   },
+   "nagłówek": "Odwet Trumpa na Kanadzie. Wezwał do bojkotu Bombardierów",
+   "lead": "„Koniec ze sprzedawaniem Bombardierów w Stanach Zjednoczonych! Ich produkty nie są wystarczająco dobre!” - napisał Trump na swojej platformie społecznościowej Truth Social.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-07T21:09:00+00:00",
+   "źródło": {
+    "nazwa": "RMF24 Świat",
+    "url": "https://www.rmf24.pl/fakty/swiat/news-odwet-trumpa-na-kanadzie-wezwal-do-bojkotu-bombardierow,nIdn,1016802",
+    "domena": "rmf24.pl"
+   },
+   "obraz": "https://rmf.rmffm.pl/news/attachments/47/b3/donald-trump-636x421-47b3d4a2.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Jak stwierdził, kanadyjski producent opiera swoją działalność na rynku amerykańskim i „żyje z amerykańskich nabywców, amerykańskich firm, amerykańskich lotnisk i amerykańskich usług”, podczas gdy Kanada - zdaniem Trumpa - „blokuje” dostęp amerykańskim bankom i innym firmom.",
+      "Trump ponownie zarzucił też Kanadzie, że wykluczyła z rynku amerykańskiego producenta prywatnych odrzutowców Gulfstream.",
+      "W rzeczywistości kanadyjski regulator nie dopuszcza części modeli do lotów przed przejściem przez nie pełnych testów.",
+      "Jeśli chcą naszego Rynku, muszą to budować i przestać traktować Amerykę jako świnkę skarbonkę - powiedział prezydent USA.",
+      "Wezwał przy tym Amerykanów, by kupowali amerykańskie produkty, latali na amerykańskich samolotach, pili amerykański alkohol i napoje i „żeglowali na jeziorze Ameryka”, jak Trump nazwał niedawno jezioro Ontario na granicy z Kanadą.",
+      "Trump nie ogłosił dotąd żadnych formalnych kroków przeciwko kanadyjskiej firmie.",
+      "Jego wpis pojawił się w dniu wejścia w życia kanadyjskich ceł odwetowych w wysokości 50 proc.",
+      "Cła były reakcją na wejście w życie amerykańskich ceł o analogicznej wartości.",
+      "Posiadający siedzibę w Montrealu Bombardier to czwarty największy producent samolotów na świecie, specjalizujący się w produkcji samolotów biznesowych."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "50 proc.",
+    "1.8",
+    "24",
+    "14",
+    "50 million",
+    "300"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Onet Świat",
+     "ujęcie": "\"Nie będę odpowiadać prowokacją na prowokację\" — napisała premier Quebecu Christine Frechette.",
+     "url": "https://wiadomosci.onet.pl/swiat/donald-trump-wzywa-do-bojkotu-bombardiera-jest-reakcja-z-kanady/lly103r"
+    }
+   ],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Kanadzie",
+    "Trumpa",
+    "Trump",
+    "Stanach Zjednoczonych"
+   ],
+   "emotki": [
+    "🌊"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "RMF24 Świat",
+     "tytuł": "Odwet Trumpa na Kanadzie. Wezwał do bojkotu Bombardierów",
+     "url": "https://www.rmf24.pl/fakty/swiat/news-odwet-trumpa-na-kanadzie-wezwal-do-bojkotu-bombardierow,nIdn,1016802"
+    },
+    {
+     "nazwa": "Onet Świat",
+     "tytuł": "Donald Trump wzywa do bojkotu Bombardiera. Jest reakcja z Kanady",
+     "url": "https://wiadomosci.onet.pl/swiat/donald-trump-wzywa-do-bojkotu-bombardiera-jest-reakcja-z-kanady/lly103r"
+    },
+    {
+     "nazwa": "BBC News",
+     "tytuł": "Trump threatens to stop sale of Canadian Bombardier jets in US",
+     "url": "https://www.bbc.co.uk/news/articles/c4gj8xx5010o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian",
+     "tytuł": "Legal veterans lead fightback against Trump’s ‘full-out assault on democracy’",
+     "url": "https://www.theguardian.com/us-news/2026/sep/07/trump-midterm-elections-rule-of-law-democracy"
+    }
+   ],
+   "liczba_źródeł": 4,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 11.804,
+    "składowe": {
+     "potwierdzenia": 5.7,
+     "ranga_źródła": 1.837,
+     "eksponowanie": 1.62,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.597,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "sport-pl",
+    "nazwa": "Sport w Polsce",
+    "emoji": "🏅",
+    "opis": "badminton, tenis, piłka nożna, siatkówka, lekkoatletyka i reszta"
+   },
+   "nagłówek": "66 minut. Deklasacja w hicie US Open",
+   "lead": "Hitowe starcie Jeleny Rybakiny z Naomi Osaką nie dostarczyło zbyt wielu emocji. Reprezentantka Kazachstanu potrzebowała nieco ponad godziny, by osiągnąć ćwierćfinał US Open.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-07T23:06:58+00:00",
+   "źródło": {
+    "nazwa": "Sportowe Fakty",
+    "url": "https://sportowefakty.wp.pl/tenis/1272673/66-minut-deklasacja-w-hicie-us-open",
+    "domena": "sportowefakty.wp.pl"
+   },
+   "obraz": "https://sf-administracja.wpcdn.pl/storage2/featured_original/6a9f438139ad05_88452561.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Kolejne zwycięstwo Rybakiny sprawi, że zostanie liderką rankingu WTA.",
+      "Na papierze pojedynek Jeleny Rybakiny z Naomi Osaką był jednym z najciekawszych w czwartej rundzie wielkoszlemowego US Open.",
+      "Faworytką tej rywalizacji była reprezentantka Kazachstanu, która walczy o pierwsze miejsce w światowym rankingu WTA .",
+      "Ostatecznie spotkanie to okazało się jednostronne.",
+      "ZOBACZ WIDEO: Wszystko jasne!",
+      "Znamy plany Mai Chwalińskiej Od trzeciego gema premierowej odsłony rozpoczęła się dominacja reprezentantki Kazachstanu.",
+      "W czwartym doszło do pierwszego przełamania, a w szóstym do kolejnego (5:1).",
+      "Chwilę później Rybakina, która w piątym obroniła break pointa, zamknęła partię.",
+      "Osaka miała swoje problemy już na początku II seta."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Iga Świątek przegrała z Qinwen Zheng 5:7, 3:6 w czwartej rundzie US Open, kończąc tym samym swój udział w rywalizacji.",
+      "25-latka odpadła z wielkoszlemowego turnieju o jeden etap wcześniej niż przed rokiem, więc straciła cenne punkty do rankingu.",
+      "W czwartej rundzie turnieju w Nowym Jorku 25-latka uległa mistrzyni olimpijskiej z Paryża, Qinwen Zheng, 5:7, 3:6 .",
+      "Wczesne odpadnięcie z rywalizacji ma swoje konsekwencje rankingowe - z dorobku Polki ubyło 190 punktów, ponieważ nie zdołała obronić wyniku z ubiegłego roku, gdy dotarła do ćwierćfinału.",
+      "Kazaszka wygrała z Japonką Naomi Osaką (13.) 6:1, 6:4, a jeśli w środę pokona Chinkę Qinwen Zheng, to za tydzień zostanie nową liderką rankingu tenisistek.",
+      "Wiceliderka rankingu w absolutnym hicie rozbiła Naomi Osakę 6:1, 6:4, czyniąc to w zaledwie 66 minut."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Naomi Ōsaka – japońska tenisistka, zwyciężczyni US Open 2018 i 2020 oraz Australian Open 2019 i 2021, liderka rankingu WTA od 28 stycznia do 23 czerwca i od 12 sierpnia do 8 września 2019. Została uhonorowana tytułem Barbie Shero, jako kobieta wzór dla dziewcząt."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Naomi Ōsaka",
+     "url": "https://pl.wikipedia.org/wiki/Naomi_%C5%8Csaka"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "1, 6",
+    "5, 6",
+    "108 mln",
+    "13",
+    "7, 3",
+    "25"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Polsat Sport",
+     "ujęcie": "Rozstawiona z numerem drugim Jelena Rybakina awansowała do ćwierćfinału wielkoszlemowego turnieju US Open.",
+     "url": "https://www.polsatsport.pl/wiadomosc/2026-09-07/coraz-blizej-nowej-liderki-rankingu-wta-pewny-awans/"
+    },
+    {
+     "źródło": "Onet Sport",
+     "ujęcie": "Co za mecz, co za gra Jeleny Rybakiny!",
+     "url": "https://przegladsportowy.onet.pl/tenis/us-open/66-minut-nokaut-w-hicie-us-open-rybakina-czekala-na-ten-mecz-tak-dlugo/2e2wq5l"
+    }
+   ],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Naomi Ōsaka",
+    "opis": "japońska tenisistka",
+    "tekst": "Naomi Ōsaka – japońska tenisistka, zwyciężczyni US Open 2018 i 2020 oraz Australian Open 2019 i 2021, liderka rankingu WTA od 28 stycznia do 23 czerwca i od 12 sierpnia do 8 września 2019. Została uhonorowana tytułem Barbie Shero, jako kobieta wzór dla dziewcząt.",
+    "url": "https://pl.wikipedia.org/wiki/Naomi_%C5%8Csaka",
+    "język": "pl"
+   },
+   "tagi": [
+    "Kazachstanu",
+    "Jeleny Rybakiny",
+    "Naomi Osaką",
+    "Rybakina"
+   ],
+   "emotki": [
+    "🎾"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Sportowe Fakty",
+     "tytuł": "66 minut. Deklasacja w hicie US Open",
+     "url": "https://sportowefakty.wp.pl/tenis/1272673/66-minut-deklasacja-w-hicie-us-open"
+    },
+    {
+     "nazwa": "Polsat Sport",
+     "tytuł": "Zmiany w rankingu WTA po porażce Świątek! Znamy nową pozycję Polki",
+     "url": "https://www.polsatsport.pl/iga-swiatek/2026-09-07/zmiany-w-rankingu-wta-po-porazce-swiatek-znamy-nowa-pozycje-polki/"
+    },
+    {
+     "nazwa": "Polsat Sport",
+     "tytuł": "Rybakina nową liderką rankingu WTA? Pewny awans w US Open",
+     "url": "https://www.polsatsport.pl/wiadomosc/2026-09-07/coraz-blizej-nowej-liderki-rankingu-wta-pewny-awans/"
+    },
+    {
+     "nazwa": "Onet Sport",
+     "tytuł": "66 minut, nokaut w hicie US Open. Jelena Rybakina czekała na ten mecz tak długo",
+     "url": "https://przegladsportowy.onet.pl/tenis/us-open/66-minut-nokaut-w-hicie-us-open-rybakina-czekala-na-ten-mecz-tak-dlugo/2e2wq5l"
+    },
+    {
+     "nazwa": "Polsat Sport",
+     "tytuł": "US Open: Naomi Osaka - Jelena Rybakina. Relacja live i wynik na żywo",
+     "url": "https://www.polsatsport.pl/wiadomosc/2026-09-07/us-open-naomi-osaka-jelena-rybakina-relacja-live-i-wynik-na-zywo/"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 8.565,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 1.75,
+     "eksponowanie": 0.54,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.539,
+     "treściwość": 0.386,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "sport-pl",
+    "nazwa": "Sport w Polsce",
+    "emoji": "🏅",
+    "opis": "badminton, tenis, piłka nożna, siatkówka, lekkoatletyka i reszta"
+   },
+   "nagłówek": "PKO Ekstraklasa: Wieczysta wciąż pod kreską, problemy Pogoni, zobacz tabelę",
+   "lead": "Poniedziałkowe mecze PKO Ekstraklasy zakończyły się remisami, ale w praktyce nikt nie jest z nich zadowolony. Wieczysta Kraków wciąż nie może się wydostać ze strefy spadkowej.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-07T21:13:41+00:00",
+   "źródło": {
+    "nazwa": "Sportowe Fakty",
+    "url": "https://sportowefakty.wp.pl/pilka-nozna/1271739/pko-ekstraklasa-wieczysta-wciaz-pod-kreska-problemy-pogoni-zobacz-tabele",
+    "domena": "sportowefakty.wp.pl"
+   },
+   "obraz": "https://sf-administracja.wpcdn.pl/storage2/featured_original/6a88a9c0051460_86748451.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Beniaminek zremisował w domowym meczu z KGHM Zagłębiem Lubin (1:1), a przed porażką uratował się dopiero w doliczonym czasie.",
+      "Zespół Żeljko Kopicia ma tylko 4 pkt. i znajduje się pod kreską.",
+      "Pogoń Szczecin chciałaby doskoczyć do ścisłej czołówki, jednak na razie punktuje zbyt wolno.",
+      "Na zakończenie 7. serii nie potrafiła wygrać u siebie z Wisłą Płock.",
+      "Wieczysta Kraków - KGHM Zagłębie Lubin 1:1 (0:0) 0:1 - Aleks Ławniczak 87' 1:1 - Duje Dujmović 90+1' Pogoń Szczecin - Wisła Płock 1:1 (0:0) 1:0 - Jan Biegański 52' 1:1 - Marcus Haglind-Sangre 60' ZOBACZ WIDEO: Będzie bolało."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Portowcy przystąpią do tego meczu przed własną publicznością z jasnym zamiarem narzucenia swoich warunków od pierwszej minuty i wywalczenia pewnego awansu.",
+      "Pogoń Szczecin będzie chciała wykorzystać ekstraklasową intensywność, zdominować posiadanie piłki i szybko przełamać obronę gości.",
+      "Ambitna ekipa Wieczystej Kraków przyjeżdża jednak na Pomorze Zachodnie bez presji, szukając swoich szans w zabójczych kontratakach oraz stałych fragmentach gry, w których potrafi wykorzystać indywidualną jakość swoich doświadczonych zawodników.",
+      "Mecz w Częstochowie zapowiada się niezwykle emocjonująco, obie ekipy przystępują do niego pod sporą presją z powodu słabego początku sezonu.",
+      "Raków, grając przed własną publicznością, będzie za wszelką cenę chciał przełamać niemoc i narzucić swoje tempo od pierwszej minuty, opierając się na taktycznej dyscyplinie.",
+      "Z kolei Motor Lublin przyjeżdża pod Jasną Górę również szukając przełamania i punktów, które pozwolą złapać oddech w tabeli.",
+      "Przy Roosevelta w Zabrzu czeka nas jeden z klasyków polskiej ligi, w którym Górnik podstawi twarde warunki walczącemu o najwyższe cele Lechowi Poznań."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "4 pkt",
+    "87",
+    "90",
+    "52",
+    "60",
+    "34"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Interia Sport",
+     "ujęcie": "Gospodarze, niesieni żywiołowym dopingiem własnych kibiców, będą chcieli od pierwszych minut narzucić wysoki pressing, zdominować walkę w środku pola i wykorzystać mniejszy margines błędu w defensywie rywala.",
+     "url": "https://sport.interia.pl/pilka-nozna/ekstraklasa/na-zywo-gornik-zabrze-lech-poznan-w-8-kolejce-pko-bp-ekstraklasy-rel,nzId,9141"
+    },
+    {
+     "źródło": "Polsat Sport",
+     "ujęcie": "Pogoń Szczecin zremisowała z Wisłą Płock 1:1 w drugim poniedziałkowym meczu siódmej kolejki PKO BP Ekstraklasy.",
+     "url": "https://www.polsatsport.pl/wiadomosc/2026-09-07/dwa-gole-w-szczecinie-remis-na-zakonczenie-siodmej-kolejki-pko-bp-ekstraklasy/"
+    }
+   ],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Kraków",
+    "Pogoń Szczecin Wisła Płock",
+    "Ekstraklasa Wieczysta",
+    "Marcus Haglind-Sangre"
+   ],
+   "emotki": [
+    "⚽"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Sportowe Fakty",
+     "tytuł": "PKO Ekstraklasa: Wieczysta wciąż pod kreską, problemy Pogoni, zobacz tabelę",
+     "url": "https://sportowefakty.wp.pl/pilka-nozna/1271739/pko-ekstraklasa-wieczysta-wciaz-pod-kreska-problemy-pogoni-zobacz-tabele"
+    },
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Pogoń Szczecin - Wieczysta Kraków w 8. kolejce PKO BP Ekstraklasy. Relacja na żywo",
+     "url": "https://sport.interia.pl/pilka-nozna/ekstraklasa/na-zywo-pogon-szczecin-wieczysta-krakow-w-8-kolejce-pko-bp-ekstrakla,nzId,9145"
+    },
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Raków Częstochowa - Motor Lublin w 8. kolejce PKO BP Ekstraklasy. Relacja na żywo",
+     "url": "https://sport.interia.pl/pilka-nozna/ekstraklasa/na-zywo-rakow-czestochowa-motor-lublin-w-8-kolejce-pko-bp-ekstraklas,nzId,9138"
+    },
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Górnik Zabrze - Lech Poznań w 8. kolejce PKO BP Ekstraklasy. Relacja na żywo",
+     "url": "https://sport.interia.pl/pilka-nozna/ekstraklasa/na-zywo-gornik-zabrze-lech-poznan-w-8-kolejce-pko-bp-ekstraklasy-rel,nzId,9141"
+    },
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Wisła Kraków - Jagiellonia Białystok w 8. kolejce PKO BP Ekstraklasy. Relacja na żywo",
+     "url": "https://sport.interia.pl/pilka-nozna/ekstraklasa/na-zywo-wisla-krakow-jagiellonia-bialystok-w-8-kolejce-pko-bp-ekstra,nzId,9139"
+    },
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Radomiak Radom - Piast Gliwice w 8. kolejce PKO BP Ekstraklasy. Relacja na żywo",
+     "url": "https://sport.interia.pl/pilka-nozna/ekstraklasa/na-zywo-radomiak-radom-piast-gliwice-w-8-kolejce-pko-bp-ekstraklasy,nzId,9144"
+    },
+    {
+     "nazwa": "Polsat Sport",
+     "tytuł": "Dwa gole w Szczecinie! Remis na zakończenie siódmej kolejki PKO BP Ekstraklasy",
+     "url": "https://www.polsatsport.pl/wiadomosc/2026-09-07/dwa-gole-w-szczecinie-remis-na-zakonczenie-siodmej-kolejki-pko-bp-ekstraklasy/"
+    },
+    {
+     "nazwa": "Polsat Sport",
+     "tytuł": "PKO BP Ekstraklasa: Wieczysta Kraków - Zagłębie Lubin. Relacja live i wynik na żywo",
+     "url": "https://www.polsatsport.pl/wiadomosc/2026-09-07/pko-bp-ekstraklasa-wieczysta-krakow-zaglebie-lubin-relacja-live-i-wynik-na-zywo/"
+    },
+    {
+     "nazwa": "Polsat Sport",
+     "tytuł": "PKO BP Ekstraklasa: Pogoń Szczecin - Wisła Płock. Relacja live i wynik na żywo",
+     "url": "https://www.polsatsport.pl/wiadomosc/2026-09-07/pko-bp-ekstraklasa-pogon-szczecin-wisla-plock-relacja-live-i-wynik-na-zywo/"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 8.053,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 2.388,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.515,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "sport-swiat",
+    "nazwa": "Sport na świecie",
+    "emoji": "🌐",
+    "opis": "wielkie ligi, turnieje i rekordy poza Polską"
+   },
+   "nagłówek": "Świątek odpadła z US Open. Polka zarobiła fortunę. Blisko dwa miliony",
+   "lead": "Iga Świątek na historycznej liście zarobków w żeńskim tenisie ustępuje tylko dwóm zawodniczkom. Polka z zarobkami na poziomie 47 269 084 dolarów przegrywa tylko z Aryną Sabalenką , która przekroczyła granicę 50 milionów dolarów oraz Sereną Williams .",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-07T17:49:42+00:00",
+   "źródło": {
+    "nazwa": "Interia Sport",
+    "url": "https://sport.interia.pl/iga-swiatek/news-swiatek-odpadla-z-us-open-i-tak-zarobila-fortune-to-blisko-d,nId,23540215",
+    "domena": "sport.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000N9JJUHLK3N5O2-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Amerykanka zarobiła blisko 95 milionów dolarów.",
+      "US Open wkracza w decydującą fazę.",
+      "Nagły komunikat ws. gwiazdy, ogłaszają wycofanie W tym sezonie Iga, jak na razie, nie dołożyła do portfela tak wiele, jak to miało miejsce w poprzednich sezonach.",
+      "W tym roku najwięcej wśród pań zainkasowała...",
+      "Czeszka, włączając debla, jako jedyna przekroczyła sześć milionów dolarów.",
+      "Świątek przed startem US Open plasowała się na 10. miejscu.",
+      "W Nowym Jorku na szali leżało jednak mnóstwo pieniędzy, bo pełna pula dla triumfatorki to pięć i pół miliona dolarów.",
+      "Do końcowego zwycięstwa nasza gwiazda ma jednak jeszcze spory dystans.",
+      "W czwartej rundzie Świątek mierzyła się na korcie Arthura Ashee'a z Chinką Qinwen Zheng."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "W drugiej odsłonie Chinka również okazała się lepsza, wygrywając ostatecznie 7:5, 6:3.",
+      "Świątek ze łzami w oczach szybko opuściła kort, a Zheng w pomeczowej rozmowie zdradziła, jaką taktykę obrała, by triumfować nad byłą liderką światowego rankingu.",
+      "Ostatecznie była liderka światowego rankingu kobiecego tenisa przegrała 5:7, 6:3.",
+      "Za ocenę występu sześciokrotnej mistrzyni wielkoszlemowej zabrali się eksperci, którzy zwrócili uwagę na kilka ważnych detali, które przesądziły o losie 25-latki.",
+      "Iga Świątek nie powtórzy sukcesu z 2022 roku.",
+      "Odpadnięcie Igi Świątek z wielkoszlemowego US Open to niezwykle bolesny cios, ale z mojej perspektywy ostateczny wynik schodzi dziś na dalszy plan.",
+      "Iga Świątek przegrała z Qinwen Zheng w IV rundzie US Open 2026."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "47 269 084",
+    "50 milionów",
+    "95 milionów",
+    "10",
+    "800 tysięcy",
+    "480 tysięcy"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Interia Sport",
+     "ujęcie": "Iga Świątek mecz czwartej rundy US Open z Chinką Qinwen Zheng rozpoczęła od prowadzenia 5:0 w pierwszym secie.",
+     "url": "https://sport.interia.pl/iga-swiatek/news-swiatek-ze-lzami-w-oczach-opuscila-kort-chinka-przemowila-tu,nId,23540195"
+    },
+    {
+     "źródło": "Onet Sport",
+     "ujęcie": "Obserwując nowojorski turniej, byłem całkowicie przekonany, że Polka na dobre zażegnała dawne problemy.",
+     "url": "https://przegladsportowy.onet.pl/tenis/us-open/iga-swiatek-moze-stracic-wiecej-niz-cwiercfinal-us-open-najwieksza-obawa/60xgplf"
+    },
+    {
+     "źródło": "Sportowe Fakty",
+     "ujęcie": "Porażka z Qinwen Zheng w US Open nie była jedynym powodem do niepokoju dla kibiców Igi Świątek.",
+     "url": "https://sportowefakty.wp.pl/tenis/1272679/niepokojace-sceny-z-iga-swiatek-polka-zabrala-glos-ws-zdrowia"
+    }
+   ],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Open",
+    "Iga Świątek",
+    "Chinką Qinwen Zheng",
+    "Aryną Sabalenką"
+   ],
+   "emotki": [
+    "🎾",
+    "🗺️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Świątek odpadła z US Open. Polka zarobiła fortunę. Blisko dwa miliony",
+     "url": "https://sport.interia.pl/iga-swiatek/news-swiatek-odpadla-z-us-open-i-tak-zarobila-fortune-to-blisko-d,nId,23540215"
+    },
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Świątek ze łzami w oczach opuściła kort. Chinka przemówiła tuż po triumfie",
+     "url": "https://sport.interia.pl/iga-swiatek/news-swiatek-ze-lzami-w-oczach-opuscila-kort-chinka-przemowila-tu,nId,23540195"
+    },
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Potwierdził się spadek Świątek w rankingu. To jest najmniejszy problem Igi",
+     "url": "https://sport.interia.pl/iga-swiatek/news-potwierdzil-sie-spadek-swiatek-w-rankingu-to-jest-najmniejsz,nId,23540217"
+    },
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Jednogłośny werdykt po porażce Świątek. Najgorszy rok\"",
+     "url": "https://sport.interia.pl/iga-swiatek/news-brutalnie-podsumowali-swiatek-po-porazce-na-us-open-upadek,nId,23540222"
+    },
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Świątek usłyszała pytanie z sali i... aż zaniemówiła. Katastrofa w US Open",
+     "url": "https://sport.interia.pl/iga-swiatek/news-swiatek-wyrzucona-z-us-open-kuriozalna-scena-po-meczu-polka,nId,23540284"
+    },
+    {
+     "nazwa": "Onet Sport",
+     "tytuł": "O tym meczu Igi Świątek będzie się mówić. Jeden moment martwi najbardziej",
+     "url": "https://przegladsportowy.onet.pl/tenis/us-open/iga-swiatek-moze-stracic-wiecej-niz-cwiercfinal-us-open-najwieksza-obawa/60xgplf"
+    },
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Świątek przegrała siedem gemów z rzędu. Potem zwrot i nagła prośba o pomoc",
+     "url": "https://sport.interia.pl/iga-swiatek/news-swiatek-przegrala-siedem-gemow-z-rzedu-potem-zwrot-i-nagla-p,nId,23540243"
+    },
+    {
+     "nazwa": "Onet Sport",
+     "tytuł": "Iga Świątek potrzebowała pomocy medycznej. Ujawnia, co z jej zdrowiem",
+     "url": "https://przegladsportowy.onet.pl/tenis/us-open/iga-swiatek-potrzebowala-pomocy-medycznej-ujawnia-co-z-jej-zdrowiem/5bn6233"
+    },
+    {
+     "nazwa": "Sportowe Fakty",
+     "tytuł": "Niepokojące sceny z Igą Świątek. Polka zabrała głos ws. zdrowia",
+     "url": "https://sportowefakty.wp.pl/tenis/1272679/niepokojace-sceny-z-iga-swiatek-polka-zabrala-glos-ws-zdrowia"
+    },
+    {
+     "nazwa": "Sportowe Fakty",
+     "tytuł": "Tak źle z Igą Świątek nie było od pięciu lat",
+     "url": "https://sportowefakty.wp.pl/tenis/1272672/statystyki-nie-klamia-tak-zle-z-iga-swiatek-nie-bylo-od-pieciu-lat"
+    },
+    {
+     "nazwa": "Polsat Sport",
+     "tytuł": "Świątek prowadziła już 5:0, a później stało się to. Dramat Polki, odpadła z US Open",
+     "url": "https://www.polsatsport.pl/iga-swiatek/2026-09-06/swiatek-zheng-wynik-meczu-us-open-2026-kto-wygral-mecz-swiatek-zheng/"
+    },
+    {
+     "nazwa": "Polsat Sport",
+     "tytuł": "To wielka szansa dla Świątek. Czy Polka podtrzyma zwycięską passę?",
+     "url": "https://www.polsatsport.pl/iga-swiatek/2026-09-07/to-wielka-szansa-dla-swiatek-czy-polka-podtrzyma-zwycieska-passe/"
+    },
+    {
+     "nazwa": "Polsat Sport",
+     "tytuł": "US Open: Iga Świątek - Qinwen Zheng. Relacja live i wynik na żywo",
+     "url": "https://www.polsatsport.pl/iga-swiatek/2026-09-07/us-open-iga-swiatek-qinwen-zheng-relacja-live-i-wynik-na-zywo/"
+    },
+    {
+     "nazwa": "Polsat Sport",
+     "tytuł": "Świątek przemówiła po tym, co stało się w Nowym Jorku. Tak odpowiedziała dziennikarzowi",
+     "url": "https://www.polsatsport.pl/iga-swiatek/2026-09-07/swiatek-przemowila-po-tym-co-stalo-sie-w-nowym-jorku-tak-odpowiedziala-dziennikarzowi/"
+    },
+    {
+     "nazwa": "Polsat Sport",
+     "tytuł": "US Open: Alexander Zverev - Luciano Darderi. Relacja live i wynik na żywo",
+     "url": "https://www.polsatsport.pl/wiadomosc/2026-09-07/us-open-alexander-zverev-luciano-darderi-relacja-live-i-wynik-na-zywo/"
+    },
+    {
+     "nazwa": "Polsat Sport",
+     "tytuł": "US Open: Mirra Andriejewa - Anastazja Potapowa. Relacja live i wynik na żywo",
+     "url": "https://www.polsatsport.pl/wiadomosc/2026-09-07/us-open-mirra-andriejewa-anastazja-potapowa-relacja-live-i-wynik-na-zywo-1/"
+    },
+    {
+     "nazwa": "Polsat Sport",
+     "tytuł": "Legendarny tenisista zaapelował ws. Świątek! Co za słowa",
+     "url": "https://www.polsatsport.pl/iga-swiatek/2026-09-07/legendarny-tenisista-zaapelowal-ws-swiatek-co-za-slowa/"
+    },
+    {
+     "nazwa": "Polsat Sport",
+     "tytuł": "Iga Świątek - Qinwen Zheng. Kiedy mecz US Open? O której godzinie?",
+     "url": "https://www.polsatsport.pl/iga-swiatek/2026-09-05/iga-swiatek-qinwen-zheng-kiedy-mecz-us-open-o-ktorej-godzinie/"
+    },
+    {
+     "nazwa": "BBC Sport",
+     "tytuł": "Zheng stuns Swiatek after winning another set from 5-0 down",
+     "url": "https://www.bbc.co.uk/sport/tennis/articles/cm2ml7xxg80o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian Sport",
+     "tytuł": "Zheng Qinwen erases another 5-0 deficit to stun Swiatek and reach US Open quarter-finals",
+     "url": "https://www.theguardian.com/sport/2026/sep/07/zheng-qinwen-erases-another-5-0-deficit-to-stun-swiatek-and-reach-us-open-quarter-finals"
+    },
+    {
+     "nazwa": "The Guardian Sport",
+     "tytuł": "US Open tennis 2026: Rybakina brushes aside Osaka, Zheng stuns Swiatek, and more on day nine – as it happened",
+     "url": "https://www.theguardian.com/sport/live/2026/sep/07/us-open-tennis-2026-swiatek-v-zheng-osaka-v-rybakina-and-more-on-day-nine-live"
+    },
+    {
+     "nazwa": "Sky Sports",
+     "tytuł": "Rybakina too strong for Osaka as Zheng stuns Swiatek at US Open",
+     "url": "https://www.skysports.com/tennis/news/12040/13582890/us-open-2026-qinwen-zheng-stages-epic-comeback-to-stun-iga-swiatek-and-reach-quarter-finals"
+    },
+    {
+     "nazwa": "Sky Sports",
+     "tytuł": "US Open: Rybakina closes in on world No 1 spot after dispatching Osaka",
+     "url": "https://www.skysports.com/tennis/live-blog/12040/13582595/us-open-live-scores-updates-news-and-results-from-new-york-with-naomi-osaka-iga-swiatek-coco-gauff-and-alexander-zverev-in-action"
+    }
+   ],
+   "liczba_źródeł": 7,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 19.807,
+    "składowe": {
+     "potwierdzenia": 11.4,
+     "ranga_źródła": 4.6,
+     "eksponowanie": 0.81,
+     "słowa_kluczowe": 1.4,
+     "świeżość": 0.597,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "sport-swiat",
+    "nazwa": "Sport na świecie",
+    "emoji": "🌐",
+    "opis": "wielkie ligi, turnieje i rekordy poza Polską"
+   },
+   "nagłówek": "Było 5:3 w trzecim secie. Kontuzja i łzy w meczu Andriejewa - Potapowa",
+   "lead": "W przypadku sukcesu w US Open 19-letnia Mirra Andriejewa, tegoroczna mistrzyni Szlema z Paryża, ma spore szanse na poważnie \"zamieszanie\" w czołówce rankingu. Włącznie z atakiem na... pozycję liderki rankingu.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-07T17:51:34+00:00",
+   "źródło": {
+    "nazwa": "Interia Sport",
+    "url": "https://sport.interia.pl/tenis/us-open/news-bylo-5-3-w-trzecim-secie-kontuzja-i-lzy-w-meczu-andriejewa-p,nId,23540191",
+    "domena": "sport.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000N9JJD83SNYUFK-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Druga połowa poprzedniego sezonu była bowiem w jej wykonaniu fatalna, w turniejach w Azji straciła szansę na grę w WTA Finals.",
+      "A teraz jest jej praktycznie pewna.",
+      "W US Open wygrała trzy pierwsze mecze gładko, jedynie drugi set z Nikolą Bartunkovą był zacięty.",
+      "A oprócz tego było jedno 6:0 i cztery razy 6:2.",
+      "Dziś na Louis Armstrong zmierzyła się z Anastazją Potapową - też Rosjanką, choć od n10 miesięcy reprezentującą Austrię.",
+      "Aż do momentu, gdy starsza z zawodniczek upadła na kort - momentalnie pojawiła się przy niej rywalka.",
+      "Grały czterokrotnie, Potapowa wygrała tylko ich pierwsze starcie.",
+      "A po raz ostatni mierzyły się w kwietniu w Linzu - Andriejewa wygrała wtedy w finale, to był punkt zwrotny po kilku kiepskich turniejach.",
+      "I doprowadził ją na szczyt w Paryżu."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Polscy kibice mieli nadzieję, że trzeci mecz dnia na Louis Armstrong Stadium będzie wyłaniał rywalkę dla Igi Świątek w ćwierćfinale US Open.",
+      "Wiceliderka rankingu WTA triumfowała 6:1, 6:4.",
+      "Ostatecznie Raszynianka przegrała całe spotkanie 5:7, 3:6.",
+      "W poniedziałek 21-letni Belg w czterech setach pokonał Francisco Cerundolo i awansował do ćwierćfinału.",
+      "Alexander Blockx i Francisco Cerundolo byli autorami największych sensacji III rundy US Open, eliminując odpowiednio Flavio Cobollego i Taylora Fritza .",
+      "Belg, który pokonał oznaczonego \"24\" Argentyńczyka 6:3, 4:6, 7:5, 7:5.",
+      "W trzeciej odsłonie 21-letni Blockx objął prowadzenie 3:1 z przełamaniem, lecz Cerundolo odrobił stratę."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Anastasija Siergiejewna Potapowa, ros. Анастасия Сергеевна Потапова – rosyjska tenisistka, triumfatorka Wimbledonu 2016 w grze pojedynczej dziewcząt oraz finalistka US Open 2015 i French Open 2016 w grze podwójnej dziewcząt. W 2025 roku Potapowa otrzymała obywatelstwo Austrii i odtąd reprezentuje ten kraj."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Anastasija Potapowa",
+     "url": "https://pl.wikipedia.org/wiki/Anastasija_Potapowa"
+    }
+   ],
+   "dlaczego_to_ważne": "Andriejewa wygrywała jednak te dłuższe wymiany, lepiej biegała, była w stanie dłużej utrzymywać akcje bez nadmiernego ryzyka.",
+   "liczby": [
+    "19",
+    "15",
+    "30",
+    "23",
+    "10",
+    "24"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Interia Sport",
+     "ujęcie": "To Qinwen Zheng czekała na rozstrzygnięcie spotkania Naomi Osaka - Jelena Rybakina.",
+     "url": "https://sport.interia.pl/tenis/us-open/news-deklasacja-na-starcie-meczu-osaki-z-rybakina-koniec-po-66-mi,nId,23540298"
+    },
+    {
+     "źródło": "Sportowe Fakty",
+     "ujęcie": "Alexander Blockx zachwyca w debiutanckim występie w rozgrywanym na kortach twardych wielkoszlemowym US Open.",
+     "url": "https://sportowefakty.wp.pl/tenis/1272668/czterosetowy-mecz-autorow-sensacji-21-letni-debiutant-w-cwiercfinale-us-open"
+    },
+    {
+     "źródło": "Polsat Sport",
+     "ujęcie": "Iva Jovic - Coco Gauff to spotkanie czwartej rundy wielkoszlemowego US Open.",
+     "url": "https://www.polsatsport.pl/wiadomosc/2026-09-07/us-open-iva-jovic-coco-gauff-relacja-live-i-wynik-na-zywo/"
+    }
+   ],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Anastasija Potapowa",
+    "opis": "rosyjska tenisistka",
+    "tekst": "Anastasija Siergiejewna Potapowa, ros. Анастасия Сергеевна Потапова – rosyjska tenisistka, triumfatorka Wimbledonu 2016 w grze pojedynczej dziewcząt oraz finalistka US Open 2015 i French Open 2016 w grze podwójnej dziewcząt. W 2025 roku Potapowa otrzymała obywatelstwo Austrii i odtąd reprezentuje ten kraj.",
+    "url": "https://pl.wikipedia.org/wiki/Anastasija_Potapowa",
+    "język": "pl"
+   },
+   "tagi": [
+    "Potapowa",
+    "Andriejewą",
+    "Potapową",
+    "Open"
+   ],
+   "emotki": [
+    "🎾"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Było 5:3 w trzecim secie. Kontuzja i łzy w meczu Andriejewa - Potapowa",
+     "url": "https://sport.interia.pl/tenis/us-open/news-bylo-5-3-w-trzecim-secie-kontuzja-i-lzy-w-meczu-andriejewa-p,nId,23540191"
+    },
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Deklasacja na starcie meczu Osaki z Rybakiną. Koniec już po 66 minutach",
+     "url": "https://sport.interia.pl/tenis/us-open/news-deklasacja-na-starcie-meczu-osaki-z-rybakina-koniec-po-66-mi,nId,23540298"
+    },
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Świątek z 5:0 na 5:7 w meczu z Zheng. Zaskakująca niemoc Polki na US Open",
+     "url": "https://sport.interia.pl/iga-swiatek/news-swiatek-z-5-0-na-5-7-w-meczu-z-zheng-zaskakujaca-niemoc-polk,nId,23540224"
+    },
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Bolesna klęska Igi Świątek w US Open, a to nie koniec. WTA ogłasza",
+     "url": "https://sport.interia.pl/iga-swiatek/news-bolesna-kleska-igi-swiatek-w-us-open-a-to-nie-koniec-jest-ko,nId,23540199"
+    },
+    {
+     "nazwa": "Sportowe Fakty",
+     "tytuł": "Czterosetowy mecz autorów sensacji. 21-letni debiutant w ćwierćfinale US Open",
+     "url": "https://sportowefakty.wp.pl/tenis/1272668/czterosetowy-mecz-autorow-sensacji-21-letni-debiutant-w-cwiercfinale-us-open"
+    },
+    {
+     "nazwa": "Sportowe Fakty",
+     "tytuł": "Trwa zwycięska seria Gauff. Świetny mecz z rodaczką",
+     "url": "https://sportowefakty.wp.pl/tenis/1272670/trwa-zwycieska-seria-gauff-swietny-mecz-z-rodaczka"
+    },
+    {
+     "nazwa": "Polsat Sport",
+     "tytuł": "US Open: Iva Jovic - Coco Gauff. Relacja live i wynik na żywo",
+     "url": "https://www.polsatsport.pl/wiadomosc/2026-09-07/us-open-iva-jovic-coco-gauff-relacja-live-i-wynik-na-zywo/"
+    },
+    {
+     "nazwa": "BBC Sport",
+     "tytuł": "Gauff's dominant win completes stacked US Open last eight",
+     "url": "https://www.bbc.co.uk/sport/tennis/articles/crk368k4e42o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian Sport",
+     "tytuł": "Carlos Alcaraz takes it up a level as he reaches US Open quarter-final",
+     "url": "https://www.theguardian.com/sport/2026/sep/06/aryna-sabalenka-taylor-townsend-carlos-alcaraz-tommy-paul-us-open-2026-tennis"
+    },
+    {
+     "nazwa": "The Guardian Sport",
+     "tytuł": "US Open tennis 2026: Tiafoe beats Medvedev, Alcaraz sees off Paul, Sabalenka and Noskova win on day eight – as it happened",
+     "url": "https://www.theguardian.com/sport/live/2026/sep/06/us-open-tennis-2026-aryna-sabalenka-and-marta-kostyuk-in-action-on-day-eight-live"
+    }
+   ],
+   "liczba_źródeł": 5,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 13.749,
+    "składowe": {
+     "potwierdzenia": 7.6,
+     "ranga_źródła": 2.702,
+     "eksponowanie": 0.81,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.587,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "technologia",
+    "nazwa": "Technologia i nauka",
+    "emoji": "🧪",
+    "opis": "AI, inżynieria, medycyna, biologia — co właśnie stało się możliwe"
+   },
+   "nagłówek": "Historia Europy dzieje się na naszych oczach. Prywatna rakieta dotarła na orbitę",
+   "lead": "Historia Europy dzieje się na naszych oczach. Prywatna rakieta dotarła na orbitę",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-07T08:50:00+00:00",
+   "źródło": {
+    "nazwa": "Spider's Web",
+    "url": "https://spidersweb.pl/2026/09/rakieta-spectrum-isar-aerospace.html",
+    "domena": "spidersweb.pl"
+   },
+   "obraz": null,
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Europejski sektor kosmiczny osiągnął kamień milowy, który otwiera całkowicie nowy rozdział w historii prywatnych lotów orbitalnych na Starym Kontynencie.",
+      "Niemiecki startup, Isar Aerospace, wystrzelił z sukcesem swoją dwustopniową rakietę Spectrum z norweskiego kosmodromu Andøya Spaceport, położonego za kołem podbiegunowym.",
+      "Start odbył się w minioną sobotę o godzinie 22:12 czasu polskiego, gdy niebo nad północną Norwegią spowijał powoli zmierzch.",
+      "Już po siedmiu minutach od odpalenia silników konstrukcja osiągnęła prędkość orbitalną, co uczyniło ją pierwszą w pełni komercyjną rakietą z kontynentalnej Europy, która osiągnęła orbitę.",
+      "Było to już drugie podejście do orbitalnego debiutu rakiety Spectrum, która w marcu 2025 roku uległa awarii kilkanaście sekund po starcie z powodu usterki zaworu odpowietrzającego i utraty kontroli nad trajektorią."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "22",
+    "12",
+    "675",
+    "500",
+    "28",
+    "10"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Historia Europy",
+    "Europy"
+   ],
+   "emotki": [
+    "🚀"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Spider's Web",
+     "tytuł": "Historia Europy dzieje się na naszych oczach. Prywatna rakieta dotarła na orbitę",
+     "url": "https://spidersweb.pl/2026/09/rakieta-spectrum-isar-aerospace.html"
+    },
+    {
+     "nazwa": "Antyweb",
+     "tytuł": "Pierwsza prywatna rakieta poleciała na orbitę z Europy. Spectrum pisze historię",
+     "url": "https://antyweb.pl/pierwsza-prywatna-rakieta-poleciala-na-orbite-z-europy-spectrum-pisze-historie"
+    },
+    {
+     "nazwa": "The Verge",
+     "tytuł": "Europe has its first commercial orbital rocket",
+     "url": "https://www.theverge.com/science/990906/isar-aerospace-europe-orbital-rocket-launch"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 6.525,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 1.335,
+     "eksponowanie": 0.09,
+     "słowa_kluczowe": 0.0,
+     "świeżość": 0.36,
+     "treściwość": 0.44,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "technologia",
+    "nazwa": "Technologia i nauka",
+    "emoji": "🧪",
+    "opis": "AI, inżynieria, medycyna, biologia — co właśnie stało się możliwe"
+   },
+   "nagłówek": "Tanie telefony przestają być tanie. Patrz na Samsunga Galaxy A18",
+   "lead": "Tanie telefony przestają być tanie. Patrz na Samsunga Galaxy A18",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-07T18:06:00+00:00",
+   "źródło": {
+    "nazwa": "Spider's Web",
+    "url": "https://spidersweb.pl/2026/09/samsung-galaxy-a18-specyfikacja-cena-tani-smartfon.html",
+    "domena": "spidersweb.pl"
+   },
+   "obraz": null,
+   "sekcje": [],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "10.2",
+    "16",
+    "1,000",
+    "150",
+    "9050",
+    "19,999"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Samsunga Galaxy",
+    "Tanie"
+   ],
+   "emotki": [
+    "🌌"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Spider's Web",
+     "tytuł": "Tanie telefony przestają być tanie. Patrz na Samsunga Galaxy A18",
+     "url": "https://spidersweb.pl/2026/09/samsung-galaxy-a18-specyfikacja-cena-tani-smartfon.html"
+    },
+    {
+     "nazwa": "The Verge",
+     "tytuł": "Huawei copies Samsung’s privacy display in its latest trifold",
+     "url": "https://www.theverge.com/tech/990958/huawei-mate-xt-2-trifold-launch-china-privacy-display"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 4.936,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.2,
+     "eksponowanie": 0.45,
+     "słowa_kluczowe": 0.0,
+     "świeżość": 0.476,
+     "treściwość": 0.41,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "fizyka",
+    "nazwa": "Fizyka",
+    "emoji": "⚛️",
+    "opis": "cząstki, materia, energia, kwanty — świat na najgłębszym poziomie"
+   },
+   "nagłówek": "Three quantum phases in chromium-based material hint at a spin-triplet superconductor",
+   "lead": "Superconductors are materials that conduct electricity without electrical resistance when cooled below a specific critical temperature. These materials have proved promising for the development of various technologies, including medical imaging instruments, particle accelerators, ultrasensitive detectors and quantum…",
+   "język_źródła": "en",
+   "opublikowano": "2026-09-07T11:00:01+00:00",
+   "źródło": {
+    "nazwa": "Phys.org",
+    "url": "https://phys.org/news/2026-09-quantum-phases-chromium-based-material.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/study-uncovers-three-q.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "These materials can host Majorana bound states , localized quasiparticle excitations that could be leveraged to reduce errors made by quantum computers.",
+      "In recent years, some physicists have been trying to identify materials that could exhibit what is known as spin-triplet superconductivity.",
+      "In this type of superconductivity, paired electrons have a combined spin of 1, as opposed to the spin of 0 observed in conventional superconductors.",
+      "Spin-triplet superconductors could, in principle, support multiple superconducting phases and host robust Majorana states.",
+      "This would make them particularly advantageous for the study of exotic quantum phenomena and the development of fault-tolerant quantum processors.",
+      "Researchers at Okayama University recently uncovered three superconducting phases characterized by distinct spin arrangements in the chromium-based material potassium chromium arsenide (K 2 Cr 3 As 3 ).",
+      "Their paper, published in Physical Review Letters , offers hints that this material could be a spin-triplet superconductor.",
+      "Although we previously discovered a spin-triplet state in the carrier-doped topological insulator Cu x Bi 2 Se 3 , and there are also suggestions of such states in some uranium-based compounds, several pieces needed to establish the field for applications are still missing,\" Guo-qing Zheng, senior author and professor of physics at Okayama University, told Phys.org.",
+      "\"One of them is multiple phases due to the internal degree of freedom."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "Some superconductors are topological, which means their electronic states exhibit global patterns that remain unchanged under small disturbances.",
+   "liczby": [
+    "6.2",
+    "100,000",
+    "10.1103",
+    "2606.24108"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Majorana",
+    "Zheng",
+    "Physical Review Letters",
+    "Okayama University"
+   ],
+   "emotki": [
+    "⚛️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org",
+     "tytuł": "Three quantum phases in chromium-based material hint at a spin-triplet superconductor",
+     "url": "https://phys.org/news/2026-09-quantum-phases-chromium-based-material.html"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.939,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.2,
+     "eksponowanie": 0.54,
+     "słowa_kluczowe": 1.4,
+     "świeżość": 0.388,
+     "treściwość": 0.411,
+     "język_działu": 0.0
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "fizyka",
+    "nazwa": "Fizyka",
+    "emoji": "⚛️",
+    "opis": "cząstki, materia, energia, kwanty — świat na najgłębszym poziomie"
+   },
+   "nagłówek": "Entangled particles revive a 35-year-old test of the Standard Model",
+   "lead": "Physicists at the BESIII Collaboration have breathed new life into a decades-old test of one of the Standard Model's most important ideas, using a technique that had gone almost untouched by experimenters for 35 years. In new research published in Nature , the researchers examined a small table of numbers called the…",
+   "język_źródła": "en",
+   "opublikowano": "2026-09-07T17:40:10+00:00",
+   "źródło": {
+    "nazwa": "Phys.org",
+    "url": "https://phys.org/news/2026-09-entangled-particles-revive-year-standard.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/entangled-particles-re.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "By tracking pairs of unstable particles called lambda hyperons, linked through quantum entanglement, the team produced a fresh, independent measurement that lines up with what the Standard Model predicts.",
+      "To date, the Standard Model is physicists' best working theory of the particles that make up matter and the forces that govern them.",
+      "All hadronic matter is made up of quarks, which come in six types, or \"flavors\": up, down, strange, charm, top and bottom.",
+      "According to the Standard Model, quarks can switch flavor, with the CKM matrix providing a rulebook of probabilities for how likely each switch will occur.",
+      "A core prediction of the theory is that these probabilities must sum to exactly one.",
+      "If they don't, something must be missing from the theory.",
+      "One entry in the rulebook, named V US , describes how likely a strange quark is to turn into an up quark.",
+      "For years, the best measurements of V US have come from particles called kaons, and they have shown a small but persistent mismatch with theory.",
+      "Because those measurements all rely on similar assumptions, an independent cross-check has long been needed."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "The Standard Model of particle physics is the theory describing three of the four known fundamental forces in the universe and classifying all known elementary particles. It was developed in stages throughout the latter half of the 20th century, through the work of many scientists worldwide, with the current formulation being finalized in the mid-1970s upon experimental confirmation of the existence of quarks. Since then, proof of the top quark (1995), the tau neutrino (2000), and the Higgs boson (2012) have added further credence to the Standard Model. In addition, the Standard Model has predicted with great accuracy the various properties of weak neutral currents and the W and Z bosons."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Standard Model",
+     "url": "https://en.wikipedia.org/wiki/Standard_Model"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "35",
+    "10 billion",
+    "10.1038",
+    "026",
+    "10818"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Standard Model",
+    "opis": "Theory of forces and subatomic particles",
+    "tekst": "The Standard Model of particle physics is the theory describing three of the four known fundamental forces in the universe and classifying all known elementary particles. It was developed in stages throughout the latter half of the 20th century, through the work of many scientists worldwide, with the current formulation being finalized in the mid-1970s upon experimental confirmation of the existence of quarks. Since then, proof of the top quark (1995), the tau neutrino (2000), and the Higgs boson (2012) have added further credence to the Standard Model. In addition, the Standard Model has predicted with great accuracy the various properties of weak neutral currents and the W and Z bosons.",
+    "url": "https://en.wikipedia.org/wiki/Standard_Model",
+    "język": "en"
+   },
+   "tagi": [
+    "Standard Model",
+    "Collaboration",
+    "Nature",
+    "Standard Model Physicists"
+   ],
+   "emotki": [
+    "⚛️",
+    "🔬",
+    "🛒"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org",
+     "tytuł": "Entangled particles revive a 35-year-old test of the Standard Model",
+     "url": "https://phys.org/news/2026-09-entangled-particles-revive-year-standard.html"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.454,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.2,
+     "eksponowanie": 0.81,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.471,
+     "treściwość": 0.273,
+     "język_działu": 0.0
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "astronomia",
+    "nazwa": "Astronomia",
+    "emoji": "🔭",
+    "opis": "kosmos, misje, teleskopy i to, co widać nad głową"
+   },
+   "nagłówek": "Czy nowy kosmiczny teleskop zastąpi Hubble’a? – Cel misji Nancy Grace Roman",
+   "lead": "Kosmiczny Teleskop Nancy Grace Roman (NGRST), wyniesiony na orbitę przez rakietę Falcon Heavy, obecnie zmierza do punktu L2, aby rozpocząć tam obserwacje i wykonywanie zdjęć. Urządzenie wystartowało 30 sierpnia bieżącego roku i kieruje się teraz do drugiego punktu Lagrange’a, wokół którego będzie krążyć, tak jak…",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-07T17:06:26+00:00",
+   "źródło": {
+    "nazwa": "AstroNET",
+    "url": "https://astronet.pl/astronautyka/czy-nowy-kosmiczny-teleskop-zastapi-hubblea-cel-misji-nancy-grace-roman/",
+    "domena": "astronet.pl"
+   },
+   "obraz": null,
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Punkt L2 jest oddalony od Ziemi o około 1,5 miliona kilometrów w kierunku przeciwnym do Słońca.",
+      "Umieszczenie tam teleskopów zapewnia im stabilne i chłodne środowisko, co jest korzystne dla obserwacji w podczerwieni.",
+      "Drugi punkt Lagrange’a obiega Słońce z taką samą prędkością kątową jak Ziemia, dzięki czemu jego położenie względem naszej planety pozostaje…"
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Kosmiczny Teleskop Nancy Grace Roman – teleskop kosmiczny agencji kosmicznej NASA, który został wystrzelony 30 sierpnia 2026. Został nazwany na cześć amerykańskiej astronomki Nancy Grace Roman. Teleskop ma zwierciadło takiej samej średnicy, jak Kosmiczny Teleskop Hubble’a i kamerę o stukrotnie większym polu widzenia. Jego główne cele badawcze to zrozumienie ciemnej energii i badanie planet pozasłonecznych."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Kosmiczny Teleskop Nancy Grace Roman",
+     "url": "https://pl.wikipedia.org/wiki/Kosmiczny_Teleskop_Nancy_Grace_Roman"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "30",
+    "1,5 miliona"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Kosmiczny Teleskop Nancy Grace Roman",
+    "opis": "kosmiczny teleskop podczerwony NASA",
+    "tekst": "Kosmiczny Teleskop Nancy Grace Roman – teleskop kosmiczny agencji kosmicznej NASA, który został wystrzelony 30 sierpnia 2026. Został nazwany na cześć amerykańskiej astronomki Nancy Grace Roman. Teleskop ma zwierciadło takiej samej średnicy, jak Kosmiczny Teleskop Hubble’a i kamerę o stukrotnie większym polu widzenia. Jego główne cele badawcze to zrozumienie ciemnej energii i badanie planet pozasłonecznych.",
+    "url": "https://pl.wikipedia.org/wiki/Kosmiczny_Teleskop_Nancy_Grace_Roman",
+    "język": "pl"
+   },
+   "tagi": [
+    "Lagrange’a",
+    "Nancy Grace Roman Kosmiczny Teleskop Nancy Grace Roman",
+    "Teleskop Jamesa Webba",
+    "Hubble’a Cel"
+   ],
+   "emotki": [
+    "🔭",
+    "🚀"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "AstroNET",
+     "tytuł": "Czy nowy kosmiczny teleskop zastąpi Hubble’a? – Cel misji Nancy Grace Roman",
+     "url": "https://astronet.pl/astronautyka/czy-nowy-kosmiczny-teleskop-zastapi-hubblea-cel-misji-nancy-grace-roman/"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 4.714,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 0.95,
+     "eksponowanie": 0.9,
+     "słowa_kluczowe": 1.4,
+     "świeżość": 0.464,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "astronomia",
+    "nazwa": "Astronomia",
+    "emoji": "🔭",
+    "opis": "kosmos, misje, teleskopy i to, co widać nad głową"
+   },
+   "nagłówek": "Dziesięciokątna fala wokół południowego bieguna Saturna",
+   "lead": "Północny biegun Saturna posiada unikalną cechę atmosferyczną w Układzie Słonecznym: trwałą falę heksagonalną z potężnym wirem w centrum. Do tej pory nie zaobserwowano podobnej fali w innych rejonach planety.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-06T17:55:26+00:00",
+   "źródło": {
+    "nazwa": "AstroNET",
+    "url": "https://astronet.pl/astronomia/dziesieciokatna-fala-wokol-poludniowego-bieguna-saturna/",
+    "domena": "astronet.pl"
+   },
+   "obraz": null,
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Zdjęcia z Kosmicznego Teleskopu Hubble'a (HST) uzyskane w 2025 roku ujawniły obecność dziesięciokątnej fali.",
+      "Zdjęcia z HST z 2023 i 2024 roku pokazały wierzchołki o słabszym kontraście albedo i liniowe boki dziesięciokąta, co sugeruje ewolucję zjawiska.",
+      "Fala porusza się na wschód z prędkością 2,5 metra na sekundę.",
+      "Heksagonalna fala została odnaleziona na zdjęciach z przelotów sond Voyager w latach 1980-1981.",
+      "Obserwowana dotąd przez HTS oraz sondę Cassini liczy ponad 44 lata."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "2,5",
+    "44 lat"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Kosmicznego Teleskopu Hubble'a",
+    "Układzie Słonecznym",
+    "Saturna Północny",
+    "Saturna"
+   ],
+   "emotki": [
+    "🪐"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "AstroNET",
+     "tytuł": "Dziesięciokątna fala wokół południowego bieguna Saturna",
+     "url": "https://astronet.pl/astronomia/dziesieciokatna-fala-wokol-poludniowego-bieguna-saturna/"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 4.334,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 0.95,
+     "eksponowanie": 0.81,
+     "słowa_kluczowe": 1.4,
+     "świeżość": 0.174,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "geografia",
+    "nazwa": "Geografia",
+    "emoji": "🗺️",
+    "opis": "Ziemia, klimat, oceany, wulkany, mapy i granice"
+   },
+   "nagłówek": "How Indigenous Protected Areas became a vital way to protect nature in Australia",
+   "lead": "by Sarah Legge, Samantha Murray, Stan Lui, The Conversation When you think of conservation in Australia, chances are you'll think of a national park. But there's another fast-growing way of conserving land: Indigenous Protected Areas (IPAs).",
+   "język_źródła": "en",
+   "opublikowano": "2026-09-07T23:20:01+00:00",
+   "źródło": {
+    "nazwa": "Phys.org Earth",
+    "url": "https://phys.org/news/2026-09-indigenous-areas-vital-nature-australia.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/how-indigenous-protect.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "These areas of land or sea Country are voluntarily dedicated by Traditional Owners to protect nature and cultural values and responsibilities.",
+      "Once dedicated, an IPA becomes part of Australia's National Reserve System —our network of protected areas.",
+      "To protect the area, Indigenous rangers tackle invasive species and undertake cultural burning and many other tasks.",
+      "In 2022, the Australian government signed up to an international pledge to protect 30% of lands and waters by 2030.",
+      "In July, 4.7 million hectares (11.6 million acres) of the Simpson Desert was dedicated as the newest protected area—the Pmere Atherre Antenterreme IPA.",
+      "Maintaining the success of Indigenous Protected Areas will require long-term funding, strong Indigenous governance and complementary conservation elsewhere.",
+      "While national parks are established and managed by governments, IPAs are Indigenous-led.",
+      "After deciding to establish an IPA, Traditional Owners develop a management plan and determine how Country is to be cared for, drawing on Indigenous knowledge and contemporary conservation science.",
+      "For example, an IPA can cover freehold Indigenous land, land granted under land-rights legislation, Indigenous-held leasehold or pastoral land, Crown land and marine areas."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "When Elsa Quiroz saw the spotted body of a jaguar appear on her son’s computer screen, she couldn’t believe her eyes. “I’d only seen them in books,” she said.",
+      "In late 2025, a camera captured the animal crossing a semi-abandoned path in Puerto Lara, a an Indigenous Wounaan village north of Panama’s Darien forest, close to the Pan-American Highway, an area known for its rich biodiversity.",
+      "He reels off the list: agoutis, spotted rabbits, turkeys, margays, white-headed monkeys, among others, all found within this wilderness of just 600 hectares, or less than 1,500 acres.",
+      "Cheucarama’s work is a small part of a wider project promoting nature-based economic alternatives in four communities managing a combined 18,000 hectares (about 44,500 acres) of tropical forest in eastern Panama.",
+      "In the first year, the cameras recorded 73 animal species, including 15 considered threatened and three “umbrella” species whose protection cascades down to many other species throughout the ecosystem: jaguars ( Panthera onca ), Baird’s tapirs (Tapirus bairdii) , and crested eagles (Morphnus guianensis ).",
+      "In the last 23 years, the Darién has lost 23,000 hectares (about 56,800 acres) of humid primary forest, according to data from Global Nature Watch (previously known as Global Forest Watch)."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "An Indigenous Protected Area (IPA) is a class of protected area used in Australia; each is formed by voluntary agreement with Indigenous Australians, and declared by Aboriginal Australians and Torres Strait Islander representative organisations. Each is formally recognised by the Australian Government as being part of its National Reserve System. The areas may comprise land and sea, and are managed by Indigenous groups for the conservation of biodiversity. Managing IPAs also helps to protect the cultural values of their country for future generations, and has benefits for Indigenous health, education, economic and social cohesion."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Indigenous Protected Area",
+     "url": "https://en.wikipedia.org/wiki/Indigenous_Protected_Area"
+    }
+   ],
+   "dlaczego_to_ważne": "Caring for Country means looking after plants, animals, water, fire, sacred places and cultural practices as part of an interconnected whole .",
+   "liczby": [
+    "30%",
+    "4.7 million",
+    "11.6 million",
+    "96",
+    "113 million",
+    "279 million"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Indigenous Protected Area",
+    "opis": "Area of land or sea in Australia managed by traditional owners",
+    "tekst": "An Indigenous Protected Area (IPA) is a class of protected area used in Australia; each is formed by voluntary agreement with Indigenous Australians, and declared by Aboriginal Australians and Torres Strait Islander representative organisations. Each is formally recognised by the Australian Government as being part of its National Reserve System. The areas may comprise land and sea, and are managed by Indigenous groups for the conservation of biodiversity. Managing IPAs also helps to protect the cultural values of their country for future generations, and has benefits for Indigenous health, education, economic and social cohesion.",
+    "url": "https://en.wikipedia.org/wiki/Indigenous_Protected_Area",
+    "język": "en"
+   },
+   "tagi": [
+    "Indigenous",
+    "IPAs",
+    "Country",
+    "Indigenous Protected Areas"
+   ],
+   "emotki": [],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org Earth",
+     "tytuł": "How Indigenous Protected Areas became a vital way to protect nature in Australia",
+     "url": "https://phys.org/news/2026-09-indigenous-areas-vital-nature-australia.html"
+    },
+    {
+     "nazwa": "Mongabay",
+     "tytuł": "In Panama’s Darién, Indigenous communities test a new way to fund conservation",
+     "url": "https://news.mongabay.com/2026/09/in-panamas-darien-indigenous-communities-test-a-new-way-to-fund-conservation/"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.953,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.307,
+     "eksponowanie": 1.8,
+     "słowa_kluczowe": 0.0,
+     "świeżość": 0.542,
+     "treściwość": 0.404,
+     "język_działu": 0.0
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "geografia",
+    "nazwa": "Geografia",
+    "emoji": "🗺️",
+    "opis": "Ziemia, klimat, oceany, wulkany, mapy i granice"
+   },
+   "nagłówek": "ONZ przyjęło rezolucję w sprawie przedstawiania świata na mapach",
+   "lead": "Zgromadzenie Ogólne ONZ przyjęło rezolucję promującą szersze wykorzystanie odwzorowań równopowierzchniowych, które lepiej przedstawiają rzeczywiste proporcje powierzchni państw i kontynentów. Za dokumentem opowiedziały się 164 państwa, przeciwko zagłosowały wyłącznie Stany Zjednoczone, a sześć państw wstrzymało się od…",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-07T00:00:00+00:00",
+   "źródło": {
+    "nazwa": "Geoforum",
+    "url": "https://geoforum.pl/news/37299/onz-przyjelo-rezolucje-w-sprawie-przedstawiania-swiata-na-mapach",
+    "domena": "geoforum.pl"
+   },
+   "obraz": null,
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Przyjęty dokument nosi tytuł Correct the map: rebalancing global cartographic representation and promoting equitable representation of the world s regions..."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "164"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Zgromadzenie Ogólne ONZ",
+    "Stany Zjednoczone",
+    "Correct"
+   ],
+   "emotki": [
+    "🗺️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Geoforum",
+     "tytuł": "ONZ przyjęło rezolucję w sprawie przedstawiania świata na mapach",
+     "url": "https://geoforum.pl/news/37299/onz-przyjelo-rezolucje-w-sprawie-przedstawiania-swiata-na-mapach"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.85,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.0,
+     "eksponowanie": 0.9,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.25,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "popkultura",
+    "nazwa": "Popkultura",
+    "emoji": "🎬",
+    "opis": "film, seriale, muzyka, gry i to, o czym mówi internet"
+   },
+   "nagłówek": "Gary Oldman przekonuje, że nowy James Bond został już wybrany. Za kogo trzyma kciuki aktor?",
+   "lead": "Wytwórnia Amazon MGM Studios wybrała już nowego agenta 007 ? Tak twierdzi legendarny brytyjski aktor Gary Oldman .",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-07T18:58:00+00:00",
+   "źródło": {
+    "nazwa": "Filmweb",
+    "url": "https://www.filmweb.pl/news/Gary+Oldman+przekonuje%2C+%C5%BCe+nowy+James+Bond+zosta%C5%82+ju%C5%BC+wybrany.+Aktor+trzyma+kciuki+za+Jacka+Lowdena-168479",
+    "domena": "filmweb.pl"
+   },
+   "obraz": "https://fwcdn.pl/nph/2354739/2025/65856.16.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Laureat Oscara ma nadzieję, że wybór padł na jego kolegę z planu \"<a class='internal' href='/serial/Kulawe+konie-2022-10008127'"
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Teraz oliwy do ognia dolał Gary Oldman, który zasugerował, że decyzja już zapadła, a oficjalny komunikat jest tylko kwestią czasu.",
+      "Tak twierdzi Gary Oldman, który w najnowszym wywiadzie oświadczył, że w Agenta 007 wcieli się szkocki aktor Jack Lowden.",
+      "Oldman dodał jednak, że \"trzyma kciuki\" za przygodę Lowdena w bondowskim uniwersum. \" Kto powinien zostać nowym Bondem? \" - to pytanie, które od wielu miesięcy elektryzuje miłośników kina.",
+      "Jak wiadomo, Amazon MGM Studios latem przeprowadził wstępne castingi i wyłonił kilkoro faworytów do roli Agenta 007.",
+      "W walce o rolę agenta Jej Królewskiej Mości uczestniczy również szkocki aktor Jack Lowden , najlepiej znany z serialu \"Kulawe konie\" czy \"Dunkierki\" Christophera Nolana.",
+      "36-latek już dawno wymieniany był jako czarny koń w wyścigu o angaż w nowych filmach Amazona."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "James Bond, także agent 007 – postać fikcyjna, szpieg brytyjskiej Secret Intelligence Service (MI6), bohater szeregu powieści Iana Fleminga, protagonista w wielu powieściach i opowiadaniach autorstwa Iana Fleminga. Po śmierci pierwotnego autora dalsze przygody agenta 007 opisywali Kingsley Amis, John Gardner, Raymond Benson, Sebastian Faulks, Jeffery Deaver, William Boyd i Anthony Horowitz."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: James Bond",
+     "url": "https://pl.wikipedia.org/wiki/James_Bond"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "007",
+    "10008127",
+    "36"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Onet Kultura",
+     "ujęcie": "Kto zostanie następcą Daniela Craiga?",
+     "url": "https://kultura.onet.pl/film/wiadomosci/gary-oldman-zabral-glos-wskazal-nowego-jamesa-bonda/9c7wz0y"
+    }
+   ],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "James Bond",
+    "opis": "postać fikcyjna, brytyjski szpieg",
+    "tekst": "James Bond, także agent 007 – postać fikcyjna, szpieg brytyjskiej Secret Intelligence Service (MI6), bohater szeregu powieści Iana Fleminga, protagonista w wielu powieściach i opowiadaniach autorstwa Iana Fleminga. Po śmierci pierwotnego autora dalsze przygody agenta 007 opisywali Kingsley Amis, John Gardner, Raymond Benson, Sebastian Faulks, Jeffery Deaver, William Boyd i Anthony Horowitz.",
+    "url": "https://pl.wikipedia.org/wiki/James_Bond",
+    "język": "pl"
+   },
+   "tagi": [
+    "Gary Oldman",
+    "James Bond",
+    "Studios",
+    "Oldman"
+   ],
+   "emotki": [
+    "🎭"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Filmweb",
+     "tytuł": "Gary Oldman przekonuje, że nowy James Bond został już wybrany. Za kogo trzyma kciuki aktor?",
+     "url": "https://www.filmweb.pl/news/Gary+Oldman+przekonuje%2C+%C5%BCe+nowy+James+Bond+zosta%C5%82+ju%C5%BC+wybrany.+Aktor+trzyma+kciuki+za+Jacka+Lowdena-168479"
+    },
+    {
+     "nazwa": "Onet Kultura",
+     "tytuł": "Gary Oldman zdradził nowego Jamesa Bonda? Wskazał jednego faworyta",
+     "url": "https://kultura.onet.pl/film/wiadomosci/gary-oldman-zabral-glos-wskazal-nowego-jamesa-bonda/9c7wz0y"
+    },
+    {
+     "nazwa": "Interia Film",
+     "tytuł": "To on zagra nowego Bonda? Słynny aktor zdradził tajemnicę",
+     "url": "https://film.interia.pl/wiadomosci/news-to-on-zagra-nowego-bonda-slynny-aktor-zdradzil-tajemnice,nId,23540128"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 9.301,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 1.393,
+     "eksponowanie": 1.71,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.487,
+     "treściwość": 0.361,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "popkultura",
+    "nazwa": "Popkultura",
+    "emoji": "🎬",
+    "opis": "film, seriale, muzyka, gry i to, o czym mówi internet"
+   },
+   "nagłówek": "Tajemnicze ogłoszenia legendy rocka. Co planują bracia po głośnym powrocie?",
+   "lead": "Setki fanów okrzykami i śpiewem powitały na weneckim Lido, gdzie trwa 83. festiwal filmowy, braci Liama i Noela Gallagherów. Muzycy przybyli na kinowe święto z okazji premiery filmu dokumentalnego o ich pojednaniu i powrocie ich zespołu Oasis.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-07T12:48:50+00:00",
+   "źródło": {
+    "nazwa": "Interia Muzyka",
+    "url": "https://muzyka.interia.pl/rock/news-owacyjne-przyjecie-braci-gallagherow-w-wenecji-oasis-wroci-n,nId,23540092",
+    "domena": "muzyka.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000N9HKYSH30SXAO-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Dodatkowo Brytyjczycy w mediach społecznościowych zaczęli publikować tajemnicze komunikaty, na podstawie których fani rozszyfrowali już miejsca i terminy pierwszych koncertów w 2027 r.",
+      "\"Don't look back in anger\" (Nie patrz wstecz ze złością) - to tytuł bardzo oczekiwanego w Wenecji, zaprezentowanego poza głównym konkursem dokumentu, który wyreżyserowali Dylan Southern i Will Lovelace .",
+      "Autorem scenariusza jest Steven Knight , twórca popularnego serialu \"Peaky Blinders\" .",
+      "Tytuł dokumentu o pojednaniu braci - legend rocka z Manchesteru i ich zeszłorocznej trasie koncertowej przywołuje ich słynny przebój, który rozbrzmiewał na Lido w Wenecji, gdzie najwierniejsi fani Oasis od rana przez wiele godzin czekali na przyjazd idoli.",
+      "Bracia Gallagher nie zawiedli fanów stojących za barierkami pałacu festiwalowego i rozdawali autografy, robili sobie z nimi selfie.",
+      "Niektórych nawet wyściskali.",
+      "Nie chcieli natomiast rozmawiać z dziennikarzami.",
+      "Podczas sesji zdjęciowej Liam podniósł rękę Noela w geście, którym zaczynają każdy koncert.",
+      "W ich przypadku, po latach bardzo poważnego i czasem niedającego nadziei konfliktu ma on, jak się podkreśla, szczególną wymowę, zgodnie z tytułem ich piosenki i filmu dokumentalnego."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Dla wielu internautów jest to spora niespodzianka, bo ten były lider brytyjskiej grupy od ponad czterech dekad jest skonfliktowany z Davidem Gilmourem."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Bazylika św. Marka zbudowana została w Wenecji przy placu św. Marka dla pochowania relikwii św. Marka. W 828 roku kupcy weneccy wykradli jego szczątki z Aleksandrii i przywieźli na lagunę. Pomysł pochowania ciała ewangelisty związany jest z legendą, zgodnie z którą Marek podczas podróży morskiej do Rzymu zatrzymał się na lagunie. Tu ujrzał anioła, który słowami: Pax tibi, Marce evangelista meus, ujawnił jemu miejsce pochowania. Św. Marek został obwołany patronem niezależnej Wenecji. Skrzydlaty lew, symbol św. Marka, przytrzymujący otwartą księgę z wyrytymi słowami anioła stał się herbem republiki."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Bazylika św. Marka w Wenecji",
+     "url": "https://pl.wikipedia.org/wiki/Bazylika_%C5%9Bw._Marka_w_Wenecji"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "83",
+    "16 lat",
+    "25",
+    "41",
+    "23",
+    "12"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Interia Muzyka",
+     "ujęcie": "Na profilach Pink Floyd opublikowano urodzinowe życzenia dla Rogera Watersa.",
+     "url": "https://muzyka.interia.pl/rock/news-pink-floyd-z-urodzinowymi-zyczeniami-dla-rogera-watersa-inte,nId,23540233"
+    }
+   ],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Bazylika św. Marka w Wenecji",
+    "opis": "kościół w Wenecji",
+    "tekst": "Bazylika św. Marka zbudowana została w Wenecji przy placu św. Marka dla pochowania relikwii św. Marka. W 828 roku kupcy weneccy wykradli jego szczątki z Aleksandrii i przywieźli na lagunę. Pomysł pochowania ciała ewangelisty związany jest z legendą, zgodnie z którą Marek podczas podróży morskiej do Rzymu zatrzymał się na lagunie. Tu ujrzał anioła, który słowami: Pax tibi, Marce evangelista meus, ujawnił jemu miejsce pochowania. Św. Marek został obwołany patronem niezależnej Wenecji. Skrzydlaty lew, symbol św. Marka, przytrzymujący otwartą księgę z wyrytymi słowami anioła stał się herbem republiki.",
+    "url": "https://pl.wikipedia.org/wiki/Bazylika_%C5%9Bw._Marka_w_Wenecji",
+    "język": "pl"
+   },
+   "tagi": [
+    "Oasis",
+    "Wielkiej Brytanii",
+    "Wenecji",
+    "Lido"
+   ],
+   "emotki": [
+    "🎬",
+    "🎵"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Muzyka",
+     "tytuł": "Tajemnicze ogłoszenia legendy rocka. Co planują bracia po głośnym powrocie?",
+     "url": "https://muzyka.interia.pl/rock/news-owacyjne-przyjecie-braci-gallagherow-w-wenecji-oasis-wroci-n,nId,23540092"
+    },
+    {
+     "nazwa": "Interia Muzyka",
+     "tytuł": "Życzenia dla legendy rocka wywołały burzę. \"Musiałem mrugnąć dwa razy\"",
+     "url": "https://muzyka.interia.pl/rock/news-pink-floyd-z-urodzinowymi-zyczeniami-dla-rogera-watersa-inte,nId,23540233"
+    },
+    {
+     "nazwa": "The Guardian Music",
+     "tytuł": "Oasis recordings up for auction despite band’s objections",
+     "url": "https://www.theguardian.com/music/2026/sep/07/auction-oasis-recordings-archive-concerts-rehearsals-conversations"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 7.452,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.32,
+     "eksponowanie": 2.07,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.462,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  }
+ ],
+ "braki": [],
+ "statystyki": {
+  "kanały_ok": 72,
+  "kanały_błędne": 1,
+  "znaki_tłumaczone": 0,
+  "niedziałające_kanały": [
+   {
+    "url": "https://skyandtelescope.org/feed/",
+    "powód": "HTTP 403"
+   }
+  ],
+  "działy": 18,
+  "artykuły_w_oknie": 82
+ }
+}

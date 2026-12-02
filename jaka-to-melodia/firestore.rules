@@ -1,5 +1,8 @@
 /* Reguły dostępu do Firestore dla trybu wyzwań i Turnieju Piąteczki
-   (jaka-to-melodia).
+   (jaka-to-melodia) oraz dla badmintonowego Turnieju Pana Piąteczki
+   (katalog piateczka/) i dla Siłki Piąteczki (silka-piateczki/). Wszystkie
+   dzielą jeden projekt Firebase, więc i jeden zestaw reguł; sekcje Siłki
+   i badmintona są na samym dole.
 
    Aplikacja nie ma logowania — kto ma link/QR do wyzwania albo pojedynku,
    ten może je zobaczyć i dograć. To świadomy kompromis dla gry towarzyskiej
@@ -144,6 +147,78 @@ service cloud.firestore {
       allow read: if false;
       allow create, update: if request.resource.data.keys().hasAll(['token', 'ksywka', 'urzadzenie']);
       allow delete: if false;
+    }
+
+    /* Siłka Piąteczki (katalog silka-piateczki/): token push telefonu
+       i data ostatniego treningu, żeby Cloud Function silkaPrzypomnienie
+       wiedziała, komu i kiedy przypomnieć o siłowni. Id dokumentu = token.
+       Odczyt zamknięty jak przy tokenyPush, funkcja czyta przez Admin SDK. */
+    match /silkaPrzypomnienia/{token} {
+      allow read: if false;
+      allow create, update: if request.resource.data.keys().hasOnly(['token', 'ostatniTrening', 'zaktualizowano'])
+                            && request.resource.data.token == token;
+      allow delete: if true;
+    }
+
+    /* ------------------------------------------ Turniej Pana Piąteczki
+       Badmintonowa liga wtorkowa (katalog piateczka/ w tym repozytorium)
+       korzysta z tego samego projektu Firebase, bo to kilkadziesiąt
+       dokumentów na sezon — osobny projekt byłby stratą czasu.
+
+       Tu ŚWIADOMIE odchodzimy od zasady „zapis raz i nigdy więcej”, która
+       obowiązuje wyżej. Tam chodziło o to, żeby nie dało się poprawić wyniku
+       quizu po fakcie. Tutaj poprawianie jest podstawową funkcją: ktoś wpisze
+       15:31 zamiast 15:13 i musi to naprawić, a wieczór dopisuje się na raty,
+       mecz po meczu, często z dwóch telefonów naraz. Reguła pilnuje więc
+       kształtu dokumentu, a nie jego niezmienności.
+
+       Jeden dokument na wieczór, id = data (RRRR-MM-DD), mecze jako mapa
+       w polu `mecze` — dzięki temu dwie osoby mogą wpisywać różne mecze
+       tego samego wieczoru bez nadpisywania się nawzajem.
+
+       ZAMEK (od 2026-09-15). Poprawianie w locie zostaje, ale tylko dopóki
+       wieczór jest otwarty. Po naciśnięciu „Zapisz wieczór” dokument dostaje
+       `zamkniety: true` i od tej chwili jedyny dozwolony zapis to taki, który
+       ten zamek zdejmuje i niesie prawidłowy skrót kodu administratora
+       (to samo SHA-256 co w piateczka/js/zamek.js). Po odblokowaniu
+       `zamkniety` jest już false, więc dalsze poprawki idą normalnie —
+       aż ktoś znowu zapisze wieczór.
+
+       To nie jest sejf: skrót kodu jest i tak w kodzie aplikacji, więc ktoś
+       uparty i obeznany z konsolą to obejdzie. Chodzi o to, żeby wynik nie
+       zmieniał się przypadkiem ani po cichu. */
+    match /piateczkaWieczory/{data} {
+      allow read: if true;
+
+      function ksztaltOk() {
+        return request.resource.data.keys().hasOnly(
+                 ['data', 'format', 'sklad', 'goscImie', 'goscie',
+                  'towarzyski', 'mecze', 'zamkniety', 'kod', 'zaktualizowano'])
+               && request.resource.data.data is string
+               && request.resource.data.data.size() == 10;
+      }
+
+      function zdejmujeZamek() {
+        return request.resource.data.zamkniety == false
+               && request.resource.data.kod ==
+                  '41412a63136be8612bf0f25c80c89c18bb1d2b3aa0caff9bd6f4070c736474c1';
+      }
+
+      allow create: if ksztaltOk();
+      allow update: if ksztaltOk()
+                    && (resource.data.get('zamkniety', false) == false || zdejmujeZamek());
+      allow delete: if resource.data.get('zamkniety', false) == false;
+    }
+
+    /* Wspólne ustawienia appki, na razie jeden dokument: `przydomki`.
+       Trzyma wybór noszonego przydomka per gracz, mapa id gracza -> id
+       przydomka. Każdy może to ustawiać (tak jak wyniki), pilnujemy tylko,
+       żeby nie dało się tu wrzucić czegokolwiek: dozwolone klucze to czwórka
+       graczy plus znacznik czasu, a wartości są tekstem. */
+    match /piateczkaUstawienia/{dokument} {
+      allow read: if true;
+      allow write: if request.resource.data.keys().hasOnly(
+                        ['jacek', 'tomek', 'kafaar', 'piateczka', 'zaktualizowano']);
     }
   }
 }

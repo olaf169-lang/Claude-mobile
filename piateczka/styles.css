@@ -1,0 +1,2533 @@
+/* ==========================================================================
+   Turniej Pana Piąteczki, szata graficzna.
+
+   Granat i złoto. Złoto pojawia się WYŁĄCZNIE przy zaszczytach (pierwsze
+   miejsce, MVP, Big Boss, Puchar): dzięki temu, że jest rzadkie, coś znaczy.
+   Zieleń i czerwień zostają zarezerwowane dla salda, a miedź dla trzeciego
+   miejsca na podium. Wszystkie te barwy przeszły sprawdzenie kontrastu
+   na granatowym tle.
+   ========================================================================== */
+
+:root {
+  /* ---- motyw ciemny (domyślny) ---- */
+  --tlo:            #0A1628;
+  --tlo-glebia:     #060E1C;
+  --plyta:          rgba(233, 240, 255, .045);
+  --plyta-mocna:    rgba(233, 240, 255, .085);
+  --plyta-pelna:    #101F38;
+  --kreska:         rgba(214, 228, 255, .12);
+  --kreska-mocna:   rgba(214, 228, 255, .26);
+
+  --tekst:          #EAF0F8;
+  --tekst-cichy:    #93A3BC;
+  --tekst-ledwie:   #6F819C;
+
+  --zloto:          #D9A441;
+  --zloto-jasne:    #E8C77A;
+  --zloto-mgla:     rgba(217, 164, 65, .14);
+  /* Akcent UI: monochromatyczny, związany z tekstem. Złoto zostaje TYLKO
+     przy zaszczytach (1. miejsce, MVP, Gracz Miesiąca, Puchar, seria). */
+  --akcent:         #EAF0F8;
+  --akcent-jasne:   #FFFFFF;
+  --akcent-mgla:    rgba(234, 240, 248, .10);
+  --na-akcencie:    #0A1628;
+  --srebro:         #B9C6D8;
+  --miedz:          #C4703A;
+
+  --zielen:         #3FBF8F;
+  --czerwien:       #E2685F;
+  --bursztyn:       #E3B341;
+
+  /* Barwy rodzajów gry, błękit dla debla, złoto dla singla. Wracają
+     w wyborze wieczoru, na kartach meczów i w przełącznikach tabel. */
+  --tryb-debel:     #5FB3E0;
+  --tryb-singiel:   #E3B341;
+
+  --poswiata: radial-gradient(70% 40% at 8% -6%, rgba(217, 164, 65, .13) 0%, transparent 66%),
+              radial-gradient(60% 42% at 96% 2%, rgba(47, 159, 204, .14) 0%, transparent 62%),
+              radial-gradient(90% 50% at 50% 104%, rgba(11, 42, 34, .55) 0%, transparent 70%);
+
+  --cien:           0 10px 30px -18px rgba(0, 0, 0, .95);
+  --cien-duzy:      0 26px 60px -28px rgba(0, 0, 0, .95);
+
+  --r:   18px;
+  --r-s: 12px;
+  --r-xs: 8px;
+
+  --naglowkowy: "Space Grotesk", "Outfit", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --zwykly:     "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --szerokosc:  38rem;
+}
+
+/* Motyw jasny. Wcześniej był zbyt wyprany, biel na bieli, nic się nie działo.
+   Teraz tło jest wyraźnie chłodne i barwne, karty są czystą bielą (więc same
+   się odcinają), a kreski i cienie mają realną siłę. Kontrasty sprawdzone:
+   tekst 4,5:1+ na płycie, złoto i czerwień w wersji ciemniejszej niż w nocy,
+   bo na bieli jasne złoto jest nieczytelne. */
+:root[data-motyw="jasny"] {
+  --tlo:            #E7EDF8;
+  --tlo-glebia:     #D7E0F0;
+  --plyta:          rgba(16, 38, 74, .055);
+  --plyta-mocna:    rgba(16, 38, 74, .11);
+  --plyta-pelna:    #FFFFFF;
+  --kreska:         rgba(16, 38, 74, .16);
+  --kreska-mocna:   rgba(16, 38, 74, .34);
+
+  --tekst:          #0B1B33;
+  --tekst-cichy:    #4A5D79;
+  --tekst-ledwie:   #6B7D98;
+
+  --zloto:          #8A5D12;
+  --zloto-jasne:    #A9761C;
+  --zloto-mgla:     rgba(196, 140, 33, .18);
+  --akcent:         #0B1B33;
+  --akcent-jasne:   #0B1B33;
+  --akcent-mgla:    rgba(11, 27, 51, .08);
+  --na-akcencie:    #FFFFFF;
+  --srebro:         #64748B;
+  --miedz:          #9C5322;
+
+  --zielen:         #0E7150;
+  --czerwien:       #B3332B;
+  --bursztyn:       #8A5D12;
+
+  --tryb-debel:     #1C6FA8;
+  --tryb-singiel:   #8A5D12;
+
+  --poswiata: radial-gradient(72% 42% at 6% -8%, rgba(196, 140, 33, .20) 0%, transparent 64%),
+              radial-gradient(64% 44% at 98% 0%, rgba(47, 132, 204, .22) 0%, transparent 60%),
+              radial-gradient(100% 46% at 50% 106%, rgba(16, 60, 110, .14) 0%, transparent 70%);
+
+  --cien:      0 6px 18px -10px rgba(11, 27, 51, .28);
+  --cien-duzy: 0 24px 46px -22px rgba(11, 27, 51, .34);
+}
+
+/* Karta w jasnym motywie: czysta biel bez przydymienia i odrobinę mocniejsza
+   krawędź, żeby na barwnym tle była wyraźnym prostokątem, a nie plamą. */
+:root[data-motyw="jasny"] .btn-zatwierdz { color: #fff; }
+:root[data-motyw="jasny"] .karta { background: var(--plyta-pelna); }
+:root[data-motyw="jasny"] .karta::before { opacity: .5; }
+:root[data-motyw="jasny"] .hero-nazwa { color: #0B1B33; }
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  min-height: 100svh;
+  background: var(--tlo);
+  color: var(--tekst);
+  font: 400 16px/1.55 var(--zwykly);
+  padding-bottom: calc(72px + env(safe-area-inset-bottom));
+  overflow-x: hidden;
+}
+
+.tlo-poswiata {
+  position: fixed;
+  inset: 0;
+  background: var(--poswiata);
+  pointer-events: none;
+  z-index: 0;
+}
+
+h1, h2, h3, h4 { font-family: var(--naglowkowy); font-weight: 700; margin: 0; letter-spacing: -.01em; }
+
+a { color: inherit; }
+
+/* ------------------------------------------------------------- nagłówek */
+
+.pasek {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: max(10px, env(safe-area-inset-top)) 16px 10px;
+  background: color-mix(in srgb, var(--tlo) 88%, transparent);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--kreska);
+}
+
+.znak { display: flex; align-items: center; gap: 8px; text-decoration: none; min-width: 0; }
+.znak-lotka { font-size: 20px; }
+.znak-nazwa {
+  font-family: var(--naglowkowy);
+  font-weight: 800;
+  font-size: 17px;
+  letter-spacing: -.02em;
+  background: linear-gradient(96deg, var(--zloto-jasne), var(--zloto));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.pasek-prawa { display: flex; align-items: center; gap: 6px; }
+
+.ikona {
+  display: grid;
+  place-items: center;
+  width: 38px; height: 38px;
+  border: 1px solid var(--kreska);
+  border-radius: 11px;
+  background: var(--plyta);
+  color: var(--tekst);
+  font-size: 16px;
+  text-decoration: none;
+  cursor: pointer;
+}
+.ikona:active { background: var(--plyta-mocna); }
+
+.lacze { font-size: 11px; line-height: 1; padding: 0 4px; }
+.lacze-online   { color: var(--zielen); }
+.lacze-lokalnie { color: var(--bursztyn); }
+.lacze-laczenie { color: var(--tekst-ledwie); }
+
+/* ------------------------------------------------------------ nawigacja */
+
+.dol {
+  position: fixed;
+  left: 0; right: 0; bottom: 0;
+  z-index: 20;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 2px;
+  padding: 6px 6px calc(6px + env(safe-area-inset-bottom));
+  background: color-mix(in srgb, var(--tlo-glebia) 92%, transparent);
+  backdrop-filter: blur(14px);
+  border-top: 1px solid var(--kreska);
+}
+.dol a {
+  display: grid;
+  justify-items: center;
+  gap: 2px;
+  padding: 7px 2px;
+  border-radius: 12px;
+  text-decoration: none;
+  color: var(--tekst-ledwie);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: .01em;
+}
+.dol a span { font-size: 17px; line-height: 1.1; filter: grayscale(.5) opacity(.75); }
+.dol a.aktywny {
+  color: var(--tekst);
+  font-weight: 800;
+  background: color-mix(in srgb, var(--akcent) 15%, transparent);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--akcent) 28%, transparent);
+}
+.dol a.aktywny span { filter: none; }
+
+/* ----------------------------------------------------------------- main */
+
+main {
+  position: relative;
+  z-index: 1;
+  width: min(100%, var(--szerokosc));
+  margin: 0 auto;
+  padding: 18px 16px 28px;
+  display: grid;
+  gap: 14px;
+}
+
+.ekran-naglowek h1 { font-size: 27px; }
+.podtytul { margin: 3px 0 0; color: var(--tekst-cichy); font-size: 13.5px; }
+
+/* ----------------------------------------------------------------- karty */
+
+.karta {
+  position: relative;
+  background:
+    linear-gradient(180deg, rgba(233, 240, 255, .035), transparent 46%),
+    var(--plyta-pelna);
+  border: 1px solid var(--kreska);
+  border-radius: var(--r);
+  padding: 16px;
+  box-shadow: var(--cien);
+}
+/* Cienka złota kreska u góry karty, dodaje głębi bez krzykliwości. */
+.karta::before {
+  content: '';
+  position: absolute;
+  inset: 0 14px auto;
+  height: 1px;
+  border-radius: 1px;
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--akcent) 22%, transparent), transparent);
+}
+
+.karta-tytul {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  margin: 0 0 12px;
+}
+.karta-tytul-rzad { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.karta-tytul-rzad .karta-tytul { margin-bottom: 12px; }
+.naglowek-nota { font-size: 12px; font-weight: 500; margin-left: auto; }
+.naglowek-link {
+  margin-left: auto;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--akcent);
+  text-decoration: none;
+  border-bottom: 1px dotted currentColor;
+}
+
+.wskazowka { margin: 10px 0 0; color: var(--tekst-cichy); font-size: 13px; line-height: 1.5; }
+.pusto { margin: 4px 0; color: var(--tekst-cichy); font-size: 14px; }
+.cichy { color: var(--tekst-cichy); font-weight: 500; }
+.pomoc-nota {
+  margin: 12px 0 0;
+  padding: 9px 12px;
+  border-left: 2px solid var(--akcent);
+  background: var(--akcent-mgla);
+  border-radius: 0 var(--r-xs) var(--r-xs) 0;
+  font-size: 13px;
+  color: var(--tekst-cichy);
+}
+
+/* ------------------------------------------------------------ dymek ⓘ */
+
+/* Ma być widoczne, że to się klika: złota obwódka, złoty tekst, wyraźny
+   obszar dotyku. To jedyny element w aplikacji o takim wyglądzie. */
+.dymek {
+  flex: none;
+  width: 19px; height: 19px;
+  display: inline-grid;
+  place-items: center;
+  border: 1.5px solid color-mix(in srgb, var(--akcent) 62%, transparent);
+  border-radius: 50%;
+  background: var(--akcent-mgla);
+  color: var(--akcent-jasne);
+  font: 700 11px/1 var(--naglowkowy);
+  font-style: italic;
+  cursor: pointer;
+  padding: 0;
+  position: relative;
+  vertical-align: middle;
+}
+.dymek::after { content: ''; position: absolute; inset: -9px; }
+.dymek:active { background: color-mix(in srgb, var(--akcent) 30%, transparent); }
+.chip .dymek { border-color: currentColor; color: inherit; background: transparent; }
+
+/* ------------------------------------------------------------ przyciski */
+
+.btn {
+  appearance: none;
+  border: 1px solid var(--kreska-mocna);
+  background: var(--plyta);
+  color: var(--tekst);
+  font: 600 14.5px/1 var(--zwykly);
+  padding: 12px 16px;
+  border-radius: var(--r-s);
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 44px;
+}
+.btn:active { transform: translateY(1px); }
+.btn-glowny {
+  background: var(--akcent);
+  border-color: transparent;
+  color: var(--na-akcencie);
+  font-weight: 700;
+}
+.btn-obrys { background: transparent; border-color: var(--kreska-mocna); }
+.btn-groza { background: transparent; border-color: color-mix(in srgb, var(--czerwien) 55%, transparent); color: var(--czerwien); }
+.btn-zatwierdz {
+  background: linear-gradient(96deg, color-mix(in srgb, var(--zielen) 82%, white), var(--zielen));
+  border-color: transparent;
+  color: #06231A;
+  font-weight: 700;
+  box-shadow: 0 2px 10px color-mix(in srgb, var(--zielen) 30%, transparent);
+}
+.btn-maly { min-height: 34px; padding: 7px 12px; font-size: 13px; border-radius: 10px; }
+.szeroki { width: 100%; }
+.btn:disabled { opacity: .45; cursor: not-allowed; }
+.btn-ikona {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: var(--tekst-ledwie);
+  font-size: 15px;
+  padding: 8px;
+  cursor: pointer;
+  border-radius: 9px;
+}
+.btn-ikona:active { background: var(--plyta-mocna); }
+
+/* ---------------------------------------------------------------- chipy */
+
+.chipy { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip {
+  appearance: none;
+  border: 1px solid var(--kreska-mocna);
+  background: var(--plyta);
+  color: var(--tekst-cichy);
+  font: 600 13.5px/1 var(--zwykly);
+  padding: 10px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 40px;
+}
+/* Zaznaczony chip jest PEŁNY (odwrócone kolory) i ma ptaszek. Wcześniej był
+   tylko delikatną mgiełką akcentu, a po przejściu na monochromatyczny akcent
+   różnica między wybranym a niewybranym zniknęła w obu motywach: nie było
+   widać, który format meczu (2×15, 1×21...) jest ustawiony ani kto jest
+   w składzie (zgłoszone 2026-11-29). Kolor tła i ptaszek, nie sam odcień. */
+.chip.wybrany {
+  background: var(--akcent);
+  border-color: var(--akcent);
+  border-style: solid;
+  color: var(--na-akcencie);
+  font-weight: 700;
+  box-shadow: 0 1px 4px color-mix(in srgb, var(--akcent) 30%, transparent);
+}
+.chip.chip-gracz.wybrany {
+  /* Ludzie (skład, „Kim jesteś?”, sędzia) są zieleni, jak lewa strona w
+     „Dograj mecz”, a ustawienia (format, zakres) atramentowe. Użytkownik chciał
+     skład tak samo kolorowy jak w „Dograj mecz”, nie czarny (2026-11-29). */
+  background: var(--zielen);
+  border-color: var(--zielen);
+}
+.chip.wybrany::before {
+  content: "✓";
+  font-weight: 800;
+  margin-right: -1px;
+}
+.chip-gosc { border-style: dashed; }
+.chipy-zakres { margin: -2px 0 0; }
+
+/* ------------------------------------------------------------ formularze */
+
+.pola-obok { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+@media (max-width: 380px) { .pola-obok { grid-template-columns: 1fr; } }
+
+.pole { display: grid; gap: 5px; }
+.pole > span { font-size: 12px; font-weight: 600; color: var(--tekst-cichy); letter-spacing: .01em; }
+.pole input, .pole select {
+  width: 100%;
+  border: 1px solid var(--kreska-mocna);
+  background: var(--plyta);
+  color: var(--tekst);
+  font: 500 15px/1 var(--zwykly);
+  padding: 12px;
+  border-radius: var(--r-s);
+  min-height: 46px;
+}
+.pole input:focus-visible, .pole select:focus-visible, .set:focus-visible,
+.btn:focus-visible, .chip:focus-visible, .dymek:focus-visible, .wiersz:focus-visible {
+  outline: 2px solid var(--akcent);
+  outline-offset: 2px;
+}
+
+.przelacznik { display: flex; align-items: center; gap: 10px; margin-top: 12px; font-size: 13.5px; color: var(--tekst-cichy); }
+.przelacznik input { width: 20px; height: 20px; accent-color: var(--akcent); flex: none; }
+
+/* ----------------------------------------------------------------- mecze */
+
+.karta-skladu .skladzik { display: flex; flex-wrap: wrap; gap: 6px; }
+.tag {
+  font-size: 12.5px;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: var(--plyta-mocna);
+  color: var(--tekst-cichy);
+}
+
+.karta-mecz { border-left: 3px solid var(--kreska); }
+/* Rozegrany mecz dostaje PEŁNY kolor swojego trybu. Wcześniej nadpisywało go
+   złoto i przez wyższą specyficzność każdy rozegrany debel miał złoty pasek
+   zamiast błękitnego (wykryte 2026-11-28). */
+.mecz-prawa { display: flex; align-items: center; gap: 4px; }
+/* Plakietka „+3 zwycięzcom” w stopce meczu, złota, bo to jednak nagroda. */
+.bonus-znacznik {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--zloto-jasne);
+  background: var(--zloto-mgla);
+  border: 1px solid color-mix(in srgb, var(--zloto) 34%, transparent);
+  padding: 3px 8px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.mecz-strona {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 7px 0;
+}
+.mecz-para { display: flex; align-items: center; gap: 5px; font-weight: 600; font-size: 14.5px; min-width: 0; flex-wrap: wrap; }
+.mecz-para i { color: var(--tekst-ledwie); font-style: normal; font-weight: 400; }
+.mecz-sety { display: flex; gap: 6px; flex: none; }
+
+.set {
+  width: 54px;
+  height: 52px;
+  text-align: center;
+  border: 1.5px solid var(--kreska-mocna);
+  background: var(--plyta-mocna);
+  color: var(--tekst);
+  font: 700 21px/1 var(--naglowkowy);
+  border-radius: var(--r-s);
+  -moz-appearance: textfield;
+  transition: border-color .12s ease, background .12s ease;
+}
+.set:focus { border-color: var(--akcent); background: var(--akcent-mgla); }
+.set::-webkit-outer-spin-button, .set::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+
+.mecz-stopka {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 8px;
+  padding-top: 10px;
+  border-top: 1px solid var(--kreska);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--tekst-cichy);
+}
+
+.saldo.plus, .plus  { color: var(--zielen); }
+.saldo.minus, .minus { color: var(--czerwien); }
+.saldo.zero, .zero  { color: var(--tekst-ledwie); }
+.ostrzezenie { color: var(--bursztyn); }
+
+/* ------------------------------------------------------ podsumowanie dnia */
+
+.lista-salda { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.lista-salda li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 2px 10px;
+  align-items: center;
+  padding: 9px 10px;
+  border-radius: var(--r-s);
+}
+.lista-salda li.mvp { background: var(--zloto-mgla); }
+.lista-imie { grid-area: 1 / 1; font-weight: 600; font-size: 14.5px; }
+.lista-detal { grid-area: 2 / 1; font-size: 12px; color: var(--tekst-ledwie); }
+.lista-saldo { grid-area: 1 / 2 / span 2 / 3; align-self: center; font: 800 19px/1 var(--naglowkowy); }
+
+.plakietka-mvp {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+  padding: 12px;
+  border: 1px solid color-mix(in srgb, var(--zloto) 40%, transparent);
+  border-radius: var(--r-s);
+  background: var(--zloto-mgla);
+}
+.plakietka-etykieta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  color: var(--zloto);
+}
+.plakietka-mvp strong { font-family: var(--naglowkowy); font-size: 16px; }
+.plakietka-mvp .saldo { margin-left: auto; font-weight: 700; }
+
+.karta-groza { border-color: color-mix(in srgb, var(--czerwien) 22%, var(--kreska)); }
+
+/* ---------------------------------------------------------------- tabela */
+
+.tabela { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; counter-reset: poz; }
+.wiersz {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 10px;
+  border-radius: var(--r-s);
+  background: var(--plyta);
+  cursor: pointer;
+}
+.tabela-skrot .wiersz, .tabela-elo .wiersz { cursor: default; }
+.wiersz.to-ja { box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--akcent) 45%, transparent); }
+.miejsce {
+  flex: none;
+  width: 24px; height: 24px;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  font: 800 12.5px/1 var(--naglowkowy);
+  background: var(--plyta-mocna);
+  color: var(--tekst-cichy);
+}
+.podium-1 .miejsce { background: var(--zloto); color: #17120A; }
+.podium-2 .miejsce { background: var(--srebro); color: #10203A; }
+.podium-3 .miejsce { background: var(--miedz); color: #1B0E06; }
+.wiersz-glowna { display: grid; gap: 2px; min-width: 0; flex: 1; }
+.wiersz-imie { font-weight: 700; font-size: 15px; }
+.wiersz-detal { font-size: 11.5px; color: var(--tekst-ledwie); }
+.wiersz-saldo { font: 800 18px/1 var(--naglowkowy); flex: none; min-width: 46px; text-align: right; }
+.wiersz-zmiana { font-size: 12px; font-weight: 600; flex: none; }
+.kropka-serii { width: 9px; height: 9px; border-radius: 50%; flex: none; }
+
+.iskra { flex: none; overflow: visible; }
+.iskra-zero { stroke: var(--kreska); stroke-width: 1; stroke-dasharray: 2 3; }
+
+.statystyki {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-bottom: 4px;
+}
+.statystyki > div {
+  background: var(--plyta);
+  border-radius: var(--r-s);
+  padding: 10px 8px;
+  text-align: center;
+}
+.statystyki span { display: block; font: 800 17px/1.2 var(--naglowkowy); }
+.statystyki em { font-size: 10.5px; font-style: normal; color: var(--tekst-ledwie); }
+
+.lista-prosta { list-style: none; margin: 6px 0 0; padding: 0; display: grid; gap: 3px; }
+.lista-prosta li {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 10px;
+  background: var(--plyta);
+  border-radius: var(--r-xs);
+  font-size: 14px;
+}
+
+/* --------------------------------------------------------------- wykresy */
+
+.legenda { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 10px; font-size: 12px; color: var(--tekst-cichy); }
+.legenda span { display: inline-flex; align-items: center; gap: 6px; }
+.legenda i, .dymek-wykresu i { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+
+.wykres-otoczka { position: relative; }
+.wykres { display: block; overflow: visible; }
+.os-linia { stroke: var(--kreska); stroke-width: 1; }
+.os-opis { fill: var(--tekst-ledwie); font: 500 9.5px var(--zwykly); }
+.krzyzyk { stroke: var(--kreska-mocna); stroke-width: 1; stroke-dasharray: 3 3; display: none; }
+.krzyzyk.widoczny { display: block; }
+
+.dymek-wykresu[hidden] { display: none; }
+.dymek-wykresu {
+  position: absolute;
+  top: 0; right: 0;
+  display: grid;
+  gap: 2px;
+  padding: 8px 10px;
+  background: var(--tlo-glebia);
+  border: 1px solid var(--kreska);
+  border-radius: var(--r-xs);
+  font-size: 11.5px;
+  pointer-events: none;
+  box-shadow: var(--cien);
+}
+.dymek-wykresu span { display: flex; align-items: center; gap: 6px; }
+.dymek-wykresu b { font-family: var(--naglowkowy); font-size: 11px; color: var(--tekst-cichy); }
+
+.lista-formy { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.lista-formy li {
+  display: grid;
+  gap: 6px;
+  padding: 11px 12px;
+  background: var(--plyta);
+  border-radius: var(--r-s);
+}
+.forma-pary { display: flex; align-items: baseline; gap: 6px; font-size: 13.5px; font-weight: 600; }
+.forma-pary > span { flex: 1; }
+.forma-pary > span:last-child { text-align: right; }
+.forma-pary i { flex: none; font-style: normal; color: var(--tekst-ledwie); font-weight: 400; }
+
+/* Belka szans: lewa część to pierwsza para, reszta druga. Sam obrazek -
+   żadnej propozycji wyrównania, bo takich w tym turnieju nie dajemy. */
+.forma-belka {
+  display: block;
+  height: 5px;
+  border-radius: 999px;
+  background: var(--kreska-mocna);
+  overflow: hidden;
+}
+.forma-belka-a { display: block; height: 100%; background: var(--srebro); border-radius: 999px; }
+
+.forma-wynik { display: flex; align-items: baseline; gap: 8px; font-size: 13px; color: var(--tekst-cichy); }
+.forma-wynik b { font-family: var(--naglowkowy); font-size: 14px; color: var(--tekst); }
+.forma-wynik b:last-child { margin-left: auto; }
+.forma-wynik em { font-style: normal; font-size: 11px; color: var(--tekst-ledwie); }
+.forma-wynik em.rowno { color: var(--akcent); font-weight: 600; }
+
+/* ----------------------------------------------------------------- godła */
+
+/* Godła malowane metalicznym gradientem (stroke = url z <defs> w każdym svg),
+   kolor wg poziomu; wypełnienie i obrys idą z atrybutów inline, więc CSS ich
+   nie nadpisuje. Oprawa Gracza Miesiąca dokłada koronę i złotą poświatę. */
+.godlo { display: block; margin-inline: auto; overflow: visible; }
+
+/* Metale odznak. Każdy poziom ustawia sobie parę zmiennych, a gradient w SVG
+   czyta je przez var(): dlatego motyw jasny (niżej) może mieć własny, znacznie
+   ciemniejszy komplet. Poprzednio kolory siedziały na sztywno w JS i górny stop
+   srebra (#EDF3FB) miał na białej karcie kontrast 1,12:1: odznaka była biała
+   na białym i po prostu jej nie było widać. */
+.godlo-braz   { --metal-1: #F0A868; --metal-2: #9C5223; color: var(--metal-1); }
+.godlo-srebro { --metal-1: #EDF3FB; --metal-2: #8496AC; color: var(--metal-1); }
+.godlo-zloto  { --metal-1: #FBE38F; --metal-2: #C68A24; color: var(--metal-1); }
+.godlo-puste  { --metal-1: #7D8DA6; --metal-2: #3B4A63; color: var(--metal-1); }
+
+:root[data-motyw="jasny"] .godlo-braz   { --metal-1: #C4702E; --metal-2: #7A3D12; }
+:root[data-motyw="jasny"] .godlo-srebro { --metal-1: #7A90AD; --metal-2: #3E4F66; }
+:root[data-motyw="jasny"] .godlo-zloto  { --metal-1: #C08A1E; --metal-2: #7A5210; }
+:root[data-motyw="jasny"] .godlo-puste  { --metal-1: #8C9BB0; --metal-2: #4A5A72; }
+
+/* Gracz Miesiąca: poświata w kolorze WŁASNEGO poziomu, żadnego czwartego
+   metalu, o co była wyraźna prośba. */
+.godlo-reign { filter: drop-shadow(0 0 5px color-mix(in srgb, var(--metal-1) 70%, transparent)); }
+.godlo-korona { fill: color-mix(in srgb, var(--metal-1) 30%, transparent); }
+.mini-godlo { flex: none; display: block; }
+
+.karta-boss { border-color: color-mix(in srgb, var(--zloto) 32%, transparent); }
+.boss-tresc { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 8px; }
+.boss-godlo { flex: none; }
+.boss-opis { display: grid; gap: 3px; justify-items: center; min-width: 0; }
+.boss-imie { font-family: var(--naglowkowy); font-size: 21px; }
+.boss-przydomek { font-family: var(--naglowkowy); font-size: 15px; color: var(--zloto-jasne); font-weight: 700; }
+.boss-haslo { font-size: 13px; color: var(--tekst-cichy); font-style: italic; }
+.boss-okres { font-size: 12px; color: var(--tekst-ledwie); }
+.boss-opis .btn { margin-top: 9px; justify-self: center; }
+.boss-nota { margin: 12px 0 0; font-size: 12.5px; color: var(--tekst-cichy); text-align: center; }
+
+.karta-boss-mini, .karta-mvp-mini { display: flex; align-items: center; gap: 12px; }
+.karta-boss-mini .boss-opis strong, .karta-mvp-mini .boss-opis strong { font-family: var(--naglowkowy); font-size: 16px; }
+
+.lista-mvp, .lista-bossow { list-style: none; margin: 0; padding: 0; display: grid; gap: 3px; }
+.lista-mvp li, .lista-bossow li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 10px;
+  background: var(--plyta);
+  border-radius: var(--r-s);
+  font-size: 13.5px;
+}
+/* Lista przydomków jednego gracza: wszystko, co ma trafione, noszony wyżej. */
+.moje-przydomki { list-style: none; margin: 0 0 12px; padding: 0; display: grid; gap: 6px; }
+.moje-przydomki li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  background: var(--plyta);
+  border-radius: var(--r-s);
+  border: 1px solid transparent;
+}
+.moje-przydomki li.noszony { border: 2px solid var(--akcent); background: color-mix(in srgb, var(--akcent) 10%, var(--plyta-pelna)); }
+.moje-tresc { flex: 1; display: grid; gap: 2px; }
+.moje-tresc b { font-size: 14px; }
+.moje-tresc em { font-style: normal; font-size: 12px; color: var(--tekst-ledwie); line-height: 1.35; }
+.moje-znacznik {
+  flex: none;
+  align-self: flex-start;
+  font: 700 10.5px/1 var(--naglowkowy);
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: var(--akcent);
+  background: var(--akcent-mgla);
+  padding: 4px 7px;
+  border-radius: 999px;
+}
+
+/* Lista wybieralna: każdy wiersz to przycisk „noszę ten”. */
+.wybor-info { margin: 0 0 8px; font-size: 13px; color: var(--tekst-cichy); }
+.moje-wybor li { padding: 0; background: none; border: 0; }
+.moje-wybor li > button,
+.moje-przydomki li > .moje-statyczny {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  text-align: left;
+  padding: 8px 10px;
+  background: var(--plyta);
+  border: 1px solid transparent;
+  border-radius: var(--r-s);
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.moje-wybor li > button:hover { background: var(--plyta-pelna); }
+.moje-wybor li.noszony > button {
+  border: 2px solid var(--akcent);
+  padding: 7px 9px;
+  background: color-mix(in srgb, var(--akcent) 10%, var(--plyta-pelna));
+}
+.moje-tag {
+  flex: none;
+  align-self: flex-start;
+  font: 700 10px/1 var(--naglowkowy);
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: var(--tekst-ledwie);
+  background: var(--plyta-pelna);
+  padding: 4px 7px;
+  border-radius: 999px;
+}
+
+.mvp-data { color: var(--tekst-ledwie); font-size: 12px; flex: none; width: 54px; }
+.mvp-kto { font-weight: 600; flex: 1; }
+.mvp-saldo { font: 700 14px/1 var(--naglowkowy); }
+.boss-wiersz { flex: 1; display: grid; }
+.boss-wiersz em { font-style: normal; font-size: 11.5px; color: var(--tekst-ledwie); }
+
+.karta-puchar { border-color: color-mix(in srgb, var(--zloto) 26%, transparent); background:
+  linear-gradient(160deg, var(--zloto-mgla), transparent 60%), var(--plyta-pelna); }
+.karta-puchar p { margin: 0 0 8px; font-size: 14px; }
+
+.katalog { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+@media (max-width: 400px) { .katalog { grid-template-columns: repeat(2, 1fr); } }
+.katalog-kafel {
+  appearance: none;
+  border: 1px solid var(--kreska);
+  background: var(--plyta);
+  border-radius: var(--r-s);
+  padding: 12px 8px;
+  display: grid;
+  justify-items: center;
+  gap: 3px;
+  cursor: pointer;
+  color: var(--tekst);
+}
+.katalog-kafel:active { background: var(--plyta-mocna); }
+.katalog-kafel b { font-family: var(--naglowkowy); font-size: 13px; }
+.katalog-kafel em { font-style: normal; font-size: 10.5px; color: var(--tekst-ledwie); text-align: center; line-height: 1.35; }
+
+/* ------------------------------------------------------------- kalendarz */
+
+.kalendarz { list-style: none; margin: 0; padding: 0; display: grid; gap: 3px; }
+.kalendarz button {
+  width: 100%;
+  appearance: none;
+  border: 0;
+  background: var(--plyta);
+  color: var(--tekst);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 12px;
+  border-radius: var(--r-s);
+  cursor: pointer;
+  text-align: left;
+  font: inherit;
+  border-left: 3px solid transparent;
+}
+.kalendarz button:disabled { cursor: default; opacity: .55; }
+.termin-data { font-weight: 700; font-size: 14px; flex: none; width: 92px; }
+.termin-opis { flex: 1; font-size: 12.5px; color: var(--tekst-cichy); }
+.termin-znak { color: var(--tekst-ledwie); font-size: 13px; }
+.termin-rozegrany button { border-left-color: var(--akcent); }
+.termin-rozegrany .termin-znak { color: var(--akcent); }
+.termin-dzis button { border-left-color: var(--zielen); background: var(--plyta-mocna); }
+.termin-dzis .termin-znak { color: var(--zielen); }
+.termin-zaczety button { border-left-color: var(--bursztyn); }
+.termin-towarzyski button { border-left-color: var(--srebro); }
+.termin-przepadl .termin-data, .termin-wolne .termin-data { color: var(--tekst-ledwie); font-weight: 600; }
+
+/* ---------------------------------------------------------------- zasady */
+
+.spis {
+  display: flex;
+  gap: 7px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+  scrollbar-width: none;
+}
+.spis::-webkit-scrollbar { display: none; }
+.spis a {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 13px;
+  border-radius: 999px;
+  background: var(--plyta);
+  border: 1px solid var(--kreska);
+  font-size: 12.5px;
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--tekst-cichy);
+}
+
+.sekcja-tytul { font-size: 17px; gap: 8px; }
+.sekcja-wstep { margin: -4px 0 14px; color: var(--tekst-cichy); font-size: 13.5px; }
+.haslo { padding: 14px 0; border-top: 1px solid var(--kreska); }
+.haslo:first-of-type { border-top: 0; padding-top: 0; }
+.haslo h3 { font-size: 14.5px; margin-bottom: 6px; color: var(--akcent-jasne); }
+.haslo p { margin: 0 0 8px; font-size: 14px; line-height: 1.6; }
+.haslo p:last-child { margin-bottom: 0; }
+.haslo b { font-weight: 700; }
+
+.karta-sciaga { background: linear-gradient(160deg, var(--akcent-mgla), transparent 55%), var(--plyta-pelna); }
+.sciaga { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+.sciaga th, .sciaga td { text-align: left; padding: 9px 0; border-top: 1px solid var(--kreska); vertical-align: top; }
+.sciaga tr:first-child th, .sciaga tr:first-child td { border-top: 0; }
+.sciaga th { width: 38%; color: var(--tekst-cichy); font-weight: 600; padding-right: 10px; }
+
+.lista-przydomkow { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.lista-przydomkow li { display: flex; gap: 12px; align-items: flex-start; }
+.lista-przydomkow b { font-family: var(--naglowkowy); font-size: 14.5px; }
+.lista-przydomkow em { font-style: italic; color: var(--tekst-cichy); font-size: 13px; }
+.lista-przydomkow p { margin: 4px 0 0; font-size: 13px; color: var(--tekst-cichy); line-height: 1.55; }
+
+.stopka-zasady { text-align: center; color: var(--tekst-ledwie); font-size: 12.5px; padding: 4px 12px 0; }
+
+/* ------------------------------------------------------------------ hero */
+
+.hero { padding: 10px 2px 4px; }
+.hero-nad {
+  margin: 0;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--akcent);
+}
+.hero-nazwa {
+  margin: 8px 0 0;
+  font-size: clamp(34px, 12vw, 48px);
+  line-height: 1.0;
+  font-weight: 700;
+  letter-spacing: -.02em;
+}
+.hero-pod { margin: 12px 0 0; color: var(--tekst); font-size: 15px; line-height: 1.5; max-width: 34ch; opacity: .92; }
+.hero-akcje { display: flex; gap: 9px; margin-top: 16px; flex-wrap: wrap; }
+.hero-termin { margin: 12px 0 0; font-size: 13px; color: var(--tekst-cichy); }
+
+/* Zwinięty nagłówek: od drugiego uruchomienia zostaje jedna linijka. */
+.hero-pasek {
+  margin: 4px 2px 12px;
+  font-size: 12.5px;
+  color: var(--tekst-cichy);
+  letter-spacing: .01em;
+}
+.hero-pasek b { color: var(--tekst); font-family: var(--naglowkowy); font-weight: 700; }
+
+/* „Co teraz”: pierwsza karta Startu, mówi, co się dzieje i co kliknąć. */
+.karta-teraz { padding-top: 16px; }
+.teraz-nad {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0 0 6px;
+  font: 700 11px/1 var(--naglowkowy);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--tekst-cichy);
+}
+.teraz-tytul { font-size: 24px; line-height: 1.15; margin: 0 0 6px; }
+.teraz-detal { margin: 0 0 14px; font-size: 13.5px; line-height: 1.5; color: var(--tekst-cichy); }
+/* Na żywo: zielona ramka i pulsująca kropka. Zielony, bo w tej apce znaczy
+   „dzieje się / zaliczone”, a złoto jest zarezerwowane dla zaszczytów. */
+.karta-teraz-zywa { border-color: color-mix(in srgb, var(--zielen) 45%, transparent); }
+.karta-teraz-zywa .teraz-nad { color: var(--zielen); }
+.teraz-kropka {
+  width: 8px; height: 8px; border-radius: 50%;
+  background: var(--zielen);
+  box-shadow: 0 0 0 0 color-mix(in srgb, var(--zielen) 60%, transparent);
+  animation: puls-teraz 1.8s ease-out infinite;
+}
+@keyframes puls-teraz {
+  0%   { box-shadow: 0 0 0 0 color-mix(in srgb, var(--zielen) 55%, transparent); }
+  70%  { box-shadow: 0 0 0 8px transparent; }
+  100% { box-shadow: 0 0 0 0 transparent; }
+}
+@media (prefers-reduced-motion: reduce) { .teraz-kropka { animation: none; } }
+
+.kafelki { display: grid; grid-template-columns: repeat(2, 1fr); gap: 9px; }
+.kafel {
+  display: grid;
+  gap: 2px;
+  padding: 14px;
+  background: var(--plyta-pelna);
+  border: 1px solid var(--kreska);
+  border-radius: var(--r);
+  text-decoration: none;
+  box-shadow: var(--cien);
+}
+.kafel-ikona { font-size: 20px; }
+.kafel b { font-family: var(--naglowkowy); font-size: 14.5px; margin-top: 4px; }
+.kafel em { font-style: normal; font-size: 11.5px; color: var(--tekst-ledwie); }
+.kafelki .kafel:last-child:nth-child(odd) { grid-column: 1 / -1; }
+
+/* Wyniki gracza w obu trybach naraz, mała tabelka w arkuszu szczegółów. */
+.staty-tryby { width: 100%; border-collapse: collapse; margin: 4px 0 4px; font-size: 13.5px; }
+.staty-tryby th, .staty-tryby td { padding: 7px 8px; text-align: center; }
+.staty-tryby thead th { font: 600 11px/1 var(--naglowkowy); text-transform: uppercase;
+  letter-spacing: .04em; color: var(--tekst-ledwie); }
+.staty-tryby tbody th { text-align: left; font-weight: 700; }
+.staty-tryby tbody tr { border-top: 1px solid var(--kreska); }
+.staty-tryby td b { font-weight: 700; }
+
+/* Statystyki meczu: po kafelku na gracza, w środku cztery liczby w rzędzie. */
+.staty-lista { display: grid; gap: 8px; }
+.staty-gracz {
+  padding: 10px 12px;
+  background: var(--plyta);
+  border-radius: var(--r-s);
+  display: grid;
+  gap: 6px;
+}
+.staty-gracz > b { font-size: 14.5px; }
+.staty-rzad { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.staty-poz { display: grid; justify-items: center; gap: 2px; text-align: center; }
+.staty-poz em { font-style: normal; font-size: 10.5px; color: var(--tekst-ledwie); }
+.staty-poz b { font: 700 17px/1 var(--naglowkowy); }
+.staty-detal { font-size: 11.5px; color: var(--tekst-ledwie); }
+.staty-set { display: flex; gap: 10px; align-items: baseline; padding: 5px 2px; font-size: 13px; }
+.staty-set-nr { flex: none; font-weight: 700; color: var(--tekst-cichy); }
+.staty-set-tresc { flex: 1; color: var(--tekst-ledwie); }
+.chipy-set { align-items: center; }
+.chipy-etykieta { font-size: 12px; color: var(--tekst-ledwie); margin-right: 2px; }
+
+/* Sędziowanie na żywo: gdy słucha, karta ma czerwone obramowanie i pulsuje,
+   żeby było widać z odległości ręki, że mikrofon jest otwarty. */
+.nazywo-rzad { display: flex; align-items: center; gap: 12px; }
+.nazywo-opis { flex: 1; display: grid; gap: 2px; }
+.nazywo-opis b { font-size: 15px; }
+.nazywo-opis em { font-style: normal; font-size: 12.5px; color: var(--tekst-cichy); line-height: 1.35; }
+.nazywo-rzad .btn { flex: none; }
+.karta-nazywo.sluchamy { border-color: var(--czerwien); }
+.karta-nazywo.sluchamy .nazywo-opis b { color: var(--czerwien); animation: puls-mikrofon 1.6s ease-in-out infinite; }
+@keyframes puls-mikrofon { 0%, 100% { opacity: 1; } 50% { opacity: .45; } }
+@media (prefers-reduced-motion: reduce) {
+  .karta-nazywo.sluchamy .nazywo-opis b { animation: none; }
+}
+
+/* Podsumowanie sezonu: dwa kafle mistrzów obok siebie. */
+.mistrzowie { display: grid; grid-template-columns: repeat(2, 1fr); gap: 9px; margin-bottom: 4px; }
+.mistrz-kafel {
+  display: grid;
+  justify-items: center;
+  gap: 3px;
+  padding: 14px 10px;
+  background: var(--plyta);
+  border: 1px solid var(--kreska);
+  border-radius: var(--r-s);
+  text-align: center;
+}
+.mistrz-tryb {
+  font: 700 10.5px/1 var(--naglowkowy);
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--tekst-ledwie);
+  margin-bottom: 4px;
+}
+.mistrz-imie { font-size: 15px; }
+.mistrz-ksywka { font-style: italic; font-size: 12.5px; color: var(--zloto); }
+.karta-sezon-wejscie { display: flex; align-items: center; gap: 12px; }
+.karta-sezon-wejscie .btn { flex: none; }
+.sezon-wejscie-tresc { flex: 1; display: grid; gap: 3px; min-width: 0; }
+.sezon-tytul { margin-bottom: 2px; }
+
+/* Pasek cofania wpisu: celowo w złotej ramce, bo dotyczy wpisywania wyników
+   i ma się odcinać od kart meczów, nad którymi stoi. */
+.pasek-cofnij {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 9px;
+  padding: 10px 12px;
+  background: var(--akcent-mgla);
+  border: 1px solid var(--akcent);
+  border-radius: var(--r-s);
+}
+.pasek-cofnij-opis { flex: 1; display: grid; gap: 2px; min-width: 0; }
+.pasek-cofnij-opis b { font-size: 12px; letter-spacing: .03em; text-transform: uppercase; color: var(--akcent); }
+.pasek-cofnij-opis em {
+  font-style: normal;
+  font-size: 12.5px;
+  color: var(--tekst-cichy);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.pasek-cofnij .btn { flex: none; }
+
+/* Ile meczów gracie: licznik z dużą liczbą pośrodku. */
+.ile-stepper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin: 6px 0 10px;
+}
+.ile-krok {
+  width: 46px;
+  height: 46px;
+  flex: none;
+  border-radius: 50%;
+  border: 1px solid var(--kreska);
+  background: var(--plyta);
+  color: inherit;
+  font: 700 22px/1 var(--naglowkowy);
+  cursor: pointer;
+}
+.ile-krok:disabled { opacity: .35; cursor: default; }
+.ile-liczba { display: grid; justify-items: center; min-width: 88px; }
+.ile-liczba span { font: 700 34px/1 var(--naglowkowy); color: var(--akcent); }
+.ile-liczba em { font-style: normal; font-size: 12px; color: var(--tekst-ledwie); }
+.sklad-ok { color: var(--zielen); font-weight: 600; }
+
+/* Wybór meczu do sędziowania, gdy wchodzi się z kafelka na Starcie. */
+.wybor-meczu { display: grid; gap: 6px; }
+.wybor-meczu button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  text-align: left;
+  padding: 10px;
+  background: var(--plyta);
+  border: 1px solid transparent;
+  border-radius: var(--r-s);
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.wybor-meczu button:hover { background: var(--plyta-pelna); }
+.wybor-mecz-nr {
+  flex: none;
+  width: 26px;
+  height: 26px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--plyta-pelna);
+  font: 700 12px/1 var(--naglowkowy);
+  color: var(--tekst-cichy);
+}
+.wybor-mecz-kto { flex: 1; font-size: 13.5px; }
+.wybor-mecz-kto em { font-style: normal; color: var(--tekst-ledwie); margin: 0 3px; }
+.wybor-mecz-ile { flex: none; font-size: 11.5px; color: var(--tekst-ledwie); }
+
+/* ---------------------------------------------------------------- arkusz */
+
+.arkusz-tlo {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  background: rgba(3, 8, 18, .62);
+  backdrop-filter: blur(3px);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity .2s ease;
+}
+.arkusz-tlo.widoczny { opacity: 1; }
+.arkusz {
+  width: min(100%, var(--szerokosc));
+  max-height: 86svh;
+  overflow-y: auto;
+  background: var(--plyta-pelna);
+  border: 1px solid var(--kreska);
+  border-bottom: 0;
+  border-radius: 22px 22px 0 0;
+  padding: 10px 18px calc(18px + env(safe-area-inset-bottom));
+  box-shadow: var(--cien-duzy);
+  transform: translateY(14px);
+  transition: transform .22s cubic-bezier(.2, .8, .3, 1);
+}
+.arkusz-tlo.widoczny .arkusz { transform: none; }
+.arkusz-uchwyt {
+  width: 38px; height: 4px;
+  background: var(--kreska-mocna);
+  border-radius: 99px;
+  margin: 0 auto 12px;
+}
+.arkusz-tytul { font-size: 18px; margin-bottom: 10px; }
+.arkusz-tresc p { margin: 0 0 10px; font-size: 14.5px; line-height: 1.6; }
+.arkusz-tresc h4 { font-size: 13px; margin: 14px 0 0; color: var(--tekst-cichy); }
+.arkusz-godlo { display: flex; justify-content: center; margin: 4px 0 10px; }
+.arkusz-haslo { text-align: center; font-style: italic; color: var(--akcent-jasne); }
+.arkusz-stopka { display: flex; gap: 9px; margin-top: 16px; }
+.arkusz-stopka .btn { flex: 1; }
+.arkusz-stopka.dwa .btn { flex: 1; }
+
+/* ----------------------------------------------------------------- toast */
+
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: calc(84px + env(safe-area-inset-bottom));
+  transform: translate(-50%, 12px);
+  z-index: 50;
+  max-width: min(92vw, 24rem);
+  padding: 11px 16px;
+  background: var(--tlo-glebia);
+  border: 1px solid var(--kreska-mocna);
+  border-radius: 999px;
+  font-size: 13px;
+  text-align: center;
+  box-shadow: var(--cien-duzy);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .22s ease, transform .22s ease;
+}
+.toast.widoczny { opacity: 1; transform: translate(-50%, 0); }
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}
+
+
+/* ---- drobne podpowiedzi pod polem ---- */
+.pole-hint { font-size: 11px; color: var(--tekst-ledwie); margin-top: 1px; }
+
+/* ---- plakietka „na żywo" przy Big Bossie ---- */
+.plakietka-live {
+  margin-left: auto;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--zielen);
+  background: color-mix(in srgb, var(--zielen) 15%, transparent);
+  border: 1px solid color-mix(in srgb, var(--zielen) 40%, transparent);
+  padding: 3px 8px;
+  border-radius: 999px;
+}
+
+/* ---- pusty wykres ELO (przed pierwszym wtorkiem) ---- */
+.pusty-wykres {
+  display: grid;
+  justify-items: center;
+  text-align: center;
+  gap: 6px;
+  padding: 20px 10px 8px;
+}
+.pusty-wykres-ikona { font-size: 30px; opacity: .8; }
+.pusty-wykres p { margin: 0; font-size: 14px; max-width: 34ch; line-height: 1.5; }
+
+/* ---- rekordy sezonu ---- */
+.rekordy { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.rekordy li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 12px;
+  background: var(--plyta);
+  border-radius: var(--r-s);
+}
+.rekord-ikona { font-size: 20px; flex: none; }
+.rekord-tresc { display: grid; gap: 2px; min-width: 0; }
+.rekord-tresc b { font-family: var(--naglowkowy); font-size: 13.5px; }
+.rekord-tresc em { font-style: normal; font-size: 12px; color: var(--tekst-cichy); line-height: 1.4; }
+
+/* ============================ Zasady: esencja + accordion ============= */
+
+/* Karta „W 20 sekund” to jedyna rzecz, którą trzeba przeczytać, więc nie
+   może wyglądać jak każda inna biała karta. Ten sam boks (tło + złoty pasek
+   z lewej) dostają wyróżnione hasła w rozwijanych sekcjach, żeby w całej
+   instrukcji „ważne” miało jeden, rozpoznawalny wygląd. */
+.karta-esencja {
+  background: color-mix(in srgb, var(--akcent) 11%, var(--plyta-pelna));
+  border-color: color-mix(in srgb, var(--akcent) 42%, transparent);
+  border-left: 4px solid var(--akcent);
+}
+.karta-esencja::before { display: none; }
+.karta-esencja .karta-tytul { color: var(--akcent); }
+.esencja {
+  list-style: none;
+  margin: 6px 0 0;
+  padding: 0;
+  counter-reset: e;
+  display: grid;
+  gap: 11px;
+}
+.esencja li {
+  counter-increment: e;
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.esencja li > span { flex: 1; min-width: 0; }
+.esencja li::before {
+  content: counter(e);
+  flex: none;
+  width: 24px;
+  height: 24px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: linear-gradient(150deg, var(--akcent-jasne), var(--akcent));
+  color: var(--na-akcencie);
+  font: 800 13px/1 var(--naglowkowy);
+  margin-top: 1px;
+}
+.esencja-nota {
+  margin: 13px 0 0;
+  padding-top: 12px;
+  border-top: 1px solid var(--kreska);
+  font-size: 13px;
+  color: var(--tekst-cichy);
+  line-height: 1.55;
+}
+.dymek-przyklad {
+  display: inline-grid;
+  place-items: center;
+  width: 17px; height: 17px;
+  border: 1.5px solid color-mix(in srgb, var(--akcent) 62%, transparent);
+  border-radius: 50%;
+  background: var(--akcent-mgla);
+  color: var(--akcent-jasne);
+  font: italic 700 10px/1 var(--naglowkowy);
+  vertical-align: middle;
+}
+
+.zasady-drogowskaz {
+  margin: 4px 2px -4px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--tekst-ledwie);
+}
+
+/* Zwijane sekcje, ekran to lista tematów, nie ściana tekstu. */
+details.akord { padding: 0; overflow: hidden; }
+.akord-glowa {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 16px;
+  -webkit-tap-highlight-color: transparent;
+}
+.akord-glowa::-webkit-details-marker { display: none; }
+.akord-godlo {
+  flex: none;
+  width: 38px; height: 38px;
+  display: grid;
+  place-items: center;
+  font-size: 20px;
+  background: var(--plyta-mocna);
+  border-radius: 11px;
+}
+.akord-tytul { display: grid; gap: 2px; min-width: 0; flex: 1; }
+.akord-tytul b { font-family: var(--naglowkowy); font-size: 15px; }
+.akord-tytul em { font-style: normal; font-size: 12px; color: var(--tekst-cichy); line-height: 1.4; }
+.akord-chevron {
+  flex: none;
+  font-family: var(--naglowkowy);
+  font-size: 24px;
+  line-height: 1;
+  color: var(--tekst-ledwie);
+  transition: transform .18s ease, color .18s ease;
+}
+details.akord[open] .akord-chevron { transform: rotate(90deg); color: var(--akcent); }
+details.akord[open] .akord-glowa { border-bottom: 1px solid var(--kreska); }
+.akord-tresc { padding: 4px 16px 8px; }
+.akord-tresc .haslo:first-of-type { padding-top: 12px; border-top: 0; }
+.akord-tresc .lista-przydomkow { margin-top: 12px; }
+
+/* ============================ Podsumowanie / laurka ================== */
+.karta-laurka { background: linear-gradient(170deg, var(--zloto-mgla), transparent 55%), var(--plyta-pelna); }
+.laurka-mvp {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  margin-bottom: 12px;
+  border: 1px solid color-mix(in srgb, var(--zloto) 40%, transparent);
+  border-radius: var(--r-s);
+  background: var(--zloto-mgla);
+}
+.laurka-mvp strong { font-family: var(--naglowkowy); font-size: 17px; }
+.laurka-mvp .saldo { margin-left: auto; font: 800 18px/1 var(--naglowkowy); }
+
+.laurka-tabela { list-style: none; margin: 0; padding: 0; display: grid; gap: 3px; }
+.laurka-tabela li {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 9px 10px;
+  border-radius: var(--r-s);
+  background: var(--plyta);
+}
+.laurka-tabela li.mvp { background: var(--zloto-mgla); }
+.laurka-miejsce {
+  flex: none;
+  width: 22px; height: 22px;
+  display: grid; place-items: center;
+  border-radius: 7px;
+  background: var(--plyta-mocna);
+  font: 800 12px/1 var(--naglowkowy);
+  color: var(--tekst-cichy);
+}
+.laurka-tabela li:first-child .laurka-miejsce { background: var(--zloto); color: #17120A; }
+.laurka-kto { flex: 1; min-width: 0; display: grid; gap: 1px; font-weight: 700; font-size: 14.5px; }
+.laurka-detal { font-style: normal; font-weight: 500; font-size: 11.5px; color: var(--tekst-ledwie); }
+
+.laurka-mecze { margin-top: 12px; display: grid; gap: 5px; }
+.laurka-mecz {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border-radius: var(--r-xs);
+  background: var(--plyta);
+  font-size: 12.5px;
+  color: var(--tekst-cichy);
+}
+.laurka-mecz > span { min-width: 0; }
+.laurka-mecz > span:last-child { text-align: right; }
+.laurka-mecz .wygrany { color: var(--tekst); font-weight: 700; }
+.laurka-mecz b { font-family: var(--naglowkowy); font-size: 13.5px; color: var(--tekst); }
+
+.laurka-boss { margin: 14px 0 0; text-align: center; font-size: 13.5px; color: var(--tekst-cichy); }
+.laurka-boss b { color: var(--zloto-jasne); }
+
+.kafelki-dol { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; margin-top: 10px; }
+
+/* Żartobliwy poziom formy przy ksywce w ELO */
+.poziom-formy {
+  display: inline-block;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--tekst-ledwie);
+  margin-top: 1px;
+}
+
+
+/* ---- Przydomki drużyny: emblemat na górze, tekst pod nim ---- */
+.druzyna { display: grid; grid-template-columns: repeat(2, 1fr); gap: 9px; }
+.druzyna-kafel {
+  appearance: none;
+  border: 1px solid var(--kreska);
+  background: var(--plyta);
+  border-radius: var(--r-s);
+  padding: 12px 8px 11px;
+  display: grid;
+  justify-items: center;
+  gap: 3px;
+  cursor: pointer;
+  color: var(--tekst);
+}
+.druzyna-kafel:active { background: var(--plyta-mocna); }
+.druzyna-kafel b { font-family: var(--naglowkowy); font-size: 15px; margin-top: 3px; }
+.druzyna-kafel em { font-style: normal; font-size: 12.5px; color: var(--tekst-cichy); }
+.druzyna-krol {
+  border-color: color-mix(in srgb, var(--zloto) 45%, transparent);
+  background: linear-gradient(180deg, var(--zloto-mgla), transparent 70%), var(--plyta);
+}
+.druzyna-krol em { color: var(--zloto-jasne); font-weight: 600; }
+.druzyna-krol-tag {
+  font-size: 10px; font-weight: 800; letter-spacing: .04em;
+  color: var(--zloto); text-transform: uppercase; margin-top: 2px;
+}
+
+/* ---- Katalog: nagłówki poziomów ---- */
+.katalog-grupa {
+  font-size: 13px;
+  color: var(--tekst-cichy);
+  margin: 16px 0 8px;
+  font-family: var(--naglowkowy);
+}
+.katalog-grupa:first-of-type { margin-top: 10px; }
+
+/* ---- Przydomek w szczegółach gracza: emblemat, pod nim tekst ---- */
+.szczegoly-przydomek {
+  display: grid;
+  justify-items: center;
+  gap: 2px;
+  margin-bottom: 14px;
+}
+.szczegoly-przydomek b { font-family: var(--naglowkowy); font-size: 16px; }
+.szczegoly-przydomek em { font-style: normal; font-size: 11px; color: var(--tekst-ledwie);
+  text-transform: uppercase; letter-spacing: .05em; }
+
+.arkusz-poziom { text-align: center; font-size: 12px; color: var(--tekst-cichy); margin: -4px 0 8px; }
+
+/* ==========================================================================
+   Przebudowa 2026-09-15: zwycięstwa zamiast salda, singiel obok debla,
+   elastyczny format i zamek na zapisany wieczór.
+   ========================================================================== */
+
+/* ---------------------------------------- przełącznik Debel / Singiel */
+
+.przelacznik-trybu {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 0 12px;
+  padding: 4px;
+  background: var(--plyta);
+  border: 1px solid var(--kreska);
+  border-radius: 14px;
+}
+.tryb-przycisk {
+  flex: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 42px;
+  padding: 8px 10px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--tekst-cichy);
+  font: 700 15px/1 var(--naglowkowy);
+  cursor: pointer;
+  transition: background .16s, color .16s;
+}
+.tryb-przycisk span { font-size: 15px; }
+.tryb-przycisk.wybrany {
+  background: var(--plyta-pelna);
+  color: var(--tekst);
+  box-shadow: inset 0 0 0 1.6px color-mix(in srgb, currentColor 50%, transparent), var(--cien);
+}
+.przelacznik-trybu .dymek { flex: 0 0 auto; margin-right: 4px; }
+
+/* ------------------------------------------------ liczby zwycięstw */
+
+.wiersz-wygrane,
+.lista-wygrane {
+  display: flex;
+  align-items: baseline;
+  gap: 3px;
+  justify-self: end;
+}
+.wiersz-wygrane b,
+.lista-wygrane b {
+  font: 800 20px/1 var(--naglowkowy);
+  font-variant-numeric: tabular-nums;
+  color: var(--tekst);
+}
+.wiersz-wygrane em,
+.lista-wygrane em {
+  font: 700 11px/1 var(--zwykly);
+  font-style: normal;
+  letter-spacing: .06em;
+  color: var(--tekst-ledwie);
+}
+.podium-1 .wiersz-wygrane b { color: var(--zloto); }
+
+.seria-znak {
+  margin-left: 7px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: var(--zloto-mgla);
+  color: var(--zloto);
+  font: 800 11px/1.4 var(--zwykly);
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
+.mvp-liczba {
+  font: 800 15px/1 var(--naglowkowy);
+  color: var(--zloto);
+  font-variant-numeric: tabular-nums;
+}
+
+.lista-kryteriow {
+  margin: 4px 0 10px;
+  padding-left: 1.25em;
+  color: var(--tekst-cichy);
+  font-size: 14px;
+}
+.lista-kryteriow li { margin: 4px 0; }
+.lista-kryteriow b { color: var(--tekst); }
+
+/* ------------------------------------------------- lista wyniku dnia */
+
+.lista-wynikow { list-style: none; margin: 0; padding: 0; }
+.lista-wynikow li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-areas: "imie wygrane" "detal wygrane";
+  align-items: center;
+  gap: 2px 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--kreska);
+}
+.lista-wynikow li:last-child { border-bottom: 0; }
+.lista-wynikow .lista-imie { grid-area: imie; font-weight: 700; }
+.lista-wynikow .lista-detal {
+  grid-area: detal;
+  font-size: 12.5px;
+  color: var(--tekst-ledwie);
+  font-variant-numeric: tabular-nums;
+}
+.lista-wynikow .lista-wygrane { grid-area: wygrane; }
+.lista-wynikow li.mvp .lista-imie { color: var(--zloto); }
+
+/* ------------------------------------------------------ format meczu */
+
+.format-wybor { margin-top: 12px; }
+.pole-etykieta {
+  display: block;
+  margin-bottom: 7px;
+  font: 700 12px/1 var(--zwykly);
+  letter-spacing: .05em;
+  text-transform: uppercase;
+  color: var(--tekst-ledwie);
+}
+.chip-wlasny, .chip-dopisz { border-style: dashed; }
+.chipy-format { margin-top: 4px; }
+
+.btn-format {
+  min-height: 32px;
+  padding: 5px 10px;
+  border: 1px solid var(--kreska-mocna);
+  border-radius: 9px;
+  background: var(--plyta);
+  color: var(--tekst-cichy);
+  font: 700 12.5px/1 var(--zwykly);
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+}
+.btn-format:active { background: var(--plyta-mocna); }
+.btn-format:disabled { opacity: .45; cursor: not-allowed; }
+
+.znacznik-trybu {
+  margin-left: 7px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font: 700 11px/1.5 var(--zwykly);
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  vertical-align: middle;
+  border: 1px solid var(--kreska-mocna);
+  color: var(--tekst-cichy);
+}
+.znacznik-singiel {
+  border-color: color-mix(in srgb, var(--tryb-singiel) 45%, transparent);
+  color: var(--tryb-singiel);
+  background: color-mix(in srgb, var(--tryb-singiel) 14%, transparent);
+}
+
+/* --------------------------------------------------- karta meczu */
+
+.mecz-strona.wygrala .mecz-para { color: var(--tekst); font-weight: 800; }
+.mecz-ptaszek {
+  margin-left: 6px;
+  color: var(--zielen);
+  font-size: 14px;
+}
+.mecz-stopka .punkciki {
+  color: var(--tekst-ledwie);
+  font-variant-numeric: tabular-nums;
+}
+.znak-ok { color: var(--zielen); font-weight: 700; }
+.znak-toku { color: var(--tekst-ledwie); }
+
+/* „Dograj mecz”: wybrany zawodnik jest PEŁNY w kolorze swojej strony,
+   lewa zieleń, prawa akcent, z plakietką L/P. Wcześniej był tylko obrys,
+   a plakietka miała tło `currentColor` przy kolorze tła karty, więc znikała
+   i prawa strona wyglądała jak niezaznaczona (zgłoszone 2026-11-29).
+   `--na-akcencie` daje czytelny tekst na zieleni w obu motywach. */
+.chip .chip-strona {
+  display: inline-grid;
+  place-items: center;
+  width: 18px; height: 18px;
+  margin-right: 6px;
+  border-radius: 5px;
+  background: var(--na-akcencie);
+  font: 800 10.5px/1 var(--zwykly);
+  font-style: normal;
+}
+.chip.strona-a, .chip.strona-b { color: var(--na-akcencie); font-weight: 700;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, .18); }
+.chip.strona-a { background: var(--zielen); border-color: var(--zielen); }
+.chip.strona-b { background: var(--akcent); border-color: var(--akcent); }
+.chip.strona-a .chip-strona { color: var(--zielen); }
+.chip.strona-b .chip-strona { color: var(--akcent); }
+.podglad-strony { display: block; margin-top: 2px; }
+
+/* ---------------------------------------------------------- zamek */
+
+.pasek-zamka {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+  padding: 12px 14px;
+  border: 1px solid color-mix(in srgb, var(--akcent) 40%, transparent);
+  border-radius: var(--r-s);
+  background: var(--akcent-mgla);
+}
+.pasek-zamka-ikona { font-size: 20px; }
+.pasek-zamka b { display: block; color: var(--akcent); }
+.pasek-zamka span { font-size: 13px; color: var(--tekst-cichy); }
+
+.karta-zapis .btn-glowny { margin-top: 4px; }
+.karta-zapis.zapisany { border-color: color-mix(in srgb, var(--akcent) 32%, transparent); }
+.ostrzezenie-tekst { color: var(--bursztyn); }
+
+.termin-zamkniety .termin-znak { opacity: .9; }
+
+/* -------------------------------------------------------- przydomki */
+
+.godlo-puste { opacity: .55; }
+.druzyna-pusty { opacity: .8; }
+.druzyna-pusty em { font-style: italic; color: var(--tekst-ledwie); }
+
+.przydomek-poziom {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  font: 700 10.5px/1.6 var(--zwykly);
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  border: 1px solid currentColor;
+}
+.poziom-braz   { color: var(--miedz); }
+.poziom-srebro { color: var(--srebro); }
+.poziom-zloto  { color: var(--zloto); }
+
+/* ------------------------------------------------------- drobiazgi */
+
+.laurka-tryb {
+  margin-left: 5px;
+  font: 700 10px/1 var(--zwykly);
+  font-style: normal;
+  color: var(--tekst-ledwie);
+  vertical-align: super;
+}
+
+.arkusz .pola-obok { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+@media (max-width: 380px) {
+  .arkusz .pola-obok { grid-template-columns: 1fr; }
+  .tryb-przycisk { font-size: 14px; }
+}
+.chip:disabled { opacity: .45; cursor: not-allowed; }
+
+/* Zaproszenie do aplikacji, jeden przycisk na ekranie startowym. */
+.karta-zapros {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.zapros-tresc { min-width: 12rem; flex: 1; }
+.zapros-tresc b { display: block; font-family: var(--naglowkowy); }
+.zapros-tresc span { font-size: 13px; }
+.karta-zapros .btn { flex: 0 0 auto; }
+
+/* Twoje miejsce: osobny kafel na debla i na singla. Na każdym telefonie
+   pokazuje miejsce tego, kto wskazał swoją ksywkę. Złoto tylko na pierwszym
+   miejscu, srebro i brąz zaznaczone samą ramką, żeby nie krzyczało. */
+.karta-moje .naglowek-nota { margin-left: 0; }
+.moje-kafle { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.moje-kafel {
+  appearance: none;
+  width: 100%;
+  cursor: pointer;
+  font: inherit;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 14px 10px;
+  border: 1px solid var(--kreska);
+  border-radius: var(--r-s);
+  background: var(--plyta);
+  text-align: center;
+}
+.moje-tryb {
+  font: 700 11px/1 var(--naglowkowy);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--tekst-cichy);
+}
+.moje-pozycja { display: inline-flex; align-items: baseline; gap: 5px; }
+.moje-pozycja b { font: 800 26px/1 var(--naglowkowy); }
+.moje-pozycja em { font-size: 12px; font-style: normal; color: var(--tekst-cichy); }
+.moje-medal { font-size: 20px; line-height: 1; align-self: center; }
+.moje-detal { font-size: 12.5px; }
+.moje-zmiana {
+  font: 700 11.5px/1 var(--zwykly);
+  padding: 2px 5px;
+  border-radius: 999px;
+  align-self: center;
+  white-space: nowrap;
+}
+.moje-w-gore { color: var(--zielen); background: color-mix(in srgb, var(--zielen) 15%, transparent); }
+.moje-w-dol  { color: var(--czerwien); background: color-mix(in srgb, var(--czerwien) 15%, transparent); }
+/* „zmień” jest przyciskiem, a styl linku pisano pod <a>. Bez tego resetu
+   przeglądarka dokładała swoje jasne tło i ramkę, przez co w ciemnym motywie
+   biały tekst znikał na białym prostokącie (wykryte 2026-11-28). */
+button.naglowek-link {
+  appearance: none;
+  background: none;
+  border: 0;
+  border-bottom: 1px dotted currentColor;
+  padding: 0;
+  font-family: inherit;
+  cursor: pointer;
+}
+.moje-wiecej { margin-top: 2px; font-size: 11.5px; font-weight: 600; color: var(--akcent); }
+
+/* Zakładki w panelu statystyk: przełącznik segmentowy. Panel był jedną długą
+   kolumną, przy pełnym sezonie robił się nie do przewinięcia. */
+.zakladki {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4px;
+  padding: 4px;
+  margin: 14px 0 6px;
+  background: var(--plyta);
+  border: 1px solid var(--kreska);
+  border-radius: 12px;
+}
+.zakladka {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  font: 600 13px/1 var(--zwykly);
+  color: var(--tekst-cichy);
+  padding: 9px 6px;
+  min-height: 36px;
+  border-radius: 9px;
+  cursor: pointer;
+}
+.zakladka[aria-selected="true"] {
+  background: var(--plyta-pelna);
+  color: var(--tekst);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, .18), 0 0 0 1px var(--kreska-mocna);
+}
+.zakladka i {
+  font-style: normal;
+  font-size: 10.5px;
+  padding: 1px 5px;
+  margin-left: 2px;
+  border-radius: 999px;
+  background: var(--akcent-mgla);
+}
+.zakladka-panel[hidden] { display: none; }
+.zakladka-tryb { margin: 10px 0 0; font-size: 12px; color: var(--tekst-cichy); }
+.zakladka-tryb b { color: var(--tekst); }
+.zakladki-4 { grid-template-columns: repeat(4, 1fr); }
+.zakladki-4 .zakladka { font-size: 12px; padding-left: 1px; padding-right: 1px; white-space: nowrap; letter-spacing: -.01em; }
+.zakladki-4 .zakladka i { padding: 1px 4px; margin-left: 1px; }
+
+/* Krzywa wieczoru: dwa kafle, początek i koniec grania. Kolor tylko wtedy,
+   gdy różnica jest wyraźna, żeby szum nie udawał trendu. */
+/* Wejście do statystyk jest szerokie i pierwsze w menu, bo to o nie ludzie
+   pytali najczęściej, a wcześniej dało się do nich trafić tylko z tabeli. */
+.kafel-szeroki { grid-column: 1 / -1; flex-direction: row; align-items: center; gap: 12px; }
+.kafel-szeroki .kafel-ikona { margin: 0; }
+.kafel-szeroki b, .kafel-szeroki em { text-align: left; }
+
+.krzywa { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 4px 0 2px; }
+.krzywa-kafel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 12px 8px;
+  border: 1px solid var(--kreska);
+  border-radius: var(--r-s);
+  background: var(--plyta);
+  text-align: center;
+}
+.krzywa-kafel span { font-size: 11.5px; color: var(--tekst-cichy); font-weight: 600; }
+.krzywa-kafel b { font: 800 22px/1 var(--naglowkowy); }
+.krzywa-kafel em { font-size: 11.5px; font-style: normal; color: var(--tekst-cichy); }
+.krzywa-gora { border-color: color-mix(in srgb, var(--zielen) 45%, transparent); }
+.krzywa-gora b { color: var(--zielen); }
+.krzywa-dol { border-color: color-mix(in srgb, var(--czerwien) 45%, transparent); }
+.krzywa-dol b { color: var(--czerwien); }
+.moje-kafel:active { transform: translateY(1px); }
+/* Skrót tabeli na Starcie klika się tak samo jak pełna tabela. */
+.tabela-skrot .wiersz[role="button"] { cursor: pointer; }
+.moje-brak { font: 800 26px/1 var(--naglowkowy); color: var(--tekst-cichy); }
+.moje-podium-1 {
+  border-color: color-mix(in srgb, var(--zloto) 55%, transparent);
+  background: var(--zloto-mgla);
+}
+.moje-podium-1 .moje-pozycja b { color: var(--zloto-jasne); }
+:root[data-motyw="jasny"] .moje-podium-1 .moje-pozycja b { color: var(--zloto); }
+.moje-podium-2, .moje-podium-3 { border-color: var(--kreska-mocna); }
+
+/* Arkusz „Kim jesteś?”: chipy mają być łatwe do trafienia kciukiem. */
+.chipy-ja { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.chip-duzy { flex: 1 1 calc(50% - 8px); justify-content: center; min-height: 48px; font-size: 15px; }
+
+.pole-link {
+  width: 100%;
+  margin-top: 8px;
+  padding: 11px 12px;
+  border: 1px solid var(--kreska-mocna);
+  border-radius: var(--r-s);
+  background: var(--plyta);
+  color: var(--tekst);
+  font: 400 14px/1.4 var(--zwykly);
+}
+
+/* ---------------------------------------- wybór rodzaju gry (debel/singiel)
+
+   Musi być pierwszą decyzją wieczoru i musi się rzucać w oczy, dlatego to
+   duże kafle w kolorach trybu, a nie kolejny rząd szarych chipów. Debel
+   dostaje błękit, singiel złoto, te same barwy wracają potem na kartach
+   meczów, więc po kolorze widać, co się gdzie rozegrało. */
+
+.karta-rodzaj { border-color: color-mix(in srgb, var(--kreska-mocna) 60%, transparent); }
+
+.rodzaj-wybor {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+.rodzaj-kafel {
+  display: grid;
+  justify-items: center;
+  gap: 2px;
+  padding: 14px 8px;
+  border: 2px solid var(--kreska);
+  border-radius: var(--r-s);
+  background: var(--plyta);
+  color: var(--tekst-cichy);
+  cursor: pointer;
+  transition: border-color .16s, background .16s, color .16s;
+}
+.rodzaj-ikona { font-size: 24px; line-height: 1.1; filter: grayscale(.55) opacity(.7); }
+.rodzaj-kafel b { font: 800 16px/1.2 var(--naglowkowy); }
+.rodzaj-kafel em { font-style: normal; font-size: 12px; color: var(--tekst-ledwie); }
+.rodzaj-kafel:active { transform: translateY(1px); }
+
+.rodzaj-kafel.wybrany { color: var(--tekst); }
+.rodzaj-kafel.wybrany .rodzaj-ikona { filter: none; }
+
+.rodzaj-debel.wybrany {
+  border-color: var(--tryb-debel);
+  background: color-mix(in srgb, var(--tryb-debel) 14%, transparent);
+}
+.rodzaj-singiel.wybrany {
+  border-color: var(--tryb-singiel);
+  background: color-mix(in srgb, var(--tryb-singiel) 14%, transparent);
+}
+
+/* Karta meczu dostaje pasek w kolorze swojego trybu, po przewinięciu
+   ekranu od razu widać, gdzie kończą się deble, a zaczynają single. */
+.karta-mecz { border-left: 4px solid transparent; }
+.karta-debel   { border-left-color: color-mix(in srgb, var(--tryb-debel) 65%, transparent); }
+.karta-singiel { border-left-color: color-mix(in srgb, var(--tryb-singiel) 70%, transparent); }
+.karta-debel.rozegrany   { border-left-color: var(--tryb-debel); }
+.karta-singiel.rozegrany { border-left-color: var(--tryb-singiel); }
+
+.znacznik-debel {
+  border-color: color-mix(in srgb, var(--tryb-debel) 50%, transparent);
+  color: var(--tryb-debel);
+  background: color-mix(in srgb, var(--tryb-debel) 12%, transparent);
+}
+
+/* Przełącznik na Tabeli i ELO w tych samych barwach, żeby język był jeden. */
+.tryb-przycisk[data-tryb="debel"].wybrany   { color: var(--tryb-debel); }
+.tryb-przycisk[data-tryb="singiel"].wybrany { color: var(--tryb-singiel); }
+
+/* ------------------------------------------- wyróżnione hasła w instrukcji
+
+   Reszta akapitów leci na tle karty; te, bez których nie da się grać,
+   dostają własny boks z paskiem i plakietką. Chodzi o to, żeby po
+   rozwinięciu sekcji od razu było widać, co trzeba przeczytać, a co można
+   przejrzeć. */
+.haslo-klucz {
+  position: relative;
+  margin: 14px 0;
+  padding: 16px 16px 4px;
+  border: 1px solid color-mix(in srgb, var(--akcent) 42%, transparent);
+  border-left: 4px solid var(--akcent);
+  border-radius: var(--r-s);
+  background: color-mix(in srgb, var(--akcent) 11%, var(--plyta-pelna));
+}
+.haslo-klucz h3 { margin-top: 2px; }
+.haslo-plakietka {
+  display: inline-block;
+  margin-bottom: 6px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--akcent) 22%, transparent);
+  color: var(--akcent);
+  font: 800 10.5px/1.6 var(--zwykly);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.haslo-klucz .pomoc-nota { margin-bottom: 14px; }
+
+/* ==========================================================================
+   Tryb sędziego, zliczanie pojedynczych zagrań.
+   ========================================================================== */
+
+.btn-sedzia {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  min-height: 32px;
+  padding: 5px 9px;
+  border: 1px solid var(--kreska-mocna);
+  border-radius: 9px;
+  background: var(--plyta);
+  color: var(--tekst-cichy);
+  font-size: 14px;
+  cursor: pointer;
+}
+.btn-sedzia i {
+  font-style: normal;
+  font-weight: 800;
+  font-size: 11px;
+  color: var(--akcent);
+  font-variant-numeric: tabular-nums;
+}
+.btn-sedzia:active { background: var(--plyta-mocna); }
+
+.sedzia-mecz {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
+  font: 700 15px/1.3 var(--naglowkowy);
+}
+.sedzia-mecz b {
+  font: 800 20px/1 var(--naglowkowy);
+  font-variant-numeric: tabular-nums;
+  color: var(--akcent);
+}
+
+.chipy-sedzia { margin-bottom: 12px; }
+.chip-duzy { min-height: 46px; padding: 11px 18px; font-size: 16px; }
+
+/* Klawiatura sędziego: sześć dużych celów. Na telefonie trzy kolumny,
+   bo przy dwóch kafle robią się absurdalnie szerokie, a przy czterech
+   za małe, żeby trafić w biegu. */
+.sedzia-przyciski {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+.sedzia-przyciski[data-nieaktywne] { opacity: .45; }
+.sedzia-klawisz {
+  display: grid;
+  justify-items: center;
+  gap: 3px;
+  padding: 14px 4px;
+  border: 2px solid var(--kreska);
+  border-radius: var(--r-s);
+  background: var(--plyta);
+  color: var(--tekst);
+  cursor: pointer;
+}
+.sedzia-klawisz span { font-size: 21px; line-height: 1.1; }
+.sedzia-klawisz b { font: 700 11.5px/1.2 var(--zwykly); text-align: center; }
+.sedzia-klawisz:active { transform: translateY(1px); }
+.sedzia-klawisz:disabled { cursor: not-allowed; }
+.sedzia-klawisz.dobry:not(:disabled) {
+  border-color: color-mix(in srgb, var(--zielen) 45%, transparent);
+  background: color-mix(in srgb, var(--zielen) 12%, transparent);
+}
+.sedzia-klawisz.zly:not(:disabled) {
+  border-color: color-mix(in srgb, var(--czerwien) 38%, transparent);
+  background: color-mix(in srgb, var(--czerwien) 9%, transparent);
+}
+
+.pole-tekst {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid var(--kreska-mocna);
+  border-radius: var(--r-s);
+  background: var(--plyta);
+  color: var(--tekst);
+  font: 400 15px/1.45 var(--zwykly);
+  resize: vertical;
+}
+.sedzia-akcje { display: flex; gap: 8px; margin-top: 10px; }
+.sedzia-akcje .btn { flex: 1; }
+
+.podglad-parsera {
+  margin-top: 14px;
+  padding: 14px;
+  border: 1px solid color-mix(in srgb, var(--akcent) 40%, transparent);
+  border-left: 4px solid var(--akcent);
+  border-radius: var(--r-s);
+  background: color-mix(in srgb, var(--akcent) 10%, var(--plyta-pelna));
+}
+.podglad-tytul { font: 700 15px/1.3 var(--naglowkowy); margin-bottom: 8px; color: var(--akcent); }
+
+.lista-zagran { list-style: none; margin: 0; padding: 0; }
+.lista-zagran li {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--kreska);
+}
+.lista-zagran li:last-child { border-bottom: 0; }
+.zagranie-ikona { font-size: 17px; }
+.zagranie-tresc { display: grid; gap: 1px; min-width: 0; }
+.zagranie-tresc b { font-size: 14px; font-weight: 700; }
+.zagranie-tresc em {
+  font-style: normal;
+  font-size: 12px;
+  color: var(--tekst-ledwie);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.lista-zagran li.dobre .zagranie-tresc b { color: var(--zielen); }
+.lista-zagran li.zle .zagranie-tresc b { color: var(--czerwien); }
+
+.tabela-zagran-otoczka { overflow-x: auto; }
+.tabela-zagran {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.5px;
+  font-variant-numeric: tabular-nums;
+}
+.tabela-zagran th, .tabela-zagran td {
+  padding: 8px 6px;
+  text-align: center;
+  border-bottom: 1px solid var(--kreska);
+}
+.tabela-zagran thead th { font: 700 11px/1 var(--zwykly); color: var(--tekst-ledwie); letter-spacing: .04em; }
+.tabela-zagran tbody th { text-align: left; font-weight: 700; white-space: nowrap; }
+.tabela-zagran td.cichy { color: var(--tekst-ledwie); }
+
+.lista-zagran-staty li { grid-template-columns: 1fr auto; }
+
+@media (max-width: 360px) {
+  .sedzia-klawisz b { font-size: 10.5px; }
+}
+
+/* Skrót tabeli na Starcie: nagłówek mówi po prostu „Tabela", a rodzaj gry
+   wybiera się małymi chipami pod nim, na Starcie chodzi o rzut oka. */
+.chipy-skrot { margin: -2px 0 10px; }
+.chip-maly { min-height: 30px; padding: 5px 13px; font-size: 13px; }
+
+/* Przycisk tuż pod rzędem chipów przyklejał się do nich, brakowało oddechu
+   po tym, jak opis układu meczów przeniósł się na kartę „W co gracie?". */
+.chipy + .btn.szeroki { margin-top: 14px; }
+
+/* Statystyki gracza: jedna tabela Debel / Singiel / Razem. Etykieta po lewej,
+   trzy wąskie kolumny cyfr wyrównane do prawej, żeby dało się czytać w pionie.
+   Sekcje (Mecze, Sety, Punkty...) jako cienkie paski, nie osobne karty. */
+.staty-3 { width: 100%; border-collapse: collapse; margin: 12px 0 4px; font-size: 13.5px;
+  font-variant-numeric: tabular-nums; }
+.staty-3 th, .staty-3 td { padding: 6px 4px; }
+.staty-3 thead th { font: 700 11px/1 var(--naglowkowy); text-transform: uppercase;
+  letter-spacing: .04em; color: var(--tekst-ledwie); text-align: right; padding-bottom: 8px; }
+.staty-3 thead th.kol-debel { color: var(--tryb-debel); }
+.staty-3 thead th.kol-singiel { color: var(--tryb-singiel); }
+.staty-3 tbody th { text-align: left; font-weight: 500; color: var(--tekst-cichy); }
+.staty-3 td { text-align: right; white-space: nowrap; width: 21%; font-weight: 600; }
+.staty-3 td small { font-size: 10.5px; font-weight: 500; color: var(--tekst-cichy); }
+.staty-3 td small.plus, .staty-3 td small.minus { font-weight: 700; }
+.staty-3 td small.plus { color: var(--zielen); }
+.staty-3 td small.minus { color: var(--czerwien); }
+.staty-3 tbody tr + tr { border-top: 1px solid var(--kreska); }
+.staty-3 .staty-sekcja th { padding: 14px 4px 4px; font: 700 11px/1 var(--naglowkowy);
+  text-transform: uppercase; letter-spacing: .06em; color: var(--tekst); }
+.staty-3 tbody tr.staty-sekcja, .staty-3 tbody tr.staty-sekcja + tr { border-top: 0; }
+
+/* Forma w panelu gracza: blok na tryb, rating duży, iskra po prawej. */
+.forma-gracza { margin-top: 12px; padding: 10px 12px; background: var(--plyta); border-radius: var(--r-s); }
+.forma-gracza-gora { display: flex; align-items: center; gap: 10px; }
+.forma-gracza-gora > b { font: 700 26px/1 var(--naglowkowy); font-variant-numeric: tabular-nums; }
+.forma-gracza-gora .iskra { margin-left: auto; }
+.forma-gracza-tryb { font: 700 11px/1 var(--naglowkowy); text-transform: uppercase; letter-spacing: .04em; min-width: 52px; }
+.forma-gracza-tryb.kol-debel { color: var(--tryb-debel); }
+.forma-gracza-tryb.kol-singiel { color: var(--tryb-singiel); }
+.forma-gracza .lista-prosta li { padding: 6px 2px; background: none; }
+.forma-gracza .lista-prosta small { font-size: 10.5px; font-weight: 500; color: var(--tekst-cichy); }
+.tabela-elo .wiersz { cursor: pointer; }
+
+/* ------------------------------------------------ Twoje statystyki (Start)
+   Pierwsza karta Startu. Ma przyciągać: miękka poświata w kolorach obu
+   trybów (błękit debla z lewej u góry, kolor singla z prawej na dole), duże
+   cyfry miejsc i pełny przycisk z przesuwającym się błyskiem. Złoto tylko
+   w medalach, reszta na akcencie i kolorach trybów. */
+.karta-ty {
+  overflow: hidden;
+  padding: 18px 16px 16px;
+  border-color: color-mix(in srgb, var(--akcent) 22%, transparent);
+  background:
+    radial-gradient(110% 70% at 0% 0%, color-mix(in srgb, var(--tryb-debel) 24%, transparent), transparent 62%),
+    radial-gradient(110% 70% at 100% 100%, color-mix(in srgb, var(--tryb-singiel) 20%, transparent), transparent 62%),
+    var(--plyta-pelna);
+}
+.ty-gora { display: flex; align-items: center; gap: 12px; }
+.ty-godlo { flex: none; display: grid; filter: drop-shadow(0 4px 10px rgba(0, 0, 0, .22)); }
+.ty-kto { flex: 1; min-width: 0; display: grid; gap: 2px; }
+.ty-nad {
+  margin: 0;
+  font: 700 11px/1 var(--naglowkowy);
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--tekst-cichy);
+}
+.ty-imie { margin: 2px 0 0; font: 800 26px/1.05 var(--naglowkowy); letter-spacing: -.01em; }
+.ty-przydomek { font-size: 13px; color: var(--tekst-cichy); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ty-zmien { align-self: flex-start; font-size: 12.5px; color: var(--tekst-cichy); }
+.ty-opis { margin: 6px 0 12px; color: var(--tekst-cichy); font-size: 14px; }
+
+.ty-tryby { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 16px 0 12px; }
+.ty-tryb {
+  appearance: none;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+  display: grid;
+  gap: 6px;
+  padding: 12px 12px 11px;
+  border-radius: 14px;
+  border: 1px solid var(--kreska);
+  border-top: 3px solid var(--kolor-trybu);
+  background: color-mix(in srgb, var(--plyta-pelna) 55%, transparent);
+  backdrop-filter: blur(6px);
+  transition: transform .12s;
+}
+.ty-tryb:active { transform: scale(.98); }
+.ty-debel { --kolor-trybu: var(--tryb-debel); }
+.ty-singiel { --kolor-trybu: var(--tryb-singiel); }
+.ty-tryb-nazwa { font: 700 11px/1 var(--naglowkowy); letter-spacing: .1em; text-transform: uppercase; color: var(--kolor-trybu); }
+.ty-miejsce { display: flex; align-items: baseline; gap: 5px; }
+.ty-miejsce i { font-style: normal; font-size: 22px; line-height: 1; align-self: center; }
+.ty-miejsce b { font: 800 34px/1 var(--naglowkowy); letter-spacing: -.02em; }
+.ty-miejsce em { font-style: normal; font-size: 13px; color: var(--tekst-cichy); }
+.ty-miejsce .moje-zmiana { margin-left: auto; }
+.ty-brak b { color: var(--tekst-ledwie); }
+.ty-tryb-detal { font-size: 12.5px; color: var(--tekst-cichy); }
+.ty-podium-1 .ty-miejsce b { color: var(--zloto-jasne); }
+:root[data-motyw="jasny"] .ty-podium-1 .ty-miejsce b { color: var(--zloto); }
+
+
+.ty-cta {
+  appearance: none;
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  min-height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 0 10px 0 20px;
+  border: 0;
+  border-radius: 16px;
+  background: var(--akcent);
+  color: var(--na-akcencie);
+  font: 700 16.5px/1 var(--naglowkowy);
+  cursor: pointer;
+  box-shadow: 0 8px 22px -10px color-mix(in srgb, var(--akcent) 70%, transparent);
+  transition: transform .12s;
+}
+.ty-cta:active { transform: scale(.985); }
+.ty-cta i {
+  font-style: normal;
+  display: grid;
+  place-items: center;
+  width: 38px; height: 38px;
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--na-akcencie) 14%, transparent);
+  font-size: 22px;
+}
+/* Błysk co kilka sekund: mówi „dotknij mnie”, ale nie miga natrętnie. */
+.ty-cta::after {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 -40%;
+  width: 35%;
+  background: linear-gradient(100deg, transparent, color-mix(in srgb, var(--na-akcencie) 22%, transparent), transparent);
+  transform: skewX(-18deg);
+  animation: ty-blysk 4.5s ease-in-out 1.2s infinite;
+}
+@keyframes ty-blysk {
+  0%   { left: -40%; }
+  28%  { left: 120%; }
+  100% { left: 120%; }
+}
+@media (prefers-reduced-motion: reduce) { .ty-cta::after { animation: none; display: none; } }
+
+/* „Co teraz”, gdy nic nie trzeba robić: cienki pasek pod statystykami. */
+.teraz-pasek {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 16px;
+  text-decoration: none;
+  color: inherit;
+}
+.teraz-pasek-tekst { display: grid; gap: 4px; min-width: 0; }
+.teraz-pasek .teraz-nad { margin: 0; }
+.teraz-pasek b { font: 700 15.5px/1.2 var(--naglowkowy); }
+.teraz-pasek-akcja { flex: none; font-size: 13px; font-weight: 700; color: var(--akcent); }
+
+/* Panel statystyk: zwijanie do najważniejszych wierszy. */
+.staty-3.zwiniete .staty-dod { display: none; }
+.staty-rozwin {
+  appearance: none;
+  width: 100%;
+  margin: 10px 0 4px;
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 14px;
+  border: 1.5px solid var(--akcent);
+  background: var(--akcent-mgla);
+  color: var(--tekst);
+  font: 700 15px/1 var(--naglowkowy);
+  cursor: pointer;
+}
+.staty-rozwin i {
+  font-style: normal;
+  font: 700 12px/1 var(--zwykly);
+  padding: 4px 7px;
+  border-radius: 999px;
+  background: var(--akcent);
+  color: var(--na-akcencie);
+}
+.staty-rozwin b { font-size: 14px; transition: transform .2s; }
+.staty-rozwin[aria-expanded="true"] i { display: none; }
+.staty-rozwin[aria-expanded="true"] b { transform: rotate(180deg); }
+.staty-objasnienia { margin-top: 10px; border-radius: var(--r-s); background: var(--plyta); padding: 0 12px; }
+.staty-objasnienia > summary {
+  cursor: pointer;
+  padding: 12px 0;
+  font-weight: 700;
+  font-size: 14px;
+  list-style-position: inside;
+}
+.staty-objasnienia > p, .staty-objasnienia > .statystyki, .staty-objasnienia > ul { margin: 0 0 12px; font-size: 13px; line-height: 1.5; color: var(--tekst-cichy); }
+.staty-objasnienia .pomoc-nota { margin-bottom: 12px; }
+.staty-nota { margin: 8px 0 0; font-size: 12.5px; line-height: 1.45; color: var(--tekst-cichy); }
+
+/* ==========================================================================
+   Panel statystyk, wersja z kafelkami (2026-11-29). Jedna przewijana strona:
+   przyklejone skróty sekcji, przełącznik trybu, karty tematyczne z dużymi
+   liczbami. Zasada: liczba jest największa, etykieta pod nią, podpowiedź
+   najmniejsza. Kolor tylko tam, gdzie coś znaczy (plus, minus, zaszczyt).
+   ========================================================================== */
+.st-naglowek { display: flex; align-items: center; gap: 12px; margin: 0 0 12px; }
+.st-naglowek > div { display: grid; gap: 2px; min-width: 0; }
+.st-naglowek b { font: 700 16px/1.2 var(--naglowkowy); }
+.st-naglowek em { font-style: normal; font-size: 12.5px; line-height: 1.35; color: var(--tekst-cichy); }
+
+.st-skroty {
+  position: sticky;
+  top: -10px;
+  z-index: 3;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4px;
+  margin: 0 -18px;
+  padding: 8px 18px;
+  background: color-mix(in srgb, var(--plyta-pelna) 92%, transparent);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--kreska);
+}
+.st-skroty button {
+  appearance: none;
+  border: 0;
+  border-radius: 10px;
+  padding: 9px 2px;
+  background: transparent;
+  color: var(--tekst-cichy);
+  font: 700 13px/1 var(--naglowkowy);
+  cursor: pointer;
+  white-space: nowrap;
+}
+.st-skroty button[aria-current="true"] { background: var(--akcent); color: var(--na-akcencie); }
+.st-skroty i { font-style: normal; font-size: 10.5px; opacity: .8; }
+
+.st-sekcja { padding-top: 18px; }
+.st-sekcja + .st-sekcja { margin-top: 10px; border-top: 1px solid var(--kreska); }
+.st-sekcja-tytul { margin: 0 0 12px; font: 800 20px/1.1 var(--naglowkowy); letter-spacing: -.01em; }
+
+/* Razem / Debel / Singiel. Kolor trybu na wybranym, żeby od razu było
+   widać, które liczby się czyta. */
+.tryby-st {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4px;
+  padding: 4px;
+  margin-bottom: 12px;
+  border-radius: 14px;
+  background: var(--plyta);
+  border: 1px solid var(--kreska);
+}
+.tryb-st {
+  appearance: none;
+  border: 0;
+  border-radius: 10px;
+  min-height: 42px;
+  background: transparent;
+  color: var(--tekst-cichy);
+  font: 700 14.5px/1 var(--naglowkowy);
+  cursor: pointer;
+}
+.tryb-st[aria-selected="true"] { color: var(--na-akcencie); background: var(--akcent); box-shadow: var(--cien); }
+.tryb-st-debel[aria-selected="true"] { background: var(--tryb-debel); color: #fff; }
+.tryb-st-singiel[aria-selected="true"] { background: var(--tryb-singiel); color: #fff; }
+:root:not([data-motyw="jasny"]) .tryb-st-debel[aria-selected="true"],
+:root:not([data-motyw="jasny"]) .tryb-st-singiel[aria-selected="true"] { color: #0A1628; }
+
+.grupa-st-gora { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 14px; }
+.grupa-st-gora .kafel-st { padding: 14px 12px; }
+.grupa-st-gora .kafel-st-v { font-size: 30px; }
+
+.grupa-st { margin-bottom: 14px; }
+.grupa-st-tytul {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0 0 8px !important;
+  font: 800 12px/1 var(--naglowkowy) !important;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--tekst) !important;
+}
+.grupa-st-tytul span { font-size: 15px; letter-spacing: 0; }
+.grupa-st-tytul small { font: 500 11px/1 var(--zwykly); letter-spacing: 0; text-transform: none; color: var(--tekst-cichy); }
+.grupa-st-kafle { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+
+.kafel-st {
+  display: grid;
+  align-content: start;
+  gap: 4px;
+  padding: 12px;
+  border-radius: 14px;
+  background: var(--plyta);
+  border: 1px solid var(--kreska);
+  min-width: 0;
+}
+.kafel-st-szeroki { grid-column: 1 / -1; }
+.kafel-st-v {
+  font: 800 24px/1.05 var(--naglowkowy);
+  letter-spacing: -.01em;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.kafel-st-v small { font: 600 13px/1 var(--zwykly); color: var(--tekst-cichy); letter-spacing: 0; }
+.kafel-st-v small.plus { color: var(--zielen); }
+.kafel-st-v small.minus { color: var(--czerwien); }
+.kafel-st-l { font-size: 12.5px; font-weight: 600; color: var(--tekst-cichy); }
+.kafel-st-h { font-style: normal; font-size: 11.5px; line-height: 1.3; color: var(--tekst-ledwie); }
+.kafel-st-pasek { display: block; height: 6px; margin-top: 2px; border-radius: 99px; background: var(--kreska); overflow: hidden; }
+.kafel-st-pasek i { display: block; height: 100%; border-radius: inherit; background: var(--zielen); }
+.kafel-plus .kafel-st-v { color: var(--zielen); }
+.kafel-minus .kafel-st-v { color: var(--czerwien); }
+.kafel-zloty { border-color: color-mix(in srgb, var(--zloto) 55%, transparent);
+  background: color-mix(in srgb, var(--zloto) 10%, var(--plyta)); }
+.kafel-zloty .kafel-st-v { color: var(--zloto-jasne); }
+:root[data-motyw="jasny"] .kafel-zloty .kafel-st-v { color: var(--zloto); }
+
+/* Start: trzy liczby sezonu jako mini-kafle z grafiką. */
+.ty-liczby { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 0 0 14px; }
+.ty-l {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 6px;
+  padding: 12px 6px 10px;
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--plyta-pelna) 55%, transparent);
+  border: 1px solid var(--kreska);
+  text-align: center;
+  min-width: 0;
+}
+.ty-l-opis { font-size: 11.5px; line-height: 1.2; font-weight: 600; color: var(--tekst-cichy); }
+.ty-l-wynik { font: 800 26px/1 var(--naglowkowy); letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.ty-l-wynik i { font-style: normal; color: var(--tekst-ledwie); margin: 0 1px; }
+.ty-l-pasek { display: block; width: 78%; height: 6px; border-radius: 99px; overflow: hidden;
+  background: color-mix(in srgb, var(--czerwien) 70%, transparent); }
+.ty-l-pasek i { display: block; height: 100%; background: var(--zielen); }
+.ty-pierscien { position: relative; width: 58px; height: 58px; display: grid; place-items: center; }
+.ty-pierscien svg { position: absolute; inset: 0; width: 100%; height: 100%; transform: rotate(-90deg); }
+.ty-pierscien circle { fill: none; stroke-width: 6; }
+.ty-pierscien-tlo { stroke: var(--kreska); }
+.ty-pierscien-pas { stroke: var(--zielen); stroke-linecap: round; }
+.ty-pierscien b { position: relative; font: 800 16px/1 var(--naglowkowy); }
+.ty-l-ikona { font-size: 22px; line-height: 1; filter: grayscale(1) opacity(.5); }
+.ty-l-mvp { border-color: color-mix(in srgb, var(--zloto) 50%, transparent);
+  background: color-mix(in srgb, var(--zloto) 12%, var(--plyta-pelna)); }
+.ty-l-mvp .ty-l-ikona { filter: none; }
+.ty-l-mvp .ty-l-wynik { color: var(--zloto-jasne); }
+:root[data-motyw="jasny"] .ty-l-mvp .ty-l-wynik { color: var(--zloto); }
+
+/* Start: statystyki pozostałych graczy. */
+.karta-gracze .karta-tytul { margin-bottom: 12px; }
+.gr-kafle { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.gr-kafel {
+  appearance: none;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+  padding: 12px 6px 11px;
+  border-radius: 14px;
+  border: 1px solid var(--kreska);
+  border-top: 3px solid var(--kolor-gracza);
+  background: var(--plyta);
+  transition: transform .12s;
+  min-width: 0;
+}
+.gr-kafel:active { transform: scale(.97); }
+.gr-godlo { display: grid; }
+.gr-imie { font: 700 15px/1.1 var(--naglowkowy); }
+.gr-miejsca { display: flex; gap: 8px; font: 800 14px/1 var(--naglowkowy); }
+.gr-m { display: inline-flex; align-items: baseline; gap: 3px; }
+.gr-m i { font: 700 10px/1 var(--naglowkowy); font-style: normal; letter-spacing: .04em; }
+.gr-m-debel i { color: var(--tryb-debel); }
+.gr-m-singiel i { color: var(--tryb-singiel); }
+.gr-skut { display: grid; justify-items: center; gap: 3px; width: 100%; text-align: center; }
+.gr-skut b { font: 800 17px/1 var(--naglowkowy); }
+.gr-skut > span:last-child { font-size: 10.5px; line-height: 1.2; font-weight: 600; color: var(--tekst-cichy); }
+.gr-pasek { display: block; width: 70%; height: 5px; border-radius: 99px; background: var(--kreska); overflow: hidden; }
+.gr-pasek i { display: block; height: 100%; background: var(--zielen); }
+
+/* Podsumowanie na górze panelu statystyk. */
+.pods { margin: 0 0 14px; padding: 14px; border-radius: 16px; background: var(--plyta); border: 1px solid var(--kreska); }
+.pods-tytul { display: flex; align-items: center; gap: 8px; margin: 0 0 8px !important; font: 800 12px/1 var(--naglowkowy) !important;
+  letter-spacing: .1em; text-transform: uppercase; color: var(--tekst) !important; }
+.pods-tytul::before { content: ""; width: 8px; height: 8px; border-radius: 50%; }
+.pods-tytul-plus::before { background: var(--zielen); }
+.pods-tytul-uwaga { margin-top: 14px !important; }
+.pods-tytul-uwaga::before { background: var(--ostrzezenie, #E0A030); }
+.pods-lista { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.pods-lista li { display: grid; gap: 2px; padding: 0 0 0 26px; position: relative; }
+.pods-lista li::before {
+  position: absolute; left: 0; top: 1px;
+  width: 18px; height: 18px; border-radius: 6px;
+  display: grid; place-items: center;
+  font: 800 11px/1 var(--zwykly);
+}
+.pods-plus li::before { content: "✓"; background: color-mix(in srgb, var(--zielen) 18%, transparent); color: var(--zielen); }
+.pods-uwaga li::before { content: "→"; background: color-mix(in srgb, #E0A030 20%, transparent); color: #B87A10; }
+:root:not([data-motyw="jasny"]) .pods-uwaga li::before { color: #F0B848; }
+.pods-lista b { font: 700 14.5px/1.25 var(--naglowkowy); }
+.pods-lista span { font-size: 13px; line-height: 1.4; color: var(--tekst-cichy); }
+.pods-nota { margin: 12px 0 0 !important; font-size: 11.5px !important; color: var(--tekst-ledwie); }

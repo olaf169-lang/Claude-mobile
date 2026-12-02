@@ -1,0 +1,1911 @@
+{
+ "wersja": "1.0.0",
+ "wydanie": "2026-10-07",
+ "dotyczy_dnia": "2026-10-06",
+ "wygenerowano": "2026-10-07T12:32:43+00:00",
+ "strefa": "Europe/Warsaw",
+ "tryb": "ekstrakcyjny",
+ "demo": false,
+ "pozycje": [
+  {
+   "dział": {
+    "id": "polska",
+    "nazwa": "Polska",
+    "emoji": "🇵🇱",
+    "opis": "polityka, gospodarka, handel, sprawy krajowe"
+   },
+   "nagłówek": "Szwecja ogłasza wsparcie w ramach misji NATO. \"Wyślemy do Polski\"",
+   "lead": "Wyślemy systemy obrony powietrznej Patriot na wschodnią granicę Polski - ogłosił premier Szwecji Ulf Kristersson. Jak podkreślił, odbędzie się to w ramach misji NATO.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-06T12:42:05+00:00",
+   "źródło": {
+    "nazwa": "Interia Fakty",
+    "url": "https://wydarzenia.interia.pl/zagranica/news-szwecja-oglasza-wsparcie-w-ramach-misji-nato-wyslemy-do-pols,nId,23554399",
+    "domena": "wydarzenia.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000NDIE7YUDBF8VS-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Chodzi o ochronę węzła logistycznego na lotnisku w podrzeszowskiej Jasionce.",
+      "Informację potwierdził wiceminister obrony narodowej Paweł Zalewski. - To jest bardzo silne wsparcie dla całego węzła komunikacyjnego - mówił na antenie Polsat News.",
+      "Ulf Kristersson poinformował we wtorek, że Szwecja , otwiera się w nowym oknie wyśle do Polski systemy obrony powietrznej Patriot .",
+      "Szwedzki premier uzasadnił, że decyzję podjęto w związku z zagrożeniem ze strony Rosji. - Zadaniem (szwedzkiego wojska - red.) będzie ochrona węzła logistycznego NATO na lotnisku w Polsce i zapewnienie transportu ważnego sprzętu na Ukrainę - podkreślił Kristersson na specjalnie zwołanej konferencji prasowej.",
+      "Dowódca pułku obrony powietrznej Sofia Westermark podkreśliła przy tym, że to \" najbardziej skomplikowana operacja, jaką Szwecja podjęła jako sojusznik NATO \".",
+      "Szwedzki nadawca publiczny SVT ustali, że w związku z \"napiętą sytuacją wzdłuż wschodniej granicy NATO , otwiera się w nowym oknie \" kraj wysyła do Polski około 100 oficerów i żołnierzy .",
+      "Misja polega na wykorzystaniu systemu obrony powietrznej Patriot do ochrony ważnej bazy logistycznej przed wrogimi rakietami balistycznymi. - Miejsce to jest zagrożone zarówno z ziemi, jak i z powietrza .",
+      "Jako sojusznik NATO bierzemy udział w tworzeniu systemu obrony powietrznej, który ma chronić przed dronami i rakietami - powiedziała Sofia Westermark.",
+      "Rozpoczęcie operacji planowane jest na 1 grudnia i może potrwać siedem miesięcy ."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "100",
+    "18 tysięcy",
+    "90 proc."
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "NATO",
+    "Patriot",
+    "Ukrainy",
+    "Polski"
+   ],
+   "emotki": [
+    "🗺️",
+    "🏛️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Fakty",
+     "tytuł": "Szwecja ogłasza wsparcie w ramach misji NATO. \"Wyślemy do Polski\"",
+     "url": "https://wydarzenia.interia.pl/zagranica/news-szwecja-oglasza-wsparcie-w-ramach-misji-nato-wyslemy-do-pols,nId,23554399"
+    },
+    {
+     "nazwa": "Notes from Poland",
+     "tytuł": "Sweden to deploy Patriot air defence systems to Poland",
+     "url": "https://notesfrompoland.com/2026/10/06/sweden-to-deploy-patriot-air-defence-systems-to-poland/"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.956,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.135,
+     "eksponowanie": 0.72,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.501,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "polska",
+    "nazwa": "Polska",
+    "emoji": "🇵🇱",
+    "opis": "polityka, gospodarka, handel, sprawy krajowe"
+   },
+   "nagłówek": "Zmiana rządu w Polsce i kuszenie Kosiniaka-Kamysza. Mocne oskarżenia w Strasburgu",
+   "lead": "Dariusz Joński wraz z europosłem Michałem Szczerbą (KO) zorganizowali w Strasburgu konferencję, której głównym tematem był Adam Bielan, szef delegacji PiS w PE. Jak donoszą media, (Adam Bielan) za oceanem rozmawiał na temat m.in. zmiany rządu w Polsce.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-06T16:53:00+00:00",
+   "źródło": {
+    "nazwa": "RMF24",
+    "url": "https://www.rmf24.pl/fakty/polityka/news-zmiana-rzadu-w-polsce-i-kuszenie-kosiniaka-kamysza-mocne-osk,nIdn,1020723",
+    "domena": "rmf24.pl"
+   },
+   "obraz": "https://rmf.rmffm.pl/news/attachments/bb/ad/adam-bielan-fot-wojciech-jargilo-wladyslaw-kosiniak-kamysz-fot-636x421-bbadea4b.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Jesteśmy dokładnie przed salą Parlamentu Europejskiego, gdzie wszyscy europarlamentarzyści robią wszystko, żeby Europa była zjednoczona, silna, mocna, bezpieczna i nikomu do głowy by nie wpadło, żeby jechać gdziekolwiek poza UE i namawiać kogokolwiek, żeby angażował się i żeby to zaangażowanie było po to, żeby wymieniać jednego czy drugiego premiera bądź wicepremiera rządu jednego z krajów Unii Europejskiej .",
+      "To jest po prostu zdrada, bo tego inaczej nie można nazwać – powiedział Joński.",
+      "Michał Szczerba powiedział z kolei, że to „próba włączenia czynników zewnętrznych w kwestie bezpieczeństwa Polski” i „próby destabilizowania funkcjonowania polskiego rządu w sytuacji absolutnie kryzysowej, jeśli chodzi o kwestie geopolityczne”.",
+      "To nie jest tylko kwestia tego, że ktoś próbuje wchodzić w obszar kompetencyjny polskiego rządu.",
+      "A takim obszarem całkowicie zależnym od Rady Ministrów jest polityka zagraniczna Rzeczpospolitej, którą wykonuje minister spraw zagranicznych i polski rząd.",
+      "Mamy również absolutne przekonanie, że coraz więcej jest przykładów tego, że ktoś próbuje uzurpować również uprawnienia, które przysługują Unii Europejskiej – powiedział Szczerba.",
+      "Polityk zaczął od tego, że w opublikowanym niedawno rankingu portalu Politico znalazł się wśród 17 najbardziej wpływowych polityków europarlamentu.",
+      "Jako jedyny Polak zostałem przedstawiony jako człowiek, który buduje mosty między Europą a Stanami Zjednoczonymi.",
+      "Podejrzewam, że ten niemiecki portal (serwis powstał w 2007 r. w USA, grupa Axel Springer kupiła całe przedsiębiorstwo w 2021 roku – przyp. red.) pisał to na podstawie rozmów z europejskimi politykami, zachodnioeuropejskimi, którym pomagałem w relacjach z Donaldem Trumpem."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Europosłowie Koalicji Obywatelskiej Dariusz Joński i Michał Szczerba we wtorek (6 października) zorganizowali konferencję w Strasburgu.",
+      "Nawiązali podczas niej do ustaleń dotyczących majowego spotkania ministra obrony narodowej i wicepremiera Władysława Kosiniaka-Kamysza z amerykańskim prezydentem Donaldem Trumpem.",
+      "Według dziennikarki TOK FM i \" Gazety Wyborczej \" Dominiki Wielowieyskiej Bielan wraz z Nikodemem Rachoniem z Kancelarii Prezydenta - namówili Trumpa, aby sugerował Kosiniakowi-Kamyszowi koalicję z prawicą. - O tym spotkaniu mówiło się, że miała być to niby zdawkowa rozmowa Kosiniaka-Kamysza z Trumpem, a teraz się okazuje, że tam były sugestie Trumpa w stylu: \"Władziu, zmień koalicję\" - mówiła dziennikarka w TOK FM . - Jak donoszą media, [Bielan] za oceanem rozmawiał między innymi na temat zmiany rządu w Polsce.",
+      "Jesteśmy dokładnie przed salą Parlamentu Europejskiego, gdzie wszyscy europarlamentarzyści robią wszystko, żeby Europa była zjednoczona, silna, mocna, bezpieczna i nikomu do głowy by nie wpadło, żeby jechać gdziekolwiek poza UE i namawiać kogokolwiek, żeby angażował się i żeby to zaangażowanie było po to, żeby wymieniać jednego czy drugiego premiera bądź wicepremiera rządu jednego z krajów Unii Europejskiej.",
+      "Joński podkreślił, że to \"absolutnie nieakceptowalne\". - To nie jest tylko kwestia tego, że ktoś próbuje wchodzić w obszar kompetencyjny polskiego rządu."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Strasburg – miasto w północno-wschodniej Francji, położone przy granicy niemieckiej na Renie. Miasto jest stolicą i głównym ośrodkiem gospodarczym regionu Grand Est i departamentu Dolny Ren. W Strasburgu swoją siedzibę mają m.in. Rada Europy, Europejski Trybunał Praw Człowieka, Parlament Europejski oraz Eurokorpus. Do 31 stycznia 2009 w mieście działał polski konsulat generalny."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Strasburg",
+     "url": "https://pl.wikipedia.org/wiki/Strasburg"
+    }
+   ],
+   "dlaczego_to_ważne": "Dodał, „że jest absolutnie nieakceptowalne, żeby ktokolwiek jeździł poza Polskę i próbował w jakikolwiek sposób wykorzystywać swoją funkcję, (…) żeby próbować wpływać na losy legalnie wybranego rządu”.",
+   "liczby": [
+    "17",
+    "15"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Strasburg",
+    "opis": "miasto w Alzacji",
+    "tekst": "Strasburg – miasto w północno-wschodniej Francji, położone przy granicy niemieckiej na Renie. Miasto jest stolicą i głównym ośrodkiem gospodarczym regionu Grand Est i departamentu Dolny Ren. W Strasburgu swoją siedzibę mają m.in. Rada Europy, Europejski Trybunał Praw Człowieka, Parlament Europejski oraz Eurokorpus. Do 31 stycznia 2009 w mieście działał polski konsulat generalny.",
+    "url": "https://pl.wikipedia.org/wiki/Strasburg",
+    "język": "pl"
+   },
+   "tagi": [
+    "Polsce",
+    "Kosiniak-Kamysz",
+    "Trumpem",
+    "Bielan"
+   ],
+   "emotki": [
+    "🏛️",
+    "🌊"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "RMF24",
+     "tytuł": "Zmiana rządu w Polsce i kuszenie Kosiniaka-Kamysza. Mocne oskarżenia w Strasburgu",
+     "url": "https://www.rmf24.pl/fakty/polityka/news-zmiana-rzadu-w-polsce-i-kuszenie-kosiniaka-kamysza-mocne-osk,nIdn,1020723"
+    },
+    {
+     "nazwa": "Gazeta.pl",
+     "tytuł": "\"Bielan rozmawiał o zmianie rządu w Polsce\". Joński: To jest po prostu zdrada",
+     "url": "https://wiadomosci.gazeta.pl/polityka/7,198012,33063816,bielan-rozmawial-o-zmianie-rzadu-w-polsce-jonski-to-jest.html"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.647,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.3,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.491,
+     "treściwość": 0.406,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "swiat",
+    "nazwa": "Świat",
+    "emoji": "🌍",
+    "opis": "polityka międzynarodowa, dyplomacja, handel globalny"
+   },
+   "nagłówek": "Nieudana egzekucja. Christa Pike odzyskała przytomność",
+   "lead": "Christa Pike, 50-letnia Amerykanka, która w 1995 roku została skazana na śmierć za zabójstwo 19-letniej Colleen Slemmer, przeżyła próbę wykonania wyroku. W ubiegłą środę w więzieniu w Tennessee podano jej dwie dawki pentobarbitalu – leku stosowanego przy egzekucjach, ale kobieta przeżyła.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-07T03:47:00+00:00",
+   "źródło": {
+    "nazwa": "RMF24 Świat",
+    "url": "https://www.rmf24.pl/fakty/swiat/news-nieudana-egzekucja-christa-pike-odzyskala-przytomnosc,nIdn,1020748",
+    "domena": "rmf24.pl"
+   },
+   "obraz": "https://rmf.rmffm.pl/news/attachments/49/3d/east-news-636x421-493dbc80.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Trafiła do szpitala w Nashville w stanie krytycznym, gdzie pozostawała nieprzytomna i podłączona do respiratora.",
+      "Jak poinformowali jej adwokaci, Pike odzyskała przytomność i jest w stanie mówić , jednak jej stan zdrowia nadal wymaga intensywnej opieki medycznej.",
+      "Jej powrót do zdrowia jest bezprecedensowy z medycznego punktu widzenia .",
+      "Rokowania pozostają niejasne, ale spodziewamy się długiej rekonwalescencji – przekazali w oświadczeniu prawnicy.",
+      "Dziękowali także ratownikom i personelowi szpitala za zaangażowanie.",
+      "Według BBC, Christa Pike jest pierwszą znaną osobą w USA, która przeżyła wykonaną egzekucję.",
+      "Sprawa odbiła się szerokim echem zarówno w mediach, jak i w środowiskach prawniczych oraz medycznych.",
+      "Przyczyny niepowodzenia egzekucji wciąż nie są znane.",
+      "Anestezjolog Joel Zivot, doradzający obrońcom Pike, ocenił, że dwie dawki pentobarbitalu powinny były doprowadzić do śmierci, jeśli lek zostałby prawidłowo podany do krwiobiegu."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Christa Gail Pike is an American convicted murderer on death row in Tennessee. In 1995, when she was 18, Pike and her boyfriend lured their 19-year-old classmate Colleen Slemmer into a wooded area in Knoxville where they tortured and killed her. Over roughly thirty minutes, Slemmer was beaten, slashed, and had a pentagram carved in her chest before Pike killed her by crushing her skull with a chunk of asphalt. Pike was arrested within two days and sentenced to death in 1996 at the age of 20, making her one of the youngest women to receive a death sentence in the United States during the post-Furman period."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Christa Pike",
+     "url": "https://en.wikipedia.org/wiki/Christa_Pike"
+    }
+   ],
+   "dlaczego_to_ważne": "Jego zdaniem możliwe jest, że substancja rozprzestrzeniła się jedynie w tkankach podskórnych, co mogło uratować życie kobiety, ale jednocześnie narazić ją na poważne obrażenia, w tym ryzyko uszkodzenia mózgu.",
+   "liczby": [
+    "50",
+    "19",
+    "4, 2026",
+    "9 million",
+    "12%",
+    "30%"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Christa Pike",
+    "opis": "American murderer (born 1976)",
+    "tekst": "Christa Gail Pike is an American convicted murderer on death row in Tennessee. In 1995, when she was 18, Pike and her boyfriend lured their 19-year-old classmate Colleen Slemmer into a wooded area in Knoxville where they tortured and killed her. Over roughly thirty minutes, Slemmer was beaten, slashed, and had a pentagram carved in her chest before Pike killed her by crushing her skull with a chunk of asphalt. Pike was arrested within two days and sentenced to death in 1996 at the age of 20, making her one of the youngest women to receive a death sentence in the United States during the post-Furman period.",
+    "url": "https://en.wikipedia.org/wiki/Christa_Pike",
+    "język": "en"
+   },
+   "tagi": [
+    "Pike",
+    "Christa Pike",
+    "Tennessee",
+    "Colleen Slemmer"
+   ],
+   "emotki": [
+    "⚖️",
+    "💊"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "RMF24 Świat",
+     "tytuł": "Nieudana egzekucja. Christa Pike odzyskała przytomność",
+     "url": "https://www.rmf24.pl/fakty/swiat/news-nieudana-egzekucja-christa-pike-odzyskala-przytomnosc,nIdn,1020748"
+    },
+    {
+     "nazwa": "BBC News",
+     "tytuł": "What we know about Christa Pike’s ‘unprecedented' recovery after failed execution",
+     "url": "https://www.bbc.co.uk/news/videos/c5398nwe9lzlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "NPR",
+     "tytuł": "What to know about nationwide protests in India over voter list changes",
+     "url": "https://www.npr.org/2026/10/06/g-s1-146636/what-to-know-about-nationwide-protests-in-india-over-voter-list-changes"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 6.995,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 1.658,
+     "eksponowanie": 0.27,
+     "słowa_kluczowe": 0.0,
+     "świeżość": 0.597,
+     "treściwość": 0.17,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "swiat",
+    "nazwa": "Świat",
+    "emoji": "🌍",
+    "opis": "polityka międzynarodowa, dyplomacja, handel globalny"
+   },
+   "nagłówek": "Od filmów po ceny streamingu - jak umowa z Warner Bros może na Ciebie wpłynąć",
+   "lead": "Oczekuje się, że transakcja zmieni branżę rozrywkową i prasową, ale czy może oznaczać wyższe ceny dla konsumentów?",
+   "język_źródła": "en",
+   "opublikowano": "2026-10-06T18:42:58+00:00",
+   "źródło": {
+    "nazwa": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cm62ep294qxlo?at_medium=RSS&at_campaign=rss",
+    "domena": "bbc.co.uk"
+   },
+   "obraz": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ed6f/live/020cc800-c1a6-11f1-bc2e-018d645d8d21.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Połączenie dwóch największych hollywoodzkich studiów filmowych następuje po miesiącach sporów prawnych i obaw o konkurencję.",
+      "Przejęcie kosztowało w sumie około 81 miliardów $ (około 72 miliardów €), czyli prawie 111 miliardów $, w tym długi Warner Bros. przeniesione w ramach umowy.",
+      "Fuzja skupia dwa najstarsze amerykańskie studia filmowe i stworzy nowy gigant o nazwie Skydance Corporation.",
+      "Nowa nazwa Skydance pochodzi od miliardera Davida Ellisona, który najpierw wykupił Paramount i jego spółki zależne, a następnie zajął się znacznie większą rybą, jaką jest Warner Bros.",
+      "Oferta stanęła w obliczu ostrej konkurencji w wojnie przetargowej z Netflix , a później kontroli ze strony amerykańskich organów regulacyjnych i polityków, ale ostatecznie przeszła."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "81 billion",
+    "72 billion",
+    "111 billion",
+    "12",
+    "70 billion",
+    "6 billion"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Warner Bros"
+   ],
+   "emotki": [
+    "🎬"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "BBC News",
+     "tytuł": "From films to streaming prices - how the Warner Bros deal could affect you",
+     "url": "https://www.bbc.co.uk/news/articles/cm62ep294qxlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "BBC Business",
+     "tytuł": "Paramount takes over Warner Bros in $110bn Hollywood merger",
+     "url": "https://www.bbc.co.uk/news/articles/cxj0604d33qzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "BBC Business",
+     "tytuł": "Amazon wins global rights to stream Emmys in six-year deal",
+     "url": "https://www.bbc.co.uk/news/articles/cqd09g77mygko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "Deutsche Welle",
+     "tytuł": "Paramount and Warner Bros merge into one Hollywood giant",
+     "url": "https://www.dw.com/en/paramount-and-warner-bros-merge-into-one-hollywood-giant/a-79565762?maca=en-rss-en-world-4025-rdf"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.332,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.853,
+     "eksponowanie": 0.45,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.504,
+     "treściwość": 0.275,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "From films to streaming prices - how the Warner Bros deal could affect you",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "sport-pl",
+    "nazwa": "Sport w Polsce",
+    "emoji": "🏅",
+    "opis": "badminton, tenis, piłka nożna, siatkówka, lekkoatletyka i reszta"
+   },
+   "nagłówek": "Ostatnie \"tango\" Lionela Messiego. Zagrał \"koncert\". Taki gol na koniec",
+   "lead": "To koniec - licznik Lionela Messiego w reprezentacji Argentyny zatrzymał się na 208 meczach, 126 golach i 68 asystach. W swoim ostatnim meczu (sparingowym z Beninem) dołożył jedno trafienie i dwie asysty.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-07T02:54:40+00:00",
+   "źródło": {
+    "nazwa": "Interia Sport",
+    "url": "https://sport.interia.pl/pilka-nozna/news-pozegnanie-lionela-messiego-podszedl-do-karnego-i-taki-strza,nId,23554550",
+    "domena": "sport.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000NDLMSS6EKMF8X-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Zaczął od dwóch ostatnich podań - najpierw obsłużył również odchodzącego z kadry Nicolasa Otamendiego, a potem Nico Paza, który może przejąć po nim numer \"10\" w kadrze.",
+      "To na razie spekulacje, ale ta akcja może być teoretycznie symbolem zmiany pokoleniowej.",
+      "Łącznie Messi oddał aż 9 strzałów, z czego 5 celnych.",
+      "Zanotował 91 kontaktów z piłką, przebiegł z nią ponad 157 metrów.",
+      "Miał 1 udany drybling, podawał z 80-procentową skutecznością (48/60).",
+      "Najważniejsze z wymienionych uderzeń przypadło na 71. minutę.",
+      "Gdy wydawało się, że tego wieczoru piłka nie chce mu wpaść do siatki, przyszła szansa z rzutu karnego.",
+      "Gdy sędzia wskazał na 11. metr, 39-latek tylko się uśmiechnął i pochylił głowę.",
+      "Już szukał koncentracji, bo wiedział, że nadchodzi moment na napisanie złotej karty w ostatnim rozdziale z kadrą narodową."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Po raz ostatni, 208. w kadrze wystąpił Lionel Messi."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "208",
+    "126",
+    "68",
+    "10",
+    "91",
+    "157"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "TVP Sport",
+     "ujęcie": "Skrót towarzyskiego spotkania reprezentacji Argentyny z Beninem na Estadio Monumental w Buenos Aires.",
+     "url": "https://sport.tvp.pl/95797300/argentyna-pokonala-benin-w-ostatnim-meczu-kadrowym-leo-messiego"
+    }
+   ],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Lionela Messiego",
+    "Nicolasa Otamendiego",
+    "El Monumental",
+    "Argentyny"
+   ],
+   "emotki": [
+    "⚽",
+    "🎵"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Ostatnie \"tango\" Lionela Messiego. Zagrał \"koncert\". Taki gol na koniec",
+     "url": "https://sport.interia.pl/pilka-nozna/news-pozegnanie-lionela-messiego-podszedl-do-karnego-i-taki-strza,nId,23554550"
+    },
+    {
+     "nazwa": "TVP Sport",
+     "tytuł": "Argentyna pokonała Benin w ostatnim meczu kadrowym Lionela Messiego",
+     "url": "https://sport.tvp.pl/95797300/argentyna-pokonala-benin-w-ostatnim-meczu-kadrowym-leo-messiego"
+    },
+    {
+     "nazwa": "TVP Sport",
+     "tytuł": "Argentyna – Benin: pożegnanie Leo Messiego z reprezentacją, Buenos Aires [SKRÓT]",
+     "url": "https://sport.tvp.pl/95790938/argentyna-benin-pozegnanie-leo-messiego-z-reprezentacja-buenos-aires-skrot"
+    },
+    {
+     "nazwa": "TVP Sport",
+     "tytuł": "Argentyna – Benin: pożegnanie Leo Messiego z reprezentacją, Buenos Aires [MECZ]",
+     "url": "https://sport.tvp.pl/95783853/argentyna-benin-pozegnanie-leo-messiego-z-reprezentacja-buenos-aires-transmisja-na-zywo-online-live-stream-7102026"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.226,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.5,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.6,
+     "treściwość": 0.376,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "sport-pl",
+    "nazwa": "Sport w Polsce",
+    "emoji": "🏅",
+    "opis": "badminton, tenis, piłka nożna, siatkówka, lekkoatletyka i reszta"
+   },
+   "nagłówek": "\"Lewy\" stanął przed bramkarzem. Nie oddał strzału. Zdecydował o losie meczu",
+   "lead": "Chicago Fire wygrało z Vancouver Whitecaps 3:1 w nocy z wtorku na środę polskiego czasu. To druga wygrana z rzędu podopiecznych Gregga Berhaltera.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-07T03:16:40+00:00",
+   "źródło": {
+    "nazwa": "Interia Sport",
+    "url": "https://sport.interia.pl/pilka-nozna/news-lewy-stanal-przed-bramkarzem-nie-oddal-strzalu-zdecydowal-o,nId,23554556",
+    "domena": "sport.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000NDLNGQH7LD25L-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Mają oni obecnie 45 punktów i zajmują 4, miejsce w tabeli Konferencji Wschodniej Mayor League Soccer, za Nashville, New England Revolution i Interem Miami.",
+      "Jak już pisaliśmy w naszym tekście pomeczowym, Robert Lewandowski nie był wpisany do podstawowego składu.",
+      "Być może gdyby nie okoliczności w ogóle nie wstałby z ławki rezerwowych, by nabrać sił po zgrupowaniu reprezentacji Polski.",
+      "Gdy jednak drużyna z Kanady strzeliła gola kontaktowego, to polski napastnik pojawił się na boisku.",
+      "Być może istniało założenie na kwadrans gry \"RL9\", ale w tej sekwencji zdarzeń wyglądało to jak wzmocnienie składu, by wynik nie wymknął się z rąk.",
+      "Tak czy siak, wejście Lewandowskiego wyszło bardzo opłacalnie.",
+      "W 88. minucie Fire napędziło szybką akcję, nasz rodak dostał podanie piętką od Johana Gomeza, a zła interwencja Tristana Blackmona otworzyła mu sytuację sam na sam z Yoheiem Takaoką.",
+      "\"Lewy\" nie połakomił się jednak na uderzenie, wyczekał bramkarza, a następnie oddał piłkę Marenowi Haile-Selassie, który miał przed sobą już tylko pustą bramkę.",
+      "To było z jednej strony altruistyczne rozwiązanie byłego snajpera Barcelony, ale i najbezpieczniejsze."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "45 punktów",
+    "88"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Konferencji Wschodniej Mayor League Soccer",
+    "Marenowi Haile-Selassie",
+    "Vancouver Whitecaps",
+    "England Revolution"
+   ],
+   "emotki": [
+    "⚽"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "\"Lewy\" stanął przed bramkarzem. Nie oddał strzału. Zdecydował o losie meczu",
+     "url": "https://sport.interia.pl/pilka-nozna/news-lewy-stanal-przed-bramkarzem-nie-oddal-strzalu-zdecydowal-o,nId,23554556"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.242,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.05,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.591,
+     "treściwość": 0.401,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "sport-swiat",
+    "nazwa": "Sport na świecie",
+    "emoji": "🌐",
+    "opis": "wielkie ligi, turnieje i rekordy poza Polską"
+   },
+   "nagłówek": "Total Midweek Kane: Ikona Anglii dostarcza klasyka w drodze do futbolowej ultimacji | Barney Ronay",
+   "lead": "W noc, w której wyrównał rekord pojawienia się Petera Shiltona w Anglii, Harry Kane zrobił to, co zawsze robi. Szacunek, brak ego, wszystko o kolektywie.",
+   "język_źródła": "en",
+   "opublikowano": "2026-10-06T22:56:09+00:00",
+   "źródło": {
+    "nazwa": "The Guardian Sport",
+    "url": "https://www.theguardian.com/football/2026/oct/06/total-midweek-kane-englands-icon-delivers-a-classic-on-his-way-to-footballing-ultimacy",
+    "domena": "theguardian.com"
+   },
+   "obraz": "https://i.guim.co.uk/img/media/5805111de7f902e2e44d893a4cc777e9f4e6bf4f/28_0_2332_1866/master/2332.jpg?width=140&quality=85&auto=format&fit=max&s=fa61a98d1b910339f04196d18bea6e4d",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Podczas nocy w temperaturze pokojowej na stadionie Wembley Kane należycie to zrobił, wyrównując rekord Petera Shiltona w Anglii i wykonując występ Total Midweek Kane.",
+      "Były dwa schludne, zgrabne gole, jeden w każdej połowie, najwyższe punkty w wygranym 3-0 meczu z Czechami, które prawie gwarantują miejsce w nokautach Ligi Narodów.",
+      "Anglia potrzebuje jeszcze jednego punktu w listopadzie, aby mieć pewność.",
+      "W tym momencie Kane będzie miał okazję kontynuować swój nowy rekord, pokornie oddając sobie hołd za każdym razem, mówiąc: „Tak, to zaszczyt podzielić się tym numerem z człowiekiem takim jak ja”.",
+      "W przeciwnym razie była to gra, która wydawała się umierać od pierwszego gwizdka.",
+      "Ze zbliżającą się połową czasu i Anglią 1-0 przez spektakularny własny cel Vladimira Coufala z bliskiej odległości, naprawdę dzikie zakończenie, kuszące było przeprowadzenie ankiety wśród wszystkich w ziemi na temat tego, czy powinniśmy po prostu zakończyć ją tutaj i wszyscy wrócić do domu.",
+      "Ale została jeszcze jedna rzecz do zrobienia, chwila kultowego wtorku Wembley Kane.",
+      "Przy takich okazjach kuszące jest nazywanie Kane 'a Listonoszem, ale różnica jest taka, że on faktycznie dostarcza.",
+      "Moment nadszedł w ciągu 40 minut, a jego wykonanie było klasyczne, było ukłonem w stronę tylnego katalogu, jak Rolling Stones robiący Satysfakcję, Del Boy wpadający przez bar."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Dowiedz się, jak słuchać innych stacji BBC Radio 5 Live , · 06 października 2026 , · 45 minut Kelly Somers jest obok Johna Murraya, Iana Dennisa, Matta Upsona i Paula Robinsona, gdy Anglia komfortowo pokonuje Czechy 3-0 na Wembley.",
+      "Harry Kane świętował swoją rekordową 125. angielską czapkę z dwoma golami, dzięki czemu zdobył 91 goli dla Anglii w noc, gdy wyrównał rachunki z Peterem Shiltonem.",
+      "Gdzie indziej Ronaldo wydał długie oświadczenie, że nie przechodzi na emeryturę, portugalski ekspert piłkarski Tom Kundert wpada, aby wyjaśnić, co to oznacza dla przyszłości Ronaldo.",
+      "W swojej piosence Draft Dodger Rag z 1965 roku Phil Ochs szczegółowo opisał czasami absurdalne długości, które niektórzy młodzi amerykańscy mężczyźni wybierali, aby uniknąć poboru do wojska.",
+      "Podczas gdy jako bardziej przyziemne dolegliwości wymieniał pękniętą śledzionę, słaby wzrok i płaskostopie, wzmianki o ostrogach kostnych (Donald J Trump), sumiennym sprzeciwie (Muhammad Ali) i 30-dniowych protestach higienicznych (Ted Nugent) rzucały się w oczy przez ich nieobecność w tekstach protestującej piosenkarki.",
+      "Poniedziałkowy dziennik piłkarski ujawnił, że zaledwie kilka sekund po zdobyciu złota przez swój kraj na Igrzyskach Azjatyckich, Lee Gi-hyuk został pokonany przez nieprzemyślaną potrzebę publicznego przechwalania się, że zwycięstwo oznacza, że nie może zostać powołany do służby wojskowej.",
+      "Do południowokoreańskiego kapitana dołączyli Yang Min-hyuk (z Tottenhamu) i Park Seung-soo (z Newcastle)."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Angielski dziennikarz i pisarz. Jest głównym pisarzem sportowym The Guardian i regularnie pojawia się w podcaście The Guardian's Football Weekly oraz na pokazach na żywo Football Weekly. Pisał również dla New Statesman, When Saturday Comes, The Cricketer i The Blizzard."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Barney Ronay",
+     "url": "https://en.wikipedia.org/wiki/Barney_Ronay"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "40",
+    "100",
+    "90",
+    "125",
+    "57",
+    "14"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Barney Ronay",
+    "opis": "English journalist and author",
+    "tekst": "Barney Ronay is an English journalist and author. He is the chief sports writer for The Guardian, and has regularly appeared on The Guardian's Football Weekly podcast and at the Football Weekly live shows. He has also written for the New Statesman, When Saturday Comes, The Cricketer, and The Blizzard.",
+    "url": "https://en.wikipedia.org/wiki/Barney_Ronay",
+    "język": "en"
+   },
+   "tagi": [
+    "Kane",
+    "England",
+    "Harry Kane",
+    "England’s"
+   ],
+   "emotki": [
+    "⚽"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "The Guardian Sport",
+     "tytuł": "Total Midweek Kane: England’s icon delivers a classic on his way to footballing ultimacy | Barney Ronay",
+     "url": "https://www.theguardian.com/football/2026/oct/06/total-midweek-kane-englands-icon-delivers-a-classic-on-his-way-to-footballing-ultimacy"
+    },
+    {
+     "nazwa": "BBC Football",
+     "tytuł": "Football Daily",
+     "url": "https://www.bbc.co.uk/sounds/play/p0pfbc3n?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian Football",
+     "tytuł": "Football Daily | South Korea’s golden boys and a brouhaha over military service",
+     "url": "https://www.theguardian.com/football/2026/oct/06/south-korea-military-service-football-daily-newsletter"
+    },
+    {
+     "nazwa": "The Guardian Football",
+     "tytuł": "More woe for Arsenal as Manchester City march on – Women’s Football Weekly podcast",
+     "url": "https://www.theguardian.com/football/audio/2026/oct/06/more-woe-for-arsenal-as-manchester-city-march-on-womens-football-weekly"
+    },
+    {
+     "nazwa": "The Guardian Football",
+     "tytuł": "Next Generation 2026: 60 of the best young talents in world football",
+     "url": "https://www.theguardian.com/football/ng-interactive/2026/oct/06/next-generation-2026-60-of-the-best-young-talents-in-world-football"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 3,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.744,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.837,
+     "eksponowanie": 0.27,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.537,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Total Midweek Kane: England’s icon delivers a classic on his way to footballing ultimacy | Barney Ronay",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "sport-swiat",
+    "nazwa": "Sport na świecie",
+    "emoji": "🌐",
+    "opis": "wielkie ligi, turnieje i rekordy poza Polską"
+   },
+   "nagłówek": "Man City lead, Arsenal struggle and Putellas delivers: The WSL half term review",
+   "lead": "Skorzystaj z BBC.com lub nowej aplikacji BBC, aby słuchać podcastów BBC, Radia 4 i World Service poza Wielką Brytanią. Dowiedz się, jak słuchać innych stacji BBC Radio 5 na żywo , · 06 października 2026 r., · 25 minut Gdy zbliżamy się do pierwszej międzynarodowej przerwy w sezonie, do Ellen White dołącza reporterka sportowa BBC Jo Currie i…",
+   "język_źródła": "en",
+   "opublikowano": "2026-10-06T18:46:00+00:00",
+   "źródło": {
+    "nazwa": "BBC Football",
+    "url": "https://www.bbc.co.uk/sounds/play/p0pf9v0h?at_medium=RSS&at_campaign=rss",
+    "domena": "bbc.co.uk"
+   },
+   "obraz": "https://ichef.bbci.co.uk/images/ic/240x135/p0lz125l.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "W pięciu meczach Manchester City pozostaje drużyną do pokonania, a zmagania Arsenalu trwają nadal.",
+      "Zespół dyskutuje, czy panujący mistrzowie mogą utrzymać tempo i czy problemy są głębsze niż na boisku w Arsenale, który zajmuje 10. miejsce, 10 punktów dryfujących liderów ligi.",
+      "Jo pyta również, czy londyńskie lwice miejskie sprostały szumowi, biorąc pod uwagę ich duże letnie okno transferowe, i wystawia Ellen i Kathryn na próbę w szybkiej rundzie ognia, oceniając dotychczasowe wyniki każdego klubu.",
+      "16:12- London City Lionesses wykonują swój przedsezonowy szum.",
+      "20:40 - Szybkie przeglądy ogniowe reszty ligi."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Zespół Renée Slegers ma zdolności techniczne, ale nadal pozostają wątpliwości co do nieprzyjemności potrzebnych do rywalizacji z Manchester City i Chelsea. 10 punktów przewagi liderów Superligi Kobiet jest przygotowanych do przeprowadzenia „wielkiej oceny” ich sezonu podczas tej międzynarodowej przerwy, aby spróbować ustalić, gdzie sprawy potoczyły się tak okropnie źle – ponownie – na wczesnym etapie.",
+      "Po niedzielnej przegranej 4-2 w Manchesterze City, wydawało się, że program musi zawierać nietypowe, ale potencjalnie krytyczne pytanie: czy ta drużyna jest wystarczająco paskudna, aby wygrać tytuł WSL?",
+      "Zdolności techniczne światowej klasy drużyny Arsenalu nie mogą być wyższe, ale poziom odwagi, odporności i wytrwałości należy zbadać w grupie, która wydaje się niezdolna do dorównania Chelsea i Manchesterowi City, jeśli chodzi o mentalne aspekty wyścigu o tytuł.",
+      "Arsenał ostatni raz wygrał WSL w 2019 roku .",
+      "Kiedy rozmawiamy ze źródłami bliskimi graczom Arsenalu, często słyszymy, że drużyna jest jak „rodzina”, bardzo się wspiera i jest pełna „wspaniałych ludzi”.",
+      "Te godne podziwu cechy i ogólne poczucie, że klub jest pełen miłych postaci, często pojawiają się podczas oglądania meczów lub podczas wywiadów z graczami."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Miasto to osada ludzka znacznej wielkości. Termin „miasto” ma różne znaczenia na całym świecie i w niektórych miejscach osada może być bardzo mała. Nawet jeśli termin ten ogranicza się do większych osiedli, nie ma powszechnie uzgodnionej definicji dolnej granicy liczbowej dla ich wielkości. W bardziej konkretnym sensie miasto można zdefiniować jako stałe i gęsto zaludnione miejsce o administracyjnie określonych granicach, którego członkowie pracują przede wszystkim nad zadaniami pozarolniczymi. Miasta na ogół mają rozbudowane systemy mieszkaniowe, transportowe, sanitarne, użyteczności publicznej, użytkowania gruntów, produkcji towarów i komunikacji. Ich gęstość ułatwia interakcje między ludźmi, organizacjami rządowymi i przedsiębiorstwami, czasami przynosząc korzyści różnym stronom w tym procesie, takie jak poprawa wydajności dystrybucji towarów i usług."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: City",
+     "url": "https://en.wikipedia.org/wiki/City"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "06",
+    "25",
+    "10",
+    "00",
+    "04",
+    "01"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "City",
+    "opis": "Large permanent human settlement",
+    "tekst": "A city is a human settlement of a substantial size. The term \"city\" has different meanings around the world and in some places the settlement can be very small. Even where the term is limited to larger settlements, there is no universally agreed definition of the lower numerical boundary for their size. In a more specific sense, a city can be defined as a permanent and densely populated place with administratively defined boundaries whose members work primarily on non-agricultural tasks. Cities generally have extensive systems for housing, transportation, sanitation, utilities, land use, production of goods, and communication. Their density facilitates interaction between people, government organizations, and businesses, sometimes benefiting different parties in the process, such as improving the efficiency of goods and service distribution.",
+    "url": "https://en.wikipedia.org/wiki/City",
+    "język": "en"
+   },
+   "tagi": [
+    "Arsenal",
+    "London City Lionesses",
+    "Manchester City",
+    "Kathryn Batte"
+   ],
+   "emotki": [
+    "⚽"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "BBC Football",
+     "tytuł": "Man City lead, Arsenal struggle and Putellas delivers: The WSL half term review",
+     "url": "https://www.bbc.co.uk/sounds/play/p0pf9v0h?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian Football",
+     "tytuł": "Too nice: do Arsenal lack the grit and tenacity to end WSL title drought?",
+     "url": "https://www.theguardian.com/football/2026/oct/06/arsenal-womens-super-league-title-renee-slegers-manchester-city-chelsea"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 4.843,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.258,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.485,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Man City lead, Arsenal struggle and Putellas delivers: The WSL half term review",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "technologia",
+    "nazwa": "Technologia i nauka",
+    "emoji": "🧪",
+    "opis": "AI, inżynieria, medycyna, biologia — co właśnie stało się możliwe"
+   },
+   "nagłówek": "ChatGPT zostawi niewidzialny ślad. Już nie oszukasz tak łatwo",
+   "lead": "ChatGPT zostawi niewidzialny ślad. Już nie oszukasz tak łatwo",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-06T04:11:00+00:00",
+   "źródło": {
+    "nazwa": "Spider's Web",
+    "url": "https://spidersweb.pl/2026/10/chatgpt-oznacza-tekst-grafiki.html",
+    "domena": "spidersweb.pl"
+   },
+   "obraz": null,
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Już wkrótce odpowiednie instytucje dostaną dostęp do specjalnego detektora, który wykryje, czy dany tekst powstał z wykorzystaniem ChatGPT.",
+      "Firma zapowiedziała, że w ciągu najbliższych tygodni doda niewidzialny znak wodny do tekstów generowanych przez ChatGPT i Codex na terenie Unii Europejskiej."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "100%",
+    "400",
+    "10 procent",
+    "92",
+    "66 procent",
+    "25 procentach"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "ChatGPT"
+   ],
+   "emotki": [
+    "🤖"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Spider's Web",
+     "tytuł": "ChatGPT zostawi niewidzialny ślad. Już nie oszukasz tak łatwo",
+     "url": "https://spidersweb.pl/2026/10/chatgpt-oznacza-tekst-grafiki.html"
+    },
+    {
+     "nazwa": "Antyweb",
+     "tytuł": "ChatGPT idzie śladami Claude. Niewidzialny znak wodny trafi do użytkowników z Europy",
+     "url": "https://antyweb.pl/chatgpt-idzie-sladami-claude-niewidzialny-znak-wodny-trafi-do-uzytkownikow-z-europy"
+    },
+    {
+     "nazwa": "Ars Technica",
+     "tytuł": "OpenAI will watermark ChatGPT outputs by default—but only in the EU",
+     "url": "https://arstechnica.com/ai/2026/10/openai-will-watermark-chatgpt-outputs-by-default-but-only-in-the-eu/"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 7.385,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 1.535,
+     "eksponowanie": 0.81,
+     "słowa_kluczowe": 0.0,
+     "świeżość": 0.511,
+     "treściwość": 0.229,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "technologia",
+    "nazwa": "Technologia i nauka",
+    "emoji": "🧪",
+    "opis": "AI, inżynieria, medycyna, biologia — co właśnie stało się możliwe"
+   },
+   "nagłówek": "Naukowcy biorą radiometr na obrót w balonie na gorące powietrze",
+   "lead": "Ceny mogą podlegać lokalnym podatkom, które są obliczane podczas doi płatności: https://doi.org/10.1038/d41586-026-02973-9 Ten artykuł zawiera tekst z archiwum Nature. Ze względu na swój historyczny charakter archiwum zawiera pewne obrazy, artykuły i język, które według standardów XXI wieku są obraźliwe i szkodliwe.",
+   "język_źródła": "en",
+   "opublikowano": "2026-10-06T00:00:00+00:00",
+   "źródło": {
+    "nazwa": "Nature",
+    "url": "https://www.nature.com/articles/d41586-026-02973-9",
+    "domena": "nature.com"
+   },
+   "obraz": "https://media.nature.com/lw1200/magazine-assets/d41586-026-02973-9/d41586-026-02973-9_15948436.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Bitwa antropocenu: zarzuty ponownie rozpalają rząd nad proponowaną epoką geologiczną Dziwne i piękne stworzenia zauważone na wyprawie Challengera Co się dzieje w Vegas: jedno polowanie wykładowcy na projektor „Co im tak długo zajęło?„ Tegoroczny laureat Nagrody Nobla w dziedzinie medycyny jest zaległy. Nagroda Nobla w dziedzinie medycyny jest przyznawana za „przełącznik” mózgu, który kontroluje neurony za pomocą światła. Stare serca starzeją się wstecz: przeszczepione narządy dostosowują się do wieku biologicznego gospodarza. Mocne dowody na to, że „połączenia barionowe” nadać protonowi swoją tożsamość Nagroda Nobla w dziedzinie fizyki przyznawana za wykrywanie neutrin kosmicznych Skąd Ziemia wzięła wodę?",
+      "Wewnątrz ekstremalnej maszyny szukającej odpowiedzi Dołącz do globalnego zespołu kadry HZAU, aby rozwijać badania przynoszące konkurencyjne korzyści.",
+      "Katedra Nauk Biologicznych poszukuje wybitnej osoby na otwarte stanowisko na wydziale Biologii Teoretycznej.",
+      "Wydział Nauk Biologicznych Uniwersytetu Vanderbilt Zbuduj naukę, która kształtuje przyszłość ludzkiego zdrowia.",
+      "Data zamknięcia wniosku: 08 listopada 2026 r. Dołącz do miejsca, w którym rozwija się ambitna nauka...",
+      "Uniwersytet w Hongkongu Szukamy zmotywowanego profesora/profesora nadzwyczajnego/adiunkta, który dołączyłby do naszego Wydziału Pha...",
+      "Anhui Normal University serdecznie zaprasza wybitnych badaczy i naukowców na całym świecie, aby dołączyli do jego wydziału."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Nature, Opublikowano online: 06 października 2026 r.; doi: 10.1038/d41586-026-02967-7 Modele komórkowe ludzkiej kory przeszczepionej myszom wytwarzają neurony, które są niedostępne in vitro i mogą umożliwić naukowcom powiązanie uszkodzenia mózgu z zachowaniem.",
+      "Nature, Opublikowano online: 6 października 2026 r.; doi: 10.1038/d41586-026-03130-y Dwa raporty podkreślają zmiany potrzebne w środowisku akademickim, aby ułatwić szybkie, oparte na współpracy, responsywne i inkluzywne badania, które pomagają globalnym decydentom.",
+      "Nature, Opublikowano online: 6 października 2026 r.; doi:10.1038/d41586-026-03105-z Gdy łańcuchy dostaw zawodzą, często dzieje się tak z powodu awarii energii, komputera lub sieci danych.",
+      "Nature, Opublikowano online: 06 października 2026 r.; doi: 10.1038/d41586-026-03136-6 Naukowcy wykorzystują bezkomórkowe systemy transkrypcji i translacji do syntezy białek, projektowania czujników opartych na biologii i opracowywania syntetycznych komórek.",
+      "Nature, Opublikowano online: 06 października 2026 r.; doi:10.1038/d41586-026-02966-8 Powtarzające się sekwencje sprawiają, że pozachromosomalny DNA jest podatny na pęknięcia, które można wykorzystać do terapii — ale może również promować ewolucję guza.",
+      "Nature, Opublikowano online: 06 października 2026 r.; doi: 10.1038/d41586-026-03129-5 Zachowana własność protonów i neutronów nie jest przenoszona przez ich cząstki składowe, ale przez struktury, które pośredniczą w sile między nimi.",
+      "Nature, Opublikowano online: 6 października 2026 r.; doi: 10.1038/d41586-026-03155-3 Modelowanie sugeruje, że orbity planet zostaną zdestabilizowane w ciągu miliarda lat, gdy Słońce zacznie zrzucać masę."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "10.1038",
+    "026",
+    "02973",
+    "08",
+    "06",
+    "02967"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Department",
+    "Nobel",
+    "Tenure-Track Professor/Associate Professor/Assistant Professor",
+    "Biological Sciences Build"
+   ],
+   "emotki": [
+    "📖"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Nature",
+     "tytuł": "Scientists take a radiometer for a spin in a hot-air balloon",
+     "url": "https://www.nature.com/articles/d41586-026-02973-9"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "Brain organoids grafted into cortex-free mice will advance human brain research",
+     "url": "https://www.nature.com/articles/d41586-026-02967-7"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "Can your brain grow new neurons? How researchers are solving a century-old puzzle",
+     "url": "https://www.nature.com/articles/d41586-026-03132-w"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "How to mobilize the agile science needed in a crisis",
+     "url": "https://www.nature.com/articles/d41586-026-03130-y"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "How digital breakdowns affect supply chains — and endanger the global economy",
+     "url": "https://www.nature.com/articles/d41586-026-03105-z"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "Cells, who needs them? Biochemists turn to proteins in a tube",
+     "url": "https://www.nature.com/articles/d41586-026-03136-6"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "Circular DNA exposes a weakness in cancer cells",
+     "url": "https://www.nature.com/articles/d41586-026-02966-8"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "Strong evidence that ‘baryon junctions’ give proton its identity",
+     "url": "https://www.nature.com/articles/d41586-026-03129-5"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "The Solar System could die one billion times earlier than thought",
+     "url": "https://www.nature.com/articles/d41586-026-03155-3"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "Flu season could kick off ‘incredibly’ early — what scientists are watching",
+     "url": "https://www.nature.com/articles/d41586-026-03150-8"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "Why smart glasses are about to create a major privacy crisis",
+     "url": "https://www.nature.com/articles/d41586-026-03131-x"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "Rising numbers of Asian and African PhD students choose to study in China",
+     "url": "https://www.nature.com/articles/d41586-026-02798-6"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "Chemistry Nobel for solving mystery of how ‘handed’ organic molecules can emerge",
+     "url": "https://www.nature.com/articles/d41586-026-03093-0"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "Author Correction: Anodic Pd membrane H 2 extraction enhances thermochemical dehydrogenation",
+     "url": "https://www.nature.com/articles/s41586-026-11244-6"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "Unprecedented hole opened up in Antarctic winter sea ice",
+     "url": "https://www.nature.com/articles/d41586-026-03160-6"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "The Great Barrier Reef requires special attention in the developing super El Niño",
+     "url": "https://www.nature.com/articles/d41586-026-03174-0"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "Maintaining global science collaboration during conflict requires fairer rules",
+     "url": "https://www.nature.com/articles/d41586-026-03176-y"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "AI could undermine scientific independence in subtle ways",
+     "url": "https://www.nature.com/articles/d41586-026-03175-z"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "Preprints must not leak sensitive research information",
+     "url": "https://www.nature.com/articles/d41586-026-03177-x"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "Blend",
+     "url": "https://www.nature.com/articles/d41586-026-02864-z"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 9.834,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 5.005,
+     "eksponowanie": 3.6,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.55,
+     "treściwość": 0.329,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Scientists take a radiometer for a spin in a hot-air balloon",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "fizyka",
+    "nazwa": "Fizyka",
+    "emoji": "⚛️",
+    "opis": "cząstki, materia, energia, kwanty — świat na najgłębszym poziomie"
+   },
+   "nagłówek": "Ciężkie fermiony pojawiają się na interfejsie warstwy atomowej, odblokowując nowe sposoby projektowania materiałów kwantowych",
+   "lead": "Zespół badawczy pod kierownictwem Uniwersytetu w Osace po raz pierwszy zaobserwował bezpośrednio nietypowy stan ciężkiego fermionu powstający na granicy między materiałem o grubości jednego atomu a metalem. Takie stany są ściśle związane z egzotycznymi zjawiskami kwantowymi, w tym niekonwencjonalnym nadprzewodnictwem, a odkrycie otwiera…",
+   "język_źródła": "en",
+   "opublikowano": "2026-10-06T15:00:24+00:00",
+   "źródło": {
+    "nazwa": "Phys.org",
+    "url": "https://phys.org/news/2026-10-heavy-fermions-emerge-atomic-layer.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/heavy-fermions-emerge.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Naukowcy stworzyli wysokiej jakości warstwę iterbu i miedzi (YbCu ₂) o grubości jednego atomu na krysztale miedzi i zbadali, jak elektrony zachowywały się na granicy faz przy użyciu intensywnego światła synchrotronowego.",
+      "Ich pomiary wykazały, że elektrony zlokalizowane w warstwie atomowej oddziałują z elektronami mobilnymi w leżącej pod nimi miedzi, tworząc stan ciężkich fermionów.",
+      "Pomiary ujawniły dwa różne stany ciężkiego fermionu.",
+      "Jeden był ograniczony głównie do dwuwymiarowej warstwy YbCu₂, podczas gdy drugi rozciągał się na trójwymiarowe podłoże miedziane.",
+      "Praca została opublikowana w czasopiśmie Communications Materials .",
+      "„Osiągnięcie to było możliwe dzięki naszym ciągłym wysiłkom na rzecz tworzenia wysokiej jakości materiałów i jak najdokładniejszego pomiaru ich stanów elektronicznych” - mówi naczelny autor Shin-ichi Kimura, profesor.",
+      "„Naszym kolejnym celem jest projektowanie i kontrolowanie tak ciężkich stanów elektronowych, otwierając drogę do wcześniej niezbadanych stanów kwantowych, w tym niekonwencjonalnego nadprzewodnictwa.\" Odkrycia sugerują, że staranne połączenie warstw atomowych i substratów może zapewnić nowe podejście do projektowania materiałów kwantowych.",
+      "Precyzyjnie kontrolując struktury międzyfazowe, elektroniczne orbitale i wzory mory, badacze mogą być w stanie tworzyć i dostrajać nowe nisko-wymiarowe zjawiska kwantowe, których nie można zrealizować w konwencjonalnych materiałach.",
+      "Takuto Nakamura i in., Interfacial heavy fermion formation in a two-dimensional Kondo lattice YbCu2 on Cu(111) substrate, Communications Materials (2026)."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Naukowcy wystrzeliwują ultraszybki impuls laserowy w materiał, wybijając atomy z miejsca i pozostawiając po sobie drobne niedoskonałości zwane wakatami."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Communications Materials to recenzowane, ogólnodostępne czasopismo naukowe w dziedzinie materiałoznawstwa wydawane przez Nature Portfolio od 2020 roku. Redaktorem naczelnym jest John Plummer. Czasopismo powstało jako jedno z kilku czasopism podporządkowanych Nature Communications."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Communications Materials",
+     "url": "https://en.wikipedia.org/wiki/Communications_Materials"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "111",
+    "10.1038",
+    "026",
+    "01332"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Communications Materials",
+    "opis": "Academic journal",
+    "tekst": "Communications Materials is a peer-reviewed, open access, scientific journal in the field materials science published by Nature Portfolio since 2020. The chief editor is John Plummer. The journal was created as one of several sub-journals to Nature Communications.",
+    "url": "https://en.wikipedia.org/wiki/Communications_Materials",
+    "język": "en"
+   },
+   "tagi": [
+    "YbCu₂",
+    "Communications Materials",
+    "Communications Materials Swati Mestri",
+    "Electronics Engineering"
+   ],
+   "emotki": [
+    "⚛️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org",
+     "tytuł": "Heavy fermions emerge at an atomic-layer interface, unlocking new ways to design quantum materials",
+     "url": "https://phys.org/news/2026-10-heavy-fermions-emerge-atomic-layer.html"
+    },
+    {
+     "nazwa": "Phys.org",
+     "tytuł": "X-ray technique reveals how quantum materials respond to laser pulses in real time",
+     "url": "https://phys.org/news/2026-10-ray-technique-reveals-quantum-materials.html"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 4.168,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.38,
+     "eksponowanie": 1.08,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.517,
+     "treściwość": 0.491,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Heavy fermions emerge at an atomic-layer interface, unlocking new ways to design quantum materials",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "fizyka",
+    "nazwa": "Fizyka",
+    "emoji": "⚛️",
+    "opis": "cząstki, materia, energia, kwanty — świat na najgłębszym poziomie"
+   },
+   "nagłówek": "Fizycy właśnie zobaczyli, jak kwarki robią fale w pierwotnej zupie Wielkiego Wybuchu",
+   "lead": "W najwcześniejszych momentach wszechświata temperatury osiągały biliony stopni, tworząc intensywnie gorącą mieszaninę kwarków i gluonów. Te cząstki elementarne poruszały się z prędkością zbliżoną do prędkości światła w stanie materii znanym jako plazma kwarkowo-gluonowa (QGP).",
+   "język_źródła": "en",
+   "opublikowano": "2026-10-06T12:04:50+00:00",
+   "źródło": {
+    "nazwa": "ScienceDaily Physics",
+    "url": "https://www.sciencedaily.com/releases/2026/10/261004002556.htm",
+    "domena": "sciencedaily.com"
+   },
+   "obraz": "https://www.sciencedaily.com/images/1920/quark-zooms-through-primordial-soup.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Ten pierwotny materiał istniał tylko przez kilka milionowych sekund, zanim szybko się schłodził, umożliwiając kwarkom i gluonom łączenie się w protony, neutrony i inne cząstki obecne dziś we wszechświecie.",
+      "W Wielkim Zderzaczu Hadronów CERN w Szwajcarii fizycy odtwarzają plazmę kwarkowo-gluonową, aby zbadać składniki, które wypełniły młody wszechświat.",
+      "Zderzając ciężkie jony z prędkością bliską prędkości światła, naukowcy mogą na krótko oddzielić kwarki i gluony i wytworzyć niewielkie ilości tej samej materii, która istniała w ciągu pierwszych mikrosekund wszechświata.",
+      "Zespół CERN pod kierownictwem fizyków Z MIT znalazł teraz wyraźne dowody na to, że kwarki generują przebudzenia podczas podróży przez tę plazmę, podobnie jak kaczka tworząca zmarszczki, gdy porusza się po wodzie.",
+      "Obserwacje te dostarczają pierwszych bezpośrednich dowodów na to, że plazma kwarkowo-gluonowa reaguje na szybko poruszające się cząstki jak jednolity płyn, wytwarzając fale, rozpryski i ruch wirowy, zamiast zachowywać się jak zbiór niezależnie rozpraszających się cząstek.",
+      "„To była długa debata w naszej dziedzinie, na temat tego, czy plazma powinna reagować na kwark” - mówi Yen-Jie Lee, profesor fizyki na mit.",
+      "„Teraz widzimy, że plazma jest niezwykle gęsta, dzięki czemu jest w stanie spowolnić kwarka i wytwarza rozpryski i zawirowania jak ciecz.",
+      "Tak więc plazma kwarkowo-gluonowa naprawdę jest zupą pierwotną.- Lee i jego koledzy opracowali nową metodę wykrywania tych twarogów.",
+      "Planują wykorzystać tę technikę w oparciu o dodatkowe dane dotyczące zderzeń cząstek, aby wyszukać więcej przykładów i zbadać je bardziej szczegółowo."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Wielki Wybuch to teoria fizyczna, która opisuje, w jaki sposób wszechświat rozszerzył się z wczesnego stanu wysokiej gęstości i temperatury. Różne modele kosmologiczne oparte na koncepcji Wielkiego Wybuchu wyjaśniają szeroki zakres zjawisk, w tym obfitość elementów świetlnych, promieniowanie kosmicznego tła mikrofalowego (CMB), przesunięcie ku czerwieni galaktyk i wielkoskalową strukturę wszechświata. Obserwowana jednorodność wszechświata, która prowadzi do problemów z horyzontem i płaskością, wyjaśniana jest przez kosmiczną inflację: fazę przyspieszonej ekspansji na najwcześniejszych etapach. Szczegółowe pomiary tempa ekspansji wszechświata wskazują, że inflacja kosmiczna wynosiła około 13,787 ±0,02 miliarda lat temu, co jest uważane za wiek wszechświata. Szeroki wachlarz dowodów empirycznych zdecydowanie przemawia za modelem Wielkiego Wybuchu, który jest obecnie powszechnie akceptowany."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Big Bang",
+     "url": "https://en.wikipedia.org/wiki/Big_Bang"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "13 billion",
+    "2,000"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Big Bang",
+    "opis": "Physical theory of the cosmos",
+    "tekst": "The Big Bang is a physical theory that describes how the universe expanded from an early state of high density and temperature. Various cosmological models based on the Big Bang concept explain a broad range of phenomena, including the abundance of light elements, the cosmic microwave background (CMB) radiation, the redshift of galaxies and the large-scale structure of the universe. The observed uniformity of the universe, which leads to the horizon and flatness problems, is explained through cosmic inflation: a phase of accelerated expansion during the earliest stages. Detailed measurements of the expansion rate of the universe place the cosmic inflation at an estimated 13.787±0.02 billion years ago, which is considered the age of the universe. A wide range of empirical evidence strongly favors the Big Bang model, which is now widely accepted.",
+    "url": "https://en.wikipedia.org/wiki/Big_Bang",
+    "język": "en"
+   },
+   "tagi": [
+    "Lee",
+    "CERN's Large Hadron Collider",
+    "Large Hadron Collider",
+    "Massachusetts Institute"
+   ],
+   "emotki": [
+    "⚛️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "ScienceDaily Physics",
+     "tytuł": "Physicists just saw quarks make waves in the Big Bang’s primordial soup",
+     "url": "https://www.sciencedaily.com/releases/2026/10/261004002556.htm"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.551,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.05,
+     "eksponowanie": 0.9,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.401,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Physicists just saw quarks make waves in the Big Bang’s primordial soup",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "astronomia",
+    "nazwa": "Astronomia",
+    "emoji": "🔭",
+    "opis": "kosmos, misje, teleskopy i to, co widać nad głową"
+   },
+   "nagłówek": "Webb NASA przechwytuje ruch z gwiezdnych odrzutowców Nebuli",
+   "lead": "Kocioł kosmicznej kreacji ujawnia się na nowym obrazie z Kosmicznego Teleskopu Jamesa Webba NASA. Webb odsłonił liczne gwiazdy ukryte wcześniej przez chmury pyłu w gwiezdnym żłobku znanym jako NGC 7129, który znajduje się około 3300 lat świetlnych od Ziemi.",
+   "język_źródła": "en",
+   "opublikowano": "2026-10-06T13:00:00+00:00",
+   "źródło": {
+    "nazwa": "NASA",
+    "url": "https://science.nasa.gov/missions/webb/nasas-webb-captures-commotion-from-nebulas-stellar-jets/",
+    "domena": "science.nasa.gov"
+   },
+   "obraz": "https://assets.science.nasa.gov/content/dam/science/missions/webb/science/2026/10/STScI-01M2RAWEPQ0YFBJH9VZHV49SQT.png/jcr:content/renditions/cq5dam.web.1280.1280.png",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Gwiazdy, silniki tworzenia pierwiastków, mają cykle życiowe, które rozpoczynają się wraz z narodzinami w chmurach molekularnych – zimnych, gęstych obszarach pyłu i gazu.",
+      "Ze względu na te zakurzone kokony, młode gwiazdy są często niemożliwe do zobaczenia przez wiele teleskopów, zwłaszcza te niezdolne do wychwytywania światła podczerwonego.",
+      "Webb ma jednak wysoki stopień czułości na podczerwień, co pozwala astronomom zaglądać przez ten pył i badać początek cyklu życia gwiazdy.",
+      "Gwiazdy z tej gromady są na różnych etapach rozwoju, ponieważ masywniejsze gwiazdy tworzą się i ewoluują najszybciej.",
+      "Najbardziej masywną (i najbardziej dojrzałą) jest świecąca centralna gwiazda regionu, LkH (alfa) 234 (wymawiana jako Lick-H-alpha).",
+      "Ta gwiazda, która ma najbardziej widoczny na zdjęciu wzór dyfrakcyjny, jest gwiazdą przedsekwencyjną o masie około 5 do 8 razy większej od masy naszego Słońca.",
+      "Gwiazdy przedsekwencyjne, takie jak te, w większości zakończyły gromadzenie masy i kurczą się pod wpływem siły grawitacji, powodując wzrost ich temperatury.",
+      "Wypływy z wcześniejszego etapu cyklu życia gwiazdy wyrywają się w gęstej obłoku molekularnym wodoru.",
+      "Zarówno wypływy, jak i światło gwiazdy zasilają gaz, powodując jego świecenie."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Kosmiczny Teleskop Jamesa Webba NASA/ESA/CSA odsłonił liczne gwiazdy ukryte wcześniej przez chmury pyłu w gwiezdnym żłobku znanym jako NGC 7129 - kotle kosmicznego stworzenia, 3300 lat świetlnych od Ziemi.",
+      "Region ten, obfitujący w obiekty gwiezdne na różnych etapach ich życia, daje możliwość zbadania, w jaki sposób gwiazdy kształtują ich otoczenie.",
+      "Gwiazdy w tej gromadzie są na różnych etapach rozwoju, ponieważ masywniejsze gwiazdy tworzą się i ewoluują najszybciej.",
+      "Najbardziej masywną (i najbardziej dojrzałą) jest świecąca centralna gwiazda regionu, LkH (alfa) 234.",
+      "Ta gwiazda, która ma najbardziej wyraźny wzór dyfrakcyjny na zdjęciu, ma około pięć do ośmiu razy większą masę niż nasze słońce."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Kosmiczny Teleskop Jamesa Webba – budowany w latach 2007–2021 i operacyjny od 2022 r. teleskop kosmiczny do obserwacji w podczerwieni, będący dopełnieniem Kosmicznego Teleskopu Hubble’a. Projekt nadzorowany i w znacznej części finansowany przez agencje: amerykańską NASA, we współpracy z europejską ESA i kanadyjską CSA. Teleskop został nazwany na cześć Jamesa Webba, drugiego administratora NASA."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Kosmiczny Teleskop Jamesa Webba",
+     "url": "https://pl.wikipedia.org/wiki/Kosmiczny_Teleskop_Jamesa_Webba"
+    }
+   ],
+   "dlaczego_to_ważne": "Jama po lewej stronie, która pojawia się w złocie i rozciąga się na około 3,5 roku świetlnego, jest największą demonstracją uderzenia gwiazdy centralnej.",
+   "liczby": [
+    "7129",
+    "3,300",
+    "234",
+    "3.5",
+    "46",
+    "47"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Kosmiczny Teleskop Jamesa Webba",
+    "opis": "teleskop kosmiczny urochomiony w 2022 roku",
+    "tekst": "Kosmiczny Teleskop Jamesa Webba – budowany w latach 2007–2021 i operacyjny od 2022 r. teleskop kosmiczny do obserwacji w podczerwieni, będący dopełnieniem Kosmicznego Teleskopu Hubble’a. Projekt nadzorowany i w znacznej części finansowany przez agencje: amerykańską NASA, we współpracy z europejską ESA i kanadyjską CSA. Teleskop został nazwany na cześć Jamesa Webba, drugiego administratora NASA.",
+    "url": "https://pl.wikipedia.org/wiki/Kosmiczny_Teleskop_Jamesa_Webba",
+    "język": "pl"
+   },
+   "tagi": [
+    "James Webb Space Telescope",
+    "Spitzer Space Telescope",
+    "Webb",
+    "Sun"
+   ],
+   "emotki": [
+    "🔭",
+    "🌌"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "NASA",
+     "tytuł": "NASA’s Webb Captures Commotion From Nebula’s Stellar Jets",
+     "url": "https://science.nasa.gov/missions/webb/nasas-webb-captures-commotion-from-nebulas-stellar-jets/"
+    },
+    {
+     "nazwa": "Phys.org Astronomy",
+     "tytuł": "Webb captures commotion from nebula's stellar jets",
+     "url": "https://phys.org/news/2026-10-webb-captures-commotion-nebula-stellar.html"
+    },
+    {
+     "nazwa": "ESA",
+     "tytuł": "Webb captures commotion from nebula’s stellar jets",
+     "url": "https://www.esa.int/ESA_Multimedia/Images/2026/10/Webb_captures_commotion_from_nebula_s_stellar_jets"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 9.371,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 1.66,
+     "eksponowanie": 1.89,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.471,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "NASA’s Webb Captures Commotion From Nebula’s Stellar Jets",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "astronomia",
+    "nazwa": "Astronomia",
+    "emoji": "🔭",
+    "opis": "kosmos, misje, teleskopy i to, co widać nad głową"
+   },
+   "nagłówek": "Nagroda Nobla z fizyki za odkrycie neutrin",
+   "lead": "Tegoroczną Nagrodę Nobla w dziedzinie fizyki przyznano Francisowi Halzenowi, twórcy Obserwatorium Neutrin IceCube, badaczowi neutrin pochodzenia astrofizycznego.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-06T15:31:12+00:00",
+   "źródło": {
+    "nazwa": "Urania",
+    "url": "https://www.urania.edu.pl/wiadomosci/nagroda-nobla-z-fizyki-za-odkrycie-neutrin",
+    "domena": "urania.edu.pl"
+   },
+   "obraz": null,
+   "sekcje": [
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Nagroda Nobla – wyróżnienie przyznawane od początku XX wieku za wybitne zasługi dla ludzkości: naukowe, literackie lub w działaniach na rzecz pokoju. Zostało ustanowione ostatnią wolą fundatora – Alfreda Nobla, szwedzkiego przemysłowca i wynalazcy dynamitu. Początkowo było przyznawane w pięciu dziedzinach, jednak w roku 1968 ustanowiono dodatkową nagrodę z ekonomii. Laureaci są wyłaniani corocznie, choć zdarzały się lata bez wyróżnionych. Są nimi osoby żyjące, najwyżej trzy w każdej z dziedzin – oprócz przypadków uhonorowania nagrodą pokojową całych organizacji lub instytucji."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Nagroda Nobla",
+     "url": "https://pl.wikipedia.org/wiki/Nagroda_Nobla"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "6, 2026"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Nagroda Nobla",
+    "opis": "wyróżnienie za wybitne osiągnięcia, ustanowione przez Alfreda Nobla",
+    "tekst": "Nagroda Nobla – wyróżnienie przyznawane od początku XX wieku za wybitne zasługi dla ludzkości: naukowe, literackie lub w działaniach na rzecz pokoju. Zostało ustanowione ostatnią wolą fundatora – Alfreda Nobla, szwedzkiego przemysłowca i wynalazcy dynamitu. Początkowo było przyznawane w pięciu dziedzinach, jednak w roku 1968 ustanowiono dodatkową nagrodę z ekonomii. Laureaci są wyłaniani corocznie, choć zdarzały się lata bez wyróżnionych. Są nimi osoby żyjące, najwyżej trzy w każdej z dziedzin – oprócz przypadków uhonorowania nagrodą pokojową całych organizacji lub instytucji.",
+    "url": "https://pl.wikipedia.org/wiki/Nagroda_Nobla",
+    "język": "pl"
+   },
+   "tagi": [
+    "Obserwatorium Neutrin IceCube",
+    "Tegoroczną Nagrodę Nobla",
+    "Francisowi Halzenowi",
+    "Nobla"
+   ],
+   "emotki": [
+    "🔬",
+    "🔭"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Urania",
+     "tytuł": "Nagroda Nobla z fizyki za odkrycie neutrin",
+     "url": "https://www.urania.edu.pl/wiadomosci/nagroda-nobla-z-fizyki-za-odkrycie-neutrin"
+    },
+    {
+     "nazwa": "Astronomy Magazine",
+     "tytuł": "Francis Halzen wins the 2026 Nobel Prize in physics",
+     "url": "https://www.astronomy.com/science/francis-halzen-wins-the-2026-nobel-prize-in-physics/"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 6.126,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.307,
+     "eksponowanie": 1.44,
+     "słowa_kluczowe": 0.0,
+     "świeżość": 0.479,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "geografia",
+    "nazwa": "Geografia",
+    "emoji": "🗺️",
+    "opis": "Ziemia, klimat, oceany, wulkany, mapy i granice"
+   },
+   "nagłówek": "Sąd Najwyższy otwiera nową kadencję z poważną sprawą klimatyczną",
+   "lead": "Sąd Najwyższy rozpatrzył sprawę koncernów naftowych Suncor Energy i Exxon Mobil przeciwko rządowi Boulder w Colo. Źródło: Ron Coleman, Flickr , CC BY-NC 2.0",
+   "język_źródła": "en",
+   "opublikowano": "2026-10-05T17:37:34+00:00",
+   "źródło": {
+    "nazwa": "Eos (AGU)",
+    "url": "https://eos.org/research-and-developments/supreme-court-opens-new-term-with-major-climate-case",
+    "domena": "eos.org"
+   },
+   "obraz": "https://eos.org/wp-content/uploads/2026/10/31428626944_32f27aa740_k-resize-1024x576.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Nowy globalny przegląd zaobserwowanego wpływu zmian klimatycznych na zbiorowiska roślinne ujawnia poważne luki w zakresie tego, gdzie i w jaki sposób monitorujemy niektóre z najbardziej wrażliwych na klimat ekosystemów na świecie.",
+      "Ekosystemy typu śródziemnomorskiego (MTE) występują w pięciu regionach na całym świecie: basenie Morza Śródziemnego, Kalifornii, środkowym Chile, południowo-zachodniej Australii i Afryce Południowej.",
+      "Uznane za swoją wyjątkową bioróżnorodność i endemizm, ekosystemy te doświadczają również znacznej presji klimatycznej.",
+      "Jednak systematyczny przegląd przeprowadzony przez naukowców z Uniwersytetu w Kapsztadzie i Południowoafrykańskiej Sieci Obserwacji Środowiska ujawnia, że dowody na to, jak ich zbiorowiska roślinne reagują na zmiany klimatu, pozostają nierównomierne.",
+      "Badacze zidentyfikowali 128 badań spełniających ich kryteria, z czego tylko 9% przeprowadzono na Globalnym Południu.",
+      "Badanie, opublikowane w Ecological Solutions and Evidence , prowadziła Hana Petersen, Ryan Blanchard i Jasper Slingsby.",
+      "Sposób, w jaki sąd będzie się pochylać, jest niejasny, ponieważ Suncor Energy i ExxonMobil próbowały powstrzymać procesy sądowe na szczeblu stanowym. Sąd Najwyższy USA rozpoczął w poniedziałek nową dziewięciomiesięczną kadencję, wysłuchując argumentów w ważnej sprawie, w której duże koncerny naftowe próbowały zadać śmiertelny cios procesom sądowym, które mają na celu pociągnięcie ich do odpowiedzialności za kryzys klimatyczny."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "2.0",
+    "128",
+    "9%",
+    "11",
+    "10.1002",
+    "2688"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Major Climate Case",
+    "Ron Coleman Flickr",
+    "Supreme Court",
+    "Suncor Energy"
+   ],
+   "emotki": [],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Eos (AGU)",
+     "tytuł": "Supreme Court Opens New Term with Major Climate Case",
+     "url": "https://eos.org/research-and-developments/supreme-court-opens-new-term-with-major-climate-case"
+    },
+    {
+     "nazwa": "Phys.org Earth",
+     "tytuł": "Global review reveals major blind spots in our understanding of climate change impacts on Mediterranean ecosystems",
+     "url": "https://phys.org/news/2026-10-global-reveals-major-climate-impacts.html"
+    },
+    {
+     "nazwa": "The Guardian Environment",
+     "tytuł": "US supreme court hears big oil’s bid to block climate damage lawsuits",
+     "url": "https://www.theguardian.com/us-news/2026/oct/05/supreme-court-big-oil-climate-damage-lawsuits"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 7.531,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 1.53,
+     "eksponowanie": 1.08,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.271,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Supreme Court Opens New Term with Major Climate Case",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "geografia",
+    "nazwa": "Geografia",
+    "emoji": "🗺️",
+    "opis": "Ziemia, klimat, oceany, wulkany, mapy i granice"
+   },
+   "nagłówek": "Shooting Light Pulses Down a 3-Kilometer Borehole Could Illuminate Seismic Hazards",
+   "lead": "Researchers used data gathered via distributed acoustic sensing at Utah’s Cape Modern geothermal site to learn more about the properties of small earthquakes. Credit: Stefan.chamorro/Wikimedia Commons , CC BY-SA 4.0",
+   "język_źródła": "en",
+   "opublikowano": "2026-10-06T13:21:19+00:00",
+   "źródło": {
+    "nazwa": "Eos (AGU)",
+    "url": "https://eos.org/research-spotlights/shooting-light-pulses-down-a-3-kilometer-borehole-could-illuminate-seismic-hazards",
+    "domena": "eos.org"
+   },
+   "obraz": "https://eos.org/wp-content/uploads/2026/10/cape-station-1024x576.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "A better understanding of how earthquakes occur and what happens during a rupture is important for assessing seismic risk.",
+      "Small earthquakes, which are more frequent than large ones, are a tempting data set, but they're hard to study, in large part because their energy is quickly sapped as it travels through Earth.",
+      "A relatively new method using fiber-optic cables in deep boreholes may offer a more precise and sensitive means of gathering data on small earthquakes.",
+      "The technique uses small variations in how light is reflected back along the cables to measure vibrations caused by seismic waves.",
+      "In a study published in Journal of Geophysical Research: Solid Earth , researchers assessed the real-world performance of borehole distributed acoustic sensing (DAS) arrays, reporting both advantages of and important considerations for using the method."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "A borehole is a narrow shaft drilled into the ground, either vertically or horizontally. Boreholes range from shallow holes just a few feet deep to engineered shafts extending hundreds or even thousands of feet underground. A borehole may be constructed for many different purposes, including the extraction of water, other liquids, or gases. It may also be used for geotechnical investigation, environmental site assessment, mineral exploration, temperature measurement, as a pilot hole for installing piers or underground utilities, for geothermal installations, or for underground storage of unwanted substances, e.g. in carbon capture and storage."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Borehole",
+     "url": "https://en.wikipedia.org/wiki/Borehole"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "4.0",
+    "3,000",
+    "9,800",
+    "1,600",
+    "6.6",
+    "10.1029"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Phys.org Earth",
+     "ujęcie": "In a borehole extending down to 3,000 meters (9,800 feet), the site contains a DAS array of 1,600 stations (also called \"channels\") placed about 2 meters (6.6 feet) apart along a fiber-optic cable.",
+     "url": "https://phys.org/news/2026-10-pulses-kilometer-borehole-illuminate-seismic.html"
+    }
+   ],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Borehole",
+    "opis": "Narrow shaft bored in the ground",
+    "tekst": "A borehole is a narrow shaft drilled into the ground, either vertically or horizontally. Boreholes range from shallow holes just a few feet deep to engineered shafts extending hundreds or even thousands of feet underground. A borehole may be constructed for many different purposes, including the extraction of water, other liquids, or gases. It may also be used for geotechnical investigation, environmental site assessment, mineral exploration, temperature measurement, as a pilot hole for installing piers or underground utilities, for geothermal installations, or for underground storage of unwanted substances, e.g. in carbon capture and storage.",
+    "url": "https://en.wikipedia.org/wiki/Borehole",
+    "język": "en"
+   },
+   "tagi": [
+    "Illuminate Seismic Hazards Researchers",
+    "Stefan.chamorro/Wikimedia Commons",
+    "Utah’s Cape Modern",
+    "Light Pulses"
+   ],
+   "emotki": [
+    "🔬"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Eos (AGU)",
+     "tytuł": "Shooting Light Pulses Down a 3-Kilometer Borehole Could Illuminate Seismic Hazards",
+     "url": "https://eos.org/research-spotlights/shooting-light-pulses-down-a-3-kilometer-borehole-could-illuminate-seismic-hazards"
+    },
+    {
+     "nazwa": "Phys.org Earth",
+     "tytuł": "Shooting light pulses down a 3-kilometer borehole could illuminate seismic hazards",
+     "url": "https://phys.org/news/2026-10-pulses-kilometer-borehole-illuminate-seismic.html"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.29,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.372,
+     "eksponowanie": 0.81,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.463,
+     "treściwość": 0.395,
+     "język_działu": 0.0
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "popkultura",
+    "nazwa": "Popkultura",
+    "emoji": "🎬",
+    "opis": "film, seriale, muzyka, gry i to, o czym mówi internet"
+   },
+   "nagłówek": "Najwybitniejszy występ w jego życiu. Ta rola ma przynieść mu Oscara",
+   "lead": "\"Ostatni Hamlet\" już 7 października otworzy jubileuszową, 70. edycję BFI London Film Festival. Oparty na faktach film opowiada historię legendarnego aktora Iana Charlesona i kulisy powstania jednej z najbardziej poruszających kreacji szekspirowskich w historii brytyjskiego teatru.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-06T12:39:29+00:00",
+   "źródło": {
+    "nazwa": "Interia Film",
+    "url": "https://film.interia.pl/wiadomosci/news-najwybitniejszy-wystep-w-jego-zyciu-ta-rola-ma-przyniesc-mu,nId,23554386",
+    "domena": "film.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000NDIDUC73QIA04-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "W rolach głównych występują Andrew Scott i Olivia Colman, a za reżyserię odpowiada nominowany do nagrody BAFTA Simon Stone.",
+      "Zdobywca BAFTA i Srebrnego Niedźwiedzia Andrew Scott powraca w jednej z najbardziej przejmujących filmowych kreacji.",
+      "\"Ostatni Hamlet\" to oparta na prawdziwych wydarzeniach, głęboko poruszająca historia wybitnego aktora Iana Charlesona, który w obliczu życiowej próby podejmuje się roli mającej na zawsze uczynić go legendą.",
+      "U boku Andrew Scotta występują m.in. uwielbiana przez widzów i krytyków brytyjska aktorka, laureatka Oscara Olivia Colman oraz Luke Thompson, gwiazda światowego hitu \"Bridgertonowie\".",
+      "Film wyreżyserował nominowany do BAFTA Simon Stone, autor cenionych \"Wykopalisk\", a autorem scenariusza jest twórca nagradzanych \"Dumnych i wściekłych\" Stephen Beresford.",
+      "\"Andrew Scott porusza do głębi jako brytyjski aktor Ian Charleson, który z pełnym oddaniem wciela się w Hamleta, mimo że AIDS stopniowo odbiera mu siły\" - pisano w The Hollywood Reporter.",
+      "\"To popis aktorstwa Andrew Scotta, który w pełni ucieleśnia serce i duszę innego aktora, odnajdując w sobie emocjonalną siłę i determinację, by wykorzystać tę ostatnią szansę - bez względu na cenę\" - zapewniano w Deadline.",
+      "Scott jest obecnie faworytem numer jeden do przyszłorocznego Oscara w kategorii najlepsza pierwszoplanowa rola męska.",
+      "Londyn, przełom lat 80, Ian Charleson (Andrew Scott) nieoczekiwanie dostaje propozycję roli Hamleta na scenie prestiżowego National Theatre."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Hamlet – tragedia Williama Shakespeare’a napisana na przełomie XVI i XVII wieku, jeden z najbardziej znanych dramatów, arcydzieło teatru elżbietańskiego."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Hamlet",
+     "url": "https://pl.wikipedia.org/wiki/Hamlet"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "70",
+    "80",
+    "29",
+    "20",
+    "16"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Hamlet",
+    "opis": "tragedia Williama Szekspira",
+    "tekst": "Hamlet – tragedia Williama Shakespeare’a napisana na przełomie XVI i XVII wieku, jeden z najbardziej znanych dramatów, arcydzieło teatru elżbietańskiego.",
+    "url": "https://pl.wikipedia.org/wiki/Hamlet",
+    "język": "pl"
+   },
+   "tagi": [
+    "Hamlet",
+    "Iana Charlesona",
+    "Andrew Scotta",
+    "Simon Stone"
+   ],
+   "emotki": [
+    "🎬",
+    "🎭"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Film",
+     "tytuł": "Najwybitniejszy występ w jego życiu. Ta rola ma przynieść mu Oscara",
+     "url": "https://film.interia.pl/wiadomosci/news-najwybitniejszy-wystep-w-jego-zyciu-ta-rola-ma-przyniesc-mu,nId,23554386"
+    },
+    {
+     "nazwa": "The Guardian Film",
+     "tytuł": "Hamlet’s goodbye, the last of Leigh, Birmingham blues and a vampire in Vienna: 12 great films at the London film festival",
+     "url": "https://www.theguardian.com/film/2026/oct/06/london-film-festival-mike-leigh-elsinore-andew-scott-2026"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 6.2,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.292,
+     "eksponowanie": 0.9,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.408,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "popkultura",
+    "nazwa": "Popkultura",
+    "emoji": "🎬",
+    "opis": "film, seriale, muzyka, gry i to, o czym mówi internet"
+   },
+   "nagłówek": "Pierwsze reakcje na \"Artificial\" Luki Guadagnino. Jak wypadł Andrew Garfield jako Sam Altman?",
+   "lead": "Andrew Garfield is terrifyingly precise in ARTIFICIAL. He captures Sam Altman’s chillingly polite, messianic aura in a brilliant balancing act of manic genius and corporate coldness.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-10-06T07:10:32+00:00",
+   "źródło": {
+    "nazwa": "Filmweb",
+    "url": "https://www.filmweb.pl/news/Pierwsze+reakcje+na+%22Artificial%22+Luki+Guadagnino+z+Andrew+Garfieldem.+Duchowy+nast%C4%99pca+%22The+Social+Network%22-168949",
+    "domena": "filmweb.pl"
+   },
+   "obraz": "https://fwcdn.pl/nph/1433332/2026/77668_1.16.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Absolutely electric! #NYFF64 https://t.co/hSeKmyFzXh ARTIFICIAL is a pitch-perfect dark comedy about the absence of responsibility in the face of apocalyptic certainty.",
+      "Andrew Garfield walks a fine line between movie monster, buffoonish mogul, and evil genius.",
+      "A fun/scary ride that embodies the paradox at its center. #NYFF Luca Guadagnino just ate Sorkin’s lunch.",
+      "In every way, ARTIFICIAL is the spiritual sequel to THE SOCIAL NETWORK, threading together betrayal, broken ethics and humor — and arriving at a vision as scary as COLOSSUS: THE FORBIN PROJECT.",
+      "Damon Albarn’s Bowie-esque score ftw. #NYFF ARTIFICIAL is Luca Guadagnino’s telling of the origins of the AI boom and where it may one day lead us.",
+      "As entertaining as it is terrifying, it’s a brilliantly written human story about power, control, ambition, and greed that might be the most urgently relevant film of our time.",
+      "Andrew Garfield delivers one of his most unsettling and transformative performances as Sam Altman, equally capturing his disarming charm and unnerving malice.",
+      "Yura Borisov is magnificent as the brilliant mind behind OpenAI, wrestling with the moral implications of the creation he has helped unleash upon the world with intelligence and empathy.",
+      "Damon Albarn’s electronic, atmospheric score perfectly sets the mood for this tech-driven narrative, while Guadagnino’s cinematic flourishes are bountiful, resulting in what may be his funniest and scariest film to date."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Andrew Russell Garfield – amerykańsko-brytyjski aktor teatralny, telewizyjny i filmowy, występował w takich produkcjach, jak: Ukryta strategia, Parnassus, The Social Network i Przełęcz ocalonych. Odtwórca Spider-Mana w filmach: Niesamowity Spider-Man (2012), Niesamowity Spider-Man 2 (2014) i Spider-Man: Bez drogi do domu (2021). Laureat Złotego Globu dla najlepszego aktora w filmie komediowym lub musicalu za rolę Jonathana Larsona w biograficznym dramacie muzycznym Tick, tick... Boom! (2021)."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Andrew Garfield",
+     "url": "https://pl.wikipedia.org/wiki/Andrew_Garfield"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "50",
+    "40",
+    "25",
+    "21",
+    "27"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Andrew Garfield",
+    "opis": "amerykański aktor",
+    "tekst": "Andrew Russell Garfield – amerykańsko-brytyjski aktor teatralny, telewizyjny i filmowy, występował w takich produkcjach, jak: Ukryta strategia, Parnassus, The Social Network i Przełęcz ocalonych. Odtwórca Spider-Mana w filmach: Niesamowity Spider-Man (2012), Niesamowity Spider-Man 2 (2014) i Spider-Man: Bez drogi do domu (2021). Laureat Złotego Globu dla najlepszego aktora w filmie komediowym lub musicalu za rolę Jonathana Larsona w biograficznym dramacie muzycznym Tick, tick... Boom! (2021).",
+    "url": "https://pl.wikipedia.org/wiki/Andrew_Garfield",
+    "język": "pl"
+   },
+   "tagi": [
+    "Garfield",
+    "Luca Guadagnino’s",
+    "Sam Altman",
+    "Artificial Luki Guadagnino"
+   ],
+   "emotki": [
+    "🎬"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Filmweb",
+     "tytuł": "Pierwsze reakcje na \"Artificial\" Luki Guadagnino. Jak wypadł Andrew Garfield jako Sam Altman?",
+     "url": "https://www.filmweb.pl/news/Pierwsze+reakcje+na+%22Artificial%22+Luki+Guadagnino+z+Andrew+Garfieldem.+Duchowy+nast%C4%99pca+%22The+Social+Network%22-168949"
+    },
+    {
+     "nazwa": "The Guardian Film",
+     "tytuł": "Artificial review – Luca Guadagnino takes on OpenAI in muddled tech satire",
+     "url": "https://www.theguardian.com/film/2026/oct/06/artificial-sam-altman-ai-movie-review"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 6.007,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.315,
+     "eksponowanie": 0.63,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.462,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  }
+ ],
+ "braki": [],
+ "statystyki": {
+  "kanały_ok": 71,
+  "kanały_błędne": 1,
+  "znaki_tłumaczone": 19921,
+  "niedziałające_kanały": [
+   {
+    "url": "https://earthobservatory.nasa.gov/feeds/earth-observatory.rss",
+    "powód": "brak wpisów / nieznany format"
+   }
+  ],
+  "działy": 18,
+  "artykuły_w_oknie": 63
+ }
+}

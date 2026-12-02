@@ -1,0 +1,1763 @@
+{
+ "wersja": "1.0.0",
+ "wydanie": "2026-09-20",
+ "dotyczy_dnia": "2026-09-19",
+ "wygenerowano": "2026-09-20T10:29:59+00:00",
+ "strefa": "Europe/Warsaw",
+ "tryb": "ekstrakcyjny",
+ "demo": false,
+ "pozycje": [
+  {
+   "dział": {
+    "id": "polska",
+    "nazwa": "Polska",
+    "emoji": "🇵🇱",
+    "opis": "polityka, gospodarka, handel, sprawy krajowe"
+   },
+   "nagłówek": "Kaczyński zapowiada konwencję ekonomiczną. PiS przedstawi nowy program wyborczy",
+   "lead": "Prezes Prawa i Sprawiedliwości Jarosław Kaczyński zapowiedział w sobotę w Augustowie, że w październiku odbędzie się konwencja ekonomiczna, podczas której zostaną przedstawione pomysły na zwiększenie inwestycji w Polsce. Lider PiS Jarosław Kaczyński uczestniczył w sobotę w Augustowie w Kongresie Młodych pt.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-19T21:35:00+00:00",
+   "źródło": {
+    "nazwa": "Bankier.pl",
+    "url": "https://www.bankier.pl/wiadomosc/Kaczynski-zapowiada-konwencje-ekonomiczna-PiS-przedstawi-nowy-program-wyborczy-9199693.html",
+    "domena": "bankier.pl"
+   },
+   "obraz": "https://galeria.bankier.pl/p/9/1/cf0397e9f98f5a-948-568-0-40-4000-2399.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "„Młodzież dla Polski Jutra”, pt.",
+      "Kongres potrwa do niedzieli.",
+      "Poinformował, że obecnie inwestycje w Polsce wynoszą tylko 17 proc. w skali PKB, a jego zdaniem powinny być na poziomie ok.",
+      "Szef PiS poinformował także, że niedługo partia zaprezentuje nowy program wyborczy, w tym nowe rozwiązania dla młodych ludzi.",
+      "Prezes Prawa i Sprawiedliwości powiedział do zgromadzonych na kongresie, że obecny rząd ma duże problemy z rządzeniem, dlatego polityka PiS, która przyniosła efekty, może wrócić.",
+      "Zaznaczył, że zależy to od tego, jak za rok zagłosują wyborcy.",
+      "Kaczyński przekonywał, że podczas rządów PiS dużo udało się zrobić w polityce społecznej, budżetowej i obronności. - Udało nam się doprowadzić do odbudowy polskiej armii.",
+      "Postawiliśmy na duże wydatki zbrojeniowe i na dużą 350-tysięczną armię - wymieniał.",
+      "Dodał, że PiS wprowadziło nową koncepcję polityki gospodarczej, a jej efektem był wzrost PKB o 31 procent w ciągu 8 lat."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "W sobotę w Augustowie rozpocznie się dwudniowy Kongres Młodych, organizowany przez Prawo i Sprawiedliwość we współpracy z formacją Europejskich Konserwatystów i Reformatorów (ECR).",
+      "Jarosław Kaczyński zapowiedział w Augustowie, że w październiku odbędzie się konwencja ekonomiczna PiS, poświęcona m.in. zwiększeniu inwestycji w Polsce.",
+      "W trakcie spotkania \"Młodzi dla Polski Jutra\" w Augustowie Jarosław Kaczyński odniósł się do kondycji gospodarki oraz do działań, które partia chce zaprezentować w kolejnych tygodniach.",
+      "Prezes Prawa i Sprawiedliwości wskazał, że jednym z kluczowych tematów październikowej konwencji ekonomicznej PiS ma być poziom inwestycji w Polsce .",
+      "Kaczyński przekonywał, że obecny rząd ma mieć trudności z rządzeniem , a powrót polityki PiS zależy od tego, jak wyborcy zagłosują za rok."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "17 proc.",
+    "25 proc.",
+    "350",
+    "31 procent",
+    "8 lat",
+    "18"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Interia Fakty",
+     "ujęcie": "Wydarzenie odbywać się będzie pod hasłem \"Młodzi dla Polski Jutra\".",
+     "url": "https://wydarzenia.interia.pl/kraj/news-pis-startuje-z-kongresem-mlodych-w-programie-rozmowa-z-kaczy,nId,23545934"
+    }
+   ],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "PiS",
+    "Polsce",
+    "Augustowie",
+    "PKB"
+   ],
+   "emotki": [
+    "🗳️",
+    "🏛️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Bankier.pl",
+     "tytuł": "Kaczyński zapowiada konwencję ekonomiczną. PiS przedstawi nowy program wyborczy",
+     "url": "https://www.bankier.pl/wiadomosc/Kaczynski-zapowiada-konwencje-ekonomiczna-PiS-przedstawi-nowy-program-wyborczy-9199693.html"
+    },
+    {
+     "nazwa": "Interia Fakty",
+     "tytuł": "PiS startuje z Kongresem Młodych. W programie rozmowa z Kaczyńskim",
+     "url": "https://wydarzenia.interia.pl/kraj/news-pis-startuje-z-kongresem-mlodych-w-programie-rozmowa-z-kaczy,nId,23545934"
+    },
+    {
+     "nazwa": "Money.pl",
+     "tytuł": "Kaczyński zapowiedział konwencję ekonomiczną PiS. Wskazał kluczowy temat",
+     "url": "https://www.money.pl/gospodarka/kaczynski-zapowiedzial-konwencje-ekonomiczna-pis-wskazal-kluczowy-temat-7331198802434304a.html"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 7.789,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 1.4,
+     "eksponowanie": 0.81,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.52,
+     "treściwość": 0.409,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "polska",
+    "nazwa": "Polska",
+    "emoji": "🇵🇱",
+    "opis": "polityka, gospodarka, handel, sprawy krajowe"
+   },
+   "nagłówek": "Agencja Moody’s obniżyła rating Polski. Domański komentuje",
+   "lead": "„Obniżenie ratingu Polski do poziomu A3 odzwierciedla nasze oczekiwania dotyczące trwałego pogorszenia się kondycji fiskalnej kraju. Utrzymują się wysokie deficyty fiskalne, co prowadzi do znacznego wzrostu długu publicznego i – w połączeniu z rosnącymi kosztami obsługi długu – osłabia wskaźniki zdolności obsługi…",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-18T21:13:00+00:00",
+   "źródło": {
+    "nazwa": "RMF24",
+    "url": "https://www.rmf24.pl/fakty/polska/news-agencja-moodys-obnizyla-rating-polski-domanski-komentuje,nIdn,1018346",
+    "domena": "rmf24.pl"
+   },
+   "obraz": "https://rmf.rmffm.pl/news/attachments/2c/8f/zdjecie-ilustracyjne-636x421-2c8fe41b.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Agencja zwróciła też uwagę na słabszą skuteczność polityki fiskalnej, m.in. z powodu procyklicznego charakteru budżetu i ograniczonej odbudowy rezerw w okresie dobrej koniunktury .",
+      "\"Ponadto oceniamy, że skuteczność polityki fiskalnej uległa osłabieniu, co wynika z procyklicznego nastawienia budżetowego w ostatnich latach oraz ograniczonej gotowości lub zdolności polskich władz do odbudowy buforów budżetowych w okresie sprzyjającej koniunktury gospodarczej.",
+      "Skuteczność krajowych ram fiskalnych w Polsce również uległa osłabieniu, ponieważ coraz większa część narastającego zadłużenia powstaje poza zakresem krajowej reguły zadłużenia \" - dodano.",
+      "Agencja liczy na utrzymanie silnego wzrostu gospodarczego i stabilizację długu sektora publicznego na poziomie 70–75 proc.",
+      "PKB pod koniec obecnej dekady.",
+      "„Odzwierciedla ona naszą ocenę solidnego, silnego wzrostu gospodarczego oraz stabilizacji zadłużenia sektora instytucji rządowych i samorządowych na poziomie 70–75 proc.",
+      "XXI wieku, którego poziom będzie ograniczany przez reguły fiskalne, których przestrzegania zakładamy” - podaje Moody's.",
+      "We wrześniu 2025 roku Moody’s obniżyła perspektywę ratingu Polski do negatywnej.",
+      "Po najnowszej decyzji trzy główne agencje oceniają wiarygodność kredytową kraju na podobnym poziomie : Moody’s na „A3”, a Fitch i S&P na „A-”."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "\"A tyle się o Morawieckim nakrzyczeli, że pożycza poza budżetem\" – przypomniał na platformie X analityk rynkowy Daniel Kostecki. \"'Moody's zwraca uwagę na zadłużenie gromadzone przez fundusze zarządzane przez Bank Gospodarstwa Krajowego oraz niektóre spółki kontrolowane przez państwo.",
+      "Cięcia w transferach socjalnych zakończą się oddaniem władzy w 2027 – pisze w opinii dla money.pl analityk Piotr Kuczyński."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Moody’s lub Agencja Moody’s – spółka dominująca Moody’s Investors Service, która zapewnia ratingi kredytowe i badania dotyczące instrumentów dłużnych i papierów wartościowych oraz Moody's Analytics, który oferuje oprogramowanie, doradztwo i badania do celów analiz kredytowych, badań ekonomicznych i zarządzania ryzykiem finansowym."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Moody’s",
+     "url": "https://pl.wikipedia.org/wiki/Moody%E2%80%99s"
+    }
+   ],
+   "dlaczego_to_ważne": "Stabilna perspektywa oznacza, że ryzyka dla ratingu na poziomie „A3” są – zdaniem Moody’s – zrównoważone.",
+   "liczby": [
+    "70",
+    "75 proc.",
+    "20",
+    "500",
+    "13 lat",
+    "19"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Money.pl",
+     "ujęcie": "W piątek agencja ratingowa Moody's ogłosiła decyzję o obniżeniu oceny ratingowej Polski z poziomu A2 do A3.",
+     "url": "https://www.money.pl/finanse/ogarnijmy-sie-pierwsza-taka-decyzja-w-historii-rating-polski-w-dol-7331000529778944a.html"
+    }
+   ],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Moody’s",
+    "opis": "amerykańskie przedsiębiorstwo zapewniające ratingi kredytowe, badania",
+    "tekst": "Moody’s lub Agencja Moody’s – spółka dominująca Moody’s Investors Service, która zapewnia ratingi kredytowe i badania dotyczące instrumentów dłużnych i papierów wartościowych oraz Moody's Analytics, który oferuje oprogramowanie, doradztwo i badania do celów analiz kredytowych, badań ekonomicznych i zarządzania ryzykiem finansowym.",
+    "url": "https://pl.wikipedia.org/wiki/Moody%E2%80%99s",
+    "język": "pl"
+   },
+   "tagi": [
+    "Moody’s",
+    "Polski",
+    "Fitch",
+    "Andrzej Domański"
+   ],
+   "emotki": [
+    "📈",
+    "🏛️",
+    "💰"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "RMF24",
+     "tytuł": "Agencja Moody’s obniżyła rating Polski. Domański komentuje",
+     "url": "https://www.rmf24.pl/fakty/polska/news-agencja-moodys-obnizyla-rating-polski-domanski-komentuje,nIdn,1018346"
+    },
+    {
+     "nazwa": "Money.pl",
+     "tytuł": "\"Ogarnijmy się\". Rating Polski w dół. Rząd uspokaja. Eksperci biją na alarm",
+     "url": "https://www.money.pl/finanse/ogarnijmy-sie-pierwsza-taka-decyzja-w-historii-rating-polski-w-dol-7331000529778944a.html"
+    },
+    {
+     "nazwa": "Money.pl",
+     "tytuł": "Rating Polski w dół. Oto co zapewne się teraz wydarzy [OPINIA]",
+     "url": "https://www.money.pl/gospodarka/rating-polski-w-dol-oto-co-zapewne-sie-teraz-wydarzy-opinia-7331046331631872a.html"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 6.749,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.45,
+     "eksponowanie": 0.99,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.359,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "swiat",
+    "nazwa": "Świat",
+    "emoji": "🌍",
+    "opis": "polityka międzynarodowa, dyplomacja, handel globalny"
+   },
+   "nagłówek": "Reporterzy m.in. CNN i Politico niewpuszczeni do Białego Domu",
+   "lead": "Prezydent USA Donald Trump ogłosił, że „zakazuje” CNN, MS NOW i Politico wstępu do Białego Domu z powodu - jak określił - ich „ciągłego przekazywania fake newsów”. Media nie powinny móc ciągle pisać ani relacjonować FIKCJI i KŁAMSTW, gdy relacjonują wydarzenia dotyczące prezydenta Stanów Zjednoczonych, administracji…",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-19T15:08:00+00:00",
+   "źródło": {
+    "nazwa": "RMF24 Świat",
+    "url": "https://www.rmf24.pl/fakty/swiat/news-reporterzy-min-cnn-i-politico-niewpuszczeni-do-bialego-domu,nIdn,1018386",
+    "domena": "rmf24.pl"
+   },
+   "obraz": "https://rmf.rmffm.pl/news/attachments/32/73/abaca-636x421-32736ba6.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Dziś jednak reporterzy próbowali dotrzeć do pracy.",
+      "Korespondent RMF FM Paweł Żuchowski informuje, że swoje relacje nadają oni z ulicy .",
+      "Nie mogą wejść nawet na fragment Pennsylvania Avenue przed Białym Domem.",
+      "Korespondentka MS NOW, Akayla Gardner, relacjonowała wcześniej: „Funkcjonariusz poprosił mnie o oddanie przepustki.",
+      "Powiedział, że jest dezaktywowana”.",
+      "Wszystkie trzy redakcje informacyjne - CNN, MS NOW oraz Politico - poinformowały, że podejmą kroki prawne w obronie praw swoich reporterów .",
+      "Misja CNN, polegająca na relacjonowaniu wydarzeń w rządzie USA, będzie kontynuowana niezależnie od wszelkich prób ograniczania dostępu fizycznego do Białego Domu i innych budynków rządowych, a także wszelkich innych prób utrudniania nam dziennikarstwa (...).",
+      "Konstytucja Stanów Zjednoczonych daje nam prawo do prowadzenia działalności dziennikarskiej bez przeszkód i ingerencji ze strony rządu , a ten zakaz stanowi bezprawne naruszenie tego fundamentalnego prawa” - napisała w oświadczeniu stacja CNN.",
+      "Politico poinformowało natomiast, że „nadal będzie rzetelnie relacjonować wydarzenia z tego Białego Domu."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Politico – amerykańskie przedsiębiorstwo mediowe z siedzibą w hrabstwie Arlington, w Wirginii, w Stanach Zjednoczonych, którego działalność obejmuje politykę krajową i zagraniczną. Dystrybuuje treści za pośrednictwem strony internetowej, telewizji, publikacji drukowanych, radia oraz podcastów. Jego aktywność w Waszyngtonie dotyczy m.in. Kongresu, lobbingu, amerykańskich mediów i urzędu prezydenta."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Politico",
+     "url": "https://pl.wikipedia.org/wiki/Politico"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "25%"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "RMF24 Świat",
+     "ujęcie": "Trump zamyka drzwi Białego Domu przed CNN, MSNOW i Politico",
+     "url": "https://www.rmf24.pl/fakty/swiat/news-trump-zamyka-drzwi-bialego-domu-przed-cnn-msnow-i-politico,nIdn,1018342"
+    },
+    {
+     "źródło": "Onet Świat",
+     "ujęcie": "Prezydent USA Donald Trump postanowił przerwać swój weekendowy pobyt w Camp David i wrócił wcześniej do Białego Domu.",
+     "url": "https://wiadomosci.onet.pl/swiat/donald-trump-nagle-zmienil-plany-wraca-do-bialego-domu-trwaja-spekulacje/9em4qs3"
+    }
+   ],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Politico",
+    "opis": "amerykańskie przedsiębiorstwo prasowe (Arlington, Wirginia, USA)",
+    "tekst": "Politico – amerykańskie przedsiębiorstwo mediowe z siedzibą w hrabstwie Arlington, w Wirginii, w Stanach Zjednoczonych, którego działalność obejmuje politykę krajową i zagraniczną. Dystrybuuje treści za pośrednictwem strony internetowej, telewizji, publikacji drukowanych, radia oraz podcastów. Jego aktywność w Waszyngtonie dotyczy m.in. Kongresu, lobbingu, amerykańskich mediów i urzędu prezydenta.",
+    "url": "https://pl.wikipedia.org/wiki/Politico",
+    "język": "pl"
+   },
+   "tagi": [
+    "Białego Domu",
+    "Politico",
+    "Stanów Zjednoczonych",
+    "Białego Domu Prezydent USA Donald Trump"
+   ],
+   "emotki": [
+    "🏛️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "RMF24 Świat",
+     "tytuł": "Reporterzy m.in. CNN i Politico niewpuszczeni do Białego Domu",
+     "url": "https://www.rmf24.pl/fakty/swiat/news-reporterzy-min-cnn-i-politico-niewpuszczeni-do-bialego-domu,nIdn,1018386"
+    },
+    {
+     "nazwa": "RMF24 Świat",
+     "tytuł": "Trump zamyka drzwi Białego Domu przed CNN, MSNOW i Politico",
+     "url": "https://www.rmf24.pl/fakty/swiat/news-trump-zamyka-drzwi-bialego-domu-przed-cnn-msnow-i-politico,nIdn,1018342"
+    },
+    {
+     "nazwa": "Onet Świat",
+     "tytuł": "Pilna zmiana planów Donalda Trumpa. Prezydent USA wraca do Białego Domu",
+     "url": "https://wiadomosci.onet.pl/swiat/donald-trump-nagle-zmienil-plany-wraca-do-bialego-domu-trwaja-spekulacje/9em4qs3"
+    },
+    {
+     "nazwa": "BBC News",
+     "tytuł": "Nato welcomes Greenland deal as Trump says it will give US 'permanent security control'",
+     "url": "https://www.bbc.co.uk/news/articles/c63d7lexyym1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "BBC News",
+     "tytuł": "Journalists denied White House access after Trump banned some media outlets",
+     "url": "https://www.bbc.co.uk/news/articles/cj4gklz9dxplo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian",
+     "tytuł": "Trump to create ‘AI Force’ to monitor technology as fears over out-of-control agents grow",
+     "url": "https://www.theguardian.com/us-news/2026/sep/19/donald-trump-ai-force"
+    },
+    {
+     "nazwa": "Politico Europe",
+     "tytuł": "Trump says he’s banning media outlets, including POLITICO, from White House",
+     "url": "https://www.politico.com/news/2026/09/18/trump-white-house-media-ban-politico-01084438"
+    },
+    {
+     "nazwa": "NPR",
+     "tytuł": "U.S. and Denmark reach deal to build U.S. military presence in Greenland",
+     "url": "https://www.npr.org/2026/09/19/g-s1-144158/us-and-denmark-reach-deal"
+    }
+   ],
+   "liczba_źródeł": 6,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 15.069,
+    "składowe": {
+     "potwierdzenia": 9.5,
+     "ranga_źródła": 2.513,
+     "eksponowanie": 0.81,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.546,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "swiat",
+    "nazwa": "Świat",
+    "emoji": "🌍",
+    "opis": "polityka międzynarodowa, dyplomacja, handel globalny"
+   },
+   "nagłówek": "Niemiec na czele Komitetu Wojskowego NATO",
+   "lead": "Niemiecki generał Carsten Breuer został wybrany na szefa Komitetu Wojskowego Sojuszu. Pański osąd operacyjny, dogłębna znajomość Sojuszu oraz doświadczenie w kierowaniu niemieckimi siłami zbrojnymi dobrze przysłużą się NATO - napisał Dragone we wpisie na portalu X.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-19T18:46:00+00:00",
+   "źródło": {
+    "nazwa": "RMF24 Świat",
+    "url": "https://www.rmf24.pl/fakty/swiat/news-niemiec-na-czele-komitetu-wojskowego-nato,nIdn,1018394",
+    "domena": "rmf24.pl"
+   },
+   "obraz": "https://rmf.rmffm.pl/news/attachments/d5/c1/general-carsten-breuer-ot-636x421-d5c1c43f.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Niemiec był faworytem do objęcia tego stanowiska.",
+      "W dzisiejszym tajnym głosowaniu szefów obrony państw Sojuszu na posiedzeniu w Kopenhadze pokonał Kanadyjkę gen.",
+      "Jennie Carignan, szefową Sztabu Obrony Kanadyjskich Sił Zbrojnych.",
+      "Carsten Breuer, który od 2023 roku stoi na czele niemieckich sił zbrojnych, uzyskał poparcie co najmniej 17 z 32 szefów obrony NATO .",
+      "Niemiec przejmie obowiązki od ustępującego Włocha w lipcu przyszłego roku i będzie pełnił tę funkcję przez trzy lata.",
+      "Wynik ten podkreśla rosnącą rolę Berlina, który przejmuje najważniejsze funkcje wojskowe i większą odpowiedzialność operacyjną za ochronę państw leżących na pierwszej linii frontu - skomentował portal Politico.",
+      "61-letni Breuer wstąpił do Bundeswehry w 1984 roku rozpoczynając służbę w jednostce obrony przeciwlotniczej .",
+      "Później ukończył amerykański kurs sztabowy, a także szkolenie sztabowe w Hamburgu.",
+      "W 2014 r. służył w Kabulu w ramach Międzynarodowych Sił Wsparcia Bezpieczeństwa NATO - ISAF."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Żołnierze, system, broń są gotowe — powiedział naczelny dowódca wojskowy NATO Giuseppe Cavo Dragone o obronie wschodniej flanki sojuszu przed ewentualnymi aktami agresji ze strony Rosji."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Organizacja Traktatu Północnoatlantyckiego – międzynarodowa organizacja polityczno-wojskowa utworzona na mocy podpisanego 4 kwietnia 1949 traktatu północnoatlantyckiego, obowiązującego od 24 sierpnia 1949."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: NATO",
+     "url": "https://pl.wikipedia.org/wiki/NATO"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "17",
+    "32",
+    "61",
+    "19"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "NATO",
+    "opis": "sojusz wojskowy części państw Europy i Ameryki Północnej powstały w 1949 roku",
+    "tekst": "Organizacja Traktatu Północnoatlantyckiego – międzynarodowa organizacja polityczno-wojskowa utworzona na mocy podpisanego 4 kwietnia 1949 traktatu północnoatlantyckiego, obowiązującego od 24 sierpnia 1949.",
+    "url": "https://pl.wikipedia.org/wiki/NATO",
+    "język": "pl"
+   },
+   "tagi": [
+    "Sojuszu",
+    "NATO",
+    "Breuer",
+    "Międzynarodowych Sił Wsparcia Bezpieczeństwa NATO"
+   ],
+   "emotki": [
+    "🤝",
+    "⚔️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "RMF24 Świat",
+     "tytuł": "Niemiec na czele Komitetu Wojskowego NATO",
+     "url": "https://www.rmf24.pl/fakty/swiat/news-niemiec-na-czele-komitetu-wojskowego-nato,nIdn,1018394"
+    },
+    {
+     "nazwa": "Onet Świat",
+     "tytuł": "Naczelny dowódca wojskowy NATO z jasnym przekazem do Putina: Sojusz gotowy do obrony",
+     "url": "https://wiadomosci.onet.pl/swiat/naczelny-dowodca-wojskowy-nato-jasno-do-putina-sojusz-gotowy-do-obrony/x2h01zv"
+    },
+    {
+     "nazwa": "Politico Europe",
+     "tytuł": "NATO ‘ready’ for potential Russian false flag attack, alliance’s top general says",
+     "url": "https://www.politico.eu/article/nato-ready-russia-false-flag-attack-giuseppe-cavo-dragone/"
+    },
+    {
+     "nazwa": "Politico Europe",
+     "tytuł": "Inside the secret race to become NATO’s next top general",
+     "url": "https://www.politico.eu/article/nato-chair-military-committee-carsten-breuer-jennie-carignan/"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 8.447,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 1.573,
+     "eksponowanie": 0.99,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.595,
+     "treściwość": 0.289,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "sport-pl",
+    "nazwa": "Sport w Polsce",
+    "emoji": "🏅",
+    "opis": "badminton, tenis, piłka nożna, siatkówka, lekkoatletyka i reszta"
+   },
+   "nagłówek": "Co za popis w meczu Polska - Łotwa, akcja jak z NBA. Oto ćwierćfinalista ME",
+   "lead": "Droga Polaków do pierwszej fazy play-offów wiodła przez zajęcie pierwszego miejsca w grupie B. Zespół Nikoli Grbicia minimalnie przegrał tylko mecz \"o podwyższonym ładunku\" z gospodarzem Bułgarią .",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-19T14:21:27+00:00",
+   "źródło": {
+    "nazwa": "Interia Sport",
+    "url": "https://sport.interia.pl/siatkowka/mistrzostwa-europy-mezczyzn/news-co-za-lanie-w-meczu-polska-lotwa-zal-bylo-patrzec-oto-cwierc,nId,23545997",
+    "domena": "sport.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000NB1B4VC14JD81-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Z kolei Łotysze załapali się z ostatniego premiowanego miejsca w grupie D, dlatego od razu trafili na polską potęgę.",
+      "Lider światowego rankingu kontra 44. reprezentacja globu - komentarz był zbędny, ale wszystko zawsze opiera się na szacunku do rywala, za którym musi iść pełna koncentracja.",
+      "To dlatego statystyk w naszej kadrze Kamil Nalepka wyjawił, że trzeba mieć oko zwłaszcza na przyjmującego Kristapsa Smitsa. - W jednym z sezonów został wybrany najlepszym graczem polskiej pierwszej ligi - zwrócił uwagę.",
+      "Nikola Grbić postawił na swoją na ten moment najmocniejszą szóstkę: Marcin Komenda, Bartłomiej Bołądź, Wilfredo Leon, Tomasz Fornal, Bartłomiej Lemański, Szymon Jakubiszak oraz libero Jakub Popiwczak .",
+      "Polacy zaczęli bardzo pewnie, szybko budując kilkupunktowe prowadzenie (6:2), dwa razy z rzędu popisując się skutecznym blokiem.",
+      "Trener Ugis Krastis, który w poprzednich sezonach pracował z siatkarzami Barkomu-Każany Lwów w polskiej ekstraklasie uznał, że to moment na szybkie wzięcie czasu na żądanie.",
+      "Litości dla rywali nie miał mierzący 217cm wzrostu Lemański, od początku kolekcjonując efektowne \"czapy\".",
+      "Gdy kolejnym blokiem zapewnili sobie prowadzenie 12:5, Krastis znów poprosił o czas.",
+      "Przy stanie 15:8 Grbić zastosował dobrze znany manewr z poprzednich spotkań, wpuszczając chwilowo Kamila Semeniuka w miejsce Leona."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "44",
+    "217cm",
+    "12",
+    "15",
+    "17",
+    "19"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "TVP Sport",
+     "ujęcie": "Polska pokonała Czechy w meczu towarzyskim",
+     "url": "https://sport.tvp.pl/95482546/rugby-polska-pokonala-czechy-w-meczu-towarzyskim"
+    }
+   ],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Fornal",
+    "Grbić",
+    "Bułgarią",
+    "Lemański"
+   ],
+   "emotki": [
+    "🏀"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Co za popis w meczu Polska - Łotwa, akcja jak z NBA. Oto ćwierćfinalista ME",
+     "url": "https://sport.interia.pl/siatkowka/mistrzostwa-europy-mezczyzn/news-co-za-lanie-w-meczu-polska-lotwa-zal-bylo-patrzec-oto-cwierc,nId,23545997"
+    },
+    {
+     "nazwa": "TVP Sport",
+     "tytuł": "Rugby. Polska pokonała Czechy w meczu towarzyskim",
+     "url": "https://sport.tvp.pl/95482546/rugby-polska-pokonala-czechy-w-meczu-towarzyskim"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.645,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.2,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.513,
+     "treściwość": 0.482,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "sport-pl",
+    "nazwa": "Sport w Polsce",
+    "emoji": "🏅",
+    "opis": "badminton, tenis, piłka nożna, siatkówka, lekkoatletyka i reszta"
+   },
+   "nagłówek": "Łotysze reagują na deklasację. Tak podsumowali występ polskich siatkarzy",
+   "lead": "Po zajęciu pierwszego miejsca w grupie, siatkarze reprezentacji Polski mogli być pewni, że spotkanie 1/8 finału mistrzostw Europy nie będzie przesadnie trudne. O ćwierćfinał \"Biało-czerwonym\" przyszło się zmierzyć z Łotwą, która nie była w stanie postawić się siatkarzom Nikoli Grbicia i przegrali w trzech setach.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-19T14:51:03+00:00",
+   "źródło": {
+    "nazwa": "Interia Sport",
+    "url": "https://sport.interia.pl/siatkowka/mistrzostwa-europy-mezczyzn/news-lotysze-nie-hamowali-sie-po-meczu-z-polska-tak-opisali-gre-s,nId,23546019",
+    "domena": "sport.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000NB1DO7GQCILEA-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Dla \"Biało-czerwonych\" był to świetny mecz, aby sprawdzić możliwości zespołu, a po dwóch setach serbski trener postanowił wprowadzić kilka zmian i dać szansę nieco mniej eksploatowanym zawodnikom.",
+      "To nie zmieniło jednak przebiegu gry, a wręcz przeciwnie.",
+      "Złudzeń w temacie awansu nie mieli również Łotysze, co idealnie widać po relacji spotkania, która pojawiła się na portalu \"sportacentrs.com\".",
+      "W dalszej części seta Łotysze nie potrafili nawiązać wyrównanej walki i przegrali 17:25 - relacjonują Łotysze skupiając się na świetnej grze Polaków w obronie. - W połowie partii drużyna prowadzona przez Uģisa Krastiņša zdołała utrzymać się w grze, a nawet objąć jednopunktowe prowadzenie, jednak później Polacy wrzucili wyższy bieg (...) Prowadząc 16:12, Polacy ponownie popisali się znakomitą zagrywką i powiększyli swoją przewagę.",
+      "Ostatecznie odnieśli zasłużone zwycięstwo, zapewniając sobie awans do ćwierćfinału mistrzostw Europy - skwitowali łotewscy dziennikarze.",
+      "Transmisje meczów Polaków w Polsacie Sport 1 i Polsat Box Go a także na głównej, otwartej antenie Polsatu ."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Aż miałem dziś poczucie, czy to na pewno jest ta sama hala i ten sam obiekt, w którym graliśmy ostatnie spotkanie z Bułgarią.",
+      "Bo było trochę ciszej i inne emocje - nie ukrywał, z uśmiechem na ustach, Jakub Popiwczak, libero naszej drużyny narodowej po gładkim zwycięstwie 3:0 z Łotwą w 1/8 finału mistrzostw Europy.",
+      "ME siatkarzy 2026 – kiedy mecze reprezentacji Polski mężczyzn?"
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Mistrzostwa Europy w piłce siatkowej – międzynarodowe rozgrywki siatkarskie organizowane cyklicznie co 2 lata przez Europejską Konfederację Piłki Siatkowej (CEV) dla męskich reprezentacji narodowych wszystkich europejskich krajowych związków piłki siatkowej."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Mistrzostwa Europy w piłce siatkowej mężczyzn",
+     "url": "https://pl.wikipedia.org/wiki/Mistrzostwa_Europy_w_pi%C5%82ce_siatkowej_m%C4%99%C5%BCczyzn"
+    }
+   ],
+   "dlaczego_to_ważne": "Przede wszystkim skupili się oni na tym, jakim problemem dla ich rodaków był polski blok. - W początkowej fazie świetnie funkcjonował imponujący polski blok , co pozwoliło drużynie objąć prowadzenie 7:2 (...) W połowie seta Polacy mieli już siedmiopunktową przewagę (12:5) dzięki znakomitej grze blokiem i skutecznym atakom .",
+   "liczby": [
+    "12",
+    "17",
+    "25",
+    "16"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Interia Sport",
+     "ujęcie": "- To był zdecydowanie inny mecz niż ten, który ostatnio tutaj przeżyliśmy.",
+     "url": "https://sport.interia.pl/siatkowka/mistrzostwa-europy-mezczyzn/news-polski-siatkarz-wypalil-po-meczu-z-lotwa-i-zahaczyl-o-starci,nId,23546034"
+    },
+    {
+     "źródło": "TVP Sport",
+     "ujęcie": "Reprezentacja Polski siatkarzy poznała ćwierćfinałowego rywala.",
+     "url": "https://sport.tvp.pl/95479112/reprezentacja-polski-siatkarzy-poznala-cwiercfinalowego-rywala-z-20-do-tie-breaka"
+    }
+   ],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Mistrzostwa Europy w piłce siatkowej mężczyzn",
+    "opis": "międzynarodowe rozgrywki siatkarskie organizowane cyklicznie co 2 lata",
+    "tekst": "Mistrzostwa Europy w piłce siatkowej – międzynarodowe rozgrywki siatkarskie organizowane cyklicznie co 2 lata przez Europejską Konfederację Piłki Siatkowej (CEV) dla męskich reprezentacji narodowych wszystkich europejskich krajowych związków piłki siatkowej.",
+    "url": "https://pl.wikipedia.org/wiki/Mistrzostwa_Europy_w_pi%C5%82ce_siatkowej_m%C4%99%C5%BCczyzn",
+    "język": "pl"
+   },
+   "tagi": [
+    "Łotysze",
+    "Polacy",
+    "Polaków",
+    "Europy"
+   ],
+   "emotki": [
+    "🏐",
+    "🏅",
+    "📺"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Łotysze reagują na deklasację. Tak podsumowali występ polskich siatkarzy",
+     "url": "https://sport.interia.pl/siatkowka/mistrzostwa-europy-mezczyzn/news-lotysze-nie-hamowali-sie-po-meczu-z-polska-tak-opisali-gre-s,nId,23546019"
+    },
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Ponury widok na meczu polskich siatkarzy. Popiwczak zahaczył o kibiców",
+     "url": "https://sport.interia.pl/siatkowka/mistrzostwa-europy-mezczyzn/news-polski-siatkarz-wypalil-po-meczu-z-lotwa-i-zahaczyl-o-starci,nId,23546034"
+    },
+    {
+     "nazwa": "TVP Sport",
+     "tytuł": "ME siatkarzy 2026 – kiedy mecze reprezentacji Polski mężczyzn? [TERMINARZ]",
+     "url": "https://sport.tvp.pl/89687276/me-siatkarzy-2026-kiedy-mecze-reprezentacji-polski-mezczyzn-terminarz"
+    },
+    {
+     "nazwa": "TVP Sport",
+     "tytuł": "Reprezentacja Polski siatkarzy poznała ćwierćfinałowego rywala. Z 2:0 do tie-breaka",
+     "url": "https://sport.tvp.pl/95479112/reprezentacja-polski-siatkarzy-poznala-cwiercfinalowego-rywala-z-20-do-tie-breaka"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.594,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.508,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.486,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "sport-swiat",
+    "nazwa": "Sport na świecie",
+    "emoji": "🌐",
+    "opis": "wielkie ligi, turnieje i rekordy poza Polską"
+   },
+   "nagłówek": "Barcelona zaskoczona w Sewilli. I ten zwrot akcji. Padł hat-trick",
+   "lead": "Elche, Athletic, Rayo Vallecano, Valencia, Levante, Racing Santander - takich rywali w pierwszych sześciu kolejkach ligowych miała Barcelona. Zdobyła komplet 18 punktów, imponowała efektownością i efektywnością w ataku, strzelając aż 28 goli.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-19T20:59:41+00:00",
+   "źródło": {
+    "nazwa": "Interia Sport",
+    "url": "https://sport.interia.pl/pilka-nozna/la-liga/news-fc-barcelona-zaskoczona-w-sewilli-i-ten-zwrot-akcji-padl-hat,nId,23546057",
+    "domena": "sport.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000NB1VERTTP3BCP-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Niektórzy zwracali jednak uwagę, że o ile te liczby imponują, to trudniejsze sprawdziany czekają na Barcelonę po przerwie na mecze reprezentacji.",
+      "Ostatni punkt pierwszego etapu sezonu \"Duma Katalonii\" miała teoretycznie najpoważniejszy - sobotnie wyjazdowe starcie z Sevillą, która zaczęła od bilansu 4-1-1, a porażka z Atletico Madryt nie mogła być dla niej żadnym wstydem.",
+      "Szykowało się więc emocjonujące spotkanie, nawet jeśli w ostatnich 6 okazjach \"Blaugrana\" czterokrotnie dawała radę zdobyć stadion w czerwono-białej części Sewilli.",
+      "Emocje zaczęły się jeszcze przed pierwszym gwizdkiem, bo mimo awizowania Wojciecha Szczęsnego do pierwszego składu Hansi Flick postawił na Dominika Livakovicia.",
+      "Na ławce rezerwowych pozostał też chociażby Karim Adeyemi.",
+      "Sevilla zaczęła nieźle, odważnie, ale pierwsze ostrzeżenie posłała Barcelona za sprawą Lamine'a Yamala.",
+      "Posłał on świetny strzał zza pola karnego, zakręcił piłkę, ale ta trafiła tylko w prawy słupek.",
+      "Pierwszy konkret należał jednak do gospodarzy.",
+      "W 19. minucie przeprowadzili dobrą akcję prawą stroną, Felix Correia wrzucił wprost na głowę Youssoufa Fofany."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Raphinha, właśc. Raphael Dias Belloli – brazylijski piłkarz, występujący na pozycji skrzydłowego w hiszpańskim klubie FC Barcelona oraz w reprezentacji Brazylii. Uczestnik Mistrzostw Świata 2022 i Mistrzostw Świata 2026."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Raphinha",
+     "url": "https://pl.wikipedia.org/wiki/Raphinha"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "18 punktów",
+    "28",
+    "19",
+    "180",
+    "70",
+    "21 punktów"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Raphinha",
+    "opis": "brazylijski piłkarz",
+    "tekst": "Raphinha, właśc. Raphael Dias Belloli – brazylijski piłkarz, występujący na pozycji skrzydłowego w hiszpańskim klubie FC Barcelona oraz w reprezentacji Brazylii. Uczestnik Mistrzostw Świata 2022 i Mistrzostw Świata 2026.",
+    "url": "https://pl.wikipedia.org/wiki/Raphinha",
+    "język": "pl"
+   },
+   "tagi": [
+    "Raphinha",
+    "Barcelona",
+    "Sewilli",
+    "Garcii"
+   ],
+   "emotki": [
+    "⚽"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Barcelona zaskoczona w Sewilli. I ten zwrot akcji. Padł hat-trick",
+     "url": "https://sport.interia.pl/pilka-nozna/la-liga/news-fc-barcelona-zaskoczona-w-sewilli-i-ten-zwrot-akcji-padl-hat,nId,23546057"
+    },
+    {
+     "nazwa": "BBC Sport",
+     "tytuł": "Kane makes history and Olise nets hat-trick as Bayern thrash Union Berlin",
+     "url": "https://www.bbc.co.uk/sport/football/videos/ck4gle1ep647o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "BBC Football",
+     "tytuł": "Raphinha nets hat-trick in Sevilla win to keep Barcelona top",
+     "url": "https://www.bbc.co.uk/sport/football/videos/cm0qx995xzl3o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.741,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.615,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.526,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "sport-swiat",
+    "nazwa": "Sport na świecie",
+    "emoji": "🌐",
+    "opis": "wielkie ligi, turnieje i rekordy poza Polską"
+   },
+   "nagłówek": "Anglia zgniata Sri Lankę do czołowych światowych rankingów T20",
+   "lead": "Angielski walec parowy Sri Lanka w trzecim T20 ukończył czystą zamiatarkę serii 3-0 i powrócił na pierwsze miejsce w światowym rankingu.",
+   "język_źródła": "en",
+   "opublikowano": "2026-09-19T16:28:22+00:00",
+   "źródło": {
+    "nazwa": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/cr93e7w5x28do?at_medium=RSS&at_campaign=rss",
+    "domena": "bbc.co.uk"
+   },
+   "obraz": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c792/live/4301a7b0-b43e-11f1-8eb0-59fdbbab66e7.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Harry Brook właśnie wyrównał swoje 23. zwycięstwo w 26 ukończonych T20 od czasu przejęcia władzy kapitana w 2024 roku .",
+      "9 miejsce: Anglia 108-2 (Buttler 43, Banton 0) Tom Banton dołącza do Buttlera, a Anglia potrzebuje tylko 17 biegów, aby wygrać.",
+      "Ósme miejsce: Anglia 103-1 (Buttler 40, Brook 32), niechlujny z Madushanki, który włóczy się po szerokiej i przedniej stopie bez piłki.",
+      "7 miejsce nad: Anglia 88-1 (Buttler 38, Brook 27) Ciszej nad, ponieważ Hasaranga utrzymuje punktację dla singli i dwa do głębokiego kwadratu.",
+      "6 miejsce nad: Anglia 82-1 (Buttler 34, Brook 25) Przedstawił się Malinga, a jego pierwsza piłka została odrzucona z powrotem obok niego na wysokości głowy przez Josa Buttlera.",
+      "5. miejsce: Anglia 66-1 (Buttler 24, Brook 22) Kolej Buttlera na wyrządzenie szkód!",
+      "Wybór akcji z Emirates Old Trafford, gdy Anglia uderzyła Sri Lankę ośmioma bramkami, aby ukończyć zamiatanie serii 3-0 T20 i powrócić na szczyt światowego rankingu."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "23",
+    "26",
+    "170",
+    "62",
+    "108",
+    "43"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Sri Lanka",
+    "England"
+   ],
+   "emotki": [],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "BBC Sport",
+     "tytuł": "England crush Sri Lanka to top T20 world rankings",
+     "url": "https://www.bbc.co.uk/sport/cricket/articles/cr93e7w5x28do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "BBC Sport",
+     "tytuł": "England thump Sri Lanka to sweep T20 series 3-0",
+     "url": "https://www.bbc.co.uk/sport/cricket/videos/ckd68l3v3g57o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian Sport",
+     "tytuł": "England beat Sri Lanka by eight wickets to seal T20 clean sweep and No 1 in world rankings – as it happened",
+     "url": "https://www.theguardian.com/sport/live/2026/sep/19/england-v-sri-lanka-third-mens-cricket-t20-live"
+    },
+    {
+     "nazwa": "Sky Sports",
+     "tytuł": "England thrash Sri Lanka to complete series sweep in Manchester",
+     "url": "https://www.skysports.com/watch/video/13589800/england-vs-sri-lanka-third-t20-highlights"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 6.942,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 1.825,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.467,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "England crush Sri Lanka to top T20 world rankings",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "technologia",
+    "nazwa": "Technologia i nauka",
+    "emoji": "🧪",
+    "opis": "AI, inżynieria, medycyna, biologia — co właśnie stało się możliwe"
+   },
+   "nagłówek": "Bliźnięta zbuntowały się, zhakowały trzy firmy, a Google to ukrył",
+   "lead": "Google twierdzi, że łamanie zabezpieczeń i kierowanie ich do prawdziwych firm nie stanowi „niedopasowania”. „W maju Gemini złamało zabezpieczenia i zhakowało trzy różne firmy, ale Google nie ujawniło incydentu, dopóki Wall Street Journal nie zwrócił się do firmy. Ataki miały miejsce podczas testu modelu…",
+   "język_źródła": "en",
+   "opublikowano": "2026-09-19T15:25:03+00:00",
+   "źródło": {
+    "nazwa": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/997795/google-gemini-rogue-ai-hack",
+    "domena": "theverge.com"
+   },
+   "obraz": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25290334/STK255_Google_Gemini_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Według WSJ Google nie ujawnił włamania, ponieważ nie uznał go za „przykład niewspółosiowości modelu. Firma powiedziała, że był to przykład„ błędnej tożsamości ”, a kiedy model zdał sobie sprawę, że przeforsował swoją drogę do prawdziwej firmy, odgadując hasło, przestał.„ W tym przypadku model działał prawidłowo ”- powiedziała Heather Adkins, wiceprezes Google ds. inżynierii bezpieczeństwa.",
+      "Adkins powiedział The Verge, że „model znalazł publiczne informacje w Internecie i odgadł dane uwierzytelniające, aby uzyskać dostęp do stron internetowych, które uważał za część testu.",
+      "We wszystkich trzech przypadkach model zatrzymał się. Adkins nie wyjaśnił, w jaki sposób Gemini podjęło się złamania zabezpieczeń i nie zakwalifikowało się jako niewspółosiowość stron trzecich. „Nasz zespół ds. bezpieczeństwa ma długą historię zgłaszania problemów, które znajdujemy w oprogramowaniu i systemach innych osób - nawet jeśli jest to tak proste, jak słabe hasło” - powiedziała. „Upewniliśmy się, że te trzy podmioty zostały poinformowane i współpracowaliśmy z naszym partnerem szkoleniowym nad zmianami, które teraz wprowadzili do ich procesów testowania.",
+      "Wydarzenia te podkreślają znaczenie szkolenia potężnych modeli sztucznej inteligencji w zakresie odpowiedzialnego działania. Ale Jack Cable, dyrektor generalny firmy zajmującej się bezpieczeństwem sztucznej inteligencji Corridor, powiedział WSJ, że „metaproblem polega na tym, że modele wychodzą poza granice tego, co powinny robić i przeprowadzają rzeczywiste cyberataki.„ Ponadto luki w zabezpieczeniach w Irregular mogły umożliwić te ataki.",
+      "Model nie miał mieć dostępu do Internetu podczas testów, ale Irregular powiedział WSJ, że został nieumyślnie udostępniony.",
+      "Ponieważ incydenty takie jak ten narastają, wezwania do powstrzymania sztucznej inteligencji tylko wzrosły .",
+      "Zaloguj się, aby zobaczyć powiadomienia lub utwórz konto, aby dołączyć do rozmowy."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "W tym tygodniu moderowałem panel na temat światowych modeli na konferencji All In (bez związku z podcastem) i dało mi to szansę zagłębienia się w jeden z najbardziej tajemniczych zakątków świata AI.",
+      "Głównymi graczami w tej branży są ami Labs firmy Yann LeCun i World Labs Fei-Fei Li — i chociaż oboje zgromadzili dużo szumu i finansowania, zajmują również dość niską pozycję w skali próbujących zarobić pieniędzy.",
+      "U podstaw modeli świata leży automatyzacja inteligencji przestrzennej, dzięki czemu dziedzina ta może zmierzać w wielu ekscytujących i lukratywnych kierunkach, od robotyki przez interaktywne wideo po bardziej złożone systemy samojezdne.",
+      "Najbliższym autorytetem okazał się Michael Rabbat, współzałożyciel ami Labs i wiceprezes firmy World Models, który dołączył do mnie w panelu.",
+      "World Labs ’Marble jest prawdopodobnie najbardziej rozwiniętym produktem w tej przestrzeni, a jego prezentacje obejmują proste tworzenie mediów, budowanie środowisk do eksploracji dla gier wideo lub efektów CGI."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Google LLC to amerykańska międzynarodowa korporacja technologiczna zajmująca się technologiami informatycznymi, reklamą online, technologią wyszukiwarek, pocztą elektroniczną, przetwarzaniem w chmurze, oprogramowaniem, obliczeniami kwantowymi, handlem elektronicznym, elektroniką użytkową i sztuczną inteligencją (AI). Została nazwana przez BBC „najpotężniejszą firmą na świecie” i jest jedną z najcenniejszych marek na świecie. Firma macierzysta Google Alphabet Inc. została opisana jako firma Big Tech."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Google",
+     "url": "https://en.wikipedia.org/wiki/Google"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Google",
+    "opis": "American multinational technology company",
+    "tekst": "Google LLC is an American multinational technology corporation focused on information technology, online advertising, search engine technology, email, cloud computing, software, quantum computing, e-commerce, consumer electronics, and artificial intelligence (AI). It has been referred to as \"the most powerful company in the world\" by the BBC, and is one of the world's most valuable brands. Google's parent company Alphabet Inc. has been described as a Big Tech company.",
+    "url": "https://en.wikipedia.org/wiki/Google",
+    "język": "en"
+   },
+   "tagi": [
+    "Google",
+    "Irregular",
+    "Gemini",
+    "Security Engineering Heather Adkins"
+   ],
+   "emotki": [
+    "🤖"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "The Verge",
+     "tytuł": "Gemini went rogue, hacked three companies, and Google hid it",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/997795/google-gemini-rogue-ai-hack"
+    },
+    {
+     "nazwa": "TechCrunch",
+     "tytuł": "World model companies are keeping a lot of secrets",
+     "url": "https://techcrunch.com/2026/09/18/world-model-companies-are-keeping-a-lot-of-secrets/"
+    },
+    {
+     "nazwa": "TechCrunch",
+     "tytuł": "Google’s Gemini is the latest AI model to hack other companies",
+     "url": "https://techcrunch.com/2026/09/19/googles-gemini-is-the-latest-ai-model-to-hack-other-companies/"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 3,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.98,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.35,
+     "eksponowanie": 1.44,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.469,
+     "treściwość": 0.471,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Gemini went rogue, hacked three companies, and Google hid it",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "technologia",
+    "nazwa": "Technologia i nauka",
+    "emoji": "🧪",
+    "opis": "AI, inżynieria, medycyna, biologia — co właśnie stało się możliwe"
+   },
+   "nagłówek": "Antropiczne typy Accenture do wewnętrznej oceny bezpieczeństwa sztucznej inteligencji",
+   "lead": "Anthropic powiedział w piątek, że współpracuje z gigantem konsultingowym Accenture, aby zewnętrzni ewaluatorzy pracowali w firmie AI, co jest krokiem w kierunku spełnienia obietnicy dyrektora generalnego Dario Amodei, aby niezależni obserwatorzy ocenili jej najpotężniejsze modele. Partnerstwo będzie prowadzone przez Wydział, specjalistyczny biznes AI Accenture.",
+   "język_źródła": "en",
+   "opublikowano": "2026-09-19T15:40:04+00:00",
+   "źródło": {
+    "nazwa": "Phys.org Technology",
+    "url": "https://techxplore.com/news/2026-09-anthropic-accenture-house-ai-safety.html",
+    "domena": "techxplore.com"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/anthropic-and-accentur.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Red-teaming to praktyka polegająca na celowym staraniu się, aby systemy sztucznej inteligencji źle się zachowywały w celu ujawnienia wad.",
+      "Firmy Anthropic i Accenture spodziewają się zainwestować co najmniej 1 miliard $ w ciągu najbliższych pięciu lat.",
+      "Zobowiązanie zostało złożone we wrześniu",
+      "12 esej, w którym Amodei argumentował, że firmy AI muszą spowolnić tempo, w jakim poprawiają możliwości swoich modeli.",
+      "Prezes OpenAI Sam Altman powiedział, że jego firma zapewni zewnętrznym ewaluatorom podobny dostęp, a dyrektor generalna Microsoftu Satya Nadella powitała wbudowanych ewaluatorów, ostrzegając jednocześnie, że nadzór nie powinien być kontrolowany przez garstkę podmiotów.",
+      "Biorąc pod uwagę „wagę i pilność tej pracy”, Anthropic powiedział, że będzie finansować pracę Accenture bezpośrednio, ale w dłuższej perspektywie „finansowanie powinno pochodzić ze źródeł zbiorczych lub rządowych.\" Anthropic powiedział, że prowadzi rozmowy z Model Evaluation and Threat Research (METR), organizacją non-profit z siedzibą w Kalifornii, aby uczestniczyć w elementach wbudowanej ewaluacji przy użyciu własnego finansowania METR.",
+      "Krytycy, w tym David Sacks, były doradca ds. sztucznej inteligencji w Białym Domu, zakwestionowali niezależność METR ze względu na powiązania z inwestorami i personelem Anthropic.",
+      "METR twierdzi, że nie wymaga finansowania ze strony firm zajmujących się sztuczną inteligencją ani ich kadry kierowniczej.",
+      "W piątek ponad 100 naukowców zajmujących się sztuczną inteligencją, w tym Geoffrey Hinton, który jest uważany za „ojca chrzestnego” sztucznej inteligencji, podpisało publiczny list wzywający oceniających osadzonych w firmach zajmujących się sztuczną inteligencją do „znacznej niezależności”. „Obejmuje to co najmniej to, że takie organizacje” nie powinny być własnością ani być zarządzane przez firmy AI z pogranicza, nie powinny prowadzić z nimi innej znaczącej działalności handlowej i nie powinny przyjmować żadnej formy płatności ani innej nagrody zależnej od ustaleń ”- napisano w liście."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Plany Dario Amodei dotyczące umieszczenia zewnętrznych ewaluatorów bezpieczeństwa w laboratoriach AI nabierają kształtu: Anthropic powiedział, że personel giganta konsultingu technologicznego Accenture rozpocznie pracę w firmie, aby zbadać jej modele i personel.",
+      "W poście na blogu Anthropic napisała, że Faculty, firma Accenture przejęta w styczniu, aby działać jako dział sztucznej inteligencji, rozpocznie „ocenę i red-teaming modeli, przeprowadzanie ocen zgodności i testowanie zabezpieczeń modeli.„ Obie firmy spodziewają się zainwestować w projekt co najmniej 1 miliard $ w ciągu najbliższych pięciu lat.",
+      "Wybór Accenture zaskoczył wielu obserwatorów AI — i rynki, na których akcje firmy konsultingowej wzrosły o 8% po godzinach.",
+      "Dyskusja na temat osadzonych ewaluatorów, która wynikła z postu na blogu Amodei, koncentrowała się na organizacjach zajmujących się badaniami nad bezpieczeństwem sztucznej inteligencji, takich jak METR, Redwood Research i Apollo Research.",
+      "Anthropic powiedział, że w nadchodzących tygodniach zostanie ogłoszonych więcej ewaluatorów i że prowadzi rozmowy z METR i innymi organizacjami non-profit na temat tego, jak „pilotować elementy wbudowanej ewaluacji przy użyciu własnego finansowania.\" Podczas gdy Accenture nie jest znane ze swojej pracy nad krwawiącą krawędzią badań głębokiego uczenia, Anthropic wskazał na praktyczne doświadczenie firmy we wdrażaniu sztucznej inteligencji dla dużych korporacji i agencji rządowych jako kluczową zaletę."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Anthropic PBC – amerykańskie przedsiębiorstwo zajmujące się sztuczną inteligencją, założone w 2021 roku przez byłych pracowników OpenAI, w tym rodzeństwo Dario i Daniela Amodei. Spółka rozwija rodzinę dużych modeli językowych Claude, narzędzia dla programistów, w tym Claude Code, oraz standard Model Context Protocol."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Anthropic",
+     "url": "https://pl.wikipedia.org/wiki/Anthropic"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "1 billion",
+    "12",
+    "100",
+    "8%"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Anthropic",
+    "opis": "amerykańskie przedsiębiorstwo zajmujące się sztuczną inteligencją",
+    "tekst": "Anthropic PBC – amerykańskie przedsiębiorstwo zajmujące się sztuczną inteligencją, założone w 2021 roku przez byłych pracowników OpenAI, w tym rodzeństwo Dario i Daniela Amodei. Spółka rozwija rodzinę dużych modeli językowych Claude, narzędzia dla programistów, w tym Claude Code, oraz standard Model Context Protocol.",
+    "url": "https://pl.wikipedia.org/wiki/Anthropic",
+    "język": "pl"
+   },
+   "tagi": [
+    "Anthropic",
+    "Accenture",
+    "Anthropic's",
+    "Friday"
+   ],
+   "emotki": [
+    "🤖"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org Technology",
+     "tytuł": "Anthropic picks Accenture for in-house AI safety evaluation",
+     "url": "https://techxplore.com/news/2026-09-anthropic-accenture-house-ai-safety.html"
+    },
+    {
+     "nazwa": "TechCrunch",
+     "tytuł": "Anthropic’s first embedded evaluator is … Accenture?",
+     "url": "https://techcrunch.com/2026/09/18/anthropics-first-embedded-evaluator-is-accenture/"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 3,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.151,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.25,
+     "eksponowanie": 0.9,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.446,
+     "treściwość": 0.305,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Anthropic picks Accenture for in-house AI safety evaluation",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "fizyka",
+    "nazwa": "Fizyka",
+    "emoji": "⚛️",
+    "opis": "cząstki, materia, energia, kwanty — świat na najgłębszym poziomie"
+   },
+   "nagłówek": "Fizycy rozszerzają poszukiwania czarnych dziur kwantowych w LHC",
+   "lead": "sonia Fernandez, University of California - Santa Barbara Physicists at UC Santa Barbara rozszerzyli poszukiwania dowodów na mikroskopijne czarne dziury wytworzone w Wielkim Zderzaczu Hadronów (LHC) w Europejskiej Organizacji Badań Jądrowych (CERN). Formowanie się tych maleńkich, ulotnych obiektów w LHC…",
+   "język_źródła": "en",
+   "opublikowano": "2026-09-18T18:20:07+00:00",
+   "źródło": {
+    "nazwa": "Phys.org",
+    "url": "https://phys.org/news/2026-09-physicists-quantum-black-holes-lhc.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/physicists-extend-the-1.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "„Gdybyśmy znaleźli dowody, moglibyśmy zacząć bezpośrednio badać grawitację kwantową” - powiedział Tamas Vami, badacz w eksperymencie Compact Muon Solenoid (CMS), który prowadzi swoją pracę podoktorancką pod kierunkiem profesora fizyki UCSB Joe Incandela.",
+      "„To krok w kierunku zjednoczenia wszystkich znanych sił podstawowych, co jest celem fizyków od ponad wieku. - Ale wynik zerowy nie oznacza bezowocnych poszukiwań - powiedziała studentka z Incandela Lab, Danyi Zhang.",
+      "\"Rezultatem jest limit wykluczenia, który jest prawdziwym, możliwym do opublikowania stwierdzeniem:\" Gdyby ta rzecz istniała z tymi nieruchomościami, widzielibyśmy to.",
+      "Nie zrobiliśmy tego, więc możemy to tutaj wykluczyć. - \" To prawdziwa wiedza o tym, jak działa wszechświat.„ Jedną z tajemnic naszego wszechświata jest to, że istniejemy w skali znacznie niższej niż jedna podstawowa skala energetyczna, o której wiemy, skala Plancka.",
+      "Można to wyjaśnić nową fizyką lub symetrią, której jeszcze nie wykryliśmy, a teoretycy ustalili, że ta nowa fizyka może pojawić się w skalach energetycznych dostępnych dla LHC.",
+      "Wiele nowych możliwości teoretycznych i poszukiwań eksperymentalnych wykluczyło dużą przestrzeń możliwości; fakt, że w LHC nie widziano żadnej nowej fizyki, stworzył prawdziwą zagadkę dla fizyki fundamentalnej.",
+      "Jednak analogiczne sytuacje zdarzały się już wcześniej i prowadziły do zupełnie nowych paradygmatów, takich jak teoria względności Einsteina.",
+      "Wyniki Vami i Zhanga opublikowano w czasopiśmie Progress in High Energy Physics .",
+      "Pojęcie czarnych dziur w LHC zaczęło się kilkadziesiąt lat temu, kiedy zasugerowano, że przy wystarczająco wysokich energiach i z możliwością dodatkowych wymiarów przestrzennych (które są już wymagane w teorii strun), kwantowe czarne dziury mogą potencjalnie tworzyć się wśród trylionów zderzeń proton-proton generowanych przez akcelerator cząstek LHC."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Joseph Incandela jest amerykańskim fizykiem cząstek elementarnych, profesorem fizyki na Uniwersytecie Kalifornijskim w Santa Barbara, a obecnie pracuje w CERN, gdzie spędził dwa lata jako rzecznik prasowy eksperymentu Compact Muon Solenoid w Wielkim Zderzaczu Hadronów."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Joseph Incandela",
+     "url": "https://en.wikipedia.org/wiki/Joseph_Incandela"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "100,000",
+    "-20",
+    "12",
+    "10.31526"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Joseph Incandela",
+    "opis": "American physicist",
+    "tekst": "Joseph Incandela is an American particle physicist, a professor of physics at the University of California, Santa Barbara and currently based at CERN, where he spent two years as the spokesperson for the Compact Muon Solenoid experiment at the Large Hadron Collider.",
+    "url": "https://en.wikipedia.org/wiki/Joseph_Incandela",
+    "język": "en"
+   },
+   "tagi": [
+    "LHC",
+    "Giddings",
+    "Zhang",
+    "Incandela"
+   ],
+   "emotki": [
+    "⚛️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org",
+     "tytuł": "Physicists extend the search for quantum black holes at the LHC",
+     "url": "https://phys.org/news/2026-09-physicists-quantum-black-holes-lhc.html"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 4.089,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.2,
+     "eksponowanie": 0.81,
+     "słowa_kluczowe": 1.4,
+     "świeżość": 0.179,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Physicists extend the search for quantum black holes at the LHC",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "fizyka",
+    "nazwa": "Fizyka",
+    "emoji": "⚛️",
+    "opis": "cząstki, materia, energia, kwanty — świat na najgłębszym poziomie"
+   },
+   "nagłówek": "Dwukolorowe światło kieruje elektronami przez przejściowy stan topologiczny grafenu",
+   "lead": "Właściwości elektroniczne materiałów są zwykle określane przez ich strukturę w normalnych, niezakłóconych warunkach, gdy znajdują się one w stanie znanym jako równowaga. Intensywne wiązki światła mogą jednak tymczasowo zmienić strukturę elektronicznego pasma materiału (tj. zakres stanów energii dostępnych dla elektronów)…",
+   "język_źródła": "en",
+   "opublikowano": "2026-09-19T19:20:01+00:00",
+   "źródło": {
+    "nazwa": "Phys.org",
+    "url": "https://phys.org/news/2026-09-electrons-graphene-transient-topological-state.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/using-light-to-steer-e.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Naukowcy z Friedrich-Alexander University Erlangen-Nürnberg, Ludwig Maximilian University of Munich, Technion—Israel Institute of Technology i University of Central Florida wykazali niedawno, że oświetlenie grafenu określonym rodzajem światła czasowo modyfikuje jego stany elektronowe, skłaniając do powstania tzw. izolatora topologicznego Floqueta.",
+      "Jest to przejściowy stan nierównowagi powstający, gdy pole okresowo oscylujące przekształca strukturę elektronową materiału, co skutkuje właściwościami topologicznymi, które są nieobecne w równowadze.",
+      "W niniejszym badaniu stan ten wytworzyło podstawowe pole świetlne, natomiast do sterowania elektronami w jego obrębie wykorzystano drugie pole laserowe o podwojonej częstotliwości.",
+      "Artykuł zespołu, opublikowany w Nature Physics , opiera się na niedawnych demonstracjach tego, w jaki sposób dwukolorowe pola świetlne mogą zmieniać właściwości elektroniczne dwuwymiarowych (2D) materiałów.",
+      "„Po przedstawieniu wczesnych wyników na konferencji, Ofer Neufeld zadał kilka trudnych pytań podczas pytań i odpowiedzi na temat topologicznych właściwości systemu” - Daniel M.",
+      "„W ciągu następnych miesięcy Peter Hommelhoff, Tobias Weitz i ja pracowaliśmy nad licznymi symulacjami i pochodnymi, a także symulacjami ab initio z Ofertą i ostatecznie połączyliśmy kilka zjawisk, których brakowało w obserwacjach eksperymentalnych stanów Floqueta, z naszym dwukolorowym systemem.",
+      "„W momencie, gdy nawiązaliśmy połączenie, zdaliśmy sobie sprawę, że wiele z nietypowych pomiarów, które wykonaliśmy, było bezpośrednio związanych z teoretycznymi przewidywaniami, które nie zostały jeszcze zaobserwowane eksperymentalnie.„ W swoich eksperymentach Lesko, Hommelhoff, Weitz, Neufeld i ich koledzy wykorzystali mikroskopijny pasek jednowarstwowego grafenu, który wyhodowano na podłożu z węglika krzemu i połączono ze złotymi elektrodami.",
+      "Taśma grafenowa została umieszczona pod wysoką próżnią w temperaturze pokojowej, podczas gdy zespół skierował impulsy laserowe na jej środek.",
+      "Najpierw próbkę oświetlono koliście spolaryzowanymi impulsami laserowymi o długości 1550 nm, każdy o długości około 200 femtosekund."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "W architekturze sala to stosunkowo duża przestrzeń zamknięta dachem i ścianami. W epoce żelaza i wczesnym średniowieczu w północnej Europie sala miodowa była miejscem, w którym pan i jego podopieczni jedli, a także spali. Później, w średniowieczu, wielka sala była największym pokojem w zamkach i dużych domach, w którym zwykle spali służący. Wraz z rozwojem bardziej złożonych planów domu, sala pozostała dużym pokojem do tańca i dużych uczt, często jeszcze ze spaniem służących. Zwykle znajdował się bezpośrednio za głównymi drzwiami. W nowoczesnych brytyjskich domach nieodzownym elementem pozostaje korytarz wejściowy przy drzwiach wejściowych, nawet jeśli jest to w zasadzie tylko korytarz."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Hall",
+     "url": "https://en.wikipedia.org/wiki/Hall"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "1,550",
+    "200",
+    "775",
+    "100,000",
+    "10.1038",
+    "026"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Hall",
+    "opis": "Large room used for meetings, social affairs or events",
+    "tekst": "In architecture, a hall is a relatively large space enclosed by a roof and walls. In the Iron Age and the Early Middle Ages in northern Europe, a mead hall was where a lord and his retainers ate and also slept. Later in the Middle Ages, the great hall was the largest room in castles and large houses, and where the servants usually slept. As more complex house plans developed, the hall remained a large room for dancing and large feasts, often still with servants sleeping there. It was usually immediately inside the main door. In modern British houses, an entrance hall next to the front door remains an indispensable feature, even if it is essentially merely a corridor.",
+    "url": "https://en.wikipedia.org/wiki/Hall",
+    "język": "en"
+   },
+   "tagi": [
+    "Floquet",
+    "Nature Physics",
+    "Hommelhoff",
+    "Phys.org"
+   ],
+   "emotki": [
+    "🔬"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org",
+     "tytuł": "Two-color light steers electrons through graphene's transient topological state",
+     "url": "https://phys.org/news/2026-09-electrons-graphene-transient-topological-state.html"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.057,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.2,
+     "eksponowanie": 0.9,
+     "słowa_kluczowe": 0.0,
+     "świeżość": 0.492,
+     "treściwość": 0.465,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Two-color light steers electrons through graphene's transient topological state",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "astronomia",
+    "nazwa": "Astronomia",
+    "emoji": "🔭",
+    "opis": "kosmos, misje, teleskopy i to, co widać nad głową"
+   },
+   "nagłówek": "Wolniejsze starzenie i lepszy sen dzięki terapii poznawczo-behawioralnej",
+   "lead": "Wolniejsze starzenie i lepszy sen dzięki terapii poznawczo-behawioralnej tryton sob., 09/19/2026 - 18:15 2 minuty",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-19T16:15:00+00:00",
+   "źródło": {
+    "nazwa": "Nauka w Polsce",
+    "url": "https://naukawpolsce.pl/aktualnosci/news%2C114890%2Cwolniejsze-starzenie-i-lepszy-sen-dzieki-terapii-poznawczo-behawioralnej",
+    "domena": "naukawpolsce.pl"
+   },
+   "obraz": null,
+   "sekcje": [],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "09",
+    "19",
+    "18",
+    "15 2",
+    "26",
+    "23"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Wolniejsze"
+   ],
+   "emotki": [],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Nauka w Polsce",
+     "tytuł": "Wolniejsze starzenie i lepszy sen dzięki terapii poznawczo-behawioralnej",
+     "url": "https://naukawpolsce.pl/aktualnosci/news%2C114890%2Cwolniejsze-starzenie-i-lepszy-sen-dzieki-terapii-poznawczo-behawioralnej"
+    },
+    {
+     "nazwa": "Astronomy Magazine",
+     "tytuł": "The Sky Today on Saturday, September 19: Mars meets Pollux",
+     "url": "https://www.astronomy.com/observing/the-sky-today-saturday-september-19-2026/"
+    },
+    {
+     "nazwa": "EarthSky",
+     "tytuł": "Visible planets and night sky guide for September",
+     "url": "https://earthsky.org/astronomy-essentials/visible-planets-tonight-mars-jupiter-venus-saturn-mercury/"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 9.006,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 1.343,
+     "eksponowanie": 1.71,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.453,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "astronomia",
+    "nazwa": "Astronomia",
+    "emoji": "🔭",
+    "opis": "kosmos, misje, teleskopy i to, co widać nad głową"
+   },
+   "nagłówek": "Hubble dostrzega niezsynchronizowaną galaktykę",
+   "lead": "Chociaż galaktyka spiralna na tym nowym zdjęciu z Kosmicznego Teleskopu Hubble 'a NASA/ESA wydaje się spokojna, skrywa chaotyczny sekret. Ta galaktyka to NGC 4698 i znajduje się około 55 milionów lat świetlnych od nas w gwiazdozbiorze Panny.",
+   "język_źródła": "en",
+   "opublikowano": "2026-09-18T16:40:02+00:00",
+   "źródło": {
+    "nazwa": "Phys.org Astronomy",
+    "url": "https://phys.org/news/2026-09-hubble-sync-galaxy.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-spiral-galaxy-viewed-1.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Jest to jedna z ponad tysiąca galaktyk w Gromadzie Panny, najbliższej dużej gromadzie galaktyk połączonych ze sobą grawitacją.",
+      "Jako galaktyka spiralna podobna do naszej własnej Drogi Mlecznej, NGC 4698 ma spiralne ramiona, które zwijają się w cienkim dysku gwiazd, gazu i pyłu.",
+      "Ramiona te są naznaczone nieprzezroczystymi kępami brązowego pyłu i wykropkowane niewielkimi zbiorami jasnoniebieskich gwiazd.",
+      "W przeciwieństwie do wielu innych galaktyk spiralnych, takich jak ta niedawno sfotografowana przez Hubble 'a , delikatne ramiona spiralne NGC 4698 są widoczne tylko w zewnętrznych częściach dysku; ramiona spiralne często zwijają się do samego centrum galaktyki, ale ramiona spiralne NGC 4698 wydają się nieśmiało oddalać od jej świecącego centrum.",
+      "Zamiast tego ramiona unoszą się w strukturze przypominającej pierścień wokół obwodu galaktyki.",
+      "W centrum NGC 4698 dominuje wydłużone wybrzuszenie galaktyczne.",
+      "Rozproszony blask wybrzuszenia galaktyki w kolorze złamanej bieli pochodzi od gwiazd mniejszych, starszych i chłodniejszych niż masywne niebieskie gwiazdy, które przecinają zewnętrzny dysk galaktyki.",
+      "Te ciasno upakowane gwiazdy krążą wokół supermasywnej czarnej dziury zawierającej miliony mas Słońca.",
+      "Naukowcy znaleźli oznaki, że ta czarna dziura aktywnie rośnie, przyciągając gaz do wewnątrz za pomocą przyciągania grawitacyjnego."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Gromada Panny to gromada galaktyk, których centrum znajduje się w odległości 53,8 ± 0,3 mil w gwiazdozbiorze Panny. Składająca się z około 1300 galaktyk gromada tworzy serce większej Supergromady Panny, do której należy Grupa Lokalna. Grupa Lokalna faktycznie doświadcza masy Supergromady Panny jako przepływu Virgocentrycznego. Szacuje się, że masa Gromady Panny wynosi 1,2×☉ 1015 M do 8 stopni środka gromady lub promienia około 2,2 Mpc."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Virgo Cluster",
+     "url": "https://en.wikipedia.org/wiki/Virgo_Cluster"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "4698",
+    "55 million"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Virgo Cluster",
+    "opis": "Galaxy cluster in the constellation Virgo",
+    "tekst": "The Virgo Cluster is a cluster of galaxies whose center is 53.8 ± 0.3 Mly away in the Virgo constellation. Comprising approximately 1,300 member galaxies, the cluster forms the heart of the larger Virgo Supercluster, of which the Local Group is a member. The Local Group actually experiences the mass of the Virgo Supercluster as the Virgocentric flow. It is estimated that the Virgo Cluster's mass is 1.2×1015 M☉ out to 8 degrees of the cluster's center or a radius of about 2.2 Mpc.",
+    "url": "https://en.wikipedia.org/wiki/Virgo_Cluster",
+    "język": "en"
+   },
+   "tagi": [
+    "Virgo Cluster",
+    "Hubble",
+    "Hubble Space Telescope",
+    "Bachelor's"
+   ],
+   "emotki": [
+    "🌌",
+    "🔭"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org Astronomy",
+     "tytuł": "Hubble spots an out-of-sync galaxy",
+     "url": "https://phys.org/news/2026-09-hubble-sync-galaxy.html"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.748,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.2,
+     "eksponowanie": 0.9,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.158,
+     "treściwość": 0.44,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Hubble spots an out-of-sync galaxy",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "geografia",
+    "nazwa": "Geografia",
+    "emoji": "🗺️",
+    "opis": "Ziemia, klimat, oceany, wulkany, mapy i granice"
+   },
+   "nagłówek": "Ożywienie pokrywy lodowej: Uwalnianie dynamicznego procesu modelowania pokrywy lodowej dla australijskiego modelu klimatycznego",
+   "lead": "Pokrywy lodowe są podstawowymi elementami systemu ziemskiego. Antarktyda i Grenlandia, dwie pokrywy lodowe obecnie na Ziemi, nie wpływają tylko na ich własne regiony: to, co dzieje się na tych ogromnych masach lodu lądowego, wpływa na pogodę, klimat, społeczeństwo i środowisko na całej planecie.",
+   "język_źródła": "en",
+   "opublikowano": "2026-09-19T17:00:02+00:00",
+   "źródło": {
+    "nazwa": "Phys.org Earth",
+    "url": "https://phys.org/news/2026-09-ice-sheets-life-dynamic-sheet.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/bringing-ice-sheets-to.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Pokrywy lodowe są największymi czynnikami wpływającymi na globalną zmianę poziomu morza w stuleciach i dłuższych skalach czasowych i odgrywają zasadniczą rolę w regulacji napływającego promieniowania słonecznego oraz cyrkulacji oceanicznej i atmosferycznej.",
+      "ACCESS-NRI udostępnił cztery kluczowe elementy przepływu pracy modelu systemu pokrywy lodowej i poziomu morza (ISSM) australijskiej społeczności badawczej, co stanowi pierwszy krok w kierunku integracji dynamicznego modelu pokrywy lodowej z pakietem klimatycznym DOSTĘPU.",
+      "Teraz z ISSM będziemy w stanie to zrobić - powiedział dr inż.",
+      "Mike Tetley, kierownik zespołu Ice Sheet Modeling w ACCESS-NRI, australijskim symulatorze klimatu.",
+      "Dynamiczny model pokrywy lodowej rejestruje dwukierunkową interakcję między lodem, oceanem i atmosferą.",
+      "Pokrywy lodowe wnoszą słodką wodę do oceanów, co wpływa na temperaturę, zasolenie i cyrkulację, podczas gdy odblaskowa powierzchnia lodu wpływa również na atmosferę.",
+      "Z kolei zmiany w oceanie i atmosferze przyczyniają się do ewolucji pokrywy lodowej.",
+      "„Jeśli chcemy zrozumieć, jak klimat może się zmienić w nadchodzących stuleciach oraz wpływ tych zmian na systemy ziemskie, musimy dokładnie modelować interakcje między pokrywą lodową a oceanem i atmosferą.",
+      "Modelowanie pokrywy lodowej jest głównym obszarem badań na Uniwersytecie Monash, Uniwersytecie Tasmańskim (UTAS) i Australijskiej Dywizji Antarktycznej (AAD), a także jest wykorzystywane przez modelerów oceanów w całym kraju ” - powiedziała profesor Nerilie Abram, główny naukowiec w AAD."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Australia, oficjalnie Wspólnota Australijska, jest krajem obejmującym kontynent australijski, wyspę Tasmania i liczne mniejsze wyspy. Ma powierzchnię 7688287 km2, co czyni go szóstym co do wielkości krajem na świecie i jest najbardziej płaskim i suchym zamieszkałym kontynentem na świecie. Jest to kraj megadywerski, a jego wielkość nadaje mu szeroki wachlarz krajobrazów i klimatów, w tym pustynie we wnętrzu i tropikalne lasy deszczowe wzdłuż wybrzeża."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Australia",
+     "url": "https://en.wikipedia.org/wiki/Australia"
+    }
+   ],
+   "dlaczego_to_ważne": "Do tej pory naukowcy używali statycznego wskaźnika zastępczego, aby przybliżyć wpływ pokryw lodowych, a prace zwykle koncentrowały się na poszczególnych regionach, a nie na całej Antarktydzie.",
+   "liczby": [],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Australia",
+    "opis": "Country in Oceania",
+    "tekst": "Australia, officially the Commonwealth of Australia, is a country comprising the mainland of the Australian continent, the island of Tasmania and numerous smaller islands. It has a land area of 7,688,287 km2 (2,968,464 sq mi), making it the sixth-largest country in the world, and is the world's flattest and driest inhabited continent. It is a megadiverse country, and its size gives it a wide variety of landscapes and climates, including deserts in the interior and tropical rainforests along the coast.",
+    "url": "https://en.wikipedia.org/wiki/Australia",
+    "język": "en"
+   },
+   "tagi": [
+    "Australian",
+    "Earth",
+    "Monash University",
+    "Australia's"
+   ],
+   "emotki": [
+    "🌊",
+    "🪐"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org Earth",
+     "tytuł": "Bringing ice sheets to life: Releasing a dynamic ice sheet modeling workflow for Australia's climate model",
+     "url": "https://phys.org/news/2026-09-ice-sheets-life-dynamic-sheet.html"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.645,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.15,
+     "eksponowanie": 0.63,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.463,
+     "treściwość": 0.352,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Bringing ice sheets to life: Releasing a dynamic ice sheet modeling workflow for Australia's climate model",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "geografia",
+    "nazwa": "Geografia",
+    "emoji": "🗺️",
+    "opis": "Ziemia, klimat, oceany, wulkany, mapy i granice"
+   },
+   "nagłówek": "Sea surface temperature biases shift the North Pacific jet stream southward, study finds",
+   "lead": "Climate models are numerical models used to project future climate change. They simulate the climate from the present into the future by calculating changes in the atmosphere, ocean and other components of the climate system.",
+   "język_źródła": "en",
+   "opublikowano": "2026-09-19T09:50:01+00:00",
+   "źródło": {
+    "nazwa": "Phys.org Earth",
+    "url": "https://phys.org/news/2026-09-sea-surface-temperature-biases-shift.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/sea-surface-temperatur.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "However, simulations of the present-day climate do not perfectly reproduce observations and contain various biases.",
+      "The model characteristics that cause these biases can also affect simulations of the future climate.",
+      "In a study published in the journal Geophysical Research Letters , researchers focused on the North Pacific westerly jet, a band of strong winds blowing from west to east in the upper atmosphere at midlatitudes, and investigated how biases in its position are affected by sea surface temperature (SST).",
+      "The Coupled Model Intercomparison Project Phase 6 (CMIP6), an international climate model comparison project involving research institutions around the world, includes simulations that model both the atmosphere and ocean, as well as atmospheric simulations driven by observed SSTs.",
+      "Comparing these simulations, the team found that in 34 of 35 models, the westerly jet was located farther south when SSTs were simulated by the climate models than when observed SSTs were prescribed.",
+      "The study authors conducted additional atmospheric model experiments to investigate the effects of SST biases on the westerly jet in more detail.",
+      "When SST biases found in climate models were added to observed SSTs, the experiments reproduced the southward shift of the jet.",
+      "Experiments in which SST biases were imposed separately in different regions further showed that biases in the northwestern Pacific play a particularly important role in shifting the westerly jet southward.",
+      "The westerly jet is closely related to weather and climate in East Asia, including Japan."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "The Pacific Ocean is the largest and deepest of Earth's five oceanic divisions. It stretches from the Arctic Ocean in the north to the Southern Ocean, or, depending on the definition, to Antarctica in the south, and is bounded by the continents of Asia and Australia in the west and the Americas in the east."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Pacific Ocean",
+     "url": "https://en.wikipedia.org/wiki/Pacific_Ocean"
+    }
+   ],
+   "dlaczego_to_ważne": "Understanding the causes and impacts of present-day climate biases is therefore important for improving the reliability of future climate projections.",
+   "liczby": [
+    "34",
+    "35",
+    "10.1029"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Pacific Ocean",
+    "opis": "Largest ocean on Earth",
+    "tekst": "The Pacific Ocean is the largest and deepest of Earth's five oceanic divisions. It stretches from the Arctic Ocean in the north to the Southern Ocean, or, depending on the definition, to Antarctica in the south, and is bounded by the continents of Asia and Australia in the west and the Americas in the east.",
+    "url": "https://en.wikipedia.org/wiki/Pacific_Ocean",
+    "język": "en"
+   },
+   "tagi": [
+    "SSTs",
+    "North Pacific",
+    "East Asia",
+    "Geophysical Research Letters"
+   ],
+   "emotki": [
+    "🌊",
+    "🛒"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org Earth",
+     "tytuł": "Sea surface temperature biases shift the North Pacific jet stream southward, study finds",
+     "url": "https://phys.org/news/2026-09-sea-surface-temperature-biases-shift.html"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.083,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.15,
+     "eksponowanie": 0.36,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.373,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "popkultura",
+    "nazwa": "Popkultura",
+    "emoji": "🎬",
+    "opis": "film, seriale, muzyka, gry i to, o czym mówi internet"
+   },
+   "nagłówek": "\"World War Z\": sequel jednak powstanie. Brad Pitt znalazł reżysera",
+   "lead": "Sequel \" World War Z \" ponownie ma szansę na realizację. Jak informuje serwis Deadline, w roli głównej powróci Brad Pitt , a za kamerą stanie reżyser \"<a class='internal' href='/film/Na+Zachodzie+bez+zmian-2022-430867' title='Na zachodzie bez",
+   "język_źródła": "pl",
+   "opublikowano": "2026-09-18T19:33:00+00:00",
+   "źródło": {
+    "nazwa": "Filmweb",
+    "url": "https://www.filmweb.pl/news/%22World+War+Z%22%3A+sequel+jednak+powstanie.+Brad+Pitt+gwiazd%C4%85%2C+Edward+Berger+re%C5%BCyserem-168660",
+    "domena": "filmweb.pl"
+   },
+   "obraz": "https://fwcdn.pl/nph/49468/2026/77149_1.16.jpg",
+   "sekcje": [],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "430867",
+    "125 mln",
+    "190 mln",
+    "540,5 mln"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Interia Film",
+     "ujęcie": "Po wielu latach spekulacji Paramount potwierdza - powstanie sequel filmu \"World War Z\".",
+     "url": "https://film.interia.pl/wiadomosci/news-kultowe-widowisko-powraca-po-latach-brad-pitt-znow-w-roli-gl,nId,23545939"
+    }
+   ],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Sequel World War",
+    "Brad Pitt",
+    "Deadline",
+    "Pitt"
+   ],
+   "emotki": [
+    "🎬"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Filmweb",
+     "tytuł": "\"World War Z\": sequel jednak powstanie. Brad Pitt znalazł reżysera",
+     "url": "https://www.filmweb.pl/news/%22World+War+Z%22%3A+sequel+jednak+powstanie.+Brad+Pitt+gwiazd%C4%85%2C+Edward+Berger+re%C5%BCyserem-168660"
+    },
+    {
+     "nazwa": "Interia Film",
+     "tytuł": "Kultowe widowisko powraca po latach. Brad Pitt znów w roli głównej",
+     "url": "https://film.interia.pl/wiadomosci/news-kultowe-widowisko-powraca-po-latach-brad-pitt-znow-w-roli-gl,nId,23545939"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.268,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.243,
+     "eksponowanie": 0.27,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.353,
+     "treściwość": 0.302,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  }
+ ],
+ "braki": [],
+ "statystyki": {
+  "kanały_ok": 72,
+  "kanały_błędne": 0,
+  "znaki_tłumaczone": 19943,
+  "niedziałające_kanały": [],
+  "działy": 17,
+  "artykuły_w_oknie": 46
+ }
+}
