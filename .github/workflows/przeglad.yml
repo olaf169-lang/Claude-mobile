@@ -18,6 +18,7 @@ on:
       - "piateczka/**"
       - "mb-goat-guide/**"
       - "silka-piateczki/**"
+      - "plomien/**"
       - ".github/workflows/przeglad.yml"
   schedule:
     - cron: "0 6 * * *"
@@ -160,7 +161,7 @@ jobs:
       - name: Dołóż pozostałe aplikacje do strony
         run: |
           set -euo pipefail
-          for app in bangladesz26 jaka-to-melodia piateczka mb-goat-guide silka-piateczki; do
+          for app in bangladesz26 jaka-to-melodia piateczka mb-goat-guide silka-piateczki plomien; do
             rm -rf "web/$app"
             mkdir -p "web/$app"
             cp -r "$app/." "web/$app/"

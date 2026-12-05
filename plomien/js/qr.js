@@ -44,7 +44,7 @@ export function kodQr(tekst, { margines = 3 } = {}) {
 
   const sciezka = document.createElementNS(NS, 'path');
   sciezka.setAttribute('d', kawalki.join(''));
-  sciezka.setAttribute('fill', '#2a0c22');
+  sciezka.setAttribute('fill', '#0e1424');
   svg.append(sciezka);
 
   return svg;

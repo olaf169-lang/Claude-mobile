@@ -1,8 +1,11 @@
 /* Najpierw sieć, żeby poprawki docierały od razu, a bez zasięgu półka.
    Po zmianie plików podbij POLKA. */
-const POLKA = 'iskra-v1';
+const POLKA = 'plomien-v1';
 const PLIKI = [
-  './', './index.html', './styles.css', './manifest.webmanifest', './icons/ikona.svg',
+  './', './index.html', './styles.css', './manifest.webmanifest',
+  './icons/ikona.svg', './icons/ikona-192.png', './icons/ikona-512.png', './icons/ikona-180.png',
+  './fonts/fraunces-normal-latin.woff2', './fonts/fraunces-normal-latin-ext.woff2',
+  './fonts/fraunces-italic-latin.woff2', './fonts/fraunces-italic-latin-ext.woff2',
   './js/app.js', './js/gra.js', './js/karty.js', './js/siec.js', './js/mqtt.js', './js/qr.js',
   './vendor/qrcode.mjs',
 ];

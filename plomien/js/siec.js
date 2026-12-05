@@ -7,8 +7,8 @@
    w kodzie QR, po znaku #, więc nie trafia nawet do serwera strony. Na
    brokerze widać jedynie losowy pokój i ciąg bajtów.
 
-       iskra/<pokoj>/h   gospodarz → gość   (cały stan gry)
-       iskra/<pokoj>/g   gość → gospodarz   (akcje)
+       plomien/<pokoj>/h   gospodarz → gość   (cały stan gry)
+       plomien/<pokoj>/g   gość → gospodarz   (akcje)
    ========================================================================== */
 
 import { KlientMqtt } from './mqtt.js';
@@ -82,8 +82,8 @@ export class Pokoj {
     this.onStan = () => {};          // 'lacze' | 'ok' | 'zerwane'
   }
 
-  get tematNadawania() { return `iskra/${this.pokoj}/${this.rola}`; }
-  get tematOdbioru() { return `iskra/${this.pokoj}/${this.rola === 'h' ? 'g' : 'h'}`; }
+  get tematNadawania() { return `plomien/${this.pokoj}/${this.rola}`; }
+  get tematOdbioru() { return `plomien/${this.pokoj}/${this.rola === 'h' ? 'g' : 'h'}`; }
 
   /** Gospodarz bez wskazanego brokera próbuje po kolei, aż któryś odpowie. */
   async otworz() {
@@ -106,7 +106,7 @@ export class Pokoj {
   }
 
   async _polacz(nr) {
-    const klient = new KlientMqtt({ adres: BROKERY[nr], klientId: `isk-${this.rola}-${Math.random().toString(36).slice(2, 9)}` });
+    const klient = new KlientMqtt({ adres: BROKERY[nr], klientId: `plm-${this.rola}-${Math.random().toString(36).slice(2, 9)}` });
     await klient.polacz(8000);
     klient.onWiadomosc = async (_temat, tresc) => {
       try { this.onWiadomosc(await odszyfruj(this.klucz, tresc)); } catch { /* nie nasze */ }
