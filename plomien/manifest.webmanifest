@@ -1,0 +1,16 @@
+{
+  "name": "Płomień",
+  "short_name": "Płomień",
+  "description": "Gra dla dwojga dorosłych.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#14070d",
+  "theme_color": "#14070d",
+  "icons": [
+    { "src": "icons/ikona-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icons/ikona-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icons/ikona.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
