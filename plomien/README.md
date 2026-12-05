@@ -30,8 +30,21 @@ ile kart w grze, ile pasuje do ustawień, ile jeszcze nowych.
 - Raz na poziom każde z was może zamienić kartę na inną.
 - Wiele kart ma wbudowany wybór („to albo to”).
 - Licznik czasu startuje dotknięciem i wibruje na koniec.
+- Płomień na pasku napełnia się od dołu z każdą kartą, a rząd małych
+  płomyków pokazuje, ile kart zostało do następnego poziomu.
+- Czerwony płomień „Gorąco”: wciska go osoba, której było dobrze. Na dwóch
+  telefonach jest duży, na ekranie tej osoby, której coś się robi. Lecą
+  serduszka, całusy i 🥵, a u tego, kto robił, gra gwizd albo całus.
 - Pauza działa zawsze: pominięcie karty, poziom niżej albo od razu finał.
-- Na koniec karta o czułości i podsumowanie wieczoru.
+- Na koniec karta o czułości, ile razy było gorąco i lista kart, przy których
+  było. Jednym serduszkiem przenosicie je do ulubionych.
+
+## Wygląd
+
+Noc w kolorze wina, złota kreska i karmazyn. Motywy rysowane kreską
+(`js/motywy.js`): usta, maska, pejczyk, kajdanki, szpilka, pończocha, okulary,
+piórko, sylwetka. Każdy poziom ma swój medalion, każda kategoria znak wodny na
+karcie, a karty władzy i klapsów są czarno-złote. Tło rozgrzewa się z poziomem.
 
 ## Dwa telefony
 
@@ -42,10 +55,11 @@ działa z GitHub Pages, a nie z pliku otwartego lokalnie.
 
 ## Pliki
 
-- `js/karty.js` talia (255 kart), poziomy, rzeczy, klimaty, odmiana tekstu
+- `js/karty.js` talia (266 kart), poziomy, rzeczy, klimaty, odmiana tekstu
 - `js/gra.js` zasady jako czysta funkcja (stan, akcja) daje nowy stan
 - `js/siec.js` pokój na dwa telefony z szyfrowaniem
-- `js/app.js` ekrany, kreator, talia, wybieranka, animacje
+- `js/app.js` ekrany, kreator, talia, wybieranka, animacje, dźwięki
+- `js/motywy.js` rysunki kreską i wzór na tył karty
 - `narzedzia/test-gry.mjs` symulacja 300 wieczorów: `node narzedzia/test-gry.mjs`
 - `fonts/` Fraunces (licencja SIL OFL), lokalnie, żeby działało bez sieci
 

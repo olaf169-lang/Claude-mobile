@@ -52,7 +52,9 @@ export function nowyStan(u) {
     wybierajacy: 0,
     ulubione: [...(ulubione || [])],
     pauza: false,
-    zdarzenie: { n: 0, typ: null },
+    zdarzenie: { n: 0, typ: null, kto: null },
+    goraco: [0, 0],                         // ile razy komuś było gorąco od Twoich zadań
+    hity: [],                               // karty, przy których było gorąco
   };
   stan.ileNaPoziomie = stan.naPoziom;
   return stan;
@@ -113,8 +115,8 @@ function zKolejki(stan) {
 
 /* ------------------------------------------------------------- poziomy */
 
-function zdarzenie(stan, typ) {
-  return { ...stan, zdarzenie: { n: stan.zdarzenie.n + 1, typ } };
+function zdarzenie(stan, typ, kto = null) {
+  return { ...stan, zdarzenie: { n: stan.zdarzenie.n + 1, typ, kto } };
 }
 
 function koniec(stan) {
@@ -274,6 +276,15 @@ export function wykonaj(stan, akcja) {
     case 'nizej': {
       if (stan.poziom <= 1 || stan.styl !== 'los') return { ...stan, pauza: false };
       return wejdzNaPoziom({ ...stan, pauza: false }, stan.poziom - 1);
+    }
+
+    case 'goraco': {
+      // Komuś było gorąco. Brawa dla tego, kto robił (dla: 0, 1 albo 2 = oboje).
+      if (stan.faza !== 'odkryta') return stan;
+      const dla = [0, 1, 2].includes(akcja.dla) ? akcja.dla : stan.aktor;
+      const goraco = (stan.goraco || [0, 0]).map((g, i) => (dla === i || dla === 2 ? g + 1 : g));
+      const hity = stan.hity || [];
+      return zdarzenie({ ...stan, goraco, hity: hity.includes(stan.karta.id) ? hity : [...hity, stan.karta.id] }, 'goraco', dla);
     }
 
     case 'final':

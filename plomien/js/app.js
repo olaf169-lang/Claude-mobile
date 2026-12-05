@@ -11,8 +11,10 @@ import {
 import { nowyStan, wykonaj, liczby, ileDoWyboru, dostepna } from './gra.js';
 import { Pokoj, losowyPokoj, losowyKlucz, adresDolaczenia, czytajZaproszenie } from './siec.js';
 import { kodQr } from './qr.js';
+import { motyw, para, wzor, MOTYW_POZIOMU, MOTYW_KATEGORII, MOTYW_RZECZY } from './motywy.js';
 
 const app = document.getElementById('app');
+document.documentElement.style.setProperty('--wzor', wzor());
 const efekty = document.getElementById('efekty');
 
 const K = {
@@ -56,6 +58,8 @@ const L = {
   talia: { poziom: 0, kat: null, tylkoUlubione: false, zablokowane: true, dla: 0 },
   timer: null,
   instalacja: null,         // zdarzenie beforeinstallprompt
+  goracoKiedy: 0,           // ostatnie wciśnięcie płomienia, żeby nie dało się go zaspamować
+  goracoWlasne: 0,          // kiedy ten telefon sam pokazał swój wybuch
 };
 
 let stan = null;
@@ -125,6 +129,12 @@ function ile(n, jeden, kilka, wiele) {
   return wiele;
 }
 
+/** Rzeczy z własnym rysunkiem (pejczyk, pończochy...) zamiast emotki. */
+function ikonaRzeczy(id) {
+  const r = RZECZY.find((x) => x.id === id);
+  return MOTYW_RZECZY[id] ? motyw(MOTYW_RZECZY[id], 'm-rzecz') : r?.ikona || '';
+}
+
 function opisDla(k) {
   return { on: 'dla niego', ona: 'dla niej', raz: 'razem', k: 'dla każdego' }[k.dla];
 }
@@ -157,7 +167,7 @@ function po() {
   if (stan && stan.zdarzenie.n !== ostatnieZdarzenie) {
     const pierwszy = ostatnieZdarzenie === 0 && !poprzedni;
     ostatnieZdarzenie = stan.zdarzenie.n;
-    if (!pierwszy) pokazZdarzenie(stan.zdarzenie.typ);
+    if (!pierwszy) pokazZdarzenie(stan.zdarzenie.typ, stan.zdarzenie.kto);
   }
   poprzedni = stan;
 }
@@ -167,7 +177,7 @@ function po() {
 function ekranStart() {
   return `
   <section class="ekran srodek start">
-    <div class="znak-duzy">${plomien('zywy')}</div>
+    <div class="hero">${para('hero-para')}<div class="znak-duzy">${plomien('zywy')}</div></div>
     <h1 class="nazwa">Płomień</h1>
     <p class="haslo">Wieczór we dwoje, który rozpala się powoli.</p>
     <div class="uwaga">
@@ -184,24 +194,27 @@ function ekranMenu() {
   const zapis = czytaj(K.gra);
   const wroc = zapis?.stan?.wersja === 2 && !['koniec', 'lobby'].includes(zapis.stan.faza);
   const ulub = L.ulubione.size;
-  const tryb = (styl, tytul, opis, wylaczony = false) => `
+  const tryb = (styl, ikona, tytul, opis, wylaczony = false) => `
     <button class="tryb" data-a="tryb" data-styl="${styl}" ${wylaczony ? 'disabled' : ''}>
+      <span class="tryb-ikona">${motyw(ikona)}</span>
       <span class="tryb-tytul">${tytul}</span>
       <span class="tryb-opis">${opis}</span>
     </button>`;
   return `
   <section class="ekran menu">
     <header class="menu-gora">
+      ${para('menu-para')}
       <div class="znak-sredni">${plomien('zywy')}</div>
       <h1 class="nazwa">Płomień</h1>
+      <p class="menu-haslo">dla dwojga, po zmroku</p>
     </header>
     ${wroc ? `<button class="btn glowny szeroki" data-a="wznow">Wróćcie do gry, poziom ${zapis.stan.poziom}: ${POZIOMY[zapis.stan.poziom].nazwa}</button>` : ''}
     <nav class="tryby">
-      ${tryb('los', 'Rozpalmy się', 'Karty losują się same, od rozmowy do finału. Najpierw te, których jeszcze nie znacie.')}
-      ${tryb('wybor', 'Wybieranka', 'Przed każdym poziomem każde z was wybiera zadania dla drugiego.')}
-      ${tryb('ulubione', 'Nasze ulubione', ulub ? `Tylko karty z serduszkiem. Macie ich ${ulub}.` : 'Dajcie serduszko kartom, które wam się podobają, a złożą się tutaj w osobną grę.', !ulub)}
+      ${tryb('los', 'usta', 'Rozpalmy się', 'Karty losują się same, od rozmowy do finału. Najpierw te, których jeszcze nie znacie.')}
+      ${tryb('wybor', 'maska', 'Wybieranka', 'Przed każdym poziomem każde z was wybiera zadania dla drugiego.')}
+      ${tryb('ulubione', 'serce', 'Nasze ulubione', ulub ? `Tylko karty z serduszkiem. Macie ich ${ulub}.` : 'Dajcie serduszko kartom, które wam się podobają, a złożą się tutaj w osobną grę.', !ulub)}
     </nav>
-    <button class="wiersz-link" data-a="talia"><span>Talia</span><small>${KARTY.length} zadań na sześciu poziomach</small></button>
+    <button class="wiersz-link" data-a="talia">${motyw('pejczyk')}<span>Talia</span><small>${KARTY.length} zadań na sześciu poziomach</small></button>
     <footer class="menu-stopka">
       <button class="link" data-a="instalacja">Dodaj Płomień do ekranu telefonu</button>
     </footer>
@@ -273,7 +286,7 @@ function ekranKreatora() {
       <p class="pomoc">Karty z rzeczami, których nie zaznaczycie, nie pojawią się w grze.</p>
       <div class="rzeczy">${RZECZY.map((r) => `
         <button class="rzecz ${u.rzeczy.includes(r.id) ? 'wl' : ''}" data-a="rzecz" data-id="${r.id}" aria-pressed="${u.rzeczy.includes(r.id)}">
-          <span class="r-ikona">${r.ikona}</span><span>${r.nazwa}</span>
+          <span class="r-ikona">${ikonaRzeczy(r.id)}</span><span>${r.nazwa}</span>
         </button>`).join('')}</div>`;
   } else if (krok === 'klimaty') {
     tresc = `
@@ -344,20 +357,34 @@ function ekranGry() {
 
 function pasek() {
   const p = POZIOMY[stan.poziom];
-  const postep = ['karta', 'odkryta'].includes(stan.faza) ? Math.min(1, stan.tura / Math.max(1, stan.ileNaPoziomie)) : 0;
-  const gracz = (i) => `<span class="kto k${i} ${['karta', 'odkryta'].includes(stan.faza) && stan.aktor === i ? 'teraz' : ''}">${imie(i)}${L.rola === i ? '<small> (ty)</small>' : ''}</span>`;
+  const naKarcie = ['karta', 'odkryta'].includes(stan.faza);
+  const ileK = Math.max(1, stan.ileNaPoziomie);
+  const zrobione = naKarcie ? Math.min(stan.tura, ileK) : 0;
+  // Duży płomień napełnia się od dołu, małe płomyki liczą karty do następnego poziomu.
+  const pelny = naKarcie ? 0.18 + 0.82 * ((zrobione + (stan.faza === 'odkryta' ? 0.5 : 0)) / ileK) : 0.12;
+  const dalej = stan.poziom >= 6 || (stan.styl === 'ulubione' && !stan.kolejka.some((x) => KARTA[x.id].p > stan.poziom))
+    ? 'finał' : POZIOMY[stan.poziom + 1].nazwa;
+  const gracz = (i) => `<span class="kto k${i} ${naKarcie && stan.aktor === i ? 'teraz' : ''}">${imie(i)}${L.rola === i ? '<small> (ty)</small>' : ''}</span>`;
+  const plomyki = ileK <= 12 && naKarcie ? `
+    <div class="plomyki" aria-label="Karta ${zrobione + 1} z ${ileK}, potem ${dalej}">
+      ${Array.from({ length: ileK }, (_, i) => `<i class="${i < zrobione ? 'pelny' : i === zrobione ? 'teraz' : ''}">${motyw('plomien')}</i>`).join('')}
+      <span>do: ${dalej}</span>
+    </div>` : '<div class="plomyki"></div>';
   return `
   <header class="pasek">
     ${gracz(0)}
     <div class="pasek-srodek">
-      <div class="znak-paska">${plomien(`p${stan.poziom} zywy`)}</div>
+      <div class="znak-paska" style="--pelny:${pelny.toFixed(3)}">
+        ${plomien(`p${stan.poziom} cien`)}
+        ${plomien(`p${stan.poziom} zywy wypelnienie`)}
+      </div>
       <span class="pasek-poziom">${p.nazwa}</span>
     </div>
     ${gracz(1)}
     <button class="pauza-btn" data-a="pauza" aria-label="Pauza">
       <svg viewBox="0 0 24 24"><path d="M9 6v12M15 6v12"/></svg>
     </button>
-    <div class="postep"><i style="transform:scaleX(${postep})"></i></div>
+    ${plomyki}
     ${dwa() ? `<span class="lacze lacze-${L.lacze}" title="Połączenie z drugim telefonem"></span>` : ''}
   </header>`;
 }
@@ -405,7 +432,8 @@ function ekranIntro() {
     : `Kart na tym poziomie: ${stan.styl === 'los' ? stan.naPoziom : stan.kolejka.filter((x) => KARTA[x.id].p === stan.poziom).length}.`;
   return `
   <div class="intro">
-    <div class="znak-intro">${plomien(`p${stan.poziom} zywy`)}</div>
+    <div class="medalion duzy">${motyw(MOTYW_POZIOMU[stan.poziom], 'm-medalion')}</div>
+    <div class="droga" aria-label="Poziom ${p.nr} z 6">${POZIOMY.slice(1).map((x) => `<i class="${x.nr < p.nr ? 'pelny' : x.nr === p.nr ? 'teraz' : ''}">${motyw('plomien')}</i>`).join('')}</div>
     <p class="intro-nr">Poziom ${p.nr} z 6</p>
     <h2 class="intro-nazwa">${p.nazwa}</h2>
     <p class="intro-opis">${p.opis}</p>
@@ -497,7 +525,8 @@ function ekranKarty() {
   if (stan.faza === 'karta') {
     karta = `
       <article class="karta tyl ${nowa ? 'wchodzi' : ''}">
-        <div class="tyl-znak">${plomien(`p${stan.poziom}`)}</div>
+        <div class="medalion">${motyw(MOTYW_POZIOMU[stan.poziom], 'm-medalion')}</div>
+        <p class="tyl-poziom">${POZIOMY[stan.poziom].nazwa}</p>
         <p class="tyl-dla">${k.dla === 'raz' ? 'karta dla was obojga' : 'karta dla'}</p>
         <p class="tyl-imie">${kto}</p>
       </article>`;
@@ -513,23 +542,54 @@ function ekranKarty() {
         </header>
         <p class="karta-kto">${kto}${odWybierajacego}</p>
         <p class="karta-tekst">${esc(tekst(k, a))}</p>
+        ${motyw(MOTYW_KATEGORII[k.kat], 'znak-wodny')}
         <footer class="karta-dol">
-          ${k.z?.length ? `<span class="karta-rzeczy">${k.z.map((z) => RZECZY.find((r) => r.id === z)?.ikona).join(' ')}</span>` : '<span></span>'}
+          ${k.z?.length ? `<span class="karta-rzeczy">${k.z.map(ikonaRzeczy).join('')}</span>` : '<span></span>'}
           ${k.cz ? licznik(klucz, k.cz) : ''}
         </footer>
       </article>`;
     const zostalo = stan.wymiany[a];
-    akcje = mojaKolej()
-      ? `<button class="btn glowny szeroki" data-a="g:zrobione">Zrobione</button>
-         <button class="link" data-a="g:wymiana" ${zostalo ? '' : 'disabled'}>${zostalo ? 'Zamień na inną kartę (raz na poziom)' : 'Zamiana na tym poziomie już wykorzystana'}</button>`
-      : `<p class="czekam">${imie(a)} ma swoje zadanie. Ty po prostu się poddaj.</p>`;
+    const wymiana = `<button class="link" data-a="g:wymiana" ${zostalo ? '' : 'disabled'}>${zostalo ? 'Zamień na inną kartę (raz na poziom)' : 'Zamiana na tym poziomie już wykorzystana'}</button>`;
+    if (!dwa()) {
+      // Jeden telefon: obok „Zrobione” czerwony płomień dla tego, komu było dobrze.
+      const dlaKogo = k.dla === 'raz' ? 2 : a;
+      akcje = `
+        <div class="rzad-akcji">
+          ${przyciskGoraco(dlaKogo, 'maly')}
+          <button class="btn glowny" data-a="g:zrobione">Zrobione</button>
+        </div>
+        ${wymiana}`;
+    } else if (mojaKolej()) {
+      akcje = `
+        ${k.dla === 'raz' ? `<div class="rzad-akcji">${przyciskGoraco(1 - L.rola, 'maly')}<button class="btn glowny" data-a="g:zrobione">Zrobione</button></div>`
+          : '<button class="btn glowny szeroki" data-a="g:zrobione">Zrobione</button>'}
+        ${wymiana}`;
+    } else {
+      // Telefon osoby, której coś się robi: wielki płomień do wciśnięcia.
+      akcje = `
+        ${przyciskGoraco(a, 'duzy')}
+        <p class="czekam">${imie(a)} ma zadanie. Jak będzie gorąco, wciśnij.</p>`;
+    }
   }
 
   const zostalo = stan.ileNaPoziomie - stan.tura;
   return `
     <div class="stol">${karta}</div>
     <div class="akcje">${akcje}</div>
-    <p class="licznik-kart">${zostalo <= 1 ? 'Ostatnia karta tego poziomu' : `Do następnego poziomu: ${zostalo} ${ile(zostalo, 'karta', 'karty', 'kart')}`}</p>`;
+    ${stan.ileNaPoziomie > 12 ? `<p class="licznik-kart">${zostalo <= 1 ? 'Ostatnia karta tego poziomu' : `Do następnego poziomu: ${zostalo} ${ile(zostalo, 'karta', 'karty', 'kart')}`}</p>` : ''}`;
+}
+
+/**
+ * Czerwony płomień. Wciska go osoba, której było dobrze, a brawa dostaje
+ * ta, która robiła. dla: 0 on, 1 ona, 2 oboje (karty „razem”).
+ */
+function przyciskGoraco(dla, rozmiar) {
+  const komu = dla === 2 ? 'obojgu' : imie(dla);
+  return `
+    <button class="goraco goraco-${rozmiar}" data-a="goraco" data-dla="${dla}" aria-label="Było gorąco, brawa dla: ${komu}">
+      <span class="goraco-kolo">${plomien('zywy')}</span>
+      ${rozmiar === 'duzy' ? '<span class="goraco-napis">Gorąco!</span>' : ''}
+    </button>`;
 }
 
 function licznik(klucz, cz) {
@@ -548,21 +608,26 @@ function licznik(klucz, cz) {
 
 function ekranKonca() {
   const [a, b] = stan.gracze;
-  const serca = [...L.sercaGry].map((id) => KARTA[id]).filter(Boolean);
+  const goraco = stan.goraco || [0, 0];
+  const hity = (stan.hity || []).map((id) => KARTA[id]).filter(Boolean);
+  const serca = [...L.sercaGry].filter((id) => !hity.some((k) => k.id === id)).map((id) => KARTA[id]).filter(Boolean);
   const l = liczby({ ...stan, poziom: 1 });
+  const wiersz = (k) => `<li><span>${esc(tekst(k, wykonawcy(k)[0]))}</span>${serce(k.id)}</li>`;
   return `
   <div class="koniec przewijane">
-    <div class="znak-intro">${plomien('p6 zywy')}</div>
+    <div class="medalion">${motyw('plomien', 'm-medalion')}</div>
     <article class="karta przod kat-zmysly wchodzi final">
       <p class="karta-kto">${imie(0)} i ${imie(1)}</p>
       <p class="karta-tekst">${esc(FINAL.tx)}</p>
     </article>
     <div class="liczby">
       <div><b>${a.zrobione + b.zrobione}</b><span>${ile(a.zrobione + b.zrobione, 'zadanie', 'zadania', 'zadań')} za wami</span></div>
-      <div><b>${stan.nowe}</b><span>${ile(stan.nowe, 'nowa karta', 'nowe karty', 'nowych kart')}</span></div>
-      <div><b>${l.niewidziane}</b><span>${ile(l.niewidziane, 'czeka', 'czekają', 'czeka')} w talii</span></div>
+      <div class="liczba-goraco"><b>${goraco[0] + goraco[1]}</b><span>razy było gorąco</span></div>
+      <div><b>${stan.nowe}</b><span>${ile(stan.nowe, 'nowa karta', 'nowe karty', 'nowych kart')}, ${l.niewidziane} w talii</span></div>
     </div>
-    ${serca.length ? `<div class="serca-gry"><h3>Serduszka z tej gry</h3><ul>${serca.map((k) => `<li>${esc(tekst(k, wykonawcy(k)[0]))}</li>`).join('')}</ul></div>` : ''}
+    ${goraco[0] + goraco[1] ? `<p class="goraco-bilans">🥵 ${imie(0)}: ${goraco[0]}×, ${imie(1)}: ${goraco[1]}×</p>` : ''}
+    ${hity.length ? `<div class="lista-konca"><h3>Przy tych było gorąco</h3><p class="pomoc">Daj serduszko, a wrócą w grze z ulubionych.</p><ul>${hity.map(wiersz).join('')}</ul></div>` : ''}
+    ${serca.length ? `<div class="lista-konca"><h3>Serduszka z tej gry</h3><ul>${serca.map(wiersz).join('')}</ul></div>` : ''}
     <div class="dol"><button class="btn szeroki" data-a="doMenu">Wróć do menu</button></div>
   </div>`;
 }
@@ -695,10 +760,52 @@ function iskry(ile = 24) {
   }
 }
 
-function pokazZdarzenie(typ) {
+function pokazZdarzenie(typ, kto) {
   if (typ === 'awans') { iskry(30); dzwiek([392, 523, 659]); if (navigator.vibrate) navigator.vibrate([30, 50, 30]); }
   if (typ === 'koniec') { iskry(44); dzwiek([523, 659, 784, 1047]); }
   if (typ === 'wymiana') dzwiek([520, 390]);
+  if (typ === 'goraco') {
+    // Kto wcisnął, już zobaczył swój wybuch. Dźwięk gra u tego, kto dostaje brawa.
+    if (Date.now() - L.goracoWlasne < 5000) { L.goracoWlasne = 0; return; }
+    wybuchGoraca(kto, true);
+  }
+}
+
+const NAPISY_GORACA = [(n) => `${n}, było gorąco!`, (n) => `${n}, jeszcze!`, (n) => `${n}, tak trzymaj!`];
+const KOLORY_SERC = ['#ff2d55', '#ff6b9a', '#ffb3c7'];
+
+/** Serduszka, całusy i 🥵 lecą w górę ekranu, a na środku napis dla tego, kto robił. */
+function wybuchGoraca(kto, zDzwiekiem) {
+  const napis = kto === 2 ? 'Ale było gorąco!' : NAPISY_GORACA[Math.floor(Math.random() * NAPISY_GORACA.length)](imie(kto));
+  const blysk = document.createElement('div');
+  blysk.className = 'blysk';
+  efekty.append(blysk);
+  const baner = document.createElement('div');
+  baner.className = 'goraco-baner';
+  baner.innerHTML = `<span class="goraco-buzia">🥵</span><span class="goraco-tekst">${napis}</span>`;
+  efekty.append(baner);
+  const znaki = ['🔥', '💋', '🥵', '💕', '🔥', '❤️', '💋'];
+  for (let i = 0; i < 28; i += 1) {
+    const s = document.createElement('span');
+    s.className = 'unosi';
+    if (i % 3 === 0) {
+      s.innerHTML = motyw('serce', 'm-unosi');
+      s.style.color = KOLORY_SERC[(i / 3) % 3];
+    } else {
+      s.textContent = znaki[i % znaki.length];
+    }
+    s.style.left = `${4 + Math.random() * 92}%`;
+    s.style.fontSize = `${20 + Math.random() * 22}px`;
+    s.style.setProperty('--dx', `${Math.random() * 120 - 60}px`);
+    s.style.setProperty('--obr', `${Math.random() * 50 - 25}deg`);
+    s.style.setProperty('--t', `${1.8 + Math.random() * 1.6}s`);
+    s.style.animationDelay = `${Math.random() * 0.7}s`;
+    efekty.append(s);
+    setTimeout(() => s.remove(), 4400);
+  }
+  setTimeout(() => { baner.remove(); blysk.remove(); }, 2800);
+  if (navigator.vibrate) navigator.vibrate([40, 60, 40, 60, 140]);
+  if (zDzwiekiem) dzwiekGoraca();
 }
 
 let audio;
@@ -718,6 +825,86 @@ function dzwiek(nuty) {
       o.start(t);
       o.stop(t + 0.55);
     });
+  } catch { /* bez dźwięku też się da */ }
+}
+
+/** Całus: krótki szum przez filtr i spadający ton, czyli „cmok”. */
+function cmok(t, glosnosc = 1) {
+  const dl = 0.09;
+  const bufor = audio.createBuffer(1, Math.floor(audio.sampleRate * dl), audio.sampleRate);
+  const d = bufor.getChannelData(0);
+  for (let i = 0; i < d.length; i += 1) d[i] = (Math.random() * 2 - 1) * (1 - i / d.length) ** 3;
+  const szum = audio.createBufferSource();
+  szum.buffer = bufor;
+  const filtr = audio.createBiquadFilter();
+  filtr.type = 'bandpass';
+  filtr.Q.value = 3;
+  filtr.frequency.setValueAtTime(2600, t);
+  filtr.frequency.exponentialRampToValueAtTime(800, t + dl);
+  const g = audio.createGain();
+  g.gain.setValueAtTime(0.0001, t);
+  g.gain.exponentialRampToValueAtTime(0.6 * glosnosc, t + 0.004);
+  g.gain.exponentialRampToValueAtTime(0.0001, t + dl);
+  szum.connect(filtr).connect(g).connect(audio.destination);
+  szum.start(t);
+  const o = audio.createOscillator();
+  const g2 = audio.createGain();
+  o.frequency.setValueAtTime(1400, t);
+  o.frequency.exponentialRampToValueAtTime(240, t + 0.04);
+  g2.gain.setValueAtTime(0.0001, t);
+  g2.gain.exponentialRampToValueAtTime(0.22 * glosnosc, t + 0.003);
+  g2.gain.exponentialRampToValueAtTime(0.0001, t + 0.06);
+  o.connect(g2).connect(audio.destination);
+  o.start(t);
+  o.stop(t + 0.07);
+}
+
+/** Gwizd z podziwem: krótki w górę, potem długi w górę i w dół. */
+function gwizd(t) {
+  const o = audio.createOscillator();
+  const g = audio.createGain();
+  const lfo = audio.createOscillator();
+  const lg = audio.createGain();
+  lfo.frequency.value = 6;
+  lg.gain.value = 22;
+  lfo.connect(lg).connect(o.frequency);
+  const f = o.frequency;
+  f.setValueAtTime(750, t);
+  f.exponentialRampToValueAtTime(2100, t + 0.2);
+  g.gain.setValueAtTime(0.0001, t);
+  g.gain.exponentialRampToValueAtTime(0.1, t + 0.05);
+  g.gain.setValueAtTime(0.1, t + 0.18);
+  g.gain.exponentialRampToValueAtTime(0.0001, t + 0.26);
+  const t2 = t + 0.36;
+  f.setValueAtTime(850, t2);
+  f.exponentialRampToValueAtTime(2300, t2 + 0.18);
+  f.exponentialRampToValueAtTime(700, t2 + 0.75);
+  g.gain.setValueAtTime(0.0001, t2);
+  g.gain.exponentialRampToValueAtTime(0.1, t2 + 0.05);
+  g.gain.setValueAtTime(0.1, t2 + 0.55);
+  g.gain.exponentialRampToValueAtTime(0.0001, t2 + 0.8);
+  o.connect(g).connect(audio.destination);
+  o.start(t);
+  lfo.start(t);
+  o.stop(t2 + 0.85);
+  lfo.stop(t2 + 0.85);
+}
+
+/** Na zmianę: gwizd i całus albo trzy całusy z dzwoneczkiem. */
+function dzwiekGoraca() {
+  try {
+    audio ||= new AudioContext();
+    if (audio.state === 'suspended') audio.resume();
+    const t = audio.currentTime + 0.05;
+    if (Math.random() < 0.5) {
+      gwizd(t);
+      cmok(t + 1.3);
+    } else {
+      cmok(t, 0.8);
+      cmok(t + 0.22, 0.9);
+      cmok(t + 0.5, 1);
+      setTimeout(() => dzwiek([1047, 1319, 1568]), 750);
+    }
   } catch { /* bez dźwięku też się da */ }
 }
 
@@ -913,6 +1100,19 @@ app.addEventListener('click', async (e) => {
       if (L.instalacja) { L.instalacja.prompt(); L.instalacja = null; }
       break;
     case 'pauza': akcja({ typ: 'pauza', wl: true }); return;
+    case 'goraco': {
+      const teraz = Date.now();
+      if (teraz - L.goracoKiedy < 1500) return;
+      L.goracoKiedy = teraz;
+      const dla = Number(el.dataset.dla);
+      if (dwa()) {
+        // Na swoim telefonie od razu wybuch bez dźwięku, dźwięk zagra u partnera.
+        L.goracoWlasne = teraz;
+        wybuchGoraca(dla, false);
+      }
+      akcja({ typ: 'goraco', dla });
+      return;
+    }
     case 'serce': {
       przelaczSerce(el.dataset.id);
       const wl = L.ulubione.has(el.dataset.id);
