@@ -1,0 +1,13 @@
+{
+  "name": "Iskra · gra dla dwojga",
+  "short_name": "Iskra",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1a0915",
+  "theme_color": "#1a0915",
+  "icons": [
+    { "src": "icons/ikona.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
