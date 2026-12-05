@@ -19,7 +19,7 @@ Na iPhonie: Safari → Udostępnij → „Do ekranu początkowego”.
 |---|---|
 | **Koks** | siłacz rosnący z poziomem, sztanga z tarczami jako pasek XP, licznik dni od treningu (cel: przerwa najwyżej 5 dni) i seria treningów w terminie |
 | **Trening** | plany A i B, odhaczanie serii, ciężar i powtórzenia podstawiane z ostatniego razu, podpowiedź „dołóż”, zamienniki, własne ćwiczenia, superserie, odliczanie przerwy |
-| **Rozciąganie** | 6 pozycji, tryb prowadzony: sam odlicza, zmienia strony i daje sygnał |
+| **Rozciąganie** | 6 pozycji, tryb prowadzony: sam odlicza, zmienia strony i daje sygnał. Pod spodem osobna 5-minutowa sesja na przedramię |
 | **Pomiary** | waga i wyniki z wagi Huawei (tłuszcz, mięśnie, woda, tłuszcz trzewny, BMI, metabolizm) oraz obwody z taśmy (barki, klatka, ramię, talia, biodra, udo), wykres każdej wielkości, zmiana od początku i od poprzedniego pomiaru, zielona, gdy idzie w stronę celu |
 | **Postępy** | odznaki, rekordy z wykresami, historia, ustawienia i kopia zapasowa |
 
@@ -32,7 +32,7 @@ Na iPhonie: Safari → Udostępnij → „Do ekranu początkowego”.
   Ćwiczenia z masą ciała liczą część Twojej wagi (ustawiasz ją w Postępach) plus
   dociążenie. Typowy trening to około 1000 do 1300 XP.
 - **Premie:** 100 za trening, 50 za rekord (raz na ćwiczenie), 50 za komplet serii,
-  60 za trening po przerwie najwyżej 5 dni, 40 za rozciąganie.
+  60 za trening po przerwie najwyżej 5 dni, 40 za rozciąganie, 20 za sesję na przedramię.
 - **Poziomy (12):** Patyczak, Świeżak, Bywalec, Twardziel, Kafar, Koks, Byk, Tur, Mamut,
   Tytan, Atlas, Legenda Piąteczki. Pierwsze wpadają po 1 do 3 treningach, każdy kolejny
   wymaga więcej pracy. Legenda to mniej więcej 100 treningów. Na ekranie Koks widać

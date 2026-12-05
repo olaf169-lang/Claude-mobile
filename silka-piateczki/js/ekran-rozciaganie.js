@@ -1,7 +1,8 @@
 // Rozciąganie: 6 pozycji, około 7 minut. Tryb prowadzony sam odlicza,
 // zmienia strony i daje sygnał, więc telefon można odłożyć na matę.
+// Pod spodem osobna sesja na przedramię (2026-12-05), ten sam tryb prowadzony.
 
-import { ROZCIAGANIE, ROZCIAGANIE_W_TYGODNIU } from './dane.js';
+import { ROZCIAGANIE, ROZCIAGANIE_W_TYGODNIU, PRZEDRAMIE, XP } from './dane.js';
 import { pobierz, zmien } from './magazyn.js';
 import { rozciaganieWTygodniu, poziom, xpLaczne, noweOdznaki } from './logika.js';
 import { esc, ruch, IKONY, dzwiek, wibruj, czas } from './ui.js';
@@ -10,23 +11,42 @@ import { szczegolyRozciagania } from './arkusze.js';
 
 const PRZYGOTUJ = 4;
 
-function kroki() {
+// Dwie sesje: klucz to pole w magazynie, do którego trafia data zakończenia.
+const SESJE = {
+  rozciaganie: { pozycje: ROZCIAGANIE, obszar: 'nogi', xp: XP.rozciaganie, tytul: 'Rozciągnięty', opis: 'Biodra Ci podziękują na badmintonie.' },
+  przedramie: { pozycje: PRZEDRAMIE, obszar: 'rece', xp: XP.przedramie, tytul: 'Przedramię luźniej', opis: 'Rakieta i hantle Ci podziękują.' },
+};
+
+function kroki(pozycje) {
   const l = [];
-  for (const r of ROZCIAGANIE) {
-    if (r.strony === 2) {
-      l.push({ r, strona: 'Lewa strona', sekundy: r.sekundy });
-      l.push({ r, strona: 'Prawa strona', sekundy: r.sekundy });
-    } else {
-      l.push({ r, strona: '', sekundy: r.sekundy });
+  for (const r of pozycje) {
+    const serie = r.serie || 1;
+    for (let n = 1; n <= serie; n++) {
+      const dopisek = serie > 1 ? `, seria ${n} z ${serie}` : '';
+      if (r.strony === 2) {
+        l.push({ r, strona: `Lewa strona${dopisek}`, sekundy: r.sekundy });
+        l.push({ r, strona: `Prawa strona${dopisek}`, sekundy: r.sekundy });
+      } else {
+        l.push({ r, strona: dopisek.slice(2), sekundy: r.sekundy });
+      }
     }
   }
   return l;
 }
 
+const minuty = (pozycje) => Math.max(1, Math.round(kroki(pozycje).reduce((a, k) => a + k.sekundy + PRZYGOTUJ, 0) / 60));
+
+function lista(pozycje, obszar) {
+  return `<ol class="rozc-lista">
+      ${pozycje.map((r) => `<li><button type="button" data-opis="${r.id}">${ruch(r.img, { id: r.id, obszar, nazwa: r.nazwa })}<span><b>${esc(r.nazwa)}</b><span class="maly cichy">${r.serie > 1 ? `${r.serie} × ` : ''}${r.sekundy} s${r.strony === 2 ? ' na stronę' : ''}</span><span class="rozc-jak">Jak to zrobić ›</span></span></button></li>`).join('')}
+    </ol>`;
+}
+
 export function ekranRozciaganie(el) {
   const s = pobierz();
   const wTyg = rozciaganieWTygodniu(s.rozciaganie);
-  const calosc = kroki().reduce((a, k) => a + k.sekundy + PRZYGOTUJ, 0);
+  const reka = s.przedramie || [];
+  const reka7 = reka.filter((d) => Date.now() - new Date(d).getTime() < 7 * 864e5).length;
   el.innerHTML = `
     <h1>Rozciąganie</h1>
     <p class="cichy" style="margin:6px 0 0">${ROZCIAGANIE_W_TYGODNIU} razy w tygodniu, najlepiej od razu po badmintonie albo siłowni, kiedy mięśnie są ciepłe.</p>
@@ -34,18 +54,26 @@ export function ekranRozciaganie(el) {
       <div style="flex:1"><h3>W tym tygodniu ${wTyg} z ${ROZCIAGANIE_W_TYGODNIU}</h3><div class="maly cichy">${wTyg >= ROZCIAGANIE_W_TYGODNIU ? 'Tydzień zaliczony. Każda kolejna sesja to dalej XP.' : `Jeszcze ${ROZCIAGANIE_W_TYGODNIU - wTyg} do kompletu`}</div></div>
       <div class="kropki" aria-hidden="true">${Array.from({ length: ROZCIAGANIE_W_TYGODNIU }, (_, i) => `<i class="${i < wTyg ? 'pelny' : ''}"></i>`).join('')}</div>
     </div>
-    <ol class="rozc-lista">
-      ${ROZCIAGANIE.map((r) => `<li><button type="button" data-opis="${r.id}">${ruch(r.img, { id: r.id, obszar: 'nogi', nazwa: r.nazwa })}<span><b>${esc(r.nazwa)}</b><span class="maly cichy">${r.sekundy} s${r.strony === 2 ? ' na stronę' : ''}</span><span class="rozc-jak">Jak to zrobić ›</span></span></button></li>`).join('')}
-    </ol>
+    ${lista(ROZCIAGANIE, 'nogi')}
     <p class="maly cichy" style="text-align:center;margin-top:-4px">Dotknij pozycji, żeby zobaczyć dokładny opis krok po kroku.</p>
-    <button class="btn btn-kreda btn-pelny" type="button" data-start>Start, ${Math.round(calosc / 60)} minut</button>
-    <p class="maly cichy" style="text-align:center">Apka sama odlicza i daje sygnał przy zmianie strony.</p>`;
-  el.querySelector('[data-start]').addEventListener('click', prowadz);
+    <button class="btn btn-kreda btn-pelny" type="button" data-start="rozciaganie">Start, ${minuty(ROZCIAGANIE)} minut</button>
+    <p class="maly cichy" style="text-align:center">Apka sama odlicza i daje sygnał przy zmianie strony.</p>
+
+    <h2 class="rozc-sekcja">Przedramię</h2>
+    <p class="cichy" style="margin:6px 0 0">Na ciągnięcie od wewnętrznej strony łokcia przez całe przedramię. Około ${minuty(PRZEDRAMIE)} minut, można codziennie. Nie wlicza się do ${ROZCIAGANIE_W_TYGODNIU} sesji wyżej.</p>
+    <div class="rozciaganie-karta" style="margin-top:14px">
+      <div style="flex:1"><h3>Ostatnie 7 dni: ${reka7}</h3><div class="maly cichy">${reka.length ? `Wszystkich sesji: ${reka.length}` : 'Jeszcze ani jednej. Zacznij dziś.'}</div></div>
+    </div>
+    ${lista(PRZEDRAMIE, 'rece')}
+    <button class="btn btn-kreda btn-pelny" type="button" data-start="przedramie">Start przedramię, ${minuty(PRZEDRAMIE)} minut</button>
+    <p class="maly cichy" style="text-align:center">Ma ciągnąć, nie boleć. Mrowienie małego i serdecznego palca: przerwij.</p>`;
+  el.querySelectorAll('[data-start]').forEach((b) => b.addEventListener('click', () => prowadz(b.dataset.start)));
   el.querySelectorAll('[data-opis]').forEach((b) => b.addEventListener('click', () => szczegolyRozciagania(b.dataset.opis)));
 }
 
-function prowadz() {
-  const lista = kroki();
+function prowadz(klucz) {
+  const sesja = SESJE[klucz];
+  const lista = kroki(sesja.pozycje);
   let i = 0;
   let faza = 'przygotuj';
   let zostalo = PRZYGOTUJ;
@@ -72,7 +100,7 @@ function prowadz() {
         <button class="btn btn-ikona" type="button" data-x aria-label="Przerwij rozciąganie">${IKONY.zamknij}</button>
       </div>
       <div class="prowadzenie-srodek">
-        ${ruch(k.r.img, { duzy: true, id: k.r.id, nazwa: k.r.nazwa, obszar: 'nogi' })}
+        ${ruch(k.r.img, { duzy: true, id: k.r.id, nazwa: k.r.nazwa, obszar: sesja.obszar })}
         <h2>${esc(k.r.nazwa)}</h2>
         ${k.strona ? `<div class="strona">${esc(k.strona)}</div>` : ''}
         <div class="zegar">
@@ -136,10 +164,10 @@ function prowadz() {
     if (!zaliczone) return;
     const przed = poziom(xpLaczne(pobierz()));
     zmien((s) => {
-      s.rozciaganie.push(new Date().toISOString());
+      (s[klucz] = s[klucz] || []).push(new Date().toISOString());
       for (const o of noweOdznaki(s)) s.odznaki[o.id] = new Date().toISOString();
     });
-    await swietujRozciaganie({ przed, po: poziom(xpLaczne(pobierz())) });
+    await swietujRozciaganie({ przed, po: poziom(xpLaczne(pobierz())), xp: sesja.xp, tytul: sesja.tytul, opis: sesja.opis });
     window.dispatchEvent(new HashChangeEvent('hashchange'));
   };
 

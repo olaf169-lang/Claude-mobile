@@ -470,6 +470,91 @@ export const ROZCIAGANIE_OPIS = {
   },
 };
 
+// Sesja na przedramię (2026-12-05). Te same pola co wyżej, tylko zamiast wersji
+// przy kolanie jest stop: kiedy przerwać i co zrobić zamiast.
+export const PRZEDRAMIE_OPIS = {
+  'przedr-pilka': {
+    po: 'Rozluźnia napięte zginacze nadgarstka i palców po wewnętrznej stronie przedramienia. Na początek, żeby mięśnie były ciepłe przed rozciąganiem.',
+    kroki: [
+      'Usiądź przy stole. Połóż na blacie piłkę do masażu, tenisową albo lacrosse.',
+      'Oprzyj na niej przedramię wnętrzem do dołu, tuż przy nadgarstku.',
+      'Drugą ręką lekko dociśnij przedramię od góry.',
+      'Powoli przetaczaj przedramię w stronę łokcia i z powrotem, około 2-3 cm na sekundę.',
+      'Na twardym, tkliwym punkcie zatrzymaj się na 3-4 oddechy i kilka razy zegnij i wyprostuj palce.',
+    ],
+    czuj: 'Rozlany ucisk i tkliwość w mięśniu, który z każdym przejazdem puszcza.',
+    bledy: [
+      'Wciskanie piłki prosto w kość przy łokciu (nadkłykieć przyśrodkowy). Zostań na mięśniu, 2-3 palce niżej.',
+      'Za szybkie przejazdy. Wolno działa lepiej.',
+      'Docisk tak mocny, że zaciskasz zęby.',
+    ],
+    stop: 'Mrowienie albo prąd w małym i serdecznym palcu oznacza, że uciskasz nerw łokciowy. Przesuń piłkę bliżej środka przedramienia albo zmniejsz nacisk.',
+    skala: 'Łatwiej: piłka na udzie zamiast na stole, bez docisku drugą ręką. Mocniej: twardsza piłka i dłuższe zatrzymania na tkliwych punktach.',
+  },
+  'przedr-prosta': {
+    po: 'Rozciąga zginacze nadgarstka i palców, czyli mięśnie, które przyczepiają się po wewnętrznej stronie łokcia. Najważniejsza pozycja w tej sesji, dlatego robisz ją dwa razy.',
+    kroki: [
+      'Wyciągnij rękę prosto przed siebie na wysokości barku, dłoń do góry.',
+      'Wyprostuj łokieć do końca, ale bez wypychania go na siłę.',
+      'Drugą ręką złap za palce i powoli odciągaj je w dół, w stronę podłogi i do siebie.',
+      'Kciuk zostaw luźno albo też odciągnij, jeśli chcesz mocniej.',
+      'Oddychaj spokojnie, bark w dół, z dala od ucha.',
+    ],
+    czuj: 'Ciągnięcie po wewnętrznej stronie przedramienia, od nadgarstka w stronę łokcia.',
+    bledy: [
+      'Ugięty łokieć. Wtedy prawie nic się nie rozciąga.',
+      'Szarpanie albo sprężynowanie palcami.',
+      'Unoszenie barku do ucha.',
+    ],
+    stop: 'Ostry ból przy samym łokciu albo mrowienie palców: zmniejsz odciąganie o połowę. Jeśli dalej czujesz, opuść rękę niżej, do boku.',
+    skala: 'Łatwiej: ręka opuszczona wzdłuż boku i lekko ugięty łokieć. Mocniej: odciągnij też kciuk i delikatnie obróć dłoń na zewnątrz.',
+  },
+  'przedr-modlitwa': {
+    po: 'Rozciąga zginacze obu rąk naraz, łagodniej niż pozycja z prostą ręką. Dobra też w ciągu dnia przy biurku.',
+    kroki: [
+      'Złóż dłonie przed klatką, palce w górę, jak do modlitwy.',
+      'Łokcie rozłóż na boki, przedramiona prawie w poziomie.',
+      'Powoli opuszczaj złożone dłonie w dół, w stronę pasa.',
+      'Nasady dłoni cały czas sklejone. Zatrzymaj się, kiedy zaczynają się rozklejać.',
+    ],
+    czuj: 'Ciągnięcie po wewnętrznej stronie obu przedramion i nadgarstków.',
+    bledy: [
+      'Rozklejanie nasad dłoni. Wtedy rozciąganie znika.',
+      'Opuszczanie łokci razem z dłońmi.',
+      'Garbienie się.',
+    ],
+    stop: 'Ból w samym nadgarstku zamiast ciągnięcia w przedramieniu: zatrzymaj dłonie wyżej.',
+    skala: 'Łatwiej: dłonie wyżej, przy brodzie. Mocniej: dłonie niżej i łokcie szerzej.',
+  },
+  'przedr-klek': {
+    po: 'Najmocniejsze rozciąganie zginaczy, bo pracuje ciężar ciała. Na koniec, kiedy mięśnie już puściły.',
+    kroki: [
+      'Pod kolana połóż matę albo złożony ręcznik.',
+      'Stań na czworakach, dłonie pod barkami.',
+      'Obróć dłonie tak, żeby palce wskazywały kolana, a dłonie leżały płasko.',
+      'Łokcie proste, nasady dłoni przyklejone do podłogi.',
+      'Powoli cofaj biodra w stronę pięt, aż poczujesz ciągnięcie. Zatrzymaj się tam.',
+    ],
+    czuj: 'Mocne ciągnięcie po wewnętrznej stronie obu przedramion.',
+    bledy: [
+      'Odrywanie nasad dłoni od podłogi.',
+      'Uginanie łokci.',
+      'Siadanie od razu na piętach, zamiast cofać się powoli.',
+    ],
+    stop: 'To najmocniejsza pozycja. Jeśli łokieć boli ostro, zostań bliżej dłoni albo zrób ją na stole, stojąc. Kolano: jeśli klęczenie boli mimo maty, zrób ją na stole.',
+    skala: 'Łatwiej: dłonie płasko na stole, stojąc, i lekko odchyl się do tyłu. Mocniej: cofnij biodra dalej.',
+  },
+};
+
+export const ZASADY_PRZEDRAMIENIA = [
+  'Ma ciągnąć, nie boleć. Przy łokciu najwyżej 3-4 na 10, a następnego dnia nie gorzej niż przed.',
+  'Bez sprężynowania. Wchodzisz powoli i trzymasz.',
+  'Można codziennie, też w pracy przy biurku. Najlepiej po ciepłym prysznicu albo po treningu.',
+  'Mrowienie albo drętwienie małego i serdecznego palca: przerwij. To może być nerw łokciowy, nie mięsień.',
+  'Samo rozciąganie to połowa roboty. Ścięgno potrzebuje też lekkiego obciążenia, np. izometrii z hantlem 2-5 kg.',
+  'Brak poprawy po 2-3 tygodniach, słabszy chwyt albo ból w nocy: fizjoterapeuta.',
+];
+
 // Zasady wspólne dla każdej pozycji rozciągania.
 export const ZASADY_ROZCIAGANIA = [
   'Napięcie na 5 do 6 w skali 10. Ma ciągnąć, nie boleć.',

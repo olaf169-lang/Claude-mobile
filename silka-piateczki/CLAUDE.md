@@ -90,3 +90,12 @@ frameworka, jak reszta aplikacji w tym monorepo. Opis funkcji: `README.md`.
   co czuć, błędy, wersja przy kolanie, łatwiej albo mocniej. Sprawdzarka pilnuje
   kompletu. Arkusz `szczegolyRozciagania` (arkusze.js) otwiera się z listy
   i z przycisku „Jak to zrobić?” w trybie prowadzonym, który najpierw pauzuje zegar.
+
+## Przedramię (2026-12-05)
+
+- Prośba użytkownika: od miesiąca ciągnie go od wewnętrznej strony łokcia przez całe
+  przedramię. Na ekranie Rozciąganie pod sesją na nogi jest osobna sesja „Przedramię”
+  (`PRZEDRAMIE` w dane.js, opisy w `PRZEDRAMIE_OPIS` i `ZASADY_PRZEDRAMIENIA` w technika.js).
+  Około 5 minut, ten sam tryb prowadzony. `serie` na pozycji powtarza ją w trybie prowadzonym.
+- Zakończone sesje lądują w `s.przedramie`, dają `XP.przedramie` i nie wliczają się
+  do 3 sesji rozciągania w tygodniu. Zamiast „Przy kolanie” opis ma pole `stop`.

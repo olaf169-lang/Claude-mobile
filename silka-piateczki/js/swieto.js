@@ -110,14 +110,14 @@ export function swietujTrening({ xp, przed, po, xpPo, nowe, rekordy, minuty, ton
   });
 }
 
-export function swietujRozciaganie({ przed, po }) {
+export function swietujRozciaganie({ przed, po, xp = 40, tytul = 'Rozciągnięty', opis = 'Biodra Ci podziękują na badmintonie.' }) {
   dzwiek('koniec');
   wibruj([80, 40, 80]);
   const el = nakladka(`
     <div class="koks" aria-hidden="true">${rysujKoksa(przed.masa, 0)}</div>
-    <p class="swieto-tytul">Rozciągnięty</p>
-    <p class="swieto-xp">+40 XP</p>
-    <p class="swieto-opis">Biodra Ci podziękują na badmintonie.</p>
+    <p class="swieto-tytul">${esc(tytul)}</p>
+    <p class="swieto-xp">+${xp} XP</p>
+    <p class="swieto-opis">${esc(opis)}</p>
     <button class="btn btn-kreda" type="button" data-gotowe>Gotowe</button>`);
   animujKoksa(el.querySelector('.koks'), { masa: przed.masa, poza: 0 }, { masa: po.masa, poza: 0.6 }, 900, { mina: 'radosc' });
   return new Promise((gotowe) => {

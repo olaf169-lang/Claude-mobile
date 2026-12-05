@@ -8,8 +8,8 @@ import { execFileSync } from 'node:child_process';
 import { join, extname } from 'node:path';
 import assert from 'node:assert/strict';
 
-import { CWICZENIA, PLANY_START, ROZCIAGANIE, POZIOMY, ODZNAKI, TRUDNOSC, POMIARY, GRUPY_POMIAROW } from '../js/dane.js';
-import { TECHNIKA, ROZCIAGANIE_OPIS } from '../js/technika.js';
+import { CWICZENIA, PLANY_START, ROZCIAGANIE, PRZEDRAMIE, POZIOMY, ODZNAKI, TRUDNOSC, POMIARY, GRUPY_POMIAROW } from '../js/dane.js';
+import { TECHNIKA, ROZCIAGANIE_OPIS, PRZEDRAMIE_OPIS } from '../js/technika.js';
 import {
   sprawdzRekord, podpowiedz, serie, poziom, policzXp, wTerminie, rozciaganieWTygodniu, praca, xpLaczne,
 } from '../js/logika.js';
@@ -64,6 +64,12 @@ test('każda pozycja rozciągania ma pełny opis', () => {
     assert(o && o.po && o.kroki?.length >= 3 && o.czuj && o.bledy?.length && o.kolano && o.skala, `brak pełnego opisu rozciągania ${r.id}`);
   }
   for (const id of Object.keys(ROZCIAGANIE_OPIS)) assert(ROZCIAGANIE.some((r) => r.id === id), `opis dla nieznanej pozycji ${id}`);
+  for (const r of PRZEDRAMIE) {
+    const o = PRZEDRAMIE_OPIS[r.id];
+    assert(o && o.po && o.kroki?.length >= 3 && o.czuj && o.bledy?.length && o.stop && o.skala, `brak pełnego opisu przedramienia ${r.id}`);
+    assert(!ROZCIAGANIE.some((x) => x.id === r.id), `id ${r.id} powtórzone w rozciąganiu`);
+  }
+  for (const id of Object.keys(PRZEDRAMIE_OPIS)) assert(PRZEDRAMIE.some((r) => r.id === id), `opis dla nieznanej pozycji przedramienia ${id}`);
 });
 
 test('lista zdjęć zgodna z danymi i z sw.js', () => {

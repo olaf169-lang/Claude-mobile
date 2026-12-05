@@ -146,7 +146,8 @@ export function xpTreningow(stan) {
 }
 
 export function xpLaczne(stan) {
-  return xpTreningow(stan).reduce((a, x) => a + x.suma, 0) + stan.rozciaganie.length * XP.rozciaganie;
+  return xpTreningow(stan).reduce((a, x) => a + x.suma, 0) + stan.rozciaganie.length * XP.rozciaganie
+    + (stan.przedramie || []).length * XP.przedramie;
 }
 
 // Seria = treningi pod rząd, między którymi minęło najwyżej MAKS_PRZERWA dni.

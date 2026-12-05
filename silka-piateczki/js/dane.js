@@ -382,6 +382,20 @@ export const ROZCIAGANIE = [
 ];
 export const ROZCIAGANIE_W_TYGODNIU = 3;
 
+// Osobna sesja na przedramię (prośba użytkownika 2026-12-05): od miesiąca ciągnie go
+// od wewnętrznej strony łokcia przez całe przedramię. Około 5 minut, można codziennie.
+// Nie wlicza się do 3 sesji w tygodniu, ma własne XP. serie: ile razy powtórzyć pozycję.
+export const PRZEDRAMIE = [
+  { id: 'przedr-pilka', nazwa: 'Rolowanie przedramienia piłką', img: null, sekundy: 45, strony: 2,
+    rada: 'Przedramię wnętrzem do dołu na piłce, piłka na stole. Powoli od nadgarstka do łokcia, na twardym punkcie zatrzymaj się na kilka oddechów.' },
+  { id: 'przedr-prosta', nazwa: 'Zginacze nadgarstka, ręka prosta', img: null, sekundy: 30, strony: 2, serie: 2,
+    rada: 'Ręka prosta przed sobą, dłoń do góry. Drugą ręką odciągnij palce w dół, do siebie. Łokieć cały czas prosty.' },
+  { id: 'przedr-modlitwa', nazwa: 'Dłonie złożone, opuszczanie', img: null, sekundy: 30, strony: 1,
+    rada: 'Złóż dłonie przed klatką jak do modlitwy, łokcie na boki. Powoli opuszczaj dłonie w dół, nie rozklejając ich.' },
+  { id: 'przedr-klek', nazwa: 'Klęk podparty, palce do kolan', img: null, sekundy: 30, strony: 1,
+    rada: 'Na czworakach obróć dłonie palcami do kolan, płasko na podłodze. Łokcie proste, biodra powoli cofaj do pięt.' },
+];
+
 // Poziomy koksa. prog: łączne XP potrzebne, żeby wejść na poziom.
 // Pierwsze wpadają po 1 do 3 treningach, każdy kolejny wymaga więcej
 // przerzuconego ciężaru. Przy ok. 1300 XP za trening i 1 do 2 treningach
@@ -410,6 +424,7 @@ export const XP = {
   komplet: 50, // wszystkie serie z planu odhaczone
   wTerminie: 60, // trening po przerwie najwyżej 5 dni
   rozciaganie: 40, // cała sesja rozciągania
+  przedramie: 20, // cała sesja na przedramię
 };
 export const MASA_CIALA = 80; // domyślnie, zmienia się w ustawieniach
 

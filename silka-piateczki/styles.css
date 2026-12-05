@@ -392,6 +392,7 @@ h3 { font-size: 20px; font-weight: 700; }
 .prowadzenie ~ .zaslona { z-index: 60; }
 .prowadzenie ~ .arkusz { z-index: 61; }
 .rozc-lista b { display: block; line-height: 1.15; }
+.rozc-sekcja { margin-top: 34px; padding-top: 20px; border-top: 1px solid var(--linia); }
 .prowadzenie {
   /* Cały ekran prowadzenia mieści się w widocznej wysokości: przyciski
      zawsze na dole, a gdy tekstu jest za dużo, przewija się sam środek. */
