@@ -42,8 +42,8 @@ ile kart w grze, ile pasuje do ustawień, ile jeszcze nowych.
 ## Wygląd
 
 Noc w kolorze wina, złota kreska i karmazyn. Motywy rysowane kreską
-(`js/motywy.js`): usta, maska, pejczyk, kajdanki, szpilka, pończocha, okulary,
-piórko, sylwetka. Każdy poziom ma swój medalion, każda kategoria znak wodny na
+(`js/motywy.js`): usta, maska, pejczyk, kajdanki, szpilka, okulary, piórko,
+sylwetka, a na starcie para patyczaków za rękę. Każdy poziom ma swój medalion, każda kategoria znak wodny na
 karcie, a karty władzy i klapsów są czarno-złote. Tło rozgrzewa się z poziomem.
 
 ## Dwa telefony

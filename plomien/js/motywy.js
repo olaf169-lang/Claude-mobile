@@ -1,7 +1,7 @@
 /* ==========================================================================
    Motywy Płomienia: rysunki kreską, bez wypełnień, w jednym kolorze
-   (currentColor). Usta, maska, pejczyk, kajdanki, szpilka, pończocha,
-   okulary, serce i sylwetka kobiety. Każdy w polu 64 na 64.
+   (currentColor). Usta, maska, pejczyk, kajdanki, szpilka, okulary,
+   piórko, serce i sylwetka kobiety. Każdy w polu 64 na 64.
    ========================================================================== */
 
 const R = {
@@ -30,11 +30,6 @@ const R = {
   szpilka: `<path d="M5 49c0-4 6-5 13-7 9-2.5 14-12 20-18 5-5 11-3 14 3l6 10c1 2 0 4-2 4h-3l-2 17h-2.5l-1.5-16c-9 2-20 9-30 9H7c-1.2 0-2-1-2-2z"/>
     <path d="M38 24c3 3 8 4 14 3" opacity=".6"/>`,
 
-  ponczocha: `<path d="M22 4h20v8H22z"/>
-    <path d="M22 12q2.5 3 5 0t5 0 5 0 5 0"/>
-    <path d="M23 13c-1 13 3 24 1 34-1 5-4 7-12 9-4 1-4 6 0 6h22c3 0 4-3 4-7 2-14 5-27 3-42"/>
-    <path d="M30 14c-1 12 2 24 0 34" opacity=".45"/>`,
-
   okulary: `<path d="M4 27c4-3 21-4 25 1 1 8-5 14-13 13S3 35 4 27zM60 27c-4-3-21-4-25 1-1 8 5 14 13 13s13-6 12-14z"/>
     <path d="M29 28c2-2 4-2 6 0M4 27l-1-5M60 27l1-5"/>`,
 
@@ -56,35 +51,6 @@ export function motyw(nazwa, klasa = '') {
 }
 
 /**
- * Duża sylwetka: tors od ramion do pończoch z podwiązkami. Jedna kreska,
- * ciepłe złoto, na menu i ekranie startu.
- */
-export function sylwetka(klasa = '') {
-  return `<svg class="sylwetka ${klasa}" viewBox="0 0 200 340" aria-hidden="true">
-    <path class="nylon" d="M46 236C60 242 80 243 97 238C94 270 92 300 90 336H68C64 310 58 282 52 256C49 248 47 242 46 236ZM154 236C140 242 120 243 103 238C106 270 108 300 110 336H132C136 310 142 282 148 256C151 248 153 242 154 236Z"/>
-    <path d="M82 6C80 16 68 22 54 26C42 30 38 40 40 54C42 70 50 84 58 98C65 111 68 124 66 136C64 150 52 162 47 180C41 202 44 228 52 256C58 282 64 310 68 336"/>
-    <path d="M118 6 C120 16 132 22 146 26 C158 30 162 40 160 54 C158 70 150 84 142 98 C135 111 132 124 134 136 C136 150 148 162 153 180 C159 202 156 228 148 256 C142 282 136 310 132 336"/>
-    <path d="M100 222C96 250 92 290 90 336"/>
-    <path d="M100 222 C104 250 108 290 110 336"/>
-    <path d="M48 66c4 20 34 26 47 8M152 66c-4 20-34 26-47 8"/>
-    <path d="M70 80c3-1 6-1 8 1M130 80c-3-1-6-1-8 1" opacity=".55"/>
-    <path d="M100 134c-1.2 2.5-1.2 5 0 7"/>
-    <path d="M62 178c22 8 54 8 76 0"/>
-    <path d="M74 186c10 8 20 18 26 32 6-14 16-24 26-32"/>
-    <path d="M46 236C60 242 80 243 97 238"/>
-    <path d="M154 236 C140 242 120 243 103 238"/>
-    <path d="M47 243Q50.5 248 54 244T61 245 68 246 75 246 82 246 89 245 96 243" opacity=".75"/>
-    <path d="M153 243 Q149.5 248 146 244 T139 245 132 246 125 246 118 246 111 245 104 243" opacity=".75"/>
-    <path d="M58 186L56 232" opacity=".7"/>
-    <path d="M142 186 L144 232" opacity=".7"/>
-    <path d="M53 230H59V236H53Z" opacity=".7"/>
-    <path d="M147 230 H141 V236 H147 Z" opacity=".7"/>
-    <path d="M66 248C68 280 70 310 72 336" opacity=".35"/>
-    <path d="M134 248 C132 280 130 310 128 336" opacity=".35"/>
-  </svg>`;
-}
-
-/**
  * Dwa patyczaki, on i ona, trzymają się za ręce. Nad złączonymi dłońmi
  * zostaje miejsce na płomień. Na ekran startu i do menu.
  */
@@ -102,17 +68,17 @@ export function para(klasa = '') {
 }
 
 /** Motyw na tył karty każdego poziomu. */
-export const MOTYW_POZIOMU = [null, 'serce', 'usta', 'ponczocha', 'okulary', 'maska', 'plomien'];
+export const MOTYW_POZIOMU = [null, 'serce', 'usta', 'szpilka', 'okulary', 'maska', 'plomien'];
 
 /** Znak wodny na przodzie karty, dobrany do kategorii. */
 export const MOTYW_KATEGORII = {
-  rozmowa: 'usta', zmysly: 'piorko', pocalunki: 'usta', dotyk: 'serce', rozbieranie: 'ponczocha',
+  rozmowa: 'usta', zmysly: 'piorko', pocalunki: 'usta', dotyk: 'serce', rozbieranie: 'szpilka',
   masaz: 'sylwetka', oral: 'usta', zabawki: 'kajdanki', dominacja: 'szpilka', klapsy: 'pejczyk',
   fantazje: 'maska', seks: 'plomien',
 };
 
 /** Rzeczy, które dostają własny rysunek zamiast emotki. */
-export const MOTYW_RZECZY = { pejcz: 'pejczyk', kajdanki: 'kajdanki', ponczochy: 'ponczocha', okulary: 'okulary', piorko: 'piorko' };
+export const MOTYW_RZECZY = { pejcz: 'pejczyk', kajdanki: 'kajdanki', ponczochy: 'szpilka', okulary: 'okulary', piorko: 'piorko' };
 
 /**
  * Wzór na tył karty: rozsypane motywy jak koronka. Kafel 120 na 120,
