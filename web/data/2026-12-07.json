@@ -1,0 +1,1687 @@
+{
+ "wersja": "1.0.0",
+ "wydanie": "2026-12-07",
+ "dotyczy_dnia": "2026-12-06",
+ "wygenerowano": "2026-12-07T18:14:21+00:00",
+ "strefa": "Europe/Warsaw",
+ "tryb": "ekstrakcyjny",
+ "demo": false,
+ "pozycje": [
+  {
+   "dział": {
+    "id": "polska",
+    "nazwa": "Polska",
+    "emoji": "🇵🇱",
+    "opis": "polityka, gospodarka, handel, sprawy krajowe"
+   },
+   "nagłówek": "Jarosław Kaczyński dla „Rzeczpospolitej”: Nigdy nie rozmawiałem z Grzegorzem Braunem",
+   "lead": "– Czy mamy zostawić u władzy ludzi, którzy zrobią za chwilę z Polski teren zamieszkiwany przez Polaków? – mówi w wywiadzie dla „Rzeczpospolitej” prezes PiS Jarosław Kaczyński, dopytywany o możliwość współpracy swej partii z formacją Grzegorza Brauna. Przekonuje, że trzeba doprowadzić do zmiany rządu.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-07T04:30:00+00:00",
+   "źródło": {
+    "nazwa": "Rzeczpospolita",
+    "url": "https://www.rp.pl/polityka/art45595291-jaroslaw-kaczynski-dla-rzeczpospolitej-nigdy-nie-rozmawialem-z-grzegorzem-braunem",
+    "domena": "rp.pl"
+   },
+   "obraz": "https://i.gremicdn.pl/image/free/69d5cee3fe8f19e28ec0434a10ee437a/?t=crop:2400:1049:nowe:0:148.73868046572,resize:fill:600:300,enlarge:1",
+   "sekcje": [],
+   "dlaczego_to_ważne": "",
+   "liczby": [],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Rzeczpospolita",
+     "ujęcie": "– Nie sądzę, żeby on kiedykolwiek skruszał.",
+     "url": "https://www.rp.pl/polityka/art45593321-kaczynski-w-rozmowie-z-rzeczpospolita-nie-wykluczam-koalicji-z-nikim"
+    }
+   ],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "PiS Jarosław Kaczyński",
+    "Rzeczpospolitej Nigdy",
+    "Grzegorzem Braunem",
+    "Grzegorza Brauna"
+   ],
+   "emotki": [
+    "🏛️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Rzeczpospolita",
+     "tytuł": "Jarosław Kaczyński dla „Rzeczpospolitej”: Nigdy nie rozmawiałem z Grzegorzem Braunem",
+     "url": "https://www.rp.pl/polityka/art45595291-jaroslaw-kaczynski-dla-rzeczpospolitej-nigdy-nie-rozmawialem-z-grzegorzem-braunem"
+    },
+    {
+     "nazwa": "Rzeczpospolita",
+     "tytuł": "Kaczyński w rozmowie z „Rzeczpospolitą\": Nie wykluczam koalicji z nikim",
+     "url": "https://www.rp.pl/polityka/art45593321-kaczynski-w-rozmowie-z-rzeczpospolita-nie-wykluczam-koalicji-z-nikim"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 4.615,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.265,
+     "eksponowanie": 1.53,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.594,
+     "treściwość": 0.376,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "polska",
+    "nazwa": "Polska",
+    "emoji": "🇵🇱",
+    "opis": "polityka, gospodarka, handel, sprawy krajowe"
+   },
+   "nagłówek": "Pełczyńska-Nałęcz: Tusk zagroził mi utratą stołka. \"Chcę robić rzeczy, które są Polsce potrzebne\"",
+   "lead": "- Wiem na pewno, że nie będę w polityce tylko po to, żeby powielać swoją obecność. Czyli: \"byłam w tym Sejmie i koniecznie chcę być w kolejnym, czasem obojętnie na jakiej liście i obojętnie w jakiej sprawie\".",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-06T16:55:00+00:00",
+   "źródło": {
+    "nazwa": "Gazeta.pl",
+    "url": "https://wiadomosci.gazeta.pl/polityka/7,198012,33166984,pelczynska-nalecz-tusk-zagrozil-mi-utrata-stolka.html",
+    "domena": "wiadomosci.gazeta.pl"
+   },
+   "obraz": "https://bi.im-g.pl/im/ac/9c/1f/z33147308IHG,Katarzyna-Pelczynska-Nalecz.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "To mnie kompletnie nie obchodzi.",
+      "Ja chcę robić rzeczy i zmieniać rzeczy, które uważam, że są Polsce bardzo potrzebne - oświadczyła była ministerka i była przewodnicząca Polski 2050 pytana przez Łukasza Szpyrkę i Marcina Fijołka, prowadzących program \"Polityczny WF z gościem\" w Polsat News o swoją przyszłość w polityce.",
+      "Pełczyńska-Nałęcz nie odpowiedziała wprost na pytanie, czy wystartuje w kolejnych wyborach parlamentarnych: - Nie będę się pchała na siłę na żadne listy.",
+      "Jakieś tam, nie powiem, otwierały się okienka, ale ja się nie będę pchała na listy.",
+      "Dodała, że działanie na rzecz pożytecznych zmian jest możliwe również poza polityką, poprzez wywieranie na nią presji z zewnątrz.",
+      "Prowadzący program \"Polityczny WF z gościem\" zapytali o Katarzynę Pełczyńską-Nałęcz o relacje z premierem Donaldem Tuskiem i pojawiające się w mediach w czasie jej obecności w rządzie doniesienia o konflikcie z prezesem Rady Ministrów, w tym o spięciach, do jakich miało dochodzić podczas posiedzeń rządu.",
+      "Pełczyńska-Nałęcz zaznaczyła, że informacje o częstotliwości tych spięć są \"przesadzone\", ale było wiele punktów spornych pomiędzy nią a premierem.",
+      "Jednym z nich była kwestia dopłat do kredytów mieszkaniowych i projektu kredytu zero procent, o której rozmawiała z liderem Koalicji Obywatelskiej dwukrotnie. - Mówiłam panu premierowi, dlaczego to jest złe, bo stoję przy tej sprawie i się nie ruszę.",
+      "Takich rzeczy się nie lubi, bo trzeba mieć giętki kark."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Siły Zbrojne Rzeczypospolitej Polskiej – siły i środki wydzielone przez Polskę do zabezpieczenia jej interesów i prowadzenia walki. Siły zbrojne są podstawowym elementem systemu obronnego państwa, przeznaczonym do skutecznej realizacji polityki bezpieczeństwa i obronnej. Zgodnie z obowiązującą Strategią Bezpieczeństwa Narodowego Rzeczypospolitej Polskiej, Siły Zbrojne RP utrzymują gotowość do realizacji trzech rodzajów misji: zagwarantowanie obrony państwa i przeciwstawienie się agresji, udział w procesie stabilizacji sytuacji międzynarodowej oraz w operacjach reagowania kryzysowego i operacjach humanitarnych, wspieranie bezpieczeństwa wewnętrznego i pomoc społeczeństwu, stojąc w ten sposób na straży suwerenności Polski oraz jej bezpieczeństwa i pokoju. Mogą brać udział w zwalczaniu klęsk żywiołowych, działaniach antyterrorystycznych, akcjach poszukiwawczych, a także ratowania życia…"
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Siły Zbrojne Rzeczypospolitej Polskiej",
+     "url": "https://pl.wikipedia.org/wiki/Si%C5%82y_Zbrojne_Rzeczypospolitej_Polskiej"
+    }
+   ],
+   "dlaczego_to_ważne": "Nawet na szkodę Rzeczypospolitej - mówiła była liderka Polski 2050. - Doszło do rozmowy na nieformalnej Radzie Ministrów, gdzie premier zagroził mi utratą stołka i wtedy po raz pierwszy powiedziałam, że nie jestem w tym rządzie dla stołków.",
+   "liczby": [
+    "10"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Siły Zbrojne Rzeczypospolitej Polskiej",
+    "opis": "zbrojna organizacja powołana w celu ochrony Rzeczypospolitej Polskiej",
+    "tekst": "Siły Zbrojne Rzeczypospolitej Polskiej – siły i środki wydzielone przez Polskę do zabezpieczenia jej interesów i prowadzenia walki. Siły zbrojne są podstawowym elementem systemu obronnego państwa, przeznaczonym do skutecznej realizacji polityki bezpieczeństwa i obronnej. Zgodnie z obowiązującą Strategią Bezpieczeństwa Narodowego Rzeczypospolitej Polskiej, Siły Zbrojne RP utrzymują gotowość do realizacji trzech rodzajów misji: zagwarantowanie obrony państwa i przeciwstawienie się agresji, udział w procesie stabilizacji sytuacji międzynarodowej oraz w operacjach reagowania kryzysowego i operacjach humanitarnych, wspieranie bezpieczeństwa wewnętrznego i pomoc społeczeństwu, stojąc w ten sposób na straży suwerenności Polski oraz jej bezpieczeństwa i pokoju. Mogą brać udział w zwalczaniu klęsk żywiołowych, działaniach antyterrorystycznych, akcjach poszukiwawczych, a także ratowania życia…",
+    "url": "https://pl.wikipedia.org/wiki/Si%C5%82y_Zbrojne_Rzeczypospolitej_Polskiej",
+    "język": "pl"
+   },
+   "tagi": [
+    "Polski",
+    "Rzeczypospolitej",
+    "Donalda Tuska",
+    "Polityczny"
+   ],
+   "emotki": [
+    "🏛️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Gazeta.pl",
+     "tytuł": "Pełczyńska-Nałęcz: Tusk zagroził mi utratą stołka. \"Chcę robić rzeczy, które są Polsce potrzebne\"",
+     "url": "https://wiadomosci.gazeta.pl/polityka/7,198012,33166984,pelczynska-nalecz-tusk-zagrozil-mi-utrata-stolka.html"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 2.948,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.0,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.449,
+     "treściwość": 0.299,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "swiat",
+    "nazwa": "Świat",
+    "emoji": "🌍",
+    "opis": "polityka międzynarodowa, dyplomacja, handel globalny"
+   },
+   "nagłówek": "Pentagon ujawnił przyczyny katastrofy F-16. Myśliwiec został „błędnie namierzony”",
+   "lead": "W piątkowy wieczór nad wodami w pobliżu Omanu doszło do niebezpiecznego incydentu z udziałem amerykańskich sił powietrznych. Jak poinformowało Dowództwo Centralne USA (CENTCOM), pilot myśliwca F-16 musiał awaryjnie katapultować się , gdy jego samolot został błędnie namierzony przez inną amerykańską maszynę.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-06T21:39:00+00:00",
+   "źródło": {
+    "nazwa": "RMF24 Świat",
+    "url": "https://www.rmf24.pl/fakty/swiat/news-pentagon-ujawnil-przyczyny-katastrofy-f-16-mysliwiec-zostal-,nIdn,1029208",
+    "domena": "rmf24.pl"
+   },
+   "obraz": "https://rmf.rmffm.pl/news/attachments/6f/15/mysliwiec-wielozadaniowy-f-16-zdjecie-ilustracyjne-636x421-6f156e03.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Sytuacja miała miejsce w trakcie dynamicznych działań operacyjnych, po serii ataków dronowych i rakietowych ze strony irańskiego Korpusu Strażników Rewolucji Islamskiej (IRGC), wymierzonych w żeglugę handlową oraz siły amerykańskie w rejonie cieśniny Ormuz.",
+      "W oficjalnym komunikacie rzecznik Pentagonu, Sean Parnell, podkreślił, że od tej pory resort będzie używał określenia „błędne namierzenie celu” (incorrect targeting), a nie dotychczasowego „friendly fire” w odniesieniu do przypadków ostrzelania własnych lub sojuszniczych sił.",
+      "CENTCOM zapewnia, że pilot, który katapultował się z myśliwca F-16, jest w dobrym stanie .",
+      "Pełne dochodzenie mające na celu wyjaśnienie wszystkich okoliczności tego niebezpiecznego zdarzenia wciąż trwa.",
+      "Według informacji przekazanych przez „New York Times” badane są różne scenariusze, jednak główną hipotezą pozostaje omyłkowe zestrzelenie przez własne siły podczas próby przechwycenia irańskiego pocisku.",
+      "To nie jedyny przypadek w tej wojnie, kiedy doszło do zestrzelenia własnych maszyn.",
+      "W pierwszych dniach otwartego konfliktu siły kuwejckie zestrzeliły trzy amerykańskie myśliwce F-15."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "16",
+    "15",
+    "18"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Korpusu Strażników Rewolucji Islamskiej",
+    "Dowództwo Centralne USA",
+    "Pentagonu Sean Parnell",
+    "York Times"
+   ],
+   "emotki": [
+    "🚑"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "RMF24 Świat",
+     "tytuł": "Pentagon ujawnił przyczyny katastrofy F-16. Myśliwiec został „błędnie namierzony”",
+     "url": "https://www.rmf24.pl/fakty/swiat/news-pentagon-ujawnil-przyczyny-katastrofy-f-16-mysliwiec-zostal-,nIdn,1029208"
+    },
+    {
+     "nazwa": "The Guardian",
+     "tytuł": "F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says",
+     "url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.485,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.357,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.528,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "swiat",
+    "nazwa": "Świat",
+    "emoji": "🌍",
+    "opis": "polityka międzynarodowa, dyplomacja, handel globalny"
+   },
+   "nagłówek": "Były żołnierz wskazany jako australijski zakładnik zabity przez bojowników w kopalni w Pakistanie",
+   "lead": "Pakistańskie Ministerstwo Spraw Zagranicznych potwierdza, że wśród ośmiu osób zabitych w wyniku ataku grupy bojowników na projekt wydobywczy miedzi i złota Reko Diq firmy Barrick Mining znalazło się trzech cudzoziemców. Otrzymuj nasze wiadomości z ostatniej chwili e-mailem, korzystaj z bezpłatnej aplikacji lub słuchaj codziennego podcastu informacyjnego. Były żołnierz armii australijskiej Shane Hudson został wskazany przez federalnego posła jako jedna z ośmiu osób...",
+   "język_źródła": "en",
+   "opublikowano": "2026-12-06T09:43:22+00:00",
+   "źródło": {
+    "nazwa": "The Guardian",
+    "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
+    "domena": "theguardian.com"
+   },
+   "obraz": "https://i.guim.co.uk/img/media/5957cd87ccfaf7b82b4eb66555b38c5afc0a2d39/530_0_2534_2028/master/2534.jpg?width=140&quality=85&auto=format&fit=max&s=96055f9a809f22142b97fd3d11be2e1b",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Hudson, szef ochrony w projekcie kopalni miedzi i złota Reko Diq kanadyjskiej firmy górniczej Barrick, pojawił się w nagraniu z zakładnikami tuż po ataku, w którym prosił o oszczędzenie mu życia. „Nazywam się Shane, jestem Australijczykiem” – mówi. „Apeluję do społeczności międzynarodowej o zapewnienie bezpiecznego wyjazdu mnie oraz wszystkim pracownikom projektu Reko Diq, zarówno cudzoziemcom, jak i obywatelom kraju”. Phil Thompson, poseł z okręgu Herbert, który obejmuje Townsville, zamieścił post na Facebooku. w niedzielę, że Hudson został zabity. „Po sprowadzeniu ciała Shane'a do kraju na początku stycznia 2027 roku w Townsville odbędzie się zaplanowana uroczystość żałobna, aby jego wojskowa rodzina mogła pożegnać się ze swoim bratem”. Hudson, były chorąży klasy 2, był sierżantem sztabowym kompanii pułku 1RAR z siedzibą w Townsville.",
+      "Z jego profilu na LinkedInie wynika, że Hudson wstąpił do armii w 1990 roku i od 2024 roku był szefem ochrony w Reko Diq.",
+      "Australijska minister spraw zagranicznych, Penny Wong, powiedziała, że rząd składa „najgłębsze kondolencje rodzinie i przyjaciołom Australijczyka, który zginął w kopalni Reko Diq po tym, jak został wzięty jako zakładnik przez terrorystów”. „Potępiamy ten straszliwy atak terrorystyczny w najostrzejszych słowach” – powiedziała. „Pakistański rząd potwierdził, że kilku innych Australijczyków poszkodowanych w ataku jest obecnie bezpiecznych.",
+      "Urzędnicy konsularni wspierają również ich rodziny.",
+      "Pozostajemy w ścisłym kontakcie z władzami Pakistanu i Kanady oraz z firmą Barrick Mining”. Wszystkich siedmiu napastników oraz jednego żołnierza zabito w pakistańskiej wojskowej operacji ratunkowej, która została rozpoczęta po ataku bojowników na obóz projektu – poinformował rząd Pakistanu.",
+      "Dodał, że operacja się zakończyła.",
+      "Wysoki komisarz Australii w Pakistanie, Timothy Kane, spotkał się z sekretarzem stanu ds. zagranicznych tego kraju, Asimem Iftikharem Ahmadem, który wyraził głębokie ubolewanie i „potwierdził niezachwiane zaangażowanie Pakistanu w walkę z zagrożeniem terroryzmem”.",
+      "Według władz uzbrojeni napastnicy wzięli około dwudziestu osób jako zakładników w obozie Reko Diq w dystrykcie Chagai w położonej na południowym zachodzie kraju prowincji Beludżystan.",
+      "Pakistańskie siły bezpieczeństwa rozpoczęły operację mającą na celu uwolnienie zakładników, poinformował w mediach społecznościowych premier Beludżystanu Sarfraz Bugti."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "W sobotę w Pakistanie zginęło osiem osób, gdy separatyści zaatakowali obóz związany z prowadzonym przez Kanadyjczyków projektem wydobywczym w bogatej w surowce mineralne południowo-zachodniej prowincji Beludżystan.",
+      "Pakistańskie Ministerstwo Spraw Zagranicznych potwierdziło później, że wśród ofiar śmiertelnych byli jeden Australijczyk i dwóch obywateli RPA, a także pięciu Pakistańczyków.",
+      "Według oświadczeń urzędników uzbrojeni napastnicy wzięli w obozie około dwudziestu osób jako zakładników i nagrali filmy propagandowe, zanim zabili ośmioro z nich.",
+      "„Po nakręceniu filmów propagandowych trzech zagranicznych pracowników i pięciu niewinnych Pakistańczyków zostało zamordowanych z zimną krwią i w pośpiechu” – oświadczył rząd Pakistanu.",
+      "Ranna ofiara ataku bojowników na obóz górniczy wydobywający miedź i złoto jest leczona w szpitalu w Kwecie w Pakistanie, niedziela, 3 grudnia",
+      "Arshad Butt/AP ukryj podpis ISLAMABAD – W niedzielę Pakistan oskarżył indyjską agencję wywiadowczą o zorganizowanie ataku na kopalnię miedzi i złota Reko Diq w południowo-zachodnim Pakistanie, gdzie bojownicy zabili ośmiu zakładników, w tym jednego Australijczyka i dwóch obywateli RPA.",
+      "Minister spraw wewnętrznych Mohsin Naqvi powiedział, że nie ma wątpliwości, iż za atakiem stoi indyjska agencja wywiadowcza znana jako RAW, i że Pakistan ma dowody na poparcie tego zarzutu."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Pakistan, oficjalnie Islamska Republika Pakistanu, to kraj w Azji Południowej. Jest to piąty pod względem liczby ludności kraj, zamieszkany przez ponad 241,5 miliona osób. W 2023 roku był to kraj z drugą co do wielkości populacją muzułmanów na świecie. Islamabad jest stolicą kraju, a Karaczi to jego największe miasto i centrum finansowe. Pakistan jest 33. największym krajem pod względem powierzchni. Od południa graniczy z Morzem Arabskim, od południowego zachodu z Zatoką Omańską, a od południowego wschodu z Sir Creek. Ma wspólne granice lądowe z Indiami na wschodzie, Afganistanem na zachodzie, Iranem na południowym zachodzie i Chinami na północnym wschodzie. Ma wspólną granicę morską z Omanem w Zatoce Omańskiej, a od Tadżykistanu na północnym zachodzie oddziela go wąski afgański Korytarz Wachański."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Pakistan",
+     "url": "https://en.wikipedia.org/wiki/Pakistan"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "1,000",
+    "50%",
+    "950",
+    "6, 2026",
+    "1,693",
+    "30"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Pakistan",
+    "opis": "Country in South Asia",
+    "tekst": "Pakistan, officially the Islamic Republic of Pakistan, is a country in South Asia. It is the fifth-most populous country, with a population of over 241.5 million, having the second-largest Muslim population in the world as of 2023. Islamabad is the nation's capital, while Karachi is its largest city and financial centre. Pakistan is the 33rd-largest country by area. Bounded by the Arabian Sea on the south, the Gulf of Oman on the southwest, and the Sir Creek on the southeast, it shares land borders with India to the east; Afghanistan to the west; Iran to the southwest; and China to the northeast. It shares a maritime border with Oman in the Gulf of Oman, and is separated from Tajikistan in the northwest by Afghanistan's narrow Wakhan Corridor.",
+    "url": "https://en.wikipedia.org/wiki/Pakistan",
+    "język": "en"
+   },
+   "tagi": [
+    "Australian",
+    "Pakistani",
+    "Reko Diq",
+    "Pakistan’s"
+   ],
+   "emotki": [
+    "🏛️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "The Guardian",
+     "tytuł": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack"
+    },
+    {
+     "nazwa": "Deutsche Welle",
+     "tytuł": "Pakistan: 3 foreign nationals among 8 killed in mine attack",
+     "url": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-world-4025-rdf"
+    },
+    {
+     "nazwa": "NPR",
+     "tytuł": "Pakistan accuses Indian spy agency of orchestrating deadly mine attack",
+     "url": "https://www.npr.org/2026/12/06/g-s1-157719/pakistan-accuses-indian-spy-agency-of-orchestrating-deadly-mine-attack"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 3,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 6.876,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 1.507,
+     "eksponowanie": 0.36,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.359,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "sport-pl",
+    "nazwa": "Sport w Polsce",
+    "emoji": "🏅",
+    "opis": "badminton, tenis, piłka nożna, siatkówka, lekkoatletyka i reszta"
+   },
+   "nagłówek": "Już policzyli szanse Polaków. Koszyk nie ma znaczenia. Dosadna prognoza",
+   "lead": "Po fatalnym roku 2026 piłkarska reprezentacja Polski ma przed sobą nowy cel - kwalifikację na mistrzostwa Europy 2028. Pierwszym akcentem tych zmagań było losowanie grup kwalifikacyjnych na tę imprezę.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-07T04:20:04+00:00",
+   "źródło": {
+    "nazwa": "Interia Sport",
+    "url": "https://sport.interia.pl/pilka-nozna/reprezentacja-polski/news-juz-prognozuja-ws-gry-polakow-wszystko-policzono-ta-przepowi,nId,23584191",
+    "domena": "sport.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000M5CJV6C7X60HG-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "I los na Polaków był stosunkowo łaskawy.",
+      "Nie dość, że trafiliśmy do grupy czterozespołowej, która sprawia, że premierowy mecz o punkty rozegramy we wrześniu, to jeszcze nieźle wygląda kwestia rywali.",
+      "Z pierwszego koszyka Polacy trafili na lepszego dwumeczu ćwierćfinałowego Ligi Narodów Hiszpania - Francja, z trzeciego Czechów, a z czwartego Wyspy Owcze.",
+      "Taki zestaw budził spore zadowolenie pośród ekspertów , bowiem poza rywalem najwyższej rozstawionym reszta jest w zasięgu \"Biało-Czerwonych\".",
+      "Co więcej, swojego niezadowolenia z grupowych rywali nie kryli Czesi, którzy wskazywali, że Polacy z trzeciego koszyka są na papierze najsilniejszą ekipą .",
+      "Niedługo po zakończeniu ceremonii losowania pojawiły się również pierwsze wyliczenia dotyczące kwestii awansu.",
+      "Wśród ekip nie zabrakło także kadry Polski.",
+      "Znany ze wszelkich ciekawostek statystycznych oraz przede wszystkim procentowych portal Football Meets Data wziął pod uwagę rozkłady grup i przeliczył szansę na awans - bezpośredni oraz ten z baraży.",
+      "I biorąc pod uwagę wszelkie scenariusze Polska na awans ma nieco ponad 23 procent, a dokładniej 23,5 ."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "23 procent",
+    "23,5",
+    "20,4 procenta",
+    "1,1 procenta",
+    "12"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Polaków",
+    "Polacy",
+    "Wyspy Owcze",
+    "Polski"
+   ],
+   "emotki": [
+    "🏅"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Już policzyli szanse Polaków. Koszyk nie ma znaczenia. Dosadna prognoza",
+     "url": "https://sport.interia.pl/pilka-nozna/reprezentacja-polski/news-juz-prognozuja-ws-gry-polakow-wszystko-policzono-ta-przepowi,nId,23584191"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 4.042,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.05,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 1.4,
+     "świeżość": 0.592,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "sport-pl",
+    "nazwa": "Sport w Polsce",
+    "emoji": "🏅",
+    "opis": "badminton, tenis, piłka nożna, siatkówka, lekkoatletyka i reszta"
+   },
+   "nagłówek": "Polacy z wielką szansą na Euro 2028. Kosecki wszystko podliczył",
+   "lead": "Dwóch rywali już znamy, trzeciego poznamy po ćwierćfinałowym meczu Ligi Narodów Hiszpania - Francja. - I ja od razu powiem, że dla nas będzie lepiej , jak pojedziemy na ślimaki do Francji. Możemy im urwać punkty, bo oni nie lubią grać z nami - analizuje Roman Kosecki. - Pamiętam, jak za kadencji Henryka Apostela…",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-06T20:48:28+00:00",
+   "źródło": {
+    "nazwa": "Interia Sport",
+    "url": "https://sport.interia.pl/pilka-nozna/reprezentacja-polski/news-polacy-z-wielka-szansa-na-euro-2028-kosecki-wszystko-podlicz,nId,23584189",
+    "domena": "sport.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000N8GLX9J1II2OB-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Francuzi mają problem z drużynami z Europy Wschodniej.",
+      "My się wtedy mocno postawiliśmy, te punkty były premią za bieganie. - Z Hiszpanią będzie trudniej niż z Francją, bo grają technicznie, mają wielu piłkarzy o świetnych, nieprzeciętnych możliwościach.",
+      "Jeśli jednak będziemy pracować i biegać po boisku, to kto wie.",
+      "Natomiast raz jeszcze powtórzę, że wolałbym Francję - przyznaje Kosecki.",
+      "Bez względu na to, kto dołączy my i tak bijemy się o drugie miejsce.",
+      "Co do tego nasz ekspert nie ma wątpliwości. - Dlatego kluczem do awansu będą jednak mecze z Czechami - ocenia Kosecki. - My jesteśmy na etapie wymiany zawodników i odmładzaniu zespołu, ale Czesi są dokładnie w tym samym momencie.",
+      "Powiedziałbym, że to świetna okazja, żeby powalczyć o ten awans z drugiego miejsca.",
+      "Z Czechami trzeba wygrać i zremisować, urwać coś potędze i poradzić sobie dwa razy z Wyspami Owczymi.",
+      "Wielu ekspertów zwraca uwagę, że łatwo się rozdaje punkty na papierze, ale już choćby Wyspy Owcze nie są tym zespołem, co kilka lat temu. - Jasne, ale już nie przesadzajmy."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "50 tysięcy",
+    "12,5 tysiąca"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Kosecki",
+    "Czechami",
+    "Ligi Narodów Hiszpania Francja",
+    "Kubiak Mazurek Reguła Zalewski"
+   ],
+   "emotki": [],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Polacy z wielką szansą na Euro 2028. Kosecki wszystko podliczył",
+     "url": "https://sport.interia.pl/pilka-nozna/reprezentacja-polski/news-polacy-z-wielka-szansa-na-euro-2028-kosecki-wszystko-podlicz,nId,23584189"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.598,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.05,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.498,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "sport-swiat",
+    "nazwa": "Sport na świecie",
+    "emoji": "🌐",
+    "opis": "wielkie ligi, turnieje i rekordy poza Polską"
+   },
+   "nagłówek": "Które drużyny zakwalifikowały się do Mistrzostw Świata Kobiet 2027?",
+   "lead": "BBC Sport przedstawia drużyny, które zakwalifikowały się do Mistrzostw Świata Kobiet 2027 w Brazylii.",
+   "język_źródła": "en",
+   "opublikowano": "2026-12-06T09:32:50+00:00",
+   "źródło": {
+    "nazwa": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cq39gwd2l202o?at_medium=RSS&at_campaign=rss",
+    "domena": "bbc.co.uk"
+   },
+   "obraz": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2300/live/aa4095e0-f0f1-11f1-a065-f15d1b0c867b.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Amy Canavan analizuje konsekwencje sytuacji, w której pełna nadziei kampania kończy się dobrze znanym rozczarowaniem, a Szkocja nie zdobywa miejsca na Mistrzostwach Świata Kobiet.",
+      "Anglia ma już zapewnione miejsce w Mistrzostwach Świata Kobiet 2027, ale jak trenerka Sarina Wiegman przygotowuje drużynę do tego turnieju?",
+      "Nasz zespół „Zapytaj mnie o cokolwiek” przygląda się wszystkim informacjom, które musisz znać na temat Mistrzostw Świata Kobiet 2027.",
+      "Anglia będzie miała duże nadzieje w Brazylii, ale Sarina Wiegman musi nadal włączać młodsze zawodniczki do składu, aby osiągnąć sukces. Mistrzostwa Świata zaczynają się już teraz.",
+      "Anglia mogła z pewnym opóźnieniem zapewnić sobie udział w mistrzostwach świata 2027 w Brazylii. Mistrzowie Europy musieli rozegrać dwie rundy barażowe po tym, jak zajęli drugie miejsce w swojej grupie kwalifikacyjnej, mając więcej punktów niż dwie drużyny z pierwszych miejsc w grupie, które automatycznie awansowały do turnieju przyszłego lata. Jednak zadanie zostało wykonane w meczu z Ukrainą na Wembley.",
+      "Trzy gole przyczyniły się do zwycięstwa 7:0 w sumie, co oznaczało, że po tym, jak reprezentacji USA nie udało się odnieść miażdżącego zwycięstwa nad Meksykiem, Anglia przystąpi w piątek do losowania grup mistrzostw świata w korzystnej pozycji jako druga najlepsza drużyna w rankingu FIFA, co gwarantuje, że znajdzie się po przeciwnej stronie drabinki niż drużyna numer 1, czyli broniąca tytułu Hiszpania.",
+      "Mimo że Anglia prawdopodobnie pokona przeszkody w postaci Grecji i Ukrainy, panuje pewna powściągliwość w odnoszeniu się do dalszej przyszłości, aby nie okazać braku szacunku przeciwnikom, a w przypadku osób przesądnych – aby nie kusić losu."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "2025 Eur",
+    "150",
+    "13",
+    "23"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Women's World Cup",
+    "Brazil",
+    "Sport"
+   ],
+   "emotki": [],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "BBC Sport",
+     "tytuł": "Who has qualified for 2027 Women's World Cup?",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cq39gwd2l202o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "BBC Football",
+     "tytuł": "What does missing World Cup mean for women's football in Scotland?",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c8n506dnegd6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "BBC Football",
+     "tytuł": "Wiegman building England 2.0 as World Cup beckons",
+     "url": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "BBC Football",
+     "tytuł": "All you need to know about 2027 Women's World Cup",
+     "url": "https://www.bbc.co.uk/sport/football/articles/clyk6wpppxeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian Football",
+     "tytuł": "Lionesses face fresh cycle challenge of blending old and new in time for World Cup | Suzanne Wrack",
+     "url": "https://www.theguardian.com/football/2026/dec/06/lionesses-womens-world-cup-england-ukraine"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.117,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.953,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.414,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Who has qualified for 2027 Women's World Cup?",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "sport-swiat",
+    "nazwa": "Sport na świecie",
+    "emoji": "🌐",
+    "opis": "wielkie ligi, turnieje i rekordy poza Polską"
+   },
+   "nagłówek": "Glazer „nie obwinia” kibiców za ich frustrację, ale co dalej z Manchesterem United?",
+   "lead": "Współprzewodniczący Manchesteru United, Avi Glazer, wypowiada się na temat protestów, które spowodowały 95-minutowe opóźnienie sobotniego meczu Premier League z Coventry.",
+   "język_źródła": "en",
+   "opublikowano": "2026-12-06T11:59:19+00:00",
+   "źródło": {
+    "nazwa": "BBC Football",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cky86l6qynnno?at_medium=RSS&at_campaign=rss",
+    "domena": "bbc.co.uk"
+   },
+   "obraz": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c650/live/8d5b7b50-f170-11f1-b77b-cf755c7e0b43.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Protest nie doprowadził do ostatecznego celu, jakim było uniemożliwienie rozegrania meczu z Coventry, ale przekazał właścicielom klubu mocne przesłanie. Z zewnątrz mogło się wydawać, że około 150 kibiców Manchesteru United zgromadzonych na wąskiej uliczce przed ośrodkiem treningowym klubu w Carrington nie osiągnęło zamierzonego celu.",
+      "Mecz United z Coventry rozpoczął się z opóźnieniem wynoszącym 95 minut, po tym jak policja w końcu umożliwiła przejazd autobusu drużyny na Old Trafford.",
+      "Nie udało im się to, ale nie ma wątpliwości, że ich przesłanie zostało przekazane głośno i wyraźnie, a w dużej mierze w sposób pokojowy.",
+      "W rzeczywistości była to skoordynowana reakcja zorganizowana przez grupę Match-Goers United na rosnący brak szacunku i pogardę okazywaną im przez kierownictwo klubu.",
+      "Transparenty wyrażające jakikolwiek sprzeciw wobec właścicieli klubu, rodziny Glazerów i sir Jima Ratcliffe’a, zostały skonfiskowane przez stewardów, a wśród kibiców wciąż panuje duże oburzenie z powodu redukcji personelu klubu przez właściciela Ineos po jego dołączeniu do United w lutym 2024 roku.",
+      "Rozpoczęcie meczu z Coventry zostało opóźnione o 95 minut Współwłaściciel nie chce powiedzieć, czy rodzina odejdzie z klubu Avram Glazer oświadczył, że nie obwinia kibiców Manchesteru United za próbę przerwania sobotniego meczu z Coventry, choć współwłaściciel był „rozczarowany” zachowaniem ponad 100 kibiców.",
+      "W sobotę rano grupa niezadowolonych kibiców próbowała uniemożliwić autokarowi drużyny United wyjazd z bazy treningowej klubu w Carrington i pokonanie 20-minutowej trasy na Old Trafford, gdzie o godzinie 15:00 miał rozpocząć się mecz."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Manchester United Football Club, powszechnie nazywany Man United lub po prostu United, to profesjonalny klub piłkarski z siedzibą na Old Trafford w Greater Manchester w Anglii. Drużyna ta rywalizuje w Premier League, najwyższej klasie rozgrywkowej w angielskiej piłce nożnej. Manchester United należy do najbardziej utytułowanych klubów piłkarskich w Anglii, a także do najbardziej utytułowanych klubów piłkarskich na świecie. W rozgrywkach krajowych klub ten zdobył rekordową liczbę dwudziestu tytułów mistrza najwyższej ligi, trzynaście Pucharów Anglii, sześć Pucharów Ligi oraz rekordową liczbę dwudziestu jeden Tarczy Wspólnoty. Ponadto w piłce nożnej międzynarodowej zespół ten trzykrotnie zdobył Puchar Europy/Ligę Mistrzów UEFA, a także po jednym razie Ligę Europy UEFA, Puchar Zdobywców Pucharów, Superpuchar Europy, Puchar Interkontynentalny i Klubowe Mistrzostwa Świata FIFA."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Manchester United F.C.",
+     "url": "https://en.wikipedia.org/wiki/Manchester_United_F.C."
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "95",
+    "150",
+    "4.35",
+    "20",
+    "100"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Manchester United F.C.",
+    "opis": "Association football club in England",
+    "tekst": "Manchester United Football Club, commonly referred to as Man United or simply United, is a professional football club based in Old Trafford, Greater Manchester, England. They compete in the Premier League, the top tier of English football. Manchester United are among the most successful football clubs in England, as well as one of the most successful football clubs in the world. Domestically, they have won a joint-record twenty top-flight league titles, thirteen FA Cups, six League Cups and a record twenty-one FA Community Shields. Additionally, in international football, they have won the European Cup/UEFA Champions League three times, and the UEFA Europa League, the European Cup Winners' Cup, the European Super Cup, the Intercontinental Cup and the FIFA Club World Cup once each.",
+    "url": "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
+    "język": "en"
+   },
+   "tagi": [
+    "Saturday's Premier League",
+    "Avi Glazer",
+    "Coventry",
+    "Man Utd"
+   ],
+   "emotki": [
+    "⚽",
+    "🏛️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "BBC Football",
+     "tytuł": "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cky86l6qynnno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian Football",
+     "tytuł": "Breaking point: fans were pushed to limit by Manchester United hierarchy’s contempt | Dominic Booth",
+     "url": "https://www.theguardian.com/football/2026/dec/05/breaking-point-manchester-united-fans-protest-club-contempt"
+    },
+    {
+     "nazwa": "The Guardian Football",
+     "tytuł": "Avram Glazer concedes Manchester United protesting fans have the right to be ‘frustrated’",
+     "url": "https://www.theguardian.com/football/2026/dec/06/manchester-united-coventry-protest-glazer-family-jim-ratcliffe"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 4.902,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.415,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.387,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "technologia",
+    "nazwa": "Technologia i nauka",
+    "emoji": "🧪",
+    "opis": "AI, inżynieria, medycyna, biologia — co właśnie stało się możliwe"
+   },
+   "nagłówek": "Nature’s 10: Dziesięć osób, które przyczyniły się do rozwoju nauki w 2023 roku",
+   "lead": "Matematyk stawiający czoła gigantom sztucznej inteligencji, glacjolog ratujący życie i onkolog odnoszący zwycięstwo nad jedną z najbardziej śmiercionośnych form raka – to tylko niektóre z osób, które w 2026 roku zapisały się w historii nauki. Lista Nature’s 10 wyróżnia osoby, które odgrywają kluczową rolę w niektórych z najważniejszych wydarzeń naukowych…",
+   "język_źródła": "en",
+   "opublikowano": "2026-12-07T00:00:00+00:00",
+   "źródło": {
+    "nazwa": "Nature",
+    "url": "https://www.nature.com/articles/d41586-026-03739-z",
+    "domena": "nature.com"
+   },
+   "obraz": "https://www.nature.com/immersive/d41586-026-03739-z/assets/WBfidcN567/2026-12-24-n10-00-intro-sm-1066x600.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Został on opracowany przez redaktorów czasopisma „Nature”, aby zwrócić uwagę na odkrycia, wysiłki i wydarzenia, które ukształtowały nasz świat w dziedzinie nauki.",
+      "W tym roku do grona laureatów dołączą osoby, które nas informowały i inspirowały – które wytrwale zajmowały się trudnymi problemami i nie cofały się przed niebezpieczeństwem.",
+      "W 2026 roku sztuczna inteligencja wywróciła matematykę do góry nogami, a Tristan Buckmaster stał się sztandarową postacią wśród badaczy, przeciwstawiając się gigantowi technologicznemu, którego działania wywołały zamieszanie w tej dziedzinie.",
+      "Jego publiczna walka zmobilizowała innych badaczy i stała się przedmiotem coraz szerszej debaty na temat roli sztucznej inteligencji w matematyce oraz własności intelektualnej pomysłów.",
+      "Podczas gdy w tym roku Europę nawiedziły rekordowe upały i pożary, klimatolog Samantha Burgess znalazła się w centrum uwagi, udzielając kluczowych wskazówek społeczeństwu i decydentom politycznym ze swojego stanowiska w Europejskim Centrum Prognoz Średnioterminowych (ECMWF).",
+      "Wraz ze swoimi współpracownikami przekształciła ogromne zbiory danych meteorologicznych w użyteczne informacje na temat ekstremalnych zjawisk pogodowych i klimatycznych, które występują częściej niż kiedykolwiek wcześniej.",
+      "W tym roku w Oceanie Spokojnym wystąpiło silne ocieplenie związane z zjawiskiem El Niño, które zakłóca wzorce pogodowe na całym świecie.",
+      "Neurobiolog Mohammed Khallaf dokonał odkrycia, które wywołało falę zaskoczenia w dziedzinie zachowań zwierząt.",
+      "Wraz ze swoimi współpracownikami znalazł rozwiązanie zagadki sprzed dziesięcioleci: dlaczego tylko jedna samica w kolonii golców może się rozmnażać."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Nature, opublikowano online: 7 grudnia 2026 r.; doi:10.1038/d41586-026-04003-0 Pozycje obowiązkowe dla zapracowanych naukowców, którzy chcą znaleźć odpowiednie tempo pracy, zrozumieć bariery, z jakimi borykają się kobiety-naukowcy, lub nauczyć się, jak opiekować się studentami z pierwszego pokolenia.",
+      "Nature, opublikowano online: 7 grudnia 2026 r.; doi:10.1038/d41586-026-03978-0 W 2026 r. czasopismo Nature wyróżnia osoby, które przekazywały wiedzę i inspirowały, które wytrwale rozwiązywały trudne problemy i które nie cofały się przed niebezpieczeństwem.",
+      "Nature, opublikowano online: 7 grudnia 2026 r.; doi:10.1038/d41586-026-03736-2 Mohan Bahadur Chand znalazł się na liście Nature’s 10, czyli gronie osób, które w 2026 roku wywarły znaczący wpływ na naukę.",
+      "Eksperymentalny lek przeciwnowotworowy przyniósł obiecujące wstępne wyniki w leczeniu niektórych nowotworów, które są najtrudniejsze do wyleczenia, w tym raka trzustki i raka płuc.",
+      "Wyniki badania klinicznego fazy I AURORAS-1 wskazują, że lek znany jako ERAS-0015 może zmniejszać guzy i jest ogólnie dobrze tolerowany.",
+      "Wyniki, obejmujące 148 pacjentów, zostały przedstawione na 38. sympozjum EORTC-NCI-AACR poświęconym celom molekularnym i terapii nowotworów w Barcelonie w Hiszpanii.",
+      "Judy Wang, onkolog kliniczny z Florida Cancer Specialists and Research Institute w Sarasocie na Florydzie, powiedziała podczas sympozjum: „Do badania AURORAS-1 włączono pacjentów, którzy wypróbowali szereg innych metod leczenia nowotworu."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Światowa Organizacja Zdrowia (WHO) jest wyspecjalizowaną agencją Organizacji Narodów Zjednoczonych (ONZ), która koordynuje działania w odpowiedzi na międzynarodowe problemy i sytuacje kryzysowe w zakresie zdrowia publicznego. Jej siedziba główna znajduje się w Genewie w Szwajcarii, a na całym świecie ma ona sześć biur regionalnych i 150 biur terenowych. Członkami mogą zostać wyłącznie państwa suwerenne. Jest to największa międzyrządowa organizacja zdrowia na szczeblu międzynarodowym."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: World Health Organization",
+     "url": "https://en.wikipedia.org/wiki/World_Health_Organization"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "10",
+    "8,000",
+    "2.6 million",
+    "17",
+    "07",
+    "026"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "World Health Organization",
+    "opis": "Specialized agency of the United Nations",
+    "tekst": "The World Health Organization (WHO) is a specialized agency of the United Nations (UN) which coordinates responses to international public health issues and emergencies. It is headquartered in Geneva, Switzerland, and has six regional offices and 150 field offices worldwide. Only sovereign states are eligible to join, and it is the largest intergovernmental health organization at the international level.",
+    "url": "https://en.wikipedia.org/wiki/World_Health_Organization",
+    "język": "en"
+   },
+   "tagi": [
+    "Nature",
+    "Marie-Roseline Darnycka Bélizaire",
+    "World Health Organization",
+    "President Donald Trump"
+   ],
+   "emotki": [
+    "🧊",
+    "🔬"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Nature",
+     "tytuł": "Nature ’s 10: Ten people who helped to shape science in 2026",
+     "url": "https://www.nature.com/articles/d41586-026-03739-z"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "Nine books to help shape your science career in 2027",
+     "url": "https://www.nature.com/articles/d41586-026-04003-0"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "Nature ’s 10 is a celebration of science for humanity",
+     "url": "https://www.nature.com/articles/d41586-026-03978-0"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "The glacier detective that uncovered the cause of Nepal’s killer avalanche",
+     "url": "https://www.nature.com/articles/d41586-026-03736-2"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "The mathematician at the centre of the AI storm",
+     "url": "https://www.nature.com/articles/d41586-026-03730-8"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "The vaccine champion who filled a science void left by the US government",
+     "url": "https://www.nature.com/articles/d41586-026-03738-0"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "This climate scientist provided cool guidance amid record heat",
+     "url": "https://www.nature.com/articles/d41586-026-03731-7"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "The oncologist who helped to develop a treatment for ‘undruggable’ pancreatic cancer",
+     "url": "https://www.nature.com/articles/d41586-026-03734-4"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "The rock-star NASA geologist who sparked ‘Moon joy’ during the historic Artemis II mission",
+     "url": "https://www.nature.com/articles/d41586-026-03733-5"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "The science sleuth who made a fortune by flagging thousands of errors",
+     "url": "https://www.nature.com/articles/d41586-026-03740-6"
+    },
+    {
+     "nazwa": "ScienceDaily",
+     "tytuł": "New cancer drug shrinks tumors by targeting a once “undruggable” mutation",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261201005905.htm"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 7.4,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 3.205,
+     "eksponowanie": 0.99,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.538,
+     "treściwość": 0.417,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Nature ’s 10: Ten people who helped to shape science in 2026",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "technologia",
+    "nazwa": "Technologia i nauka",
+    "emoji": "🧪",
+    "opis": "AI, inżynieria, medycyna, biologia — co właśnie stało się możliwe"
+   },
+   "nagłówek": "Modele sztucznej inteligencji opracowane przez firmy Anthropic i OpenAI wykryły słabe punkty w niektórych metodach ochrony danych w internecie.",
+   "lead": "Niezaprezentowane jeszcze modele sztucznej inteligencji samodzielnie zidentyfikowały istniejące wcześniej słabe punkty w problemach matematycznych leżących u podstaw niektórych metod szyfrowania online. Słabe punkty zostały zgłoszone władzom USA i nie są uważane za bezpośrednie zagrożenie.",
+   "język_źródła": "en",
+   "opublikowano": "2026-12-06T20:28:42+00:00",
+   "źródło": {
+    "nazwa": "Phys.org Technology",
+    "url": "https://techxplore.com/news/2026-12-ai-anthropic-openai-weaknesses-ways.html",
+    "domena": "techxplore.com"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/aptopix-anthropic-ipo.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Firmy przyspieszają przejście na kryptografię odporną na ataki kwantowe.",
+      "To podsumowanie zostało wygenerowane automatycznie przy użyciu sztucznej inteligencji.",
+      "Pełne oświadczenie o wyłączeniu odpowiedzialności Nieudostępnione jeszcze modele sztucznej inteligencji firm Anthropic i OpenAI niezależnie od siebie wykryły słabe punkty w niektórych skomplikowanych zadaniach matematycznych wykorzystywanych do szyfrowania informacji w internecie.",
+      "Firmy odkryły luki w zabezpieczeniach „w ostatnich miesiącach” podczas testowania modeli sztucznej inteligencji i przekazały swoje ustalenia rządowi USA – poinformowały w sobotę w wspólnym oświadczeniu firmy Anthropic i OpenAI.",
+      "Firmy stwierdziły, że te luki w zabezpieczeniach „nie stanowią bezpośredniego zagrożenia dla użytkowników”.",
+      "Informacja ta pojawia się w momencie narastających obaw o to, jak postępy w dziedzinie sztucznej inteligencji i informatyki sprawiają, że szyfrowanie w internecie jest bardziej narażone na zagrożenia niż kiedykolwiek wcześniej, co potencjalnie zagraża bezpieczeństwu bankowości internetowej, prywatnych wiadomości, dokumentacji szpitalnej, infrastruktury krytycznej i innych obszarów.",
+      "Wiele współczesnych metod szyfrowania opiera się na problemach matematycznych, których rozwiązanie okazało się dla ludzi wyjątkowo trudne.",
+      "Jednak coraz bardziej zaawansowane modele sztucznej inteligencji pomagają badaczom odkrywać wcześniej nieznane luki w zabezpieczeniach i sposoby ich wykorzystywania.",
+      "Chociaż obecne modele sztucznej inteligencji nie stanowią bezpośredniego zagrożenia, mają one istotne implikacje dla bezpieczeństwa cyfrowego."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Firmy OpenAI i Anthropic właśnie opublikowały wspólne oświadczenie dotyczące niedawnych badań nad kryptografią, które najwyraźniej wzbudziły niepokój federalnych agencji bezpieczeństwa.",
+      "Na początku tego tygodnia Agencja Bezpieczeństwa Narodowego opublikowała oświadczenie wraz z innymi agencjami bezpieczeństwa, w którym odniesiono się do „niedawnych postępów w dziedzinie superinteligencji” (terminu preferowanego przez administrację Trumpa w odniesieniu do sztucznej inteligencji), które „nie stanowią bezpośredniego i powszechnego zagrożenia” dla istniejącej kryptografii.",
+      "Jednak pomimo braku bezpośredniego zagrożenia wydawało się, że istnieją obawy dotyczące długoterminowej skuteczności szyfrowania, a agencje stwierdziły, że „obowiązkiem branży i rządu jest współpraca w celu szybkiej modernizacji naszej infrastruktury cyfrowej i zwiększenia zdolności w zakresie cyberbezpieczeństwa”. Firmy Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI i Oracle wydały następnie własne krótkie oświadczenie, w którym zadeklarowały, że „zdecydowanie popierają” wytycznymi administracji Trumpa i twierdzą, że pracują nad „przyspieszeniem przejścia” na kryptografię postkwantową.",
+      "Dyrektor generalny Cloudflare, Matthew Prince, podsycił spekulacje, publikując na platformie X wpis, w którym stwierdził, że należy założyć, iż „wszystko, co korzysta z kryptografii RSA lub krzywych eliptycznych”, może być zagrożone.",
+      "W poście, który został już usunięty, Prince odpowiedział również na pytanie, czy algorytm RSA 2048 został złamany, stwierdzając: „Są rzeczy gorsze od tego”. W efekcie doszło do masowej wyprzedaży bitcoinów i innych kryptowalut, ponieważ traderzy obawiali się, że mogą one być teraz narażone na cyberataki z wykorzystaniem sztucznej inteligencji.",
+      "Skutki tego wydarzenia na nowo rozpaliły debatę na temat zagrożeń stwarzanych przez najnowsze modele sztucznej inteligencji, choć nie wszyscy zgadzają się co do skali tego zagrożenia."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Anthropic, PBC to amerykańska spółka użyteczności publicznej zajmująca się sztuczną inteligencją (AI) z siedzibą w San Francisco w stanie Kalifornia. Jej flagowym produktem jest Claude, seria zastrzeżonych dużych modeli językowych (LLM). W styczniu 2021 r. firmę Anthropic założyli byli członkowie OpenAI w związku z rozbieżnościami dotyczącymi bezpieczeństwa sztucznej inteligencji. Wśród nich byli rodzeństwo Daniela Amodei i Dario Amodei, którzy pełnią odpowiednio funkcje prezesa i dyrektora generalnego. Pierwsza oferta publiczna firmy Anthropic w listopadzie 2026 r. była największą w historii pod względem pozyskanej kwoty, dzięki czemu wyceniono ją na około 1,5 bln USD, co czyni ją najcenniejszą na świecie firmą specjalizującą się wyłącznie w sztucznej inteligencji."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Anthropic",
+     "url": "https://en.wikipedia.org/wiki/Anthropic"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Anthropic",
+    "opis": "American artificial intelligence company",
+    "tekst": "Anthropic, PBC is an American artificial intelligence (AI) public benefit corporation headquartered in San Francisco, California. Its flagship product is Claude, a series of proprietary large language models (LLMs). In January 2021, Anthropic was founded by former members of OpenAI over disagreements on AI safety, including siblings Daniela Amodei and Dario Amodei, who are president and CEO, respectively. Anthropic's initial public offering in November 2026 was the largest ever by amount raised, valuing it around $1.5 trillion, the world's most valuable AI pure play.",
+    "url": "https://en.wikipedia.org/wiki/Anthropic",
+    "język": "en"
+   },
+   "tagi": [
+    "OpenAI",
+    "Anthropic",
+    "Saturday",
+    "National Security Agency"
+   ],
+   "emotki": [
+    "🤖",
+    "⚛️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org Technology",
+     "tytuł": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online",
+     "url": "https://techxplore.com/news/2026-12-ai-anthropic-openai-weaknesses-ways.html"
+    },
+    {
+     "nazwa": "TechCrunch",
+     "tytuł": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+     "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 3,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 4.559,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.25,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.493,
+     "treściwość": 0.216,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "fizyka",
+    "nazwa": "Fizyka",
+    "emoji": "⚛️",
+    "opis": "cząstki, materia, energia, kwanty — świat na najgłębszym poziomie"
+   },
+   "nagłówek": "Przełom w dziedzinie syntezy jądrowej może pomóc w wykorzystaniu na Ziemi energii Słońca",
+   "lead": "Wykorzystanie tego samego procesu, który zasila Słońce, mogłoby pewnego dnia zapewnić potężne źródło energii na Ziemi. Synteza jądrowa polega na łączeniu lekkich jąder atomowych, w wyniku czego uwalniana jest energia.",
+   "język_źródła": "en",
+   "opublikowano": "2026-12-05T21:29:51+00:00",
+   "źródło": {
+    "nazwa": "ScienceDaily Physics",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
+    "domena": "sciencedaily.com"
+   },
+   "obraz": "https://www.sciencedaily.com/images/1920/nuclear-fusion-reactor-tokamak-heated-plasma.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Jednak odtworzenie warunków niezbędnych do syntezy wymaga podgrzania gazu do ekstremalnie wysokich temperatur, aż stanie się on plazmą – stanem materii naładowanym elektrycznie.",
+      "Jedną z największych przeszkód w uzyskaniu energii termojądrowej jest utrzymanie plazmy w stanie dostatecznie gorącym i stabilnym przez długi czas.",
+      "Jedno z wiodących podejść do uzyskania syntezy jądrowej opiera się na urządzeniach znanych jako tokamaki.",
+      "Maszyny te wykorzystują silne pola magnetyczne do utrzymywania plazmy w komorze w kształcie pączka.",
+      "Jednak turbulencje w plazmie powodują ucieczkę ciepła, co utrudnia utrzymanie ekstremalnych temperatur wymaganych do syntezy jądrowej.",
+      "W 1982 roku naukowcy odkryli, że gdy moc grzewcza przekracza pewien krytyczny próg, dzieje się coś niezwykłego.",
+      "Turbulencje w pobliżu zewnętrznej krawędzi plazmy nagle słabną, co znacznie poprawia zdolność plazmy do zatrzymywania ciepła.",
+      "Zmiana ta jest znana jako przejście z niskiego poziomu uwięzienia (tryb L) na wysoki poziom uwięzienia (tryb H).",
+      "Osiągnięcie trybu H ma kluczowe znaczenie dla przyszłych urządzeń fuzyjnych, w tym ITER, największego na świecie międzynarodowego projektu syntezy jądrowej."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Ziemia jest trzecią planetą od Słońca i jedynym znanym obiektem astronomicznym, na którym istnieje życie. Jest to możliwe dzięki temu, że Ziemia jest planetą oceanów – jedyną w Układzie Słonecznym, na której powierzchni występuje woda w stanie ciekłym. Prawie cała woda na Ziemi znajduje się w oceanach, które pokrywają 70,8% powierzchni skorupy ziemskiej. Pozostałe 29,2% skorupy ziemskiej stanowi ląd, który znajduje się głównie w półkuli lądowej Ziemi w postaci kontynentalnych mas lądowych. Większość powierzchni lądowej Ziemi jest przynajmniej w pewnym stopniu wilgotna i pokryta roślinnością, podczas gdy rozległe pokrywy lodowe w polarnych pustyniach Ziemi zatrzymują więcej wody niż wody podziemne, jeziora, rzeki i woda atmosferyczna Ziemi razem wzięte. Skorupa ziemska składa się z powoli przemieszczających się płyt tektonicznych, których wzajemne oddziaływanie powoduje powstawanie pasm górskich, wulkanów i trzęsień ziemi. Ziemia ma płynne jądro zewnętrzne, które wytwarza magnetosferę zdolną do odchylania większości…"
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Earth",
+     "url": "https://en.wikipedia.org/wiki/Earth"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "44",
+    "43",
+    "73",
+    "26",
+    "25"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Earth",
+    "opis": "Third planet from the Sun",
+    "tekst": "Earth is the third planet from the Sun and the only astronomical object known to harbor life. This is made possible by Earth being an ocean world, the only one in the Solar System sustaining liquid surface water. Almost all of Earth's water is contained in its ocean, which covers 70.8% of Earth's crust. The remaining 29.2% of Earth's crust is dry land, which is predominantly located within Earth's land hemisphere in the form of continental landmasses. Most of Earth's land is at least somewhat humid and covered by vegetation, while large ice sheets at Earth's polar deserts retain more water than Earth's groundwater, lakes, rivers, and atmospheric water combined. Earth's crust consists of slowly moving tectonic plates, which interact to produce mountain ranges, volcanoes, and earthquakes. Earth has a liquid outer core that generates a magnetosphere capable of deflecting most of the…",
+    "url": "https://en.wikipedia.org/wiki/Earth",
+    "język": "en"
+   },
+   "tagi": [
+    "H-mode",
+    "Sun",
+    "Nuclear Fusion Puzzle Researchers",
+    "Future Fusion Reactors Using"
+   ],
+   "emotki": [
+    "🔬"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "ScienceDaily Physics",
+     "tytuł": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.266,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.05,
+     "eksponowanie": 0.81,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.206,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "fizyka",
+    "nazwa": "Fizyka",
+    "emoji": "⚛️",
+    "opis": "cząstki, materia, energia, kwanty — świat na najgłębszym poziomie"
+   },
+   "nagłówek": "Tiny flaws in a strange metal unlock a century-old quantum mystery",
+   "lead": "Nearly a century ago, the emergence of quantum mechanics revealed that particles such as electrons can behave like waves. This raised an intriguing question: Could electron waves become trapped in one place, even in a material where electrons are normally free to move?",
+   "język_źródła": "en",
+   "opublikowano": "2026-12-06T22:57:23+00:00",
+   "źródło": {
+    "nazwa": "ScienceDaily Physics",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261201200727.htm",
+    "domena": "sciencedaily.com"
+   },
+   "obraz": "https://www.sciencedaily.com/images/1920/quantum-interference-electron-waves.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Their findings are published in Science .",
+      "\"Quantum mechanics predicts that an electron wave can, theoretically, remain trapped even when there are infinitely many paths for it to escape.",
+      "This effect is known from light waves, but it has never been seen before for electrons,\" said Raquel Queiroz, a theoretical physicist at Columbia.",
+      "The unexpected discovery offers new opportunities to manipulate quantum states within metals.",
+      "An Unusual Metal With Frustrated Electrons Metals are good electrical conductors because their electrons can move freely throughout the material.",
+      "Several years ago, scientists in the Columbia chemistry laboratory of Xavier Roy developed Pd5AlI2, an unusual metal that can be separated into two-dimensional sheets without losing its metallic properties.",
+      "However, the researchers soon noticed something peculiar: Electrons traveling through the material moved more slowly than anticipated.",
+      "In collaboration with Queiroz and experimental physicists Cory Dean and Aravind Devarakonda (a former Columbia postdoc who is now an assistant professor of applied physics at Columbia), the researchers traced this unusual behavior to a phenomenon known as frustration.",
+      "The arrangement of atoms and their electron orbitals within Pd5AlI2 creates competing routes along which electrons can \"hop\" between atoms."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "Now, researchers at Columbia University have observed this phenomenon for the first time in a metal called Pd5AlI2.",
+   "liczby": [],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Columbia",
+    "Pd5AlI2",
+    "BICs",
+    "Queiroz"
+   ],
+   "emotki": [
+    "⚛️",
+    "🔬"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "ScienceDaily Physics",
+     "tytuł": "Tiny flaws in a strange metal unlock a century-old quantum mystery",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261201200727.htm"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.054,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.05,
+     "eksponowanie": 0.63,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.524,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "astronomia",
+    "nazwa": "Astronomia",
+    "emoji": "🔭",
+    "opis": "kosmos, misje, teleskopy i to, co widać nad głową"
+   },
+   "nagłówek": "Piotr Nawalkowski z POLARIS-OPP z nagrodą POP Science 2026",
+   "lead": "W tym roku laureatem nagrody POP Science w kategorii \"Myśl globalnie, działaj lokalnie – województwo śląskie\" został: Piotr Nawalkowski – pionier ochrony ciemnego nieba w Polsce.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-05T17:43:57+00:00",
+   "źródło": {
+    "nazwa": "Urania",
+    "url": "https://www.urania.edu.pl/wiadomosci/piotr-nawalkowski-z-polaris-opp-z-nagroda-pop-science-2026",
+    "domena": "urania.edu.pl"
+   },
+   "obraz": null,
+   "sekcje": [],
+   "dlaczego_to_ważne": "",
+   "liczby": [],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Science",
+    "Piotr Nawalkowski",
+    "Nawalkowski",
+    "Polsce"
+   ],
+   "emotki": [],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Urania",
+     "tytuł": "Piotr Nawalkowski z POLARIS-OPP z nagrodą POP Science 2026",
+     "url": "https://www.urania.edu.pl/wiadomosci/piotr-nawalkowski-z-polaris-opp-z-nagroda-pop-science-2026"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 2.932,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.15,
+     "eksponowanie": 0.9,
+     "słowa_kluczowe": 0.0,
+     "świeżość": 0.159,
+     "treściwość": 0.223,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "astronomia",
+    "nazwa": "Astronomia",
+    "emoji": "🔭",
+    "opis": "kosmos, misje, teleskopy i to, co widać nad głową"
+   },
+   "nagłówek": "Gaia observes the movements of galaxies—millions of light-years away",
+   "lead": "Gaia’s fourth data release provides precise measurements of the positions, distances and motions of about 2 billion stars. These data trace outward stellar motion in the Small Magellanic Cloud, confirm a warp in the Large Magellanic Cloud’s disk and yield stellar rotation curves for Andromeda and Triangulum.",
+   "język_źródła": "en",
+   "opublikowano": "2026-12-06T21:20:01+00:00",
+   "źródło": {
+    "nazwa": "Phys.org Astronomy",
+    "url": "https://phys.org/news/2026-12-gaia-movements-galaxies-millions-years.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/gaia-observes-the-move.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Full disclaimer Two billion stars.",
+      "Hidden black holes and thousands of new exoplanets.",
+      "Now the European Space Agency (ESA) is releasing the most detailed map of the Milky Way to date.",
+      "The measurements even make it possible to study the movements of stars in galaxies millions of light-years away.",
+      "Behind this mapping effort is Gaia, a European space telescope that, since its launch in 2013, has swept across the sky, measuring the positions, distances and motions of billions of stars.",
+      "With the publication of the fourth data release, Gaia Data Release 4 (DR4), a large portion of the data is now freely available.",
+      "In total, the survey covers 2 billion stars.",
+      "One of the scientific studies , led by Óscar Jiménez-Arranz, an astronomy researcher at Lund University, examines the motions of stars in four nearby galaxies: the Large and Small Magellanic Clouds, as well as the spiral galaxies Andromeda and Triangulum.",
+      "\"It's striking that, with these new measurements, we can observe the rotation of the Andromeda Galaxy and the Triangulum Galaxy even though they are millions of light-years away."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Lund is a city in the province of Scania, southern Sweden. The town had 94,393 inhabitants out of a municipal total of 130,288 as of 2023. It is the seat of Lund Municipality, Scania County. The Öresund Region, which includes Lund, is home to more than 4.2 million people."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Lund",
+     "url": "https://en.wikipedia.org/wiki/Lund"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "2 billion",
+    "23",
+    "10",
+    "2 trillion",
+    "20",
+    "0004"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Lund",
+    "opis": "City in Scania, Sweden",
+    "tekst": "Lund is a city in the province of Scania, southern Sweden. The town had 94,393 inhabitants out of a municipal total of 130,288 as of 2023. It is the seat of Lund Municipality, Scania County. The Öresund Region, which includes Lund, is home to more than 4.2 million people.",
+    "url": "https://en.wikipedia.org/wiki/Lund",
+    "język": "en"
+   },
+   "tagi": [
+    "Gaia",
+    "Jiménez-Arranz",
+    "Astrophysics",
+    "Andromeda"
+   ],
+   "emotki": [
+    "🌌"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org Astronomy",
+     "tytuł": "Gaia observes the movements of galaxies—millions of light-years away",
+     "url": "https://phys.org/news/2026-12-gaia-movements-galaxies-millions-years.html"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 4.144,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.2,
+     "eksponowanie": 0.54,
+     "słowa_kluczowe": 1.4,
+     "świeżość": 0.504,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "geografia",
+    "nazwa": "Geografia",
+    "emoji": "🗺️",
+    "opis": "Ziemia, klimat, oceany, wulkany, mapy i granice"
+   },
+   "nagłówek": "Gdynia ogłosiła przetarg na usługi fotogrametrii",
+   "lead": "Do 22 grudnia br. można składać oferty w przetargu Dyrektora Urzędu Morskiego w Gdyni na wykonanie monitoringu brzegów morskich na podstawie danych uzyskanych metodą lotniczego skanowania laserowego LiDAR, ortofotomapy oraz profili poprzecznych brzegu morskiego. Przedmiot zamówienia obejmuje wykonanie: ortofotomapy…",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-07T00:00:00+00:00",
+   "źródło": {
+    "nazwa": "Geoforum",
+    "url": "https://geoforum.pl/news/37600/gdynia-oglosila-przetarg-na-uslugi-fotogrametrii",
+    "domena": "geoforum.pl"
+   },
+   "obraz": null,
+   "sekcje": [],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "22"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Dyrektora Urzędu Morskiego",
+    "Federacją Rosyjską",
+    "Gdyni",
+    "LiDAR"
+   ],
+   "emotki": [
+    "🗺️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Geoforum",
+     "tytuł": "Gdynia ogłosiła przetarg na usługi fotogrametrii",
+     "url": "https://geoforum.pl/news/37600/gdynia-oglosila-przetarg-na-uslugi-fotogrametrii"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.958,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.0,
+     "eksponowanie": 0.72,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.538,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "geografia",
+    "nazwa": "Geografia",
+    "emoji": "🗺️",
+    "opis": "Ziemia, klimat, oceany, wulkany, mapy i granice"
+   },
+   "nagłówek": "Smart Geoportal: od udostępniania danych do zaawansowanych analiz przestrzennych",
+   "lead": "Główny Urząd Geodezji i Kartografii zorganizował konferencję Smart Geoportal od danych przestrzennych do inteligentnych usług i cyfrowego bliźniaka Polski . Przedstawiono na niej założenia projektu, planowane funkcjonalności nowego systemu, a także stan prac i harmonogram jego realizacji.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-07T00:00:00+00:00",
+   "źródło": {
+    "nazwa": "Geoforum",
+    "url": "https://geoforum.pl/news/37601/smart-geoportal-od-udostepniania-danych-do-zaawansowanych-analiz-przestrzennych",
+    "domena": "geoforum.pl"
+   },
+   "obraz": null,
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Nie chcemy zbudować kolejnej mapy, nie budujemy też kolejnego repozytorium danych, budujemy inteligentny ekosystem infrastruktury informacji przestrzennej, który..."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Geoportal – portal internetowy zapewniający dostęp do usług danych przestrzennych, tj. do usług dotyczących danych przestrzennych i będących operacjami, które mogą być wykonywane przy użyciu oprogramowania komputerowego na nich zawartych w zbiorach danych przestrzennych lub na powiązanych z nimi metadanych."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Geoportal",
+     "url": "https://pl.wikipedia.org/wiki/Geoportal"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Geoportal",
+    "opis": "",
+    "tekst": "Geoportal – portal internetowy zapewniający dostęp do usług danych przestrzennych, tj. do usług dotyczących danych przestrzennych i będących operacjami, które mogą być wykonywane przy użyciu oprogramowania komputerowego na nich zawartych w zbiorach danych przestrzennych lub na powiązanych z nimi metadanych.",
+    "url": "https://pl.wikipedia.org/wiki/Geoportal",
+    "język": "pl"
+   },
+   "tagi": [
+    "Smart Geoportal",
+    "Urząd Geodezji",
+    "Kartografii",
+    "Geoportal"
+   ],
+   "emotki": [
+    "🗺️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Geoforum",
+     "tytuł": "Smart Geoportal: od udostępniania danych do zaawansowanych analiz przestrzennych",
+     "url": "https://geoforum.pl/news/37601/smart-geoportal-od-udostepniania-danych-do-zaawansowanych-analiz-przestrzennych"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.698,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.0,
+     "eksponowanie": 0.81,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.538,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "popkultura",
+    "nazwa": "Popkultura",
+    "emoji": "🎬",
+    "opis": "film, seriale, muzyka, gry i to, o czym mówi internet"
+   },
+   "nagłówek": "Marlyne Barrett nie żyje. Gwiazda serialu \"Chicago Med\" miała 48 lat",
+   "lead": "5 grudnia w wieku 48 lat po krótkiej chorobie zmarła aktorka Marlyne Barrett . Widzowie znali ją najlepiej z serialu \" Chicago Med \", w którym w latach 2015-2025 wcielała się w pielęgniarkę oddziałową Maggie Lockwood.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-06T07:23:00+00:00",
+   "źródło": {
+    "nazwa": "Filmweb",
+    "url": "https://www.filmweb.pl/news/Marlyne+Barrett+nie+%C5%BCyje.+Gwiazda+serialu+%22Chicago+Med%22+mia%C5%82a+48+lat-170009",
+    "domena": "filmweb.pl"
+   },
+   "obraz": "https://fwcdn.pl/nph/49468/2026/79895.16.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Chicago Med is an American medical drama series broadcast by NBC and created by Dick Wolf as the third series of the One Chicago franchise. It stars Nick Gehlfuss, Yaya DaCosta, Torrey DeVitto, Rachel DiPillo, Colin Donnell, Brian Tee, S. Epatha Merkerson, Oliver Platt, Marlyne Barrett, Norma Kuhling, Dominic Rains, Steven Weber, Guy Lockard, Kristen Hager, Jessy Schram, Luke Mitchell, Sarah Ramos and Darren Barnet. It premiered on November 17, 2015."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Chicago Med",
+     "url": "https://en.wikipedia.org/wiki/Chicago_Med"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "48 lat",
+    "10",
+    "81",
+    "50",
+    "70",
+    "20"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Chicago Med",
+    "opis": "American television series (2015–present)",
+    "tekst": "Chicago Med is an American medical drama series broadcast by NBC and created by Dick Wolf as the third series of the One Chicago franchise. It stars Nick Gehlfuss, Yaya DaCosta, Torrey DeVitto, Rachel DiPillo, Colin Donnell, Brian Tee, S. Epatha Merkerson, Oliver Platt, Marlyne Barrett, Norma Kuhling, Dominic Rains, Steven Weber, Guy Lockard, Kristen Hager, Jessy Schram, Luke Mitchell, Sarah Ramos and Darren Barnet. It premiered on November 17, 2015.",
+    "url": "https://en.wikipedia.org/wiki/Chicago_Med",
+    "język": "en"
+   },
+   "tagi": [
+    "Chicago Med",
+    "Marlyne Barrett",
+    "Maggie Lockwood",
+    "Barrett"
+   ],
+   "emotki": [
+    "🎬",
+    "🎭"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Filmweb",
+     "tytuł": "Marlyne Barrett nie żyje. Gwiazda serialu \"Chicago Med\" miała 48 lat",
+     "url": "https://www.filmweb.pl/news/Marlyne+Barrett+nie+%C5%BCyje.+Gwiazda+serialu+%22Chicago+Med%22+mia%C5%82a+48+lat-170009"
+    },
+    {
+     "nazwa": "BBC Kultura",
+     "tytuł": "Chicago Med star Marlyne Barrett dies aged 48",
+     "url": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian Music",
+     "tytuł": "Kevin Godley, 10cc drummer, singer-songwriter and music video director, dies aged 81",
+     "url": "https://www.theguardian.com/music/2026/dec/07/kevin-godley-10cc-drummer-singer-songwriter-dies-aged-81"
+    },
+    {
+     "nazwa": "The Guardian Culture",
+     "tytuł": "La Monte Young, US minimalist composer and conceptual artist, dies aged 91",
+     "url": "https://www.theguardian.com/music/2026/dec/06/la-monte-young-us-minimalist-composer-conceptual-artist-dies"
+    },
+    {
+     "nazwa": "The Guardian Culture",
+     "tytuł": "Marlyne Barrett, Chicago Med actor, dies at 48",
+     "url": "https://www.theguardian.com/tv-and-radio/2026/dec/06/marlyne-barrett-chicago-med-actor-dies-aged-48"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 8.613,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 1.837,
+     "eksponowanie": 0.72,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.556,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "popkultura",
+    "nazwa": "Popkultura",
+    "emoji": "🎬",
+    "opis": "film, seriale, muzyka, gry i to, o czym mówi internet"
+   },
+   "nagłówek": "The radical La Monte Young gave music a divine power, attuning us to the scale of the universe | Brian Coney",
+   "lead": "As I entered his Dream House in New York, my anxieties burned off like fog and the present and future melted into one – all testament to the cosmic power of this eternal artist La Monte Young, US minimalist composer and conceptual artist, dies aged 91 A man was screaming his lungs out by Battery Park but I kept walking…",
+   "język_źródła": "en",
+   "opublikowano": "2026-12-07T00:22:21+00:00",
+   "źródło": {
+    "nazwa": "The Guardian Music",
+    "url": "https://www.theguardian.com/music/2026/dec/07/la-monte-young-death-radical-artist-gave-music-a-divine-power",
+    "domena": "theguardian.com"
+   },
+   "obraz": "https://i.guim.co.uk/img/media/5de1d00320fa5220ef4d337cccc48e9d285ba7da/132_273_4211_3368/master/4211.jpg?width=140&quality=85&auto=format&fit=max&s=f092c03e55048bca50afade330b65ce3",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Through the wall leaked a rattle just this side of infernal, a far cry from the rain loops on your average mindfulness app.",
+      "I was visiting the Dream House, the sound and light environment that the composer La Monte Young, who has died aged 91 , built in New York City with his wife, the artist Marian Zazeela , one floor above loft they shared from 1963 onwards.",
+      "Its makers’ “time installation” has hummed since 1993, a sanctum without equal and, for all its fearsome mathematics, a supremely simple thing: one colossal, numinous chord you steer with body and mind.",
+      "On this and two other visits, the same thought met me right on the threshold: how come I’m allowed in here?",
+      "Inside, the air is stained magenta.",
+      "Film on the windows tints Church Street to embers, and incense smoulders at a shrine to Young’s guru, Pandit Pran Nath.",
+      "It’s among the loudest rooms you’ll ever enter and improbably the cosiest.",
+      "The Velvet Underground’s drone, my teenage salvation, came from his ensemble, and various minimalist composers followed his lead; Brian Eno reportedly called him “the daddy of us all”.",
+      "Young could have passed for a gentler Hells Angel, all biker gear and braided white beard, and his angelic deed was a blistering, divine drone."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "The news was confirmed by Jung Hee Choi, an artist and musician who serves as the executive director of the arts collective MELA (Music Eternal Light Art), which Young co-founded in 1985.",
+      "In her statement , Choi noted that Young “died peacefully of natural causes in the New York home where he had lived since 1963 with his late wife and longtime collaborator, Marian Zazeela.” Young was 91.",
+      "The influential mind behind experimental collective the Theatre of Eternal Music, Young was a towering figure in the evolution of American minimalism.",
+      "(Brian Eno famously once referred to him as “ the daddy of us all. ”) Young’s prolific career included experimental compositions for myriad classical styles and instrumentation—yet, few were recorded. “Some people just want to put out a CD, but for me it’s a waste of time, because I’m only interested in putting out masterpieces,” Young told The Guardian in 2015.",
+      "He and Zazeela, a visual artist, created the Dream House , a The New York-based installation fusing sound and light that has been on view in Tribeca since 1993. “The experience of the two mediums together as one requires a new, or at least different, mode of attention,” Zazeela said .",
+      "Born in Bern, Idaho in 1935, Young’s passion for sound developed early—he recalled being mesmerized as a child listening to the wind blow through his family log cabin and the low electrical buzz of telephone poles."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "La Monte Thornton Young was an American composer, performing musician, and artist recognized as one of the first minimalist composers and a central figure in post-war avant-garde music. He is best known for his exploration of sustained tones, beginning with his 1958 composition Trio for Strings. His compositions have called into question the nature and definition of music, most prominently in the text scores of his Compositions 1960. His work has inspired musicians across experimental, rock, and ambient music."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: La Monte Young",
+     "url": "https://en.wikipedia.org/wiki/La_Monte_Young"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "91",
+    "107",
+    "288",
+    "224",
+    "32",
+    "25"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "La Monte Young",
+    "opis": "American avant-garde composer (1935–2026)",
+    "tekst": "La Monte Thornton Young was an American composer, performing musician, and artist recognized as one of the first minimalist composers and a central figure in post-war avant-garde music. He is best known for his exploration of sustained tones, beginning with his 1958 composition Trio for Strings. His compositions have called into question the nature and definition of music, most prominently in the text scores of his Compositions 1960. His work has inspired musicians across experimental, rock, and ambient music.",
+    "url": "https://en.wikipedia.org/wiki/La_Monte_Young",
+    "język": "en"
+   },
+   "tagi": [
+    "Dream House",
+    "La Monte Young",
+    "Church Street",
+    "I’m"
+   ],
+   "emotki": [
+    "🎬"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "The Guardian Music",
+     "tytuł": "The radical La Monte Young gave music a divine power, attuning us to the scale of the universe | Brian Coney",
+     "url": "https://www.theguardian.com/music/2026/dec/07/la-monte-young-death-radical-artist-gave-music-a-divine-power"
+    },
+    {
+     "nazwa": "Pitchfork",
+     "tytuł": "La Monte Young Dies at 91",
+     "url": "https://pitchfork.com/story/la-monte-young-dies-at-91/"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 3,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 4.96,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.208,
+     "eksponowanie": 0.81,
+     "słowa_kluczowe": 0.0,
+     "świeżość": 0.542,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "miejsce": 2
+  }
+ ],
+ "braki": [],
+ "statystyki": {
+  "kanały_ok": 70,
+  "kanały_błędne": 1,
+  "znaki_tłumaczone": 19942,
+  "niedziałające_kanały": [
+   {
+    "url": "https://www.crazynauka.pl/feed/",
+    "powód": "brak wpisów / nieznany format"
+   }
+  ],
+  "działy": 18,
+  "artykuły_w_oknie": 44
+ }
+}
