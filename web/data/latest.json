@@ -1,8 +1,8 @@
 {
  "wersja": "1.0.0",
- "wydanie": "2026-12-10",
- "dotyczy_dnia": "2026-12-09",
- "wygenerowano": "2026-12-10T21:52:27+00:00",
+ "wydanie": "2026-12-11",
+ "dotyczy_dnia": "2026-12-10",
+ "wygenerowano": "2026-12-11T22:48:04+00:00",
  "strefa": "Europe/Warsaw",
  "tryb": "ekstrakcyjny",
  "demo": false,
@@ -14,101 +14,91 @@
     "emoji": "🇵🇱",
     "opis": "polityka, gospodarka, handel, sprawy krajowe"
    },
-   "nagłówek": "Nie będzie żadnej likwidacji PIT, CIT i ZUS. I Braun to wie [OPINIA]",
-   "lead": "Choć Grzegorz Braun i skupiona wokół niego grupa mniej lub bardziej ekscentrycznych postaci nazywają się konserwatystami, to w rzeczywistości proponują wersję świata dla entuzjastów filmów z żółtymi napisami. Nie będzie żadnego \"wygaszania\" PIT-u, CIT-u, ZUS-u i VAT-u – pisze w opinii dla money.pl Kamil Fejfer.",
+   "nagłówek": "Podatkowy błąd w Polsce? Dwie światowe organizacje wskazują palcem [ANALIZA]",
+   "lead": "Prezydent Karol Nawrocki opowiada się za podwojeniem kwoty wolnej od PIT do 60 tys. zł, zgodnie z wyborczą obietnicą KO. Dotąd jednak torpedował podwyżki podatków, które pozwoliłyby taką zmianę sfinansować.",
    "język_źródła": "pl",
-   "opublikowano": "2026-12-09T17:13:01+00:00",
+   "opublikowano": "2026-12-11T04:52:14+00:00",
    "źródło": {
     "nazwa": "Money.pl",
-    "url": "https://www.money.pl/gospodarka/nie-bedzie-zadnej-likwidacji-pit-cit-i-zus-i-braun-to-wie-opinia-7359788398041120a.html",
+    "url": "https://www.money.pl/finanse/powszechna-obnizka-podatkow-dochodowych-jest-mozliwa-taka-bylaby-cena-analiza-7360158244177952a.html",
     "domena": "money.pl"
    },
-   "obraz": "https://v.wpimg.pl/MGEwYzE4YiYkFS9Jak9vM2dNexMsFmFlMFVjWGoFdHV1D3YcLFgoNSAHNlQiRjg3JAApVDVYYiY1HnYMdBspLjYHNRs8GygqJxI9VSFWeXcjEW5LaAx0d31abU4gAWB_ckFpV30NKXckRzpLfVEoJmcK",
+   "obraz": "https://v.wpimg.pl/ZGIzMDcydSYoGDt3TAJ4M2tAby0KW3ZlPFh3ZkxIY3V5AmIiChU_NSwKImoECy83KA09ahMVdSY5E2IyUlY-LjoKISUaVj8qKx8pa1JIbH5wGHh2TkpuJCpXeXJaH3cmLUx6aVFPPCMrSX1zUUFrd2sH",
    "sekcje": [
     {
      "tytuł": "Co się stało",
      "rodzaj": "akapity",
      "treść": [
-      "Tekst powstał w ramach projektu WP Opinie.",
-      "Przedstawiamy w nim zróżnicowane spojrzenia komentatorów i liderów opinii publicznej na kluczowe sprawy społeczne i polityczne.",
-      "My chcemy to wszystko wywalić na śmietnik historii\" – stwierdził Grzegorz Braun.",
-      "Złośliwi mogliby powiedzieć, że tak ambitnego planu gospodarczego nie powstydziliby się uczniowie późnych klas podstawówki.",
-      "Braun, zapytany podczas jednego ze spotkań z wyborcami o ekonomiczne postulaty swojej partii, odpowiedział, że \"jest to najlepszy, najbardziej skrajnie prawicowo-prawacki, turbo wolnościowy program gospodarczy \".",
-      "\"Tylko w Koronie sztandar korwinizmu powiewa dumnie i wysoko\" – dodał, uwalniając w ten sposób komentatorów od ironizowania.",
-      "Według założeń budżetowych na przyszły rok dochody fiskusa mają wynieść niecałe 700 mld zł, a wydatki niecałe 980 mld zł.",
-      "Część z długu zostanie \"wypchnięta\" do funduszy pozabudżetowych.",
-      "Jej zadaniem jest niedopuszczenie do tego, żeby państwowy dług publiczny przekroczył granicę 60 proc. w relacji do PKB."
+      "Ceną za zmniejszenie obciążeń podatkiem dochodowym, które i tak są w Polsce niskie, musiałoby być bowiem podwyższenie obciążeń VAT.",
+      "Niespełna dwa tygodnie wcześniej głowa państwa zawetowała nowelizację ustawy o VAT, której celem było podwyższenie do 23 proc., czyli standardowego poziomu, stawki tego podatku na niektóre kategorie napojów.",
+      "Tej decyzji nie da się pogodzić z deklarowanym przez prezydenta poparciem dla wspomnianej obietnicy KO z 2023 r. , czyli podwojeniem kwoty wolnej od PIT.",
+      "Przypomnijmy, że głównym założeniem ustawy, którą prezydent zawetował pod koniec listopada, było złagodzenie skokowego wzrostu obciążeń podatkowych osób, których dochód przekracza 120 tys. zł.",
+      "Obecnie powyżej tego progu obowiązuje 32-proc. stawka PIT, zamiast standardowej 12-proc.",
+      "Rząd proponował wprowadzenie pośredniej stawki na poziomie 24 proc., która obejmowałaby dochody od 130 do 150 tys. zł brutto.",
+      "Ministerstwo Finansów szacowało, że ulgę (maksymalnie 3600 zł) odczułoby około 3,5 mln podatników.",
+      "Prezydent uznał jednak, że ta grupa beneficjentów jest zbyt wąska, aby mogła przełamać jego fundamentalny sprzeciw wobec podwyżek innych podatków , co ustawa również zakładała.",
+      "Aby skompensować utracone wskutek zmian w PIT wpływy do budżetu, szacowane na około 10 mld zł, rząd planował podwyżkę stawki CIT dla największych przedsiębiorstw oraz ograniczenie dostępności rozliczeń w formie ryczałtu od przychodów ewidencjonowanych."
      ]
     },
     {
      "tytuł": "Tło",
      "rodzaj": "akapity",
      "treść": [
-      "Grzegorz Michał Braun – polski polityk, reżyser, scenarzysta, nauczyciel akademicki i publicysta."
+      "Autostrady i drogi ekspresowe w Polsce – część polskiej sieci dróg krajowych obejmująca najważniejsze drogi krajowe, obsługujące trasy międzynarodowe i międzyregionalne."
      ],
      "język": "pl",
-     "przypis": "Wikipedia: Grzegorz Braun",
-     "url": "https://pl.wikipedia.org/wiki/Grzegorz_Braun"
+     "przypis": "Wikipedia: Autostrady i drogi ekspresowe w Polsce",
+     "url": "https://pl.wikipedia.org/wiki/Autostrady_i_drogi_ekspresowe_w_Polsce"
     }
    ],
-   "dlaczego_to_ważne": "Postarajmy się jednak choć trochę poważnie potraktować wypowiedzi Brauna i zobaczyć, co oznaczałyby jego pomysły.",
+   "dlaczego_to_ważne": "Ale i rząd nie jest w tej kwestii konsekwentny. – Oczekuję takich zmian podatkowych, które będą korzystne dla większości obywateli, tak jak to zapowiadała obecna koalicja w roku 2023 – mówił prezydent Karol Nawrocki pod koniec listopada, wetując ustawę , która wprowadziłaby szereg zmian w podatkach od osób fizycznych oraz przedsiębiorstw.",
    "liczby": [
-    "700 mld zł",
-    "980 mld zł",
-    "280 mld zł",
-    "30 mld zł",
-    "60 proc.",
-    "360 mld zł"
+    "60 tys. zł",
+    "23 proc.",
+    "120 tys. zł",
+    "32",
+    "24 proc.",
+    "130"
    ],
-   "inne_spojrzenia": [
-    {
-     "źródło": "Money.pl",
-     "ujęcie": "Grzegorz Braun przekonuje, że Polska powinna zlikwidować podatki PIT i CIT oraz stopniowo wygasić ZUS.",
-     "url": "https://www.money.pl/podatki/braun-chce-zlikwidowac-pit-cit-i-zus-horala-coz-szkodzi-obiecac-7359752363538816a.html"
-    }
-   ],
+   "inne_spojrzenia": [],
    "pojęcia": [],
    "tło": {
-    "hasło": "Grzegorz Braun",
-    "opis": "polski polityk i publicysta",
-    "tekst": "Grzegorz Michał Braun – polski polityk, reżyser, scenarzysta, nauczyciel akademicki i publicysta.",
-    "url": "https://pl.wikipedia.org/wiki/Grzegorz_Braun",
+    "hasło": "Autostrady i drogi ekspresowe w Polsce",
+    "opis": "drogi szybkiego ruchu w Polsce",
+    "tekst": "Autostrady i drogi ekspresowe w Polsce – część polskiej sieci dróg krajowych obejmująca najważniejsze drogi krajowe, obsługujące trasy międzynarodowe i międzyregionalne.",
+    "url": "https://pl.wikipedia.org/wiki/Autostrady_i_drogi_ekspresowe_w_Polsce",
     "język": "pl"
    },
    "tagi": [
-    "Brauna",
-    "Grzegorz Braun",
-    "PIT-u CIT-u ZUS-u",
-    "Braun"
+    "Polsce",
+    "Karol Nawrocki",
+    "Wisłą",
+    "Międzynarodowego Funduszu Walutowego"
    ],
    "emotki": [
     "💰",
-    "🎬"
+    "🏛️",
+    "🗳️"
    ],
    "wszystkie_źródła": [
     {
      "nazwa": "Money.pl",
-     "tytuł": "Nie będzie żadnej likwidacji PIT, CIT i ZUS. I Braun to wie [OPINIA]",
-     "url": "https://www.money.pl/gospodarka/nie-bedzie-zadnej-likwidacji-pit-cit-i-zus-i-braun-to-wie-opinia-7359788398041120a.html"
-    },
-    {
-     "nazwa": "Money.pl",
-     "tytuł": "Braun chce zlikwidować PIT, CIT i ZUS. Horała: Cóż szkodzi obiecać",
-     "url": "https://www.money.pl/podatki/braun-chce-zlikwidowac-pit-cit-i-zus-horala-coz-szkodzi-obiecac-7359752363538816a.html"
+     "tytuł": "Podatkowy błąd w Polsce? Dwie światowe organizacje wskazują palcem [ANALIZA]",
+     "url": "https://www.money.pl/finanse/powszechna-obnizka-podatkow-dochodowych-jest-mozliwa-taka-bylaby-cena-analiza-7360158244177952a.html"
     }
    ],
    "liczba_źródeł": 1,
    "czas_czytania_min": 1,
    "tryb": "extractive",
    "ranking": {
-    "wynik": 3.823,
+    "wynik": 3.9,
     "składowe": {
      "potwierdzenia": 0.0,
-     "ranga_źródła": 1.15,
-     "eksponowanie": 0.63,
-     "słowa_kluczowe": 0.7,
-     "świeżość": 0.453,
-     "treściwość": 0.39,
+     "ranga_źródła": 1.0,
+     "eksponowanie": 0.27,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.598,
+     "treściwość": 0.482,
      "język_działu": 0.5
     }
    },
@@ -197,13 +187,13 @@
    "czas_czytania_min": 1,
    "tryb": "extractive",
    "ranking": {
-    "wynik": 3.375,
+    "wynik": 2.535,
     "składowe": {
      "potwierdzenia": 0.0,
      "ranga_źródła": 1.0,
-     "eksponowanie": 0.54,
+     "eksponowanie": 0.0,
      "słowa_kluczowe": 0.35,
-     "świeżość": 0.485,
+     "świeżość": 0.185,
      "treściwość": 0.5,
      "język_działu": 0.5
     }
@@ -217,109 +207,105 @@
     "emoji": "🌍",
     "opis": "polityka międzynarodowa, dyplomacja, handel globalny"
    },
-   "nagłówek": "Prezydent Kolumbii twierdzi, że jego helikopter był celem ataku dronem",
-   "lead": "Jedna kobieta zginęła w incydencie, który Abelardo de la Espriella nazwał „atakiem terrorystycznym” w mieście Pasto. Prezydent Kolumbii, Abelardo de la Espriella, oświadczył w środę, że jego helikopter był celem ataku dronem, w wyniku którego jedna osoba zginęła, a druga została ciężko ranna. Na filmie opublikowanym na…",
-   "język_źródła": "en",
-   "opublikowano": "2026-12-09T23:29:12+00:00",
+   "nagłówek": "Gadi Eisenkot nowym premierem Izraela. Hamas wydał oświadczenie",
+   "lead": "Gadi Eisenkot został w czwartek nowym premierem Izraela. Jego rząd zastąpił gabinet Benjamina Netanjahu - premiera, którego ofensywa wojskowa po ataku Hamasu na Izrael z 2023 r. doprowadziła do śmierci około 75 tys.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-11T04:39:00+00:00",
    "źródło": {
-    "nazwa": "The Guardian",
-    "url": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
-    "domena": "theguardian.com"
+    "nazwa": "RMF24 Świat",
+    "url": "https://www.rmf24.pl/fakty/swiat/news-gadi-eisenkot-nowym-premierem-izraela-hamas-wydal-oswiadczen,nIdn,1029843",
+    "domena": "rmf24.pl"
    },
-   "obraz": "https://i.guim.co.uk/img/media/94d7856fa401ad97ee38c3b43a900bfb01b2f396/581_0_3769_3016/master/3769.jpg?width=140&quality=85&auto=format&fit=max&s=bc219b1c00f998b13533cae9590f252d",
+   "obraz": "https://rmf.rmffm.pl/news/attachments/f5/b3/bojownicy-hamasu-na-zdjeciu-z-26-stycznia-2020-roku-fot-636x421-f5b3308e.jpg",
    "sekcje": [
     {
      "tytuł": "Co się stało",
      "rodzaj": "akapity",
      "treść": [
-      "Skrajnie prawicowy prezydent, który objął urząd w sierpniu, zarządził operacje policyjne i wojskowe, które przywróciły w kraju strategię całkowitej konfrontacji z grupami przestępczymi.",
-      "Według doniesień dron nie trafił w cel, zabijając kobietę i pozostawiając kolejnego „cywila w stanie krytycznym” – powiedział, nie podając dalszych szczegółów, po zakończeniu spotkania poświęconego kwestiom bezpieczeństwa z członkami swojego rządu.",
-      "Kilka chwil po tym, jak prezydent powiedział, że „policja i siły bezpieczeństwa analizują wszystkie informacje na ten temat”, jeden z jego doradców pokazał mu telefon komórkowy, a De la Espriella dodał: „Mówią mi, że najprawdopodobniej był to akt terrorystyczny popełniony przez Zachodni Blok im. Jacoba Arenasa”, nawiązując do jednej z grup utworzonych przez dysydentów z Kolumbijskich Sił Zbrojnych Rewolucji (FARC), którzy nie podpisali porozumienia pokojowego z 2016 roku.",
-      "De la Espriella wydał później rozkaz rozmieszczenia 300 jednostek żandarmerii wojskowej do patrolowania miasta, począwszy od czwartku. „Wysłali na nas drona, który chybił helikoptera i rozbił się kilka przecznic od lądowiska, powodując tragiczną śmierć jednej osoby” – powiedział prezydent na konferencji prasowej.",
-      "Sąsiad zmarłej kobiety powiedział agencji informacyjnej Agence France-Presse, że warsztat rzemieślniczy, w którym pracowała, został zniszczony w wyniku ataku. „Usłyszeliśmy wybuch, wyszliśmy na zewnątrz i pomyśleliśmy, że to butla z gazem” – powiedziała osoba, która poprosiła o zachowanie anonimowości. „Kiedy zobaczyliśmy dym wydobywający się z domu, mój syn poszedł tam i znalazł moją przyjaciółkę i jej ojca.",
-      "Moja przyjaciółka nie żyła, a jej ojciec był cały we krwi”. Inni sąsiedzi powiedzieli, że weszli do domu z gaśnicami i zastali tam biały dym o zapachu prochu.",
-      "Sekretarz stanu USA, Marco Rubio, oświadczył, że jest głęboko zaniepokojony „zamachem terrorystycznym”. „Ten tchórzliwy czyn nie zniechęci ani nie zastraszy administracji Trumpa w jej zaangażowaniu w walkę z okrutnymi przestępcami w naszym regionie” – napisał Rubio na platformie X.",
-      "Pete Hegseth, sekretarz obrony USA, określił incydent jako atak „narkoterrorystów” na Amerykańską Koalicję Antykartelową (A3C), wielonarodową inicjatywę pod przewodnictwem USA, której celem jest zwalczanie karteli narkotykowych. „Jeśli zaatakujecie naszych partnerów z A3C, dopadniemy was i zabijemy” – napisał Hegseth na platformie X. „Będziemy współpracować z prezydentem Espirellą [sic!], aby wytropić terrorystów, którzy próbowali go zamordować”. Według organizacji pozarządowej wzrosła liczba ataków dronów przeprowadzanych przez grupy przestępcze. Fundación Ideas para la Paz, z zaledwie dwóch w 2023 r. do 119 w 2024 r. i 277 w 2025 r.",
-      "W tym roku do 2 listopada odnotowano ich 351."
+      "Palestyńczyków i spustoszenia Strefy Gazy .",
+      "Po zaprzysiężeniu nowych władz Hamas wydał oświadczenie, w którym wezwał państwa gwarantujące rozejm w Strefie Gazy oraz Radę Pokoju i stojącego na jej czele prezydenta USA Donalda Trumpa do nakłonienia nowych władz Izraela do wypełnienia zobowiązań wynikających z porozumienia zawartego w egipskim Szarm el-Szejk.",
+      "Organizacja zaznaczyła jednocześnie, że zmiana władz nie zwalnia żadnego z izraelskich przywódców z „historycznej i prawnej odpowiedzialności za ich zbrodnie”.",
+      "Oświadczyła również, że udaremniła plany ustępującego rządu i jest w stanie pokrzyżować wszelkie zamierzenia sprzeczne z prawami Palestyńczyków.",
+      "Zgodnie z opublikowaną w środę umową koalicyjną rząd Gadiego Eisenkota zamierza kontynuować realizację 20-punktowego planu pokojowego Donalda Trumpa .",
+      "Podobnie jak gabinet Benjamina Netanjahu uzależnia odbudowę Strefy Gazy od rozbrojenia Hamasu, demilitaryzacji tego terytorium i przeciwdziałania radykalizacji jego mieszkańców.",
+      "Hamas - palestyńskie ugrupowanie islamistyczne o charakterze politycznym i zbrojnym, uznawane m.in. przez Unię Europejską i Stany Zjednoczone za organizację terrorystyczną - przejął władzę w Strefie Gazy w 2007 roku.",
+      "Mimo znacznego osłabienia w wyniku wojny z Izraelem nadal sprawuje faktyczną kontrolę nad obszarami Strefy Gazy pozostającymi poza kontrolą izraelskiej armii ."
      ]
-    },
-    {
-     "tytuł": "Szczegóły i liczby",
-     "rodzaj": "punkty",
-     "treść": [
-      "Prezydent Kolumbii Abelardo De La Espriella powiedział w środę, że atak dronem w położonym w południowo-zachodniej części kraju mieście Pasto, w wyniku którego zginęła jedna osoba, najwyraźniej był wymierzony w niego.",
-      "De La Espriella nazwał incydent „atakiem terrorystycznym” w oświadczeniu na platformie X i stwierdził, że według wstępnych ustaleń wydaje się, iż celem ataku była jego ochrona oraz helikopter przeznaczony do jego podróży po mieście.",
-      "„Wysłali na nas drona, który chybił helikoptera i rozbił się kilka przecznic od lądowiska, powodując tragiczną śmierć jednej osoby” – powiedział prezydent na konferencji prasowej w Pasto.",
-      "„Poleciłem naszym siłom bezpieczeństwa, aby wykorzystały wszystkie swoje możliwości w celu zidentyfikowania, schwytania i postawienia przed sądem osób, które dokonały tego godnego potępienia ataku i stały za jego organizacją” – powiedział De La Espriella.",
-      "Atak miał miejsce w departamencie Nariño, położonym niedaleko granicy z Ekwadorem, gdzie działają liczne ugrupowania zbrojne, w tym odłamki dysydenckie rozwiązanej partyzantki FARC."
-     ]
-    },
-    {
-     "tytuł": "Tło",
-     "rodzaj": "akapity",
-     "treść": [
-      "Znane osoby o tym nazwisku to: Abelardo de la Espriella, kolumbijski polityk, przyszły prezydent Juancho De la Espriella, kolumbijski muzyk, wykonawca vallenato na akordeonie Miguel de la Espriella (1947–2025), samouk, malarz i rzeźbiarz z Sucre w Kolumbii Ricardo de la Espriella, prezydent Panamy od 31 lipca 1982 r. do 13 lutego 1984 r."
-     ],
-     "język": "en",
-     "przypis": "Wikipedia: Espriella",
-     "url": "https://en.wikipedia.org/wiki/Espriella"
     }
    ],
    "dlaczego_to_ważne": "",
    "liczby": [
-    "300",
-    "119",
-    "277",
-    "351",
-    "10"
+    "75 tys.",
+    "20",
+    "58",
+    "50",
+    "19",
+    "30"
    ],
    "inne_spojrzenia": [],
    "pojęcia": [],
-   "tło": {
-    "hasło": "Espriella",
-    "opis": "Surname list",
-    "tekst": "Espriella is a surname. Notable people with the surname include:Abelardo de la Espriella, Colombian politician incoming President Juancho De la Espriella, Colombian musician, interpreter of vallenato on the accordion Miguel de la Espriella (1947–2025), self-taught painter and sculptor from Sucre, Colombia Ricardo de la Espriella, President of Panama from July 31, 1982, to February 13, 1984",
-    "url": "https://en.wikipedia.org/wiki/Espriella",
-    "język": "en"
-   },
+   "tło": null,
    "tagi": [
-    "Espriella",
-    "Abelardo",
-    "Hegseth",
-    "Americas Counter-Cartel Coalition"
+    "Strefy Gazy",
+    "Izraela",
+    "Benjamina Netanjahu",
+    "Strefie Gazy"
    ],
-   "emotki": [],
+   "emotki": [
+    "🏛️",
+    "⚔️"
+   ],
    "wszystkie_źródła": [
     {
-     "nazwa": "The Guardian",
-     "tytuł": "Colombia president says his helicopter targeted in drone attack",
-     "url": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack"
+     "nazwa": "RMF24 Świat",
+     "tytuł": "Gadi Eisenkot nowym premierem Izraela. Hamas wydał oświadczenie",
+     "url": "https://www.rmf24.pl/fakty/swiat/news-gadi-eisenkot-nowym-premierem-izraela-hamas-wydal-oswiadczen,nIdn,1029843"
     },
     {
-     "nazwa": "Deutsche Welle",
-     "tytuł": "Colombia president says he was targeted by drone strike",
-     "url": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-world-4025-rdf"
+     "nazwa": "BBC News",
+     "tytuł": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
+     "url": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "BBC News",
+     "tytuł": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+     "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian",
+     "tytuł": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
+     "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu"
+    },
+    {
+     "nazwa": "The Guardian",
+     "tytuł": "World leaders welcome Eisenkot’s election – as it happened",
+     "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates"
+    },
+    {
+     "nazwa": "NPR",
+     "tytuł": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
+     "url": "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel"
+    },
+    {
+     "nazwa": "NPR",
+     "tytuł": "What to know about Israel's new government",
+     "url": "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government"
     }
    ],
-   "liczba_źródeł": 2,
-   "czas_czytania_min": 3,
+   "liczba_źródeł": 4,
+   "czas_czytania_min": 1,
    "tryb": "extractive",
    "ranking": {
-    "wynik": 5.585,
+    "wynik": 10.366,
     "składowe": {
-     "potwierdzenia": 1.9,
-     "ranga_źródła": 1.357,
-     "eksponowanie": 0.54,
+     "potwierdzenia": 5.7,
+     "ranga_źródła": 2.37,
+     "eksponowanie": 0.0,
      "słowa_kluczowe": 0.7,
-     "świeżość": 0.588,
+     "świeżość": 0.596,
      "treściwość": 0.5,
-     "język_działu": 0.0
+     "język_działu": 0.5
     }
-   },
-   "oryginalny_nagłówek": "Colombia president says his helicopter targeted in drone attack",
-   "tłumaczenie": {
-    "z": "en",
-    "silnik": "MyMemory"
    },
    "miejsce": 1
   },
@@ -330,75 +316,103 @@
     "emoji": "🌍",
     "opis": "polityka międzynarodowa, dyplomacja, handel globalny"
    },
-   "nagłówek": "Według saudyjskich władz pocisk wystrzelony przez Huti uderzył w wieżowiec w Rijadzie, raniąc co najmniej 13 osób",
-   "lead": "Wspierani przez Iran jemeńscy rebelianci Huti ostrzegli, że przygotowują się do ataku na Kingdom Tower, zanim doszło do ataku we wtorek wieczorem.",
+   "nagłówek": "Czego Rosjanie chcieli się dowiedzieć od Putina na jego konferencji prasowej",
+   "lead": "Prezydent Rosji odpowiedział na pytania publiczności podczas swojej corocznej konferencji prasowej transmitowanej w telewizji.",
    "język_źródła": "en",
-   "opublikowano": "2026-12-09T10:33:42+00:00",
+   "opublikowano": "2026-12-10T20:06:57+00:00",
    "źródło": {
-    "nazwa": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+    "nazwa": "BBC Europe",
+    "url": "https://www.bbc.co.uk/news/videos/cm174yprwr4eo?at_medium=RSS&at_campaign=rss",
     "domena": "bbc.co.uk"
    },
-   "obraz": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de4a/live/d97abd90-f3c6-11f1-8195-9b194497d3ab.jpg",
+   "obraz": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/891f/live/048f99c0-f4d4-11f1-8195-9b194497d3ab.jpg",
    "sekcje": [
     {
      "tytuł": "Szczegóły i liczby",
      "rodzaj": "punkty",
      "treść": [
-      "ARCHIWUM – Na tym zdjęciu wykonanym przy długim czasie otwarcia migawki widać pojazdy przejeżdżające przed wieżą Kingdom Tower w Rijadzie w Arabii Saudyjskiej w czwartek",
-      "Amr Nabil/AP ukryj podpis Atak z powietrza uderzył we wczesne godziny środowe w jeden z najbardziej znanych wieżowców w stolicy Arabii Saudyjskiej, raniąc co najmniej 13 osób, jak podają władze i właściciel budynku.",
-      "Urzędnicy obwinili za atak wspieranych przez Iran jemeńskich rebeliantów Huti, którym wielokrotnie udawało się uderzyć w cele w bogatym w ropy naftową królestwie.",
-      "Atak nastąpił kilka godzin po tym, jak rzecznik wojskowy Huti, Yahya Saree, wezwał mieszkańców do opuszczenia wieżowca i okolic.",
-      "Prezes Kingdom Holding Company, książę Alwaleed bin Talal Al Saud, potwierdził atak na słynny wieżowiec Kingdom Tower należący do firmy we wpisie w mediach społecznościowych."
+      "Jednak od czasu rosyjskiej inwazji na Ukrainę, która doprowadziła do wzrostu napięć z Europą Zachodnią i USA, eksklawa ta staje się coraz bardziej odizolowana.",
+      "„Pojechaliśmy do Polski bez wizy, a w sklepach wszędzie były polskie produkty” – napisał jeden z użytkowników z Kaliningradu w dyskusji w serwisie społecznościowym Threads.",
+      "Po drugiej stronie, w rosyjskim mieście Sowieck, czekał na nich drugi kierowca, który zabierał ich dalej do Kaliningradu, skąd są loty do Moskwy lub",
+      "Od czasu rosyjskiej inwazji na Ukrainę w 2022 roku nie ma bezpośrednich lotów między Rosją a pozostałą częścią Europy.",
+      "Prezydent Rosji Władimir Putin (na środku) przemawia podczas dorocznej konferencji prasowej podsumowującej rok i programu z udziałem widzów w Gostinnym Dworze w Moskwie w czwartek,",
+      "Wiaczesław Prokofjew/Pool Sputnik Kremlin za pośrednictwem AP ukryj podpis MOSKWA – Prezydent Władimir Putin pochwalił się w czwartek na transmitowanej w telewizji ogólnokrajowej konferencji prasowej, że Rosja dysponuje znacznie większym arsenałem taktycznej broni jądrowej niż NATO, i stwierdził, że jego wojska odnoszą sukcesy na Ukrainie, mimo że trwający od prawie pięciu lat konflikt coraz bardziej obciąża rosyjską gospodarkę.",
+      "74-letni Putin, który stoi na czele kraju od ponad ćwierćwiecza, wykorzystuje coroczną imprezę podsumowującą rok, aby zademonstrować swoją siłę i wyrazić poglądy na sprawy krajowe i międzynarodowe, łącząc ostrą krytykę Zachodu z obietnicami zwiększenia świadczeń socjalnych."
      ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Władimir Władimirowicz Putin jest rosyjskim politykiem i byłym oficerem wywiadu, który pełni funkcję prezydenta Rosji od 2012 roku, a wcześniej pełnił ją w latach 1999–2008. Putin pełnił również funkcję premiera Rosji w latach 1999–2000, a następnie ponownie w latach 2008–2012. Od 1999 roku jest uważany za faktycznego przywódcę Rosji."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Vladimir Putin",
+     "url": "https://en.wikipedia.org/wiki/Vladimir_Putin"
     }
    ],
    "dlaczego_to_ważne": "",
    "liczby": [
-    "19, 2019",
-    "13",
-    "302",
-    "991",
-    "15"
+    "21",
+    "112",
+    "83,200",
+    "920",
+    "995",
+    "193,900"
    ],
    "inne_spojrzenia": [],
    "pojęcia": [],
-   "tło": null,
+   "tło": {
+    "hasło": "Vladimir Putin",
+    "opis": "President of Russia (1999–2008; since 2012)",
+    "tekst": "Vladimir Vladimirovich Putin is a Russian politician and former intelligence officer who has served as President of Russia since 2012, having previously served from 1999 to 2008. Putin also served as Prime Minister of Russia from 1999 to 2000 and again from 2008 to 2012. He has been described as the de facto leader of Russia since 1999.",
+    "url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+    "język": "en"
+   },
    "tagi": [
-    "Yemen's Iran-backed Houthi",
-    "Kingdom Tower",
-    "Tuesday",
-    "Riyadh"
+    "Russians",
+    "Russian",
+    "Putin"
    ],
    "emotki": [],
    "wszystkie_źródła": [
     {
-     "nazwa": "BBC News",
-     "tytuł": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-     "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss"
+     "nazwa": "BBC Europe",
+     "tytuł": "What Russians wanted to know from Putin at his press conference",
+     "url": "https://www.bbc.co.uk/news/videos/cm174yprwr4eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "BBC Europe",
+     "tytuł": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+     "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "Deutsche Welle",
+     "tytuł": "How Russia's war against Ukraine is changing life in Kaliningrad",
+     "url": "https://www.dw.com/en/how-russia-s-war-against-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-world-4025-rdf"
     },
     {
      "nazwa": "NPR",
-     "tytuł": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
-     "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital"
+     "tytuł": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+     "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference"
     }
    ],
-   "liczba_źródeł": 2,
+   "liczba_źródeł": 3,
    "czas_czytania_min": 1,
    "tryb": "extractive",
    "ranking": {
-    "wynik": 4.777,
+    "wynik": 7.879,
     "składowe": {
-     "potwierdzenia": 1.9,
-     "ranga_źródła": 1.5,
-     "eksponowanie": 0.09,
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 1.63,
+     "eksponowanie": 0.99,
      "słowa_kluczowe": 0.7,
-     "świeżość": 0.37,
-     "treściwość": 0.217,
+     "świeżość": 0.489,
+     "treściwość": 0.27,
      "język_działu": 0.0
     }
    },
-   "oryginalny_nagłówek": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+   "oryginalny_nagłówek": "What Russians wanted to know from Putin at his press conference",
    "tłumaczenie": {
     "z": "en",
     "silnik": "MyMemory"
@@ -412,95 +426,76 @@
     "emoji": "🌐",
     "opis": "wielkie ligi, turnieje i rekordy poza Polską"
    },
-   "nagłówek": "Pięciogwiazdkowa Slavia Praga pokonuje Bayern Monachium w ekscytującym meczu z ośmioma golami",
-   "lead": "Slavia Praga zakończyła 19-letnie oczekiwanie na zwycięstwo w Lidze Mistrzów, wywołując ogromne zaskoczenie w Niemczech, pokonując Bayern Monachium 5:3 na Allianz Arenie i utrzymując przy życiu nadzieje na awans z fazy ligowej.",
+   "nagłówek": "Kto jest bliski zawieszenia za żółte kartki w Lidze Mistrzów?",
+   "lead": "Zespół BBC Sport „Ask Me Anything” wyjaśnia zasady dotyczące zawieszeń za żółte kartki w tegorocznej Lidze Mistrzów.",
    "język_źródła": "en",
-   "opublikowano": "2026-12-09T22:05:16+00:00",
+   "opublikowano": "2026-12-10T08:28:00+00:00",
    "źródło": {
-    "nazwa": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/videos/cw772meljzyno?at_medium=RSS&at_campaign=rss",
+    "nazwa": "BBC Football",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c54g1vpypgw3o?at_medium=RSS&at_campaign=rss",
     "domena": "bbc.co.uk"
    },
-   "obraz": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc50/live/c88df6c0-f356-11f1-99a1-253766e7ad8b.jpg",
+   "obraz": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f26a/live/ded10400-cc86-11f1-bed8-c51b95c602ec.jpg",
    "sekcje": [
     {
      "tytuł": "Szczegóły i liczby",
      "rodzaj": "punkty",
      "treść": [
-      "Analitycy programu Match of the Day Champions League – Nedum Onuoha, Stephen Warnock i Rory Smith – analizują zwycięstwo Realu Madryt nad Arsenalem 4:2 oraz rolę, jaką w tym zwycięstwie odegrał Kylian Mbappé.",
-      "Real Madryt strzela cztery gole w pierwszej połowie i wygrywa emocjonujący mecz Ligi Mistrzów na Emirates Stadium, a seria meczów Arsenalu bez zwycięstwa wydłuża się do sześciu spotkań.",
-      "Kylian Mbappé i Yan Diomandé strzelają dwie bramki dla Realu Madryt w pierwszych czterech minutach meczu z Arsenalem w Lidze Mistrzów.",
-      "Po 25 poprzednich wizytach w Anglii bez zwycięstwa triumfujący mistrzowie Portugalii mogą twierdzić, że to zwycięstwo przyszło z dużym opóźnieniem.",
-      "Dwie bramki zdobyte w końcówce meczu, z których pierwsza padła po decydującym rykoszecie od Treya Nyoniego, zapewniły drużynie Francesco Farioliego przełomowe zwycięstwo, a Liverpool poniósł drugą porażkę z rzędu i stracił szansę na praktycznie pewny awans do 1/8 finału Ligi Mistrzów.",
-      "Florian Wirtz skierował drużynę Andoniego Iraoli na właściwą drogę, zdobywając ósmą bramkę w ostatnich dziewięciu meczach w barwach klubu i reprezentacji.",
-      "Liverpoolowi znów zabrakło jednak skuteczności, a ich gra pogorszyła się po serii zmian od 65. minuty."
+      "Raphinha był kluczowym graczem Barcelony, która grała w osłabionym składzie przeciwko Manchesterowi City, a Porto zakończyło 57-letnie oczekiwanie na zwycięstwo na Anfield. To był trudny tydzień dla Premier League, bez zwycięstw i z trzema porażkami.",
+      "Dla Manchesteru City mecz z Barceloną na Camp Nou był mile widzianą odskocznią od innych problemów, choć drużyna Enzo Maresci nadal gra nieskładnie.",
+      "W składzie Barcelony brakowało Lamine’a Yamala i Pedriego, ale wciąż był Raphinha, który w 20 meczach zdobył swojego 26. gola w sezonie, przyczyniając się do zwycięstwa 2:1. „Raphinha to najbardziej wysportowany napastnik, a ogólnie rzecz biorąc – najbardziej wysportowany piłkarz na świecie” – powiedział jego kolega z drużyny, Dani Olmo.",
+      "Barcelona może być możliwym zjazdem z autostrady. „To byłoby świetnie” – powiedział Raphinha o Haalandzie, z którym łączyła go wzajemna sympatia. „Gra z takimi napastnikami jak on byłaby naprawdę świetna”. Seria meczów bez zwycięstwa Slavii Praga trwała 19 lat i 24 mecze – najdłużej w historii turnieju – a kiedy wreszcie przyszło zwycięstwo, było ono spektakularne.",
+      "Na zaśnieżonym boisku Bayern Monachium poniósł porażkę 5:3, co było jego pierwszą porażką u siebie w 40 meczach fazy grupowej lub ligowej Ligi Mistrzów."
      ]
     }
    ],
    "dlaczego_to_ważne": "",
    "liczby": [
+    "57",
+    "26",
+    "20",
     "19",
-    "25",
-    "16",
-    "65",
-    "22",
-    "60"
+    "24",
+    "40"
    ],
    "inne_spojrzenia": [],
    "pojęcia": [],
    "tło": null,
    "tagi": [
-    "Slavia Prague",
-    "Bayern Munich",
     "Champions League",
-    "Allianz Arena"
+    "Sport's Ask Me Anything"
    ],
    "emotki": [
     "⚽"
    ],
    "wszystkie_źródła": [
     {
-     "nazwa": "BBC Sport",
-     "tytuł": "Five-star Slavia Prague shock Bayern Munich in eight-goal thriller",
-     "url": "https://www.bbc.co.uk/sport/football/videos/cw772meljzyno?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "nazwa": "BBC Sport",
-     "tytuł": "How 'ruthless' Real Madrid were able to beat Arsenal",
-     "url": "https://www.bbc.co.uk/sport/football/videos/cm930x0q31wyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "nazwa": "BBC Sport",
-     "tytuł": "Real Madrid beat Arsenal in six-goal Champions League thriller",
-     "url": "https://www.bbc.co.uk/sport/football/videos/cmx2rvl9n63xo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "nazwa": "BBC Sport",
-     "tytuł": "'Arsenal absolutely stunned!' Real Madrid score twice inside four minutes",
-     "url": "https://www.bbc.co.uk/sport/football/videos/cx4gnvn9ddzro?at_medium=RSS&at_campaign=rss"
+     "nazwa": "BBC Football",
+     "tytuł": "Who is close to a yellow-card suspension in Champions League?",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c54g1vpypgw3o?at_medium=RSS&at_campaign=rss"
     },
     {
      "nazwa": "The Guardian Football",
-     "tytuł": "Sainz stuns Liverpool as Porto earn late Champions League win on night for Jota",
-     "url": "https://www.theguardian.com/football/2026/dec/09/liverpool-porto-champions-league-match-report"
+     "tytuł": "Champions League review: Mbappé magic, Turkish theatrics and Bayern’s catastrophe",
+     "url": "https://www.theguardian.com/football/2026/dec/10/champions-league-review-kylian-mbappe-real-madrid-bayern-munich-porto-liverpool"
     }
    ],
    "liczba_źródeł": 2,
    "czas_czytania_min": 1,
    "tryb": "extractive",
    "ranking": {
-    "wynik": 5.941,
+    "wynik": 5.386,
     "składowe": {
      "potwierdzenia": 1.9,
-     "ranga_źródła": 2.042,
-     "eksponowanie": 0.27,
-     "słowa_kluczowe": 0.7,
-     "świeżość": 0.529,
-     "treściwość": 0.5,
+     "ranga_źródła": 1.258,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 1.4,
+     "świeżość": 0.419,
+     "treściwość": 0.409,
      "język_działu": 0.0
     }
    },
-   "oryginalny_nagłówek": "Five-star Slavia Prague shock Bayern Munich in eight-goal thriller",
+   "oryginalny_nagłówek": "Who is close to a yellow-card suspension in Champions League?",
    "tłumaczenie": {
     "z": "en",
     "silnik": "MyMemory"
@@ -514,322 +509,300 @@
     "emoji": "🌐",
     "opis": "wielkie ligi, turnieje i rekordy poza Polską"
    },
-   "nagłówek": "Anglia, Hiszpania i Kaká – czego można się spodziewać po losowaniu Mistrzostw Świata Kobiet",
-   "lead": "Losowanie grup Mistrzostw Świata Kobiet 2027 w Brazylii, pełne przepychu i okazałości godnych FIFA, odbędzie się w piątek w Rio de Janeiro.",
+   "nagłówek": "Premier League: 10 rzeczy, na które warto zwrócić uwagę w ten weekend",
+   "lead": "Andoni Iraola szuka iskry Liverpoolu, Newcastle stoi na rozdrożu, a Sunderland chce się zemścić na Forest. W poprzednich latach Fulham mogło liczyć na Harry'ego Wilsona, że pokona Brentford. Ale Wilson odszedł zeszłego lata, a Álvaro Arbeloa w tym sezonie liczy na innych napastników.",
    "język_źródła": "en",
-   "opublikowano": "2026-12-09T10:24:41+00:00",
+   "opublikowano": "2026-12-11T00:01:41+00:00",
    "źródło": {
-    "nazwa": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss",
-    "domena": "bbc.co.uk"
+    "nazwa": "The Guardian Sport",
+    "url": "https://www.theguardian.com/football/2026/dec/11/premier-league-10-things-to-look-out-for-this-weekend",
+    "domena": "theguardian.com"
    },
-   "obraz": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d109/live/94eefd30-f3d5-11f1-a177-cdd300155b36.jpg",
+   "obraz": "https://i.guim.co.uk/img/media/0d2071fa217ec48f4bf81024f445720a38e78433/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=3875c4697387b420fcf13adbf56880db",
    "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "To proces w toku i mimo dobrej gry w wielu meczach Fulham nie wygrywa ani nie strzela wystarczająco dużo goli.",
+      "W zaledwie trzech z 14 meczów strzelili po dwie bramki i mają problemy z kontuzjami przed meczem z Brentfordem na własnym boisku.",
+      "Oscar Bobb musi przejść operację pachwiny, a Fulham, które ma tylko jeden punkt przewagi nad trzema ostatnimi zespołami w tabeli, doznało kolejnego ciosu, gdy w wyniku nieudolnego wślizgu Josh King doznał kontuzji podczas zeszłotygodniowego remisu z Evertonem.",
+      "Problemy z doborem składu narastają, a Arbeloa potrzebuje, by zawodnicy z drużyny wzięli się do roboty.",
+      "Kevin, który po prawie dwóch miesiącach przerwy po raz pierwszy wystąpił w meczu ligowym przeciwko Evertonowi, może odegrać ważną rolę na skrzydle.",
+      "Jacob Steinberg Fulham – Brentford, sobota, godz. 15:00 (wszystkie godziny podano w czasie GMT) Remis z Arsenalem, zwycięstwo w Brighton i wygrana z Manchesterem United sugerowały, że Newcastle poprawia swoją formę, ale bolesna porażka w derbach przerwała tę dobrą passę.",
+      "I chociaż zajmują 12. miejsce, nie mogą uważać się za zbyt dobrych, by uniknąć zaciętej walki o utrzymanie.",
+      "Daniel Harris Według oceny Andoniego Iraoli Liverpool zasłużył na zwycięstwo w trzech z czterech ostatnich meczów, z wyjątkiem porażki 0:3 z Chelsea.",
+      "W rzeczywistości jego drużyna nie przekonała do siebie w żadnym z tych meczów ani nie wykazała się wymaganym poziomem gry na żadnej połowie boiska od czasu zwycięstwa w Lidze Mistrzów z Club Brugge."
+     ]
+    },
     {
      "tytuł": "Szczegóły i liczby",
      "rodzaj": "punkty",
      "treść": [
-      "Osiągnięto zasadnicze porozumienie w sprawie puli nagród w wysokości ponad 56 mln GBP dla zawodniczek FIFA zobowiązuje się do reinwestowania zysków w piłkę nożną kobiet FIFA zobowiąże związki krajowe, których reprezentacje będą brały udział w mistrzostwach świata kobiet latem przyszłego roku, do przekazania swoim zawodniczkom co najmniej 30% przewidywanej puli nagród w turnieju, wynoszącej 220 mln USD (168,6 mln GBP).",
-      "Chociaż rozmowy z związkiem zawodników Fifpro trwają przed piątkowym losowaniem, wiadomo, że FIFA zasadniczo zgodziła się na utworzenie specjalnego funduszu dla zawodników o wartości co najmniej 73 mln USD (56 mln GBP).",
-      "Ponadto FIFA zobowiązała się do reinwestowania w piłkę nożną kobiet wszystkich zysków wygenerowanych z turnieju, który ma być pierwszym turniejem kobiecym przynoszącym zyski.",
-      "Kwota 220 mln USD zaproponowana przez FIFA w październiku może również zostać zwiększona, gdy ostateczna decyzja zostanie podjęta na posiedzeniu Rady FIFA w Dausze w przyszłą środę. Każdy zawodnik z drużyny zwycięskiej ma otrzymać co najmniej 500 000 USD (383 000 GBP).",
-      "Niektóre federacje oferują jednak znacznie wyższe premie za wyniki. Amerykańska Federacja Piłki Nożnej przeznacza zaledwie 20% wypłat FIFA na pokrycie kosztów operacyjnych, a pozostałe 80% przekazuje zawodnikom, dzieląc je równo między drużyny męskie i damskie.",
-      "W związku z tym reprezentacja USA na przyszłoroczne mistrzostwa świata otrzyma taką samą kwotę 6,4 mln USD (4,9 mln GBP) jak drużyna Mauricio Pochettina za awans do 1/8 finału latem ubiegłego roku, natomiast piłkarze skorzystają, jeśli drużyna Emmy Hayes odniesie sukces na turnieju w Brazylii."
+      "Nasz zespół Ask Me Anything wyjaśnia, jak śledzić mecze rozgrywane w środku tygodnia od 15. kolejki sezonu Premier League w BBC.",
+      "Richarlison, Emile Smith Rowe, Rayan Aït-Nouri, Federico Chiesa i Alejandro Garnacho muszą znaleźć nowe miejsce do gry. Richarlison spędził większość tego sezonu na ławce rezerwowych pierwszej drużyny Tottenhamu po letnim impasie związanym z potencjalnym transferem.",
+      "Jego jedyny występ miał miejsce w reprezentacji U-21 w EFL Trophy, w meczu, który Spurs przegrali z Cheltenham w rzutach karnych.",
+      "W 14 meczach ligowych strzelili zaledwie 16 goli; mniej bramek zdobyły tylko Nottingham Forest, Fulham i Sunderland.",
+      "Fulham pobiło swój rekord transferowy, podpisując w 2024 roku kontrakt ze Smithem Rowe'em za 34 miliony funtów.",
+      "Przeszedł przez akademię Arsenalu, zadebiutował w wieku 18 lat i szybko przejął koszulkę z numerem 10, którą zwolnił Mesut Özil.",
+      "Aït-Nouri został pozyskany z Wilków latem 2025 roku za 36 milionów funtów i rozegrał zaledwie 17 meczów ligowych w barwach City, z czego żadnego od czasu przybycia Enzo Mareski."
      ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Sunderland to miasto portowe w hrabstwie Tyne and Wear w północno-wschodniej Anglii. Jest to port położony u ujścia rzeki Wear do Morza Północnego, około 10 mil (16 km) na południowy wschód od Newcastle upon Tyne. Jest to najbardziej zaludniona miejscowość w aglomeracji Wearside i druga pod względem liczby mieszkańców po Newcastle. Jest to ośrodek administracyjny większego okręgu miejskiego Sunderland."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Sunderland",
+     "url": "https://en.wikipedia.org/wiki/Sunderland"
     }
    ],
    "dlaczego_to_ważne": "",
    "liczby": [
-    "56",
-    "30%",
-    "220",
-    "168.6",
-    "73",
-    "500,000"
+    "14",
+    "12",
+    "5.30",
+    "18",
+    "15",
+    "11"
    ],
    "inne_spojrzenia": [],
    "pojęcia": [],
-   "tło": null,
+   "tło": {
+    "hasło": "Sunderland",
+    "opis": "City in Tyne and Wear, England",
+    "tekst": "Sunderland is a port city in the county of Tyne and Wear in North East England. It is a port at the mouth of the River Wear on the North Sea, approximately 10 miles (16 km) south-east of Newcastle upon Tyne. It is the most populous settlement in the Wearside conurbation and the second-most populous settlement, after Newcastle. It is the administrative centre of the wider Metropolitan Borough of Sunderland.",
+    "url": "https://en.wikipedia.org/wiki/Sunderland",
+    "język": "en"
+   },
    "tagi": [
-    "Women's World Cup",
-    "Janeiro",
-    "Brazil",
-    "Friday"
+    "Sunderland",
+    "Liverpool",
+    "Crystal Palace",
+    "Premier League"
    ],
    "emotki": [
-    "⚽"
+    "⚽",
+    "🏛️"
    ],
    "wszystkie_źródła": [
     {
-     "nazwa": "BBC Sport",
-     "tytuł": "England, Spain and Kaka - what to expect from Women's World Cup draw",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss"
+     "nazwa": "The Guardian Sport",
+     "tytuł": "Premier League: 10 things to look out for this weekend",
+     "url": "https://www.theguardian.com/football/2026/dec/11/premier-league-10-things-to-look-out-for-this-weekend"
+    },
+    {
+     "nazwa": "BBC Football",
+     "tytuł": "How to follow the Premier League on the BBC this weekend",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cp30ggvqj0do?at_medium=RSS&at_campaign=rss"
     },
     {
      "nazwa": "The Guardian Football",
-     "tytuł": "Fifa will order countries to pass on at least 30% of Women’s World Cup prize fund to players",
-     "url": "https://www.theguardian.com/football/2026/dec/09/fifa-will-order-countries-to-pass-on-at-least-30-of-womens-world-cup-prize-fund-to-players"
-    }
-   ],
-   "liczba_źródeł": 2,
-   "czas_czytania_min": 1,
-   "tryb": "extractive",
-   "ranking": {
-    "wynik": 4.659,
-    "składowe": {
-     "potwierdzenia": 1.9,
-     "ranga_źródła": 1.458,
-     "eksponowanie": 0.0,
-     "słowa_kluczowe": 0.35,
-     "świeżość": 0.451,
-     "treściwość": 0.5,
-     "język_działu": 0.0
-    }
-   },
-   "oryginalny_nagłówek": "England, Spain and Kaka - what to expect from Women's World Cup draw",
-   "tłumaczenie": {
-    "z": "en",
-    "silnik": "MyMemory"
-   },
-   "miejsce": 2
-  },
-  {
-   "dział": {
-    "id": "technologia",
-    "nazwa": "Technologia i nauka",
-    "emoji": "🧪",
-    "opis": "AI, inżynieria, medycyna, biologia — co właśnie stało się możliwe"
-   },
-   "nagłówek": "Kataliza redoks ograniczona dyfuzją na kowalencyjnie ograniczonych powierzchniach styku białek",
-   "lead": "Nature, Opublikowano online: 9 grudnia 2026 r.; doi:10.1038/s41586-026-11414-6 Do skonstruowania dwóch dimerycznych białek miedziowych połączonych mostkami disiarczkowymi zastosowano strategię minimalnego projektowania, w której rozmieszczenie motywów bogatych w histydynę względem mostka disiarczkowego kontroluje geometrię koordynacyjną i naprężenie konformacyjne międzypowierzchniowych…",
-   "język_źródła": "en",
-   "opublikowano": "2026-12-09T00:00:00+00:00",
-   "źródło": {
-    "nazwa": "Nature",
-    "url": "https://www.nature.com/articles/s41586-026-11414-6",
-    "domena": "nature.com"
-   },
-   "obraz": null,
-   "sekcje": [
-    {
-     "tytuł": "Szczegóły i liczby",
-     "rodzaj": "punkty",
-     "treść": [
-      "Nature, opublikowano online: 9 grudnia 2026 r.; doi:10.1038/s41586-026-11441-3 Badanie kliniczne w ramach zwolnienia z obowiązku rejestracji urządzenia badawczego (IDE) regulowanego przez Amerykańską Agencję ds. Żywności i Leków (FDA) dotyczące transkontynentalnej chirurgii robotycznej potwierdza bezpieczeństwo i odtwarzalność operacji przeprowadzanych między USA a Angolą w ustalonych ramach monitorowania technicznego i zabezpieczeń klinicznych.",
-      "Nature, opublikowano online: 9 grudnia 2026 r.; doi:10.1038/d41586-026-03698-5 Zwłoki słonia sprzed 2,6 miliona lat, przy których znaleziono narzędzia kamienne, pokazują, w jaki sposób wczesni hominini wykorzystywali duże zwierzęta na terenach, które zamieszkiwali wspólnie z drapieżnikami i innymi konkurentami.",
-      "Nature, Opublikowano online: 9 grudnia 2026 r.; doi:10.1038/s41586-026-11296-8 Strategia selektywnego wzbogacania molekularnego pozycji jest stosowana do stabilizacji perowskitów o szerokiej przerwie wzbronionej w wysokowydajnych tandemowych modułach solarnych perowskit/krzem, wspierając zgodne z normami tandemowe ogniwa fotowoltaiczne zintegrowane z pojazdami jako pomocniczą drogę energetyczną dla globalnej zrównoważonej mobilności.",
-      "Nature, Opublikowano online: 9 grudnia 2026 r.; doi:10.1038/s41586-026-11387-6 Przedstawiono metodę pomiaru spójnego, zależnego od energii czasu ponownego zderzenia elektronów w przypadku wody, etanolu i roztworów wodnych w skali czasowej rzędu attosekund, co ustanawia spektroskopię wysokich harmonicznych jako metodę badania procesów elektronowych w cieczach i roztworach z rozdzielczością attosekundową.",
-      "Nature, Opublikowano online: 9 grudnia 2026 r.; doi:10.1038/s41586-026-11402-w Opisano zastosowanie samorzutnego montażu fluidycznego do wytwarzania mikroskopijnych diod elektroluminescencyjnych na macierzach receptorów opartych na stopionym lucie, co pozwoliło uzyskać rekordowo wysokie wydajności i zademonstrować masowo równoległy montaż mikroskopijnych chipletów w wcześniej niedostępnych skalach.",
-      "Nature, opublikowano online: 9 grudnia 2026 r.; doi:10.1038/s41586-026-11407-5 Częstość występowania SBS5, sygnatury substytucji pojedynczej zasady, wzrasta wraz ze wskaźnikami uszkodzenia DNA i zmienia się wraz ze wskaźnikami naprawy w całym genomie, co wskazuje, że jest to ślad błędów w syntezie DNA wywołanych różnymi rodzajami uszkodzeń DNA.",
-      "Nature, opublikowano online: 9 grudnia 2026 r.; doi:10.1038/s41586-026-11415-5 Sygnalizacja FGF1 i FGF2 odpowiada za odwracalne stany oligodendrocytów związane z chorobą, które powodują uszkodzenie osłonki mielinowej, sprzyjają patologii w modelach stwardnienia rozsianego i mogą stanowić mechanizm, na który można oddziaływać, aby ograniczyć lub odwrócić demielinizację."
-     ]
-    }
-   ],
-   "dlaczego_to_ważne": "",
-   "liczby": [
-    "09",
-    "10.1038",
-    "026",
-    "11414",
-    "11441",
-    "03698"
-   ],
-   "inne_spojrzenia": [],
-   "pojęcia": [],
-   "tło": null,
-   "tagi": [
-    "Nature Published",
-    "December"
-   ],
-   "emotki": [],
-   "wszystkie_źródła": [
-    {
-     "nazwa": "Nature",
-     "tytuł": "Diffusion-limited redox catalysis in covalently constrained protein interfaces",
-     "url": "https://www.nature.com/articles/s41586-026-11414-6"
-    },
-    {
-     "nazwa": "Nature",
-     "tytuł": "Bridging the surgical gap in an FDA IDE transcontinental telesurgery trial",
-     "url": "https://www.nature.com/articles/s41586-026-11441-3"
-    },
-    {
-     "nazwa": "Nature",
-     "tytuł": "Elephant carcass sheds light on early human tool-making and diet",
-     "url": "https://www.nature.com/articles/d41586-026-03698-5"
-    },
-    {
-     "nazwa": "Nature",
-     "tytuł": "Perovskite/silicon tandem solar modules for automotive photovoltaics",
-     "url": "https://www.nature.com/articles/s41586-026-11296-8"
-    },
-    {
-     "nazwa": "Nature",
-     "tytuł": "Attosecond interferometry of electron recollision in solutions",
-     "url": "https://www.nature.com/articles/s41586-026-11387-6"
-    },
-    {
-     "nazwa": "Nature",
-     "tytuł": "Microscopic light-emitting diode integration by fluidic self-assembly",
-     "url": "https://www.nature.com/articles/s41586-026-11402-w"
-    },
-    {
-     "nazwa": "Nature",
-     "tytuł": "Collateral mutagenesis funnels varied DNA damage types into signature SBS5",
-     "url": "https://www.nature.com/articles/s41586-026-11407-5"
-    },
-    {
-     "nazwa": "Nature",
-     "tytuł": "FGF induces reversible oligodendrocyte disease states and myelin damage",
-     "url": "https://www.nature.com/articles/s41586-026-11415-5"
-    },
-    {
-     "nazwa": "Nature",
-     "tytuł": "Origin of Earth’s volatiles from mercury isotopes in Ryugu and Bennu",
-     "url": "https://www.nature.com/articles/s41586-026-11444-0"
-    },
-    {
-     "nazwa": "Nature",
-     "tytuł": "Lineages leading to European dog breeds diverged by the high Middle Ages",
-     "url": "https://www.nature.com/articles/s41586-026-11383-w"
-    },
-    {
-     "nazwa": "Nature",
-     "tytuł": "The oldest known elephant butchery event",
-     "url": "https://www.nature.com/articles/s41586-026-11386-7"
-    },
-    {
-     "nazwa": "Nature",
-     "tytuł": "Age-dependent cGAS–STING activation impairs microglial amyloid clearance",
-     "url": "https://www.nature.com/articles/s41586-026-11362-1"
-    },
-    {
-     "nazwa": "Nature",
-     "tytuł": "AMOC weakening unlikely to cool large parts of Europe in a warming climate",
-     "url": "https://www.nature.com/articles/s41586-026-11361-2"
-    },
-    {
-     "nazwa": "Nature",
-     "tytuł": "Ordered Pyrin inflammasome assembly is licensed by regulated condensation",
-     "url": "https://www.nature.com/articles/s41586-026-11408-4"
-    },
-    {
-     "nazwa": "Nature",
-     "tytuł": "The contribution of animal pollinators to world crops",
-     "url": "https://www.nature.com/articles/s41586-026-11389-4"
-    },
-    {
-     "nazwa": "Nature",
-     "tytuł": "Trans -branching controls polyubiquitin chain signalling in DNA replication",
-     "url": "https://www.nature.com/articles/s41586-026-11384-9"
-    },
-    {
-     "nazwa": "Nature",
-     "tytuł": "Lipid kinase PI5P4Kγ suppresses dendritic cell-driven anti-tumour immunity",
-     "url": "https://www.nature.com/articles/s41586-026-11130-1"
-    },
-    {
-     "nazwa": "Nature",
-     "tytuł": "Electric and magnetic multipoles in g -wave altermagnet CrSb",
-     "url": "https://www.nature.com/articles/s41586-026-11344-3"
-    },
-    {
-     "nazwa": "Nature",
-     "tytuł": "Rapid global growth and intensification of dengue since 1990",
-     "url": "https://www.nature.com/articles/s41586-026-11419-1"
-    },
-    {
-     "nazwa": "Nature",
-     "tytuł": "Reaction-generated Zn 3 (OH) 3 –Cu interfaces for CO 2 hydrogenation to methanol",
-     "url": "https://www.nature.com/articles/s41586-026-11307-8"
-    },
-    {
-     "nazwa": "Nature",
-     "tytuł": "Multiscale wrinkling and folding dynamics in epithelial shells",
-     "url": "https://www.nature.com/articles/s41586-026-11377-8"
-    },
-    {
-     "nazwa": "Nature",
-     "tytuł": "Paralogue screens reveal RNF19A–RNF19B as redundant suppressors of tumour immunity",
-     "url": "https://www.nature.com/articles/s41586-026-11404-8"
-    },
-    {
-     "nazwa": "Nature",
-     "tytuł": "Superbubble breakout shapes the Milky Way and the Radcliffe Wave",
-     "url": "https://www.nature.com/articles/s41586-026-11364-z"
-    },
-    {
-     "nazwa": "Nature",
-     "tytuł": "Young donor extracellular vesicles enhance mRNA vaccination in aged mice",
-     "url": "https://www.nature.com/articles/s41586-026-11131-0"
-    },
-    {
-     "nazwa": "Nature",
-     "tytuł": "Ancient DNA traces the origins of European dog breeds",
-     "url": "https://www.nature.com/articles/d41586-026-03619-6"
-    },
-    {
-     "nazwa": "Nature",
-     "tytuł": "Gene therapy improves phenotypes in a SHANK3 marmoset model of autism",
-     "url": "https://www.nature.com/articles/s41586-026-11397-4"
-    },
-    {
-     "nazwa": "Nature",
-     "tytuł": "High-temperature superconductivity in Nd 0.85 Sr 0.15 NiO 2 membranes under pressure",
-     "url": "https://www.nature.com/articles/s41586-026-11385-8"
-    },
-    {
-     "nazwa": "Nature",
-     "tytuł": "The safety and scalability trade-off over 20 years of autonomous driving",
-     "url": "https://www.nature.com/articles/s41586-026-11374-x"
-    },
-    {
-     "nazwa": "Nature",
-     "tytuł": "Phosphatidylethanolamine lipids secreted by CD8 + T cells mediate cytotoxic immunity",
-     "url": "https://www.nature.com/articles/s41586-026-11400-y"
-    },
-    {
-     "nazwa": "Nature",
-     "tytuł": "AI’s water use is colossal — scientists are now revealing just how big",
-     "url": "https://www.nature.com/articles/d41586-026-04017-8"
-    },
-    {
-     "nazwa": "Nature",
-     "tytuł": "Polo-like kinase 3 restricts HIV-1 translation in resting CD4 + T cells",
-     "url": "https://www.nature.com/articles/s41586-026-11412-8"
-    },
-    {
-     "nazwa": "Nature",
-     "tytuł": "Why some scientists leave the lab for finance",
-     "url": "https://www.nature.com/articles/d41586-026-03460-x"
-    },
-    {
-     "nazwa": "Nature",
-     "tytuł": "The Patch Man",
-     "url": "https://www.nature.com/articles/d41586-026-03528-8"
-    },
-    {
-     "nazwa": "Ars Technica",
-     "tytuł": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
-     "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/"
+     "tytuł": "Five forgotten Premier League players who should make a move in January",
+     "url": "https://www.theguardian.com/football/who-scored-blog/2026/dec/10/forgotten-premier-league-players-move-january-transfer-window"
     }
    ],
    "liczba_źródeł": 2,
    "czas_czytania_min": 2,
    "tryb": "extractive",
    "ranking": {
-    "wynik": 10.946,
+    "wynik": 5.16,
     "składowe": {
      "potwierdzenia": 1.9,
-     "ranga_źródła": 7.728,
+     "ranga_źródła": 1.522,
      "eksponowanie": 0.0,
-     "słowa_kluczowe": 0.35,
-     "świeżość": 0.477,
-     "treściwość": 0.491,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.538,
+     "treściwość": 0.5,
      "język_działu": 0.0
     }
    },
-   "oryginalny_nagłówek": "Diffusion-limited redox catalysis in covalently constrained protein interfaces",
+   "oryginalny_nagłówek": "Premier League: 10 things to look out for this weekend",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "technologia",
+    "nazwa": "Technologia i nauka",
+    "emoji": "🧪",
+    "opis": "AI, inżynieria, medycyna, biologia — co właśnie stało się możliwe"
+   },
+   "nagłówek": "Jak rozpoznać fikcyjne towarzystwo naukowe – i zadbać o swoją reputację",
+   "lead": "We wrześniu w ramach dochodzenia przeprowadzonego przez czasopismo „Nature” zidentyfikowano dziesiątki powiązanych ze sobą „fikcyjnych” towarzystw, które wprowadziły w błąd naukowców i ponad 30 uniwersytetów. Wśród oszukanych znalazł się Uniwersytet Columbia w Nowym Jorku, który wydał entuzjastyczne komunikaty prasowe na temat członków kadry naukowej należących do takich towarzystw.",
+   "język_źródła": "en",
+   "opublikowano": "2026-12-10T00:00:00+00:00",
+   "źródło": {
+    "nazwa": "Nature",
+    "url": "https://www.nature.com/articles/d41586-026-03758-w",
+    "domena": "nature.com"
+   },
+   "obraz": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03758-w/d41586-026-03758-w_53993210.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Towarzystwa wykorzystywały reputację uznanych naukowców, mianując ich członkami, aby skłonić innych badaczy do wykupienia członkostwa i innych produktów. „Prestiż jest formą kapitału” – mówi Henry Dyson, który kieruje biurem ds. wyróżnień wydziałowych na Uniwersytecie Michigan w Ann Arbor i ujawnił jedną z fikcyjnych organizacji.",
+      "Magazyn „Nature” odkrył, że te towarzystwa umieszczały nazwiska naukowców na swoich listach bez ich wiedzy lub zgody, używały cyfrowo przerobionych zdjęć i rejestrowały wirtualne adresy skrzynek pocztowych, aby stworzyć pozory elitarnego statusu.",
+      "Niektóre z tych organizacji wykorzystały następnie ten prestiż, aby oferować członkostwo i wirtualne tytuły naukowe za opłatą.",
+      "Michael Chu – sekretarz jednej z tych organizacji, zwanej Europejską Akademią Inżynierii (EAE), który pełnił funkcje administracyjne w kilku stowarzyszonych towarzystwach – zaprzeczył, jakoby grupy te wprowadzały naukowców w błąd.",
+      "Rzecznik Uniwersytetu Columbia poinformował czasopismo „Nature”, że uczelnia usunęła komunikat prasowy z gratulacjami dla członka kadry naukowej z okazji przyjęcia go w szeregi EAE.",
+      "Sprawdzenie organizacji, która mianowała Państwa członkiem lub członkiem stowarzyszonym, jest niezwykle ważne – mówi Guillaume Cabanac, informatyk i specjalista ds. rzetelności badań naukowych z Uniwersytetu w Tuluzie we Francji.",
+      "I tutaj jest tak samo” – mówi Cabanac. „Z taką samą starannością należy analizować decyzję o wyrażeniu zgody wobec wydawcy lub towarzystwa naukowego”. W tym artykule detektywi zajmujący się kwestiami uczciwości i przedstawiciele władz uniwersyteckich opowiadają o tym, w jaki sposób naukowcy i instytucje mogą chronić się przed tym, co Moshe Vardi, informatyk z Uniwersytetu Rice w Houston w stanie Teksas, nazywa „deepfake’owym prestiżem”.",
+      "Ochrona siebie zaczyna się od sceptycznego podejścia do pochlebstw – mówi Cabanac.",
+      "Naukowcy są szkoleni, aby w swoich laboratoriach dokładnie analizować każdy dowód, ale czasami mogą popadać w samozadowolenie, gdy e-mail schlebia ich egom – mówi."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Nature, opublikowano online: 10 grudnia 2026 r.; doi:10.1038/d41586-026-04063-2 Na konferencji poświęconej sztucznej inteligencji NeurIPS naukowcy zmagają się z poczuciem, że tracą kontrolę nad najpotężniejszymi formami technologii, które pomogli stworzyć.",
+      "Nature, Opublikowano online: 11 grudnia 2026 r.; doi:10.1038/d41586-026-03691-y Zrozumienie, w jaki sposób mikroplastiki gromadzą się w organizmach dzikich zwierząt, ma kluczowe znaczenie dla oceny wpływu tych zanieczyszczeń na ekosystemy i globalne procesy środowiskowe.",
+      "Nature, opublikowano online: 11 grudnia 2026 r.; doi:10.1038/d41586-026-04061-4 Główny naukowiec Anthropic, Jared Kaplan, opowiada o skupieniu firmy na badaniach biomedycznych – i o tym, że firma nigdy nie planowała „rozwiązywać” problemów matematycznych.",
+      "Nature, opublikowano online: 10 grudnia 2026 r.; doi:10.1038/d41586-026-03850-1 Inflacja, opodatkowanie i korekty dokonywane przez Fundację Nobla oznaczają, że najbardziej prestiżowa nagroda w świecie nauki nie zawsze jest tak wartościowa, jak się wydaje.",
+      "Nature, Opublikowano online: 10 grudnia 2026 r.; doi:10.1038/d41586-026-04034-7 Współpraca interdyscyplinarna wzbogaca projekty w nieprzewidziany sposób: naukowcy, rządy i finansujący muszą ją wspierać.",
+      "Nature, opublikowano online: 10 grudnia 2026 r.; doi:10.1038/d41586-026-04030-x Bakterie rosnące w sposób ciągły w specjalistycznych naczyniach zaczęły niezwykle szybko replikować komórki.",
+      "Nature, opublikowano online: 10 grudnia 2026 r.; doi:10.1038/d41586-026-04042-7 Narzędzie to przewiduje aktywność enzymów zwanych „kinazami” i może stanowić element przyszłej wirtualnej komórki."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Pune, dawniej zapisywane w języku angielskim jako Poona, to miasto w stanie Maharasztra na Płaskowyżu Dekan w Indiach Zachodnich. Jest to siedziba administracyjna dystryktu Pune i okręgu Pune. Pod względem całkowitej powierzchni gruntów podlegających jej jurysdykcji Pune jest największym miastem w Maharasztrze – jego obszar geograficzny wynosi 516,18 km². Jednak pod względem liczby ludności zajmuje ono dopiero drugie miejsce, znacznie ustępując Bombajowi. Miasto Pune należy do regionu metropolitalnego Pune, który według spisu powszechnego w Indiach z 2011 roku liczy 7,2 miliona mieszkańców, co czyni go siódmym co do wielkości obszarem metropolitalnym w Indiach. Pune to jedno z największych centrów informatycznych w Indiach. Jest również jednym z najważniejszych ośrodków motoryzacyjnych i produkcyjnych w Indiach. Pune jest często nazywane „Oksfordem Wschodu” ze względu na swoje instytucje edukacyjne. Kilkakrotnie zostało uznane za „miasto najbardziej przyjazne do życia w Indiach”."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Pune",
+     "url": "https://en.wikipedia.org/wiki/Pune"
+    }
+   ],
+   "dlaczego_to_ważne": "Porównuje przyjęcie niezweryfikowanego stypendium do wymienienia w charakterze współautora artykułu bez sprawdzenia danych. „Bycie współautorem oznacza przyjęcie odpowiedzialności.",
+   "liczby": [
+    "30",
+    "23",
+    "34",
+    "10.1038",
+    "026",
+    "03758"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Pune",
+    "opis": "City in Maharashtra, India",
+    "tekst": "Pune, previously spelled in English as Poona, is a city in the state of Maharashtra in the Deccan Plateau in Western India. It is the administrative headquarters of the Pune district, and of Pune division. In terms of the total amount of land under its jurisdiction, Pune is the largest city in Maharashtra by area, with a geographical area of 516.18km2, though by population it comes in a distant second to Mumbai. The city of Pune is part of Pune Metropolitan Region, which according to the 2011 Census of India, has 7.2 million residents, making it the seventh-most populous metropolitan area in India. Pune is one of the largest IT hubs in India. It is also one of the most important automobile and manufacturing hubs of India. Pune is often referred to as the \"Oxford of the East\" because of its educational institutions. It has been ranked \"the most liveable city in India\" several times.",
+    "url": "https://en.wikipedia.org/wiki/Pune",
+    "język": "en"
+   },
+   "tagi": [
+    "University",
+    "Cabanac",
+    "Nature",
+    "Pune Hybrid"
+   ],
+   "emotki": [
+    "🔬"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Nature",
+     "tytuł": "How to spot a sham scientific society — and protect your reputation",
+     "url": "https://www.nature.com/articles/d41586-026-03758-w"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "AI researchers’ big fear: being responsible for a technology they do not control",
+     "url": "https://www.nature.com/articles/d41586-026-04063-2"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "Tracking microplastics in wild ecosystems",
+     "url": "https://www.nature.com/articles/d41586-026-03691-y"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "‘Almost all important scientific discoveries will involve AI’: Anthropic co-founder on what’s coming",
+     "url": "https://www.nature.com/articles/d41586-026-04061-4"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "What’s a Nobel prize really worth?",
+     "url": "https://www.nature.com/articles/d41586-026-03850-1"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "I work with an astronaut on Earth-bound research — perhaps you could, too",
+     "url": "https://www.nature.com/articles/d41586-026-04034-7"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "What the world’s fastest growing bacteria are teaching biologists about evolution",
+     "url": "https://www.nature.com/articles/d41586-026-04030-x"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "New AlphaFold model maps hidden chemical signals in cells",
+     "url": "https://www.nature.com/articles/d41586-026-04042-7"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "This ‘immortal’ jellyfish can escape death — now biologists know how",
+     "url": "https://www.nature.com/articles/d41586-026-04041-8"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "Know your Santa Claws from your ski jumps? Take Nature ’s festive science quiz",
+     "url": "https://www.nature.com/articles/d41586-026-03855-w"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "The maggot makes the Malbec",
+     "url": "https://www.nature.com/articles/d41586-026-03991-3"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "Brains co-opted by cancer can unleash damage across the body",
+     "url": "https://www.nature.com/articles/d41586-026-04009-8"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "How humpback whales beat the heat in tropical waters",
+     "url": "https://www.nature.com/articles/d41586-026-03995-z"
+    },
+    {
+     "nazwa": "Nature",
+     "tytuł": "The last famous astronaut",
+     "url": "https://www.nature.com/articles/d41586-026-03530-0"
+    },
+    {
+     "nazwa": "New Scientist",
+     "tytuł": "Humpback whales use their huge fins as radiators to avoid overheating",
+     "url": "https://www.newscientist.com/article/2603452-humpback-whales-use-their-huge-fins-as-radiators-to-avoid-overheating/"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 3,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 9.174,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 3.992,
+     "eksponowanie": 2.07,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.538,
+     "treściwość": 0.324,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "How to spot a sham scientific society — and protect your reputation",
    "tłumaczenie": {
     "z": "en",
     "silnik": "MyMemory"
@@ -843,99 +816,96 @@
     "emoji": "🧪",
     "opis": "AI, inżynieria, medycyna, biologia — co właśnie stało się możliwe"
    },
-   "nagłówek": "O co Polacy pytali Google w 2026 r.? Wysoko zamach stanu, ale hitem jedno nazwisko",
-   "lead": "Google podzielił się listą najczęściej wyszukiwanych haseł i fraz przez użytkowników wyszukiwarki Google w Polsce. W tym roku na podium (tym dosłownym, i tym Googlowskim) stanęła Maja Chwalińska, ale po piętach dreptała jej polityka międzynarodowa, paliwo, GTA i Chuck Norris.",
+   "nagłówek": "Ta umowa to przełom w informatyce kwantowej. Google błyszczy na podium",
+   "lead": "Massachusetts Institute of Technology kupuje dostęp do komputera kwantowego z umową opiewającą na lata. Maszynerię Google zainstaluje w Cambridge w stanie Massachusetts.",
    "język_źródła": "pl",
-   "opublikowano": "2026-12-09T08:00:00+00:00",
+   "opublikowano": "2026-12-10T14:30:21+00:00",
    "źródło": {
-    "nazwa": "Spider's Web",
-    "url": "https://spidersweb.pl/2026/12/google-rok-w-wyszukiwarce-2026.html",
-    "domena": "spidersweb.pl"
+    "nazwa": "Antyweb",
+    "url": "https://antyweb.pl/mit-google-komputer-kwantowy",
+    "domena": "antyweb.pl"
    },
-   "obraz": "https://cdn-sw.spidersweb.pl/2026/12/google-rok-w-wyszukiwarce-2026.webp",
+   "obraz": "https://static.antyweb.pl/img/w_full/wp-content/uploads/2026/12/google-kriostat.jpeg",
    "sekcje": [
     {
      "tytuł": "Co się stało",
      "rodzaj": "akapity",
      "treść": [
-      "W tegorocznym zestawieniu \"Rok w wyszukiwarce\" trendy były następujące: Zestawienie otwiera tenisistka Maja Chwalińska, a tuż za nią uplasowały się zapytania o paliwo i Iran.",
-      "W pierwszej dziesiątce znalazły się również GTA 6 , waloryzacja, polski tenisista Hubert Hurkacz, tragicznie zmarły poseł Łukasz Litewka, sędzia Trybunału Konstytucyjnego Bogdan Święczkowski, finansista i przestępca seksualny Jeffrey Epstein oraz zmarły aktor Chuck Norris.",
-      "Google przygotował również osobną kategorię poświęconą osobom, których nazwiska najczęściej zyskiwały na popularności w wyszukiwarce.",
-      "Na jej szczycie ponownie znalazła się Maja Chwalińska.",
-      "W pierwszej dziesiątce dominują sportowcy, osoby związane z życiem publicznym i rozrywką.",
-      "Maja Chwalińska to polska tenisistka, która znalazła się na pierwszym miejscu zarówno w kategorii ogólnej, kategorii ludzi, jak i kategorii sportowców.",
-      "Drugą pozycję zajął Hubert Hurkacz, jeden z najbardziej rozpoznawalnych polskich tenisistów.",
-      "Na trzecim miejscu uplasował się Łukasz Litewka, tragicznie zmarły w wypadku drogowym poseł i działacz społeczny.",
-      "Wysokie zainteresowanie wzbudził również Bogdan Święczkowski, prawnik i prezes Trybunału Konstytucyjnego."
-     ]
-    },
-    {
-     "tytuł": "Szczegóły i liczby",
-     "rodzaj": "punkty",
-     "treść": [
-      "Rok w wyszukiwarce Google 2026 to kolejna odsłona tradycyjnego już zestawienia, które mówi nam sporo o tym, pod jakimi znakami nieubłaganie upływają nam kolejne lata.",
-      "Na czele polskiego zestawienia Google - Rok w wyszukiwarce 2026 - w kategorii \"Hasła zyskujące na popularności\" znalazła się nasza genialna tenisistka: Maja Chwalińska.",
-      "Chuck Norris wieńczy pierwszą dziesiątkę zyskujących na popularności w Google i otwiera tę z memami: wszystko z powodu smutnej wiadomości, jaką była śmierć tej filmowo-serialowej i internetowej legendy: a to również odnotowano na liście osób, które pożegnaliśmy w 2026 roku."
+      "To tam, m.in. fizycy, sprawdzą swoje symulacje i przewidywania, a inżynierowie Google pomogą im odróżnić im rzeczy warte drążenia od... zwykłego błędu procesora.",
+      "A te się w przypadku komputerów kwantowych zdarzają... nagminnie.",
+      "Instalacja maszyny odbędzie się w miejscu nie byle jakim.",
+      "W latach 60., w budynku nr.",
+      "39, badacze pracowali nad systemem Multics, dzięki któremu kilka osób mogło równocześnie korzystać z jednego komputera.",
+      "Dziś prowadzone są tam prace nad powołaniem do życia laboratorium, w znów dojdzie do podobnej rzeczy: wiele zespołów podzieli się wyrafinowaną technologią prosto od Google.",
+      "I to tam właśnie Google Quantum AI zbuduje komputer, uruchomi go i będzie odpowiadając za jego obsługę, a MIT odda badaczom miejsce na wspaniałe eksperymenty.",
+      "W przypadku superkomputerów \"tradycyjnych\", czasami nie trzeba nawet udawać się na miejsce eksperymentów.",
+      "Ot, tworzysz program, uruchamiasz go choćby przez sieć i dostajesz wynik."
      ]
     },
     {
      "tytuł": "Tło",
      "rodzaj": "akapity",
      "treść": [
-      "Google LLC – amerykańskie przedsiębiorstwo informatyczne. Sztandarowym produktem spółki jest wyszukiwarka Google, a deklarowaną misją – „uporządkowanie światowych zasobów informacji tak, by stały się powszechnie dostępne i użyteczne dla każdego”."
+      "Google LLC is an American multinational technology corporation focused on information technology, online advertising, search engine technology, email, cloud computing, software, quantum computing, e-commerce, consumer electronics, and artificial intelligence (AI). It has been referred to as \"the most powerful company in the world\" by the BBC, and is one of the world's most valuable brands. Google's parent company, Alphabet Inc., has been described as a Big Tech company."
      ],
-     "język": "pl",
+     "język": "en",
      "przypis": "Wikipedia: Google",
-     "url": "https://pl.wikipedia.org/wiki/Google"
+     "url": "https://en.wikipedia.org/wiki/Google"
     }
    ],
    "dlaczego_to_ważne": "",
    "liczby": [
-    "67",
-    "1670"
+    "60",
+    "39",
+    "105",
+    "101",
+    "8 proc.",
+    "40"
    ],
    "inne_spojrzenia": [],
    "pojęcia": [],
    "tło": {
     "hasło": "Google",
-    "opis": "amerykańskie przedsiębiorstwo",
-    "tekst": "Google LLC – amerykańskie przedsiębiorstwo informatyczne. Sztandarowym produktem spółki jest wyszukiwarka Google, a deklarowaną misją – „uporządkowanie światowych zasobów informacji tak, by stały się powszechnie dostępne i użyteczne dla każdego”.",
-    "url": "https://pl.wikipedia.org/wiki/Google",
-    "język": "pl"
+    "opis": "American multinational technology company",
+    "tekst": "Google LLC is an American multinational technology corporation focused on information technology, online advertising, search engine technology, email, cloud computing, software, quantum computing, e-commerce, consumer electronics, and artificial intelligence (AI). It has been referred to as \"the most powerful company in the world\" by the BBC, and is one of the world's most valuable brands. Google's parent company, Alphabet Inc., has been described as a Big Tech company.",
+    "url": "https://en.wikipedia.org/wiki/Google",
+    "język": "en"
    },
    "tagi": [
     "Google",
-    "Chwalińska",
-    "Trybunału Konstytucyjnego",
-    "Bogdan Święczkowski"
+    "Massachusetts",
+    "Willow",
+    "Massachusetts Institute"
    ],
    "emotki": [
-    "🎾"
+    "💻",
+    "⚛️",
+    "🔬"
    ],
    "wszystkie_źródła": [
     {
-     "nazwa": "Spider's Web",
-     "tytuł": "O co Polacy pytali Google w 2026 r.? Wysoko zamach stanu, ale hitem jedno nazwisko",
-     "url": "https://spidersweb.pl/2026/12/google-rok-w-wyszukiwarce-2026.html"
+     "nazwa": "Antyweb",
+     "tytuł": "Ta umowa to przełom w informatyce kwantowej. Google błyszczy na podium",
+     "url": "https://antyweb.pl/mit-google-komputer-kwantowy"
     },
     {
-     "nazwa": "Antyweb",
-     "tytuł": "Tego szukaliśmy w Google w 2026 roku. Niektórych pytań się nie spodziewaliście",
-     "url": "https://antyweb.pl/rok-w-wyszukiwarce-2026"
+     "nazwa": "Phys.org Technology",
+     "tytuł": "Deep-ultraviolet LED boosts efficiency with a top-emitting design",
+     "url": "https://techxplore.com/news/2026-12-deep-ultraviolet-boosts-efficiency-emitting.html"
     }
    ],
    "liczba_źródeł": 2,
    "czas_czytania_min": 1,
    "tryb": "extractive",
    "ranking": {
-    "wynik": 4.29,
+    "wynik": 5.323,
     "składowe": {
      "potwierdzenia": 1.9,
-     "ranga_źródła": 1.135,
+     "ranga_źródła": 1.235,
      "eksponowanie": 0.0,
-     "słowa_kluczowe": 0.0,
-     "świeżość": 0.338,
-     "treściwość": 0.417,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.488,
+     "treściwość": 0.5,
      "język_działu": 0.5
     }
    },
@@ -948,91 +918,89 @@
     "emoji": "⚛️",
     "opis": "cząstki, materia, energia, kwanty — świat na najgłębszym poziomie"
    },
-   "nagłówek": "Najbardziej upiorne cząstki we Wszechświecie ujawniają ukrytą granicę fizyki kwantowej",
-   "lead": "Co sekundę przez nasze ciała przechodzą biliony niemal niewidocznych cząstek zwanych neutrinami. Podróżują po całym wszechświecie, przechodząc przez całe planety i gwiazdy, napotykając przy tym niezwykle niewielki opór.",
+   "nagłówek": "Jednofotonowe źródła promieniowania bliskiej podczerwieni utworzone w wstępnie wybranych miejscach stanowią nowy krok w kierunku komunikacji kwantowej",
+   "lead": "Autor: Simonas Bendžius, Centrum Nauk Fizycznych i Technologii Ultrakrótkie impulsy laserowe, po których nastąpiło wygrzewanie w tlenie, doprowadziły do powstania emiterów bliskiej podczerwieni w wstępnie wybranych miejscach w heksagonalnym azotku boru. Pomiary korelacji fotonów potwierdziły emisję pojedynczych fotonów na długościach fal do 1 µm.",
    "język_źródła": "en",
-   "opublikowano": "2026-12-09T02:50:20+00:00",
+   "opublikowano": "2026-12-09T21:30:02+00:00",
    "źródło": {
-    "nazwa": "ScienceDaily Physics",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm",
-    "domena": "sciencedaily.com"
+    "nazwa": "Phys.org Quantum",
+    "url": "https://phys.org/news/2026-12-nir-photon-sources-preselected-quantum.html",
+    "domena": "phys.org"
    },
-   "obraz": "https://www.sciencedaily.com/images/1920/quantum-physics-astrophysics-energy.webp",
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-step-towards-quant.jpg",
    "sekcje": [
     {
      "tytuł": "Co się stało",
      "rodzaj": "akapity",
      "treść": [
-      "Często określane jako „upiorne”, te cząstki elementarne mają niezwykle małe masy i rzadko wchodzą w interakcje ze zwykłą materią.",
-      "Odkąd w 1956 roku odkryto neutrina, ich niezwykłe zachowanie wielokrotnie zaskakiwało fizyków.",
-      "Występują w kilku odmianach, zwanych „smakami”, i mogą zmieniać się z jednej w drugą w trakcie przemieszczania się.",
-      "Mogą być nawet swoimi własnymi antycząstkami, posiadającymi osobliwą kwantową dwoistość.",
-      "W ubiegłym roku naukowcy zaproponowali niezwykły sposób na wykorzystanie tych nieuchwytnych cząstek poprzez stworzenie lasera neutrinowego.",
-      "W takich ekstremalnych temperaturach atomy tworzyłyby kondensat Bosego-Einsteina, stan materii, w którym zachowują się zbiorowo jako jeden układ kwantowy.",
-      "Ponieważ neutrina są naturalnie uwalniane podczas niektórych procesów rozpadu promieniotwórczego, wynikowe wzmocnienie mogłoby teoretycznie wygenerować skoncentrowaną wiązkę tych upiornych cząstek.",
-      "Fizycy z MIT wskazują dwie fundamentalne przeszkody Fizycy z MIT ustalili, że proponowany laser neutrinowy nie może działać.",
-      "Profesor fizyki na MIT, stypendysta Fundacji MacArthura, oraz doktorzy habilitowani Hanzhen Lin i Yu-Kun Lu opisują dwie niezależne bariery fizyczne, które podważają tę koncepcję."
+      "Kontrolowane umieszczanie eliminuje kluczową przeszkodę w integracji tych źródeł z obwodami fotonicznymi.",
+      "To podsumowanie zostało wygenerowane automatycznie przy użyciu sztucznej inteligencji.",
+      "Pełne zastrzeżenie Technologie komunikacji kwantowej wymagają źródeł światła zdolnych do emitowania pojedynczych cząstek światła, zwanych fotonami, dokładnie tam, gdzie są one potrzebne.",
+      "Konwencjonalne źródła światła, takie jak żarówki, diody LED i lasery, emitują jednocześnie ogromną liczbę fotonów, co sprawia, że konieczne jest opracowanie technologii umożliwiających sterowanie światłem z o wiele większą precyzją.",
+      "Naukowcy z Grupy Optoelektroniki Kwantowej w Centrum Nauk Fizycznych i Technologii (FTMC, Litwa), pod kierunkiem dr.",
+      "Ich przełomowe odkrycie otwiera drogę nowym technologiom kwantowym.",
+      "Wyniki zostały opublikowane w czasopiśmie „2D Materials”. hBN to materiał dwuwymiarowy, w którym pewne defekty atomowe lub niedoskonałości w skali atomowej w siatce krystalicznej mogą emitować pojedyncze fotony nawet w temperaturze pokojowej.",
+      "Eliminuje to potrzebę stosowania skomplikowanych systemów chłodzenia, które są zazwyczaj wymagane w przypadku wielu kwantowych źródeł światła.",
+      "Takie emitery są kluczowym elementem technologii komunikacji kwantowej, w tym kwantowej dystrybucji kluczy (QKD)."
      ]
     },
     {
      "tytuł": "Tło",
      "rodzaj": "akapity",
      "treść": [
-      "Wolfgang Ketterle – niemiecki fizyk, profesor na Massachusetts Institute of Technology (MIT). W roku 2001 został wyróżniony Nagrodą Nobla w dziedzinie fizyki."
+      "Paulauskas to męska forma litewskiego nazwiska. Nazwisko pochodzenia słowiańskiego; polski odpowiednik: Pawłowski, rosyjski i ukraiński: Pawłowskij. Jego formy żeńskie to: Paulauskienė i Paulauskaitė."
      ],
-     "język": "pl",
-     "przypis": "Wikipedia: Wolfgang Ketterle",
-     "url": "https://pl.wikipedia.org/wiki/Wolfgang_Ketterle"
+     "język": "en",
+     "przypis": "Wikipedia: Paulauskas",
+     "url": "https://en.wikipedia.org/wiki/Paulauskas"
     }
    ],
-   "dlaczego_to_ważne": "",
+   "dlaczego_to_ważne": "Tadas Paulauskas po raz pierwszy wykazali, że źródła pojedynczych fotonów w bliskiej podczerwieni (NIR) można tworzyć w określonych miejscach w heksagonalnym azotku boru (hBN), materiale krystalicznym.",
    "liczby": [
-    "86",
-    "10"
+    "10.1088",
+    "1583"
    ],
    "inne_spojrzenia": [],
    "pojęcia": [],
    "tło": {
-    "hasło": "Wolfgang Ketterle",
-    "opis": "",
-    "tekst": "Wolfgang Ketterle – niemiecki fizyk, profesor na Massachusetts Institute of Technology (MIT). W roku 2001 został wyróżniony Nagrodą Nobla w dziedzinie fizyki.",
-    "url": "https://pl.wikipedia.org/wiki/Wolfgang_Ketterle",
-    "język": "pl"
+    "hasło": "Paulauskas",
+    "opis": "Surname list",
+    "tekst": "Paulauskas is the masculine form of a Lithuanian family name. Of Slavic origin; Polish counterpart: Pawlowski, Russian and Ukrainian: Pavlovsky. Its feminine forms are: Paulauskienė and Paulauskaitė.",
+    "url": "https://en.wikipedia.org/wiki/Paulauskas",
+    "język": "en"
    },
    "tagi": [
-    "Ketterle",
-    "Bose-Einstein",
-    "University",
-    "Formaggio"
+    "Paulauskas",
+    "Physical Sciences",
+    "Technology",
+    "Materials"
    ],
    "emotki": [
-    "⚛️",
-    "🪐",
-    "🔬"
+    "⚛️"
    ],
    "wszystkie_źródła": [
     {
-     "nazwa": "ScienceDaily Physics",
-     "tytuł": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm"
+     "nazwa": "Phys.org Quantum",
+     "tytuł": "NIR single-photon sources created at preselected locations mark a new step toward quantum communication",
+     "url": "https://phys.org/news/2026-12-nir-photon-sources-preselected-quantum.html"
     }
    ],
    "liczba_źródeł": 1,
    "czas_czytania_min": 1,
    "tryb": "extractive",
    "ranking": {
-    "wynik": 4.033,
+    "wynik": 3.182,
     "składowe": {
      "potwierdzenia": 0.0,
-     "ranga_źródła": 1.05,
-     "eksponowanie": 0.81,
-     "słowa_kluczowe": 1.4,
-     "świeżość": 0.273,
-     "treściwość": 0.5,
+     "ranga_źródła": 1.2,
+     "eksponowanie": 0.27,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.206,
+     "treściwość": 0.456,
      "język_działu": 0.0
     }
    },
-   "oryginalny_nagłówek": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
+   "oryginalny_nagłówek": "NIR single-photon sources created at preselected locations mark a new step toward quantum communication",
    "tłumaczenie": {
     "z": "en",
     "silnik": "MyMemory"
@@ -1046,73 +1014,74 @@
     "emoji": "⚛️",
     "opis": "cząstki, materia, energia, kwanty — świat na najgłębszym poziomie"
    },
-   "nagłówek": "Maleńki chip tworzy nowe kolory światła i rozwiązuje od dawna nierozwikłany problem fizyki",
-   "lead": "W ciągu ostatnich kilku dekad naukowcy dokonali znaczących postępów w wykorzystywaniu światła w szerokim zakresie zastosowań naukowych i przemysłowych. Od opracowywania niezwykle precyzyjnych zegarów po przetwarzanie petabajtów informacji przepływających przez centra danych – rośnie zapotrzebowanie na gotowe do użycia technologie, które…",
+   "nagłówek": "Po raz pierwszy wygenerowano splątanie kwantowe między swobodnymi elektronami a fotonami",
+   "lead": "W mikroskopie elektronowym swobodny elektron w superpozycji dwóch ścieżek wyemitował foton, którego polaryzacja zależała od ścieżki elektronu. Tomografia stanu kwantowego potwierdziła splątanie między torami elektronu a polaryzacją fotonu.",
    "język_źródła": "en",
-   "opublikowano": "2026-12-09T12:04:16+00:00",
+   "opublikowano": "2026-12-09T18:40:09+00:00",
    "źródło": {
-    "nazwa": "ScienceDaily Physics",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261208005203.htm",
-    "domena": "sciencedaily.com"
+    "nazwa": "Phys.org Quantum",
+    "url": "https://phys.org/news/2026-12-quantum-entanglement-free-electrons-photons.html",
+    "domena": "phys.org"
    },
-   "obraz": "https://www.sciencedaily.com/images/1920/new-chip-unlocks-color-conversion.webp",
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/illustration-of-the-ex-1.jpg",
    "sekcje": [
     {
      "tytuł": "Co się stało",
      "rodzaj": "akapity",
      "treść": [
-      "Jednak opracowanie kompaktowych źródeł światła, które można bezpośrednio montować na chipach, pozostaje poważnym wyzwaniem inżynieryjnym.",
-      "Takie urządzenia byłyby znacznie łatwiejsze do zintegrowania z istniejącym sprzętem.",
-      "Szczególnie interesujące są układy scalone zdolne do przekształcania pojedynczego koloru światła laserowego w wiele dodatkowych kolorów – jest to cecha niezbędna w przypadku niektórych typów komputerów kwantowych oraz niezwykle precyzyjnych pomiarów czasu i częstotliwości.",
-      "Naukowcy ze Wspólnego Instytutu Kwantowego (JQI) opracowali i przetestowali teraz układy scalone, które w sposób niezawodny przekształcają jeden kolor światła w trzy dodatkowe kolory.",
-      "W przeciwieństwie do poprzednich konstrukcji, nowe układy nie wymagają ani aktywnych regulacji, ani żmudnej optymalizacji, aby działać prawidłowo.",
-      "Technologia ta należy do klasy urządzeń znanych jako urządzenia fotoniczne, które manipulują pojedynczymi fotonami, kwantowymi cząstkami światła.",
-      "Podobnie jak urządzenia elektroniczne kontrolują ruch elektronów, urządzenia fotoniczne mogą kierować, dzielić, wzmacniać i łączać strumienie fotonów, aby wytwarzać interferencje.",
-      "„Jedną z głównych przeszkód w wykorzystaniu fotoniki zintegrowanej jako źródła światła na chipie jest brak uniwersalności i odtwarzalności” – mówi członek JQI Mohammad Hafezi, który jest również profesorem elektrotechniki i inżynierii komputerowej na katedrze Minta Martin oraz profesorem fizyki na Uniwersytecie Maryland.",
-      "„Nasz zespół zrobił znaczący krok w kierunku przezwyciężenia tych ograniczeń”. W przeciwieństwie do konwencjonalnego pryzmatu nowe chipy nie rozkładają światła po prostu na kolory, które już w nim występują."
+      "To podsumowanie zostało wygenerowane automatycznie przy użyciu sztucznej inteligencji.",
+      "Pełne zastrzeżenie Fotony to elementarne cząstki światła, niezależnie od tego, czy pochodzi ono ze Słońca, lampy czy ekranu.",
+      "Umożliwiają one tworzenie wiązań chemicznych, przewodzą prąd elektryczny i mogą generować światło poprzez emisję fotonów.",
+      "Sposób, w jaki te dwie wszechobecne cząstki wchodzą ze sobą w interakcje, zajmuje fizyków kwantowych od jej początków.",
+      "Od dawna wiadomo, że elektrony związane w atomach lub ciałach stałych mogą być splątane z fotonami.",
+      "W przypadku elektronów swobodnych, takich jak te przelatujące przez próżnię w mikroskopie elektronowym, dowodu tego do tej pory brakowało.",
+      "Tego przełomowego etapu dokonał właśnie czteroosobowy zespół z Instytutu Nauk Interdyscyplinarnych im. Maksymiliana Plancka i Uniwersytetu w Getyndze, kierowany przez dyrektora Instytutu, prof. Clausa Ropersa.",
+      "Korzystając z mikroskopu elektronowego, fizycy wygenerowali splątane pary, z których każda składała się z jednego elektronu i jednego fotonu, a następnie odtworzyli ich wspólny stan kwantowy.",
+      "Porównanie pokazuje, co sprawia, że splątanie jest tak wyjątkowe: jeśli zapakujesz parę rękawiczek do dwóch pudełek i otworzysz jedno z nich, od razu wiesz, która rękawiczka znajduje się w drugim."
      ]
     }
    ],
    "dlaczego_to_ważne": "",
    "liczby": [
-    "190"
+    "10.1038",
+    "026",
+    "03508"
    ],
    "inne_spojrzenia": [],
    "pojęcia": [],
    "tło": null,
    "tagi": [
-    "University",
-    "Joint Quantum Institute",
-    "Maryland",
-    "THz"
+    "Nature Physics",
+    "Göttingen",
+    "Multidisciplinary Sciences",
+    "Max Planck Institute"
    ],
    "emotki": [
-    "💻",
     "⚛️"
    ],
    "wszystkie_źródła": [
     {
-     "nazwa": "ScienceDaily Physics",
-     "tytuł": "A tiny chip creates new colors of light and cracks a longstanding physics problem",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261208005203.htm"
+     "nazwa": "Phys.org Quantum",
+     "tytuł": "Quantum entanglement between free electrons and photons generated for the first time",
+     "url": "https://phys.org/news/2026-12-quantum-entanglement-free-electrons-photons.html"
     }
    ],
    "liczba_źródeł": 1,
    "czas_czytania_min": 1,
    "tryb": "extractive",
    "ranking": {
-    "wynik": 3.538,
+    "wynik": 3.101,
     "składowe": {
      "potwierdzenia": 0.0,
-     "ranga_źródła": 1.05,
-     "eksponowanie": 0.9,
-     "słowa_kluczowe": 0.7,
-     "świeżość": 0.388,
+     "ranga_źródła": 1.2,
+     "eksponowanie": 0.18,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.171,
      "treściwość": 0.5,
      "język_działu": 0.0
     }
    },
-   "oryginalny_nagłówek": "A tiny chip creates new colors of light and cracks a longstanding physics problem",
+   "oryginalny_nagłówek": "Quantum entanglement between free electrons and photons generated for the first time",
    "tłumaczenie": {
     "z": "en",
     "silnik": "MyMemory"
@@ -1126,119 +1095,92 @@
     "emoji": "🔭",
     "opis": "kosmos, misje, teleskopy i to, co widać nad głową"
    },
-   "nagłówek": "Obserwatorium rentgenowskie Chandra NASA potwierdza istnienie rekordowej pary czarnych dziur",
-   "lead": "Według nowych badań opublikowanych w środę, astronomowie, korzystając z Obserwatorium Rentgenowskiego Chandra należącego do NASA, znaleźli bezpośrednie dowody na istnienie pary supermasywnych czarnych dziur we wczesnym Wszechświecie, które krążą wokół siebie w najmniejszej odległości. Wydaje się, że te kosmiczne giganty dzieli zaledwie 570 lat świetlnych, co jest najmniejszą odległością spośród wszystkich potwierdzonych czarnych…",
-   "język_źródła": "en",
-   "opublikowano": "2026-12-09T19:46:11+00:00",
+   "nagłówek": "Mamy nowe zdjęcia z teleskopu Nancy Grace Roman",
+   "lead": "Opublikowano siedem fotografii z teleskopu Nancy Grace Roman. Zdjęcia zostały zaprezentowane w poniedziałek 7 grudnia 2026 roku podczas dorocznego spotkania Amerykańskiej Unii Geofizycznej w San Francisco.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-10T16:35:23+00:00",
    "źródło": {
-    "nazwa": "NASA",
-    "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
-    "domena": "science.nasa.gov"
+    "nazwa": "Urania",
+    "url": "https://www.urania.edu.pl/wiadomosci/mamy-nowe-zdjecia-z-teleskopu-nancy-grace-roman",
+    "domena": "urania.edu.pl"
    },
-   "obraz": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/chandra/2026/doubleagn_illus_labeled.jpg?w=1024&h=682&fit=clip",
+   "obraz": null,
    "sekcje": [
     {
      "tytuł": "Co się stało",
      "rodzaj": "akapity",
      "treść": [
-      "Układ zawierający te blisko położone czarne dziury nosi nazwę MG B2016+112.",
-      "Wyniki te zostały opublikowane w dwóch powiązanych artykułach w czasopismach The Astrophysical Journal i The Astrophysical Journal Letters: jeden z nich dotyczy danych z Chandry, a drugi – danych zebranych przez instrument MUSE (Multi Unit Spectroscopic Explorer) Bardzo Dużego Teleskopu. „Odkrycie tych bardzo bliskich supermasywnych czarnych dziur we wczesnym Wszechświecie ma kluczowe znaczenie” – powiedział Dan Schwartz z Centrum Astrofizyki | Harvard & Smithsonian (CfA), który kierował pracami nad artykułem dotyczącym obserwacji z teleskopu Chandra. „Dostarcza nam wskazówek na temat jak szybko rosły te czarne dziury i galaktyki, w których się znajdują, oraz jak wzajemnie na siebie oddziaływały”. Nawet przy użyciu najpotężniejszych teleskopów nie da się rozdzielić tak bliskich par supermasywnych czarnych dziur znajdujących się w tak ogromnej odległości.",
-      "Badania były możliwe tylko dzięki zastosowaniu „soczewkowania grawitacyjnego” i obserwacji emisji promieniowania rentgenowskiego przez naturalną lupę.",
-      "Dzieje się tak, gdy duża masa znajdująca się pomiędzy rozszczepia światło z odległego źródła i tworzy wiele jaśniejszych i powiększonych obrazów.",
-      "Wcześniej astronomowie znaleźli dowody na istnienie co najmniej jednej supermasywnej czarnej dziury w MG B2016+112.",
-      "Następnie w 2021 roku zespół Schwartza wykorzystał dane z Chandry, aby przedstawić dowody na istnienie w MG B2016+112 dwóch obiektów emitujących promieniowanie rentgenowskie.",
-      "Można było jednak przypuszczać, że drugi obiekt był powiększonym dżetem z znanej supermasywnej czarnej dziury.",
-      "Znacznie dokładniejsze dane z obserwatorium Chandra uzyskane przez Schwartza i jego współpracowników wskazują obecnie, że emisję promieniowania rentgenowskiego z drugiego obiektu można wyjaśnić jedynie obecnością drugiej supermasywnej czarnej dziury, która jest silnie przesłonięta przez gaz.",
-      "Każda z ich supermasywnych czarnych dziur ma tendencję do opadania w kierunku centrum połączonej galaktyki”. „Uważamy, że grawitacja pochodząca od otaczających gwiazd i gazu przyciągnęła czarne dziury, więc zostały one zmuszone do zbliżenia się do siebie” – powiedziała współautorka Anna Barnacka, również z CfA. „Nie wiemy, czy to będzie trwało nadal, ale nasz wynik pokazuje, że efekt ten spowodował zbliżenie się czarnych dziur do siebie na odległość mniejszą niż kiedykolwiek wcześniej obserwowano w takiej odległości”. Mimo że te czarne dziury znajdują się wyjątkowo blisko siebie, w skali kosmicznej nie są jeszcze ze sobą związane grawitacją."
-     ]
-    },
-    {
-     "tytuł": "Szczegóły i liczby",
-     "rodzaj": "punkty",
-     "treść": [
-      "Interferometria radiowa aktywnej galaktyki 3C 111 wykryła szybszą grudkę plazmy wyprzedzającą wolniejszą w dżecie jej czarnej dziury.",
-      "Obszar interakcji rozjaśnił się i przez krótki czas wykazywał zwiększoną frakcyjną polaryzację liniową, co jest zgodne z wewnętrznym wstrząsem powodującym kompresję i uporządkowanie pola magnetycznego.",
-      "Kolizje tego rodzaju były od dawna przewidywane teoretycznie, ale ich obserwacja w pobliżu czarnych dziur była trudna ze względu na ograniczenia rozdzielczości obrazu i częstotliwości obserwacji.",
-      "Odkrycia, o których poinformowano w czasopiśmie The Astrophysical Journal, dostarczają obserwacyjnych dowodów na takie zderzenia i ważnej wskazówki co do tego, w jaki sposób aktywne galaktyki wytwarzają silne promieniowanie elektromagnetyczne.",
-      "Jedno z prawdopodobnych wyjaśnień dotyczy zderzeń w dżecie: szybsza grudka wyrzucona później dogania wolniejszą grudkę wyrzuconą wcześniej.",
-      "Według opublikowanych niedawno badań, astronomowie znaleźli bezpośrednie dowody na istnienie najbliższej potwierdzonej pary supermasywnych czarnych dziur we wczesnym Wszechświecie, korzystając z Obserwatorium Rentgenowskiego Chandra NASA.",
-      "Wydaje się, że te kosmiczne giganty dzieli zaledwie 570 lat świetlnych – to najmniejsza odległość między potwierdzonymi parami czarnych dziur na takiej odległości, która odpowiada czasowi, gdy Wszechświat miał około 2 miliardów lat."
+      "Specjaliści zaznaczają, że to dopiero początek i niewielki jeszcze zakres oczekiwanych możliwości naukowych tego instrumentu.",
+      "Już niebawem teleskop będzie intensywnie wykorzystywany w badaniach naukowych."
      ]
     },
     {
      "tytuł": "Tło",
      "rodzaj": "akapity",
      "treść": [
-      "Supermasywna czarna dziura to największy typ czarnej dziury, której masa wynosi rzędu setek tysięcy lub od milionów do miliardów mas Słońca (M☉). Czarne dziury to klasa obiektów astronomicznych, które uległy zapadnięciu grawitacyjnemu, pozostawiając po sobie kuliste obszary przestrzeni, z których nic – nawet światło – nie może się wydostać. Dowody obserwacyjne wskazują, że prawie każda duża galaktyka ma w swoim centrum supermasywną czarną dziurę. Na przykład w centrum galaktyki Droga Mleczna znajduje się supermasywna czarna dziura, odpowiadająca źródłu radiowemu Strzelec A*. Akrecja gazu międzygwiazdowego na supermasywne czarne dziury to proces odpowiedzialny za zasilanie aktywnych jąder galaktycznych (AGN) i kwazarów."
+      "Kosmiczny Teleskop Nancy Grace Roman – teleskop kosmiczny agencji kosmicznej NASA, który został wystrzelony 30 sierpnia 2026. Został nazwany na cześć amerykańskiej astronomki Nancy Grace Roman. Teleskop ma zwierciadło takiej samej średnicy, jak Kosmiczny Teleskop Hubble’a i kamerę o stukrotnie większym polu widzenia. Jego główne cele badawcze to zrozumienie ciemnej energii i badanie planet pozasłonecznych."
      ],
-     "język": "en",
-     "przypis": "Wikipedia: Supermassive black hole",
-     "url": "https://en.wikipedia.org/wiki/Supermassive_black_hole"
+     "język": "pl",
+     "przypis": "Wikipedia: Kosmiczny Teleskop Nancy Grace Roman",
+     "url": "https://pl.wikipedia.org/wiki/Kosmiczny_Teleskop_Nancy_Grace_Roman"
     }
    ],
    "dlaczego_to_ważne": "",
    "liczby": [
-    "570",
-    "2 billion",
-    "112",
-    "100",
-    "111",
-    "200,000"
+    "12",
+    "11",
+    "100,000",
+    "222, 7"
    ],
    "inne_spojrzenia": [],
    "pojęcia": [],
    "tło": {
-    "hasło": "Supermassive black hole",
-    "opis": "Largest type of black hole",
-    "tekst": "A supermassive black hole is the largest type of black hole, with its mass being on the order of hundreds of thousands, or millions to billions, of times the mass of the Sun (M☉). Black holes are a class of astronomical objects that have undergone gravitational collapse, leaving behind spheroidal regions of space that nothing, not even light, can escape. Observational evidence indicates that almost every large galaxy has a supermassive black hole at its center. For example, the Milky Way galaxy has a supermassive black hole at its center, corresponding to the radio source Sagittarius A*. Accretion of interstellar gas onto supermassive black holes is the process responsible for powering active galactic nuclei (AGNs) and quasars.",
-    "url": "https://en.wikipedia.org/wiki/Supermassive_black_hole",
-    "język": "en"
+    "hasło": "Kosmiczny Teleskop Nancy Grace Roman",
+    "opis": "kosmiczny teleskop podczerwony NASA",
+    "tekst": "Kosmiczny Teleskop Nancy Grace Roman – teleskop kosmiczny agencji kosmicznej NASA, który został wystrzelony 30 sierpnia 2026. Został nazwany na cześć amerykańskiej astronomki Nancy Grace Roman. Teleskop ma zwierciadło takiej samej średnicy, jak Kosmiczny Teleskop Hubble’a i kamerę o stukrotnie większym polu widzenia. Jego główne cele badawcze to zrozumienie ciemnej energii i badanie planet pozasłonecznych.",
+    "url": "https://pl.wikipedia.org/wiki/Kosmiczny_Teleskop_Nancy_Grace_Roman",
+    "język": "pl"
    },
    "tagi": [
-    "Chandra",
-    "X-ray",
-    "University",
-    "Maryland Baltimore County"
+    "Amerykańskiej Unii Geofizycznej",
+    "Nancy Grace Roman Opublikowano",
+    "Nancy Grace Roman",
+    "San Francisco"
    ],
    "emotki": [
     "🔭"
    ],
    "wszystkie_źródła": [
     {
-     "nazwa": "NASA",
-     "tytuł": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
-     "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/"
+     "nazwa": "Urania",
+     "tytuł": "Mamy nowe zdjęcia z teleskopu Nancy Grace Roman",
+     "url": "https://www.urania.edu.pl/wiadomosci/mamy-nowe-zdjecia-z-teleskopu-nancy-grace-roman"
     },
     {
      "nazwa": "Phys.org Astronomy",
-     "tytuł": "Radio telescopes catch plasma clumps colliding in a black hole jet",
-     "url": "https://phys.org/news/2026-12-radio-telescopes-plasma-clumps-colliding.html"
+     "tytuł": "NASA's IMAP takes its turn in the spotlight, reveals new structures in the heliosphere",
+     "url": "https://phys.org/news/2026-12-nasa-imap-spotlight-reveals-heliosphere.html"
     },
     {
-     "nazwa": "Phys.org Astronomy",
-     "tytuł": "Chandra confirms record-breaking black hole pair",
-     "url": "https://phys.org/news/2026-12-chandra-black-hole-pair.html"
+     "nazwa": "Universe Today",
+     "tytuł": "NASA’s IMAP Takes Its Turn in the Spotlight, Reveals New Structures in the Heliosphere",
+     "url": "https://www.universetoday.com/articles/nasas-imap-takes-its-turn-in-the-spotlight-reveals-new-structures-in-the-heliosphere"
     }
    ],
-   "liczba_źródeł": 2,
-   "czas_czytania_min": 3,
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 1,
    "tryb": "extractive",
    "ranking": {
-    "wynik": 5.725,
+    "wynik": 8.317,
     "składowe": {
-     "potwierdzenia": 1.9,
-     "ranga_źródła": 1.66,
-     "eksponowanie": 0.09,
-     "słowa_kluczowe": 1.05,
-     "świeżość": 0.525,
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 1.522,
+     "eksponowanie": 0.72,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.575,
      "treściwość": 0.5,
-     "język_działu": 0.0
+     "język_działu": 0.5
     }
-   },
-   "oryginalny_nagłówek": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
-   "tłumaczenie": {
-    "z": "en",
-    "silnik": "MyMemory"
    },
    "miejsce": 1
   },
@@ -1249,115 +1191,186 @@
     "emoji": "🔭",
     "opis": "kosmos, misje, teleskopy i to, co widać nad głową"
    },
-   "nagłówek": "Second law of thermodynamics links fluid flow, Newtonian gravity and the Schrödinger equation",
-   "lead": "by Péter Ván, Mátyás Szücs, HUN-REN Wigner Research Centre for Physics A continuum framework constrained by nonnegative entropy production recovers ordinary and capillary fluid dynamics and Newtonian self-gravity as special cases. The Schrödinger equation is recovered in a frictionless, pressureless, irrotational limit…",
+   "nagłówek": "Wystrzeliwanie harpunów w krater księżycowy może posłużyć do budowy gigantycznego radioteleskopu",
+   "lead": "Proponowany 350-metrowy radioteleskop na niewidocznej stronie Księżyca wykorzystywałby naturalne ekranowanie Księżyca przed ziemskimi zakłóceniami radiowymi do pomiaru przesuniętego ku czerwieni sygnału o długości fali 21 centymetrów pochodzącego z kosmicznych ciemnych wieków. Pojedynczy lądownik wystrzeliłby zakotwiczone kotwy w krawędź krateru, aby rozstawić antenę siatkową.",
    "język_źródła": "en",
-   "opublikowano": "2026-12-09T00:40:04+00:00",
+   "opublikowano": "2026-12-10T23:50:01+00:00",
    "źródło": {
     "nazwa": "Phys.org Astronomy",
-    "url": "https://phys.org/news/2026-12-law-thermodynamics-links-fluid-newtonian.html",
+    "url": "https://phys.org/news/2026-12-harpoons-moon-crater-giant-radio.html",
     "domena": "phys.org"
    },
-   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/one-law-above-all.jpg",
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/artists-depiction-of-t.jpg",
    "sekcje": [
     {
      "tytuł": "Co się stało",
      "rodzaj": "akapity",
      "treść": [
-      "The connection is mathematical and does not imply that gravity is quantum.",
-      "This summary was automatically generated using AI.",
-      "Full disclaimer In a paper published in Physics of Fluids , Mátyás Szücs (BME, HUN-REN Wigner RCP) and Péter Ván (HUN-REN Wigner RCP, BME) show that the equations of ordinary fluids and of self-gravitating gas clouds, as well as the fundamental equation of quantum mechanics, the Schrödinger equation, can be derived within a single framework from the second law of thermodynamics.",
-      "Theories so far regarded as independent thus turn out to be special cases of one and the same structure.",
-      "The worldview of physics is built on the concepts of ideal, frictionless mechanics, yet the real world is far from ideal: Its laws are the laws of thermodynamics.",
-      "The authors' research group starts from the second law—the entropy of an isolated system cannot decrease—and obtains the ideal equations in the frictionless limit.",
-      "Because, in the authors' view, thermodynamics is essentially a theory of stability: it states the conditions under which a system finds its way back to equilibrium—just as hot tea cools to room temperature and stays there.",
-      "It is generally accepted that thermodynamics is derived from the statistical behavior of particles; according to the authors, however, its universality comes not from a statistical background but precisely from this requirement.",
-      "The second law is one of the basic conditions of this stability; if the equations are built from it, the requirement is built in from the start."
+      "Szacuje się, że koszt misji wyniesie 2,6 mld USD, a nadal nie ma ona zapewnionego finansowania.",
+      "Pełne zastrzeżenie Radioteleskop po przeciwnej stronie Księżyca jest od kilku lat ulubionym pomysłem w UT.",
+      "Taki system ma tak wiele zalet, że niemal przestępstwem byłoby nie wziąć go pod uwagę, zwłaszcza zanim zaczniemy wysyłać zbyt wiele innych źródeł fal radiowych w jedyne nienaruszone, wolne od fal radiowych miejsce w Układzie Słonecznym.",
+      "Zespół stojący za jednym z głównych kandydatów do takiej misji, znanym jako Lunar Crater Radio Telescope (LCRT), niedawno opublikował na serwerze preprintów arXiv obszerny, 173-stronicowy raport NASA Innovative Advanced Concepts (NIAC) Phase II, dostępny dla wszystkich. Przyjrzyjmy się więc szczegółom.",
+      "Po pierwsze, przypomnijmy, co sprawia, że teleskop po przeciwnej stronie Księżyca jest tak wyjątkowy – chodzi o szumy radiowe.",
+      "Kosmolodzy uważają, że w kosmicznych wiekach ciemnych, które rozpoczęły się około 380 tysięcy lat po Wielkim Wybuchu i trwały setki milionów lat przed powstaniem pierwszych gwiazd, istniały tylko gigantyczne obłoki wodoru gazowego, emitujące słaby szum radiowy o długości fali dokładnie 21 centymetrów.",
+      "Z upływem czasu ekspansja Wszechświata rozciągnęła ten sygnał do długości fal wynoszących od 6 do 64 metrów.",
+      "Istnieje jednak jeden wyjątek od tej reguły – odwrotna strona Księżyca, która zawsze jest zwrócona w stronę przeciwną do Ziemi, jest osłonięta przed gradem naszych własnych sygnałów radiowych przez ponad 3000 km litej skały.",
+      "Naukowcy od dawna marzyli o możliwości wykorzystania tego wyjątkowo położonego miejsca w Układzie Słonecznym. To właśnie skłoniło Saptarshiego Bandyopadhyaya z Laboratorium Napędu Odrzutowego NASA (JPL) do złożenia pierwotnej propozycji NIAC."
      ]
     },
     {
      "tytuł": "Szczegóły i liczby",
      "rodzaj": "punkty",
      "treść": [
-      "An international team of astronomers and astrophysicists has announced a new, definite detection of a gravitational anomaly at ultralow accelerations (less than about one-billionth of a meter per second squared) in a paper published in The Astrophysical Journal.",
-      "Our most widely accepted cosmological models state that the majority of mass in the Universe (85%) exists as dark matter (DM).",
-      "One of the chief pieces emerged in the 1970s, when scientists like Vera C.",
-      "A recent study of 136 nearby galaxies by an international team of astronomers has revealed a surprising discovery in their inner regions.",
-      "The arrows in this image show the proper motions of millions of stars in the Small Magellanic Cloud, one of the Milky Way's satellite galaxies.",
-      "The team, led by Yu Lei of the Shanghai Astronomical Observatory, combined measurements of stellar motions using radio observations of neutral hydrogen by the IAC and the Five-hundred-meter Aperture Spherical radio Telescope (FAST)."
+      "Taki system ma tak wiele zalet, że niemal przestępstwem byłoby nie wziąć go pod uwagę, zwłaszcza zanim zaczniemy wysyłać zbyt wiele innych źródeł fal radiowych w jedyne dziewicze, wolne od fal radiowych miejsce w Układzie Słonecznym.",
+      "A jeden z głównych kandydatów do takiej misji, znany jako Lunar Crater Radio Telescope (LCRT), niedawno opublikował na arXiv swój obszerny, 173-stronicowy raport z etapu II programu NASA Innovative Advanced Concepts (NIAC), dostępny do przeczytania dla wszystkich – więc przyjrzyjmy się szczegółom.",
+      "Kosmolodzy uważają, że w czasie Kosmicznych Ciemnych Wieków, które rozpoczęły się około 380 000 lat po Wielkim Wybuchu i trwały setki milionów lat, zanim powstały pierwsze gwiazdy, istniały tylko gigantyczne obłoki gazowego wodoru, emitujące słaby szum radiowy o długości fali dokładnie 21 centymetrów.",
+      "Jest jednak jeden wyjątek od tej zasady – odległa strona Księżyca, która przez cały czas znajduje się naprzeciwko Ziemi, jest osłonięta przed gradem naszych własnych sygnałów radiowych przez ponad 3000 km litej skały."
      ]
     },
     {
      "tytuł": "Tło",
      "rodzaj": "akapity",
      "treść": [
-      "Erwin Rudolf Josef Alexander Schrödinger was an Austrian theoretical physicist who developed fundamental results in quantum theory, one of the main pioneers of quantum mechanics. In particular, he is recognized for devising the Schrödinger equation, an equation that provides a way to calculate the wave function of a system and how it changes dynamically in time. He coined the term \"quantum entanglement\" in 1935. Schrödinger shared the 1933 Nobel Prize in Physics with Paul Dirac \"for the discovery of new productive forms of atomic theory\"."
+      "Ziemia jest trzecią planetą od Słońca i jedynym znanym obiektem astronomicznym, na którym istnieje życie. Jest to możliwe dzięki temu, że Ziemia jest planetą oceanów – jedyną w Układzie Słonecznym, na której powierzchni występuje woda w stanie ciekłym. Prawie cała woda na Ziemi znajduje się w oceanach, które pokrywają 70,8% powierzchni skorupy ziemskiej. Pozostałe 29,2% skorupy ziemskiej to ląd stały, który znajduje się głównie na półkuli lądowej Ziemi w postaci kontynentalnych mas lądowych. Większość powierzchni Ziemi jest co najmniej w pewnym stopniu wilgotna i pokryta roślinnością, podczas gdy rozległe pokrywy lodowe w polarnych pustyniach Ziemi zatrzymują więcej wody niż wody gruntowe, jeziora, rzeki i woda atmosferyczna Ziemi razem wzięte. Skorupa ziemska składa się z powoli przemieszczających się płyt tektonicznych, których wzajemne oddziaływanie powoduje powstawanie pasm górskich, wulkanów i trzęsień ziemi. Ziemia ma płynne jądro zewnętrzne, które wytwarza magnetosferę zdolną do odchylania większości…"
      ],
      "język": "en",
-     "przypis": "Wikipedia: Erwin Schrödinger",
-     "url": "https://en.wikipedia.org/wiki/Erwin_Schr%C3%B6dinger"
+     "przypis": "Wikipedia: Earth",
+     "url": "https://en.wikipedia.org/wiki/Earth"
     }
    ],
    "dlaczego_to_ważne": "",
    "liczby": [
-    "1757",
-    "100,000",
-    "10.1063",
-    "5.0341757",
-    "2504.07296",
-    "85%"
+    "350",
+    "21",
+    "2.6 billion",
+    "173",
+    "380,000",
+    "64"
    ],
    "inne_spojrzenia": [],
    "pojęcia": [],
    "tło": {
-    "hasło": "Erwin Schrödinger",
-    "opis": "Austrian physicist (1887–1961)",
-    "tekst": "Erwin Rudolf Josef Alexander Schrödinger was an Austrian theoretical physicist who developed fundamental results in quantum theory, one of the main pioneers of quantum mechanics. In particular, he is recognized for devising the Schrödinger equation, an equation that provides a way to calculate the wave function of a system and how it changes dynamically in time. He coined the term \"quantum entanglement\" in 1935. Schrödinger shared the 1933 Nobel Prize in Physics with Paul Dirac \"for the discovery of new productive forms of atomic theory\".",
-    "url": "https://en.wikipedia.org/wiki/Erwin_Schr%C3%B6dinger",
+    "hasło": "Earth",
+    "opis": "Third planet from the Sun",
+    "tekst": "Earth is the third planet from the Sun and the only astronomical object known to harbor life. This is made possible by Earth being an ocean world, the only one in the Solar System sustaining liquid surface water. Almost all of Earth's water is contained in its ocean, which covers 70.8% of Earth's crust. The remaining 29.2% of Earth's crust is dry land, which is predominantly located within Earth's land hemisphere in the form of continental landmasses. Most of Earth's land is at least somewhat humid and covered by vegetation, while large ice sheets at Earth's polar deserts retain more water than Earth's groundwater, lakes, rivers, and atmospheric water combined. Earth's crust consists of slowly moving tectonic plates, which interact to produce mountain ranges, volcanoes, and earthquakes. Earth has a liquid outer core that generates a magnetosphere capable of deflecting most of the…",
+    "url": "https://en.wikipedia.org/wiki/Earth",
     "język": "en"
    },
    "tagi": [
-    "Schrödinger",
-    "Physics",
-    "Newtonian",
-    "Wigner Research Centre"
+    "Phase",
+    "Earth",
+    "Lunar Crater Radio Telescope",
+    "Reber Crater"
    ],
    "emotki": [
-    "⚛️"
+    "🔭"
    ],
    "wszystkie_źródła": [
     {
      "nazwa": "Phys.org Astronomy",
-     "tytuł": "Second law of thermodynamics links fluid flow, Newtonian gravity and the Schrödinger equation",
-     "url": "https://phys.org/news/2026-12-law-thermodynamics-links-fluid-newtonian.html"
-    },
-    {
-     "nazwa": "Phys.org Astronomy",
-     "tytuł": "3D models of star pairs hint at a break with Newtonian gravity, raising questions about dark matter",
-     "url": "https://phys.org/news/2026-12-3d-star-pairs-hint-newtonian.html"
+     "tytuł": "Firing harpoons into a moon crater could build a giant radio telescope",
+     "url": "https://phys.org/news/2026-12-harpoons-moon-crater-giant-radio.html"
     },
     {
      "nazwa": "Universe Today",
-     "tytuł": "Nearby Galaxies Present New Challenges for Dark Matter",
-     "url": "https://www.universetoday.com/articles/nearby-galaxies-present-new-challenges-for-dark-matter"
+     "tytuł": "Firing Harpoons Into a Moon Crater Could Build Humanity’s Biggest Radio Telescope",
+     "url": "https://www.universetoday.com/articles/firing-harpoons-into-a-moon-crater-could-build-humanitys-biggest-radio-telescope"
     }
    ],
    "liczba_źródeł": 2,
-   "czas_czytania_min": 2,
+   "czas_czytania_min": 3,
    "tryb": "extractive",
    "ranking": {
-    "wynik": 5.171,
+    "wynik": 5.515,
     "składowe": {
      "potwierdzenia": 1.9,
-     "ranga_źródła": 1.53,
-     "eksponowanie": 0.36,
-     "słowa_kluczowe": 0.35,
-     "świeżość": 0.531,
+     "ranga_źródła": 1.35,
+     "eksponowanie": 0.18,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.535,
      "treściwość": 0.5,
      "język_działu": 0.0
     }
    },
+   "oryginalny_nagłówek": "Firing harpoons into a moon crater could build a giant radio telescope",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
    "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "geografia",
+    "nazwa": "Geografia",
+    "emoji": "🗺️",
+    "opis": "Ziemia, klimat, oceany, wulkany, mapy i granice"
+   },
+   "nagłówek": "Wtyczka GeoKW ma niemal 14,5 tysięcy użytkowników",
+   "lead": "Z wtyczki GeoKW, ułatwiającej przeglądanie treści ksiąg wieczystych i lokalizowanie nieruchomości na mapie, korzysta już 14 356 użytkowników. Od 11 listopada przybyło ich 1318.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-11T00:00:00+00:00",
+   "źródło": {
+    "nazwa": "Geoforum",
+    "url": "https://geoforum.pl/news/37621/wtyczka-geokw-ma-niemal-14-5-tysiecy-uzytkownikow",
+    "domena": "geoforum.pl"
+   },
+   "obraz": null,
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Według danych z 11 grudnia 2026 r. największą grupę stanowią użytkownicy przeglądarek Chrome i Edge 11 015 osób 76,7% .",
+      "W Operze z wtyczki korzysta 1928 osób 13,4% , a w Firefoksie 1370 9,5% .",
+      "Najmłodsza jest wersja dla Safari na komputerach Mac, dostępna w App Store od listopada."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "14 356",
+    "11",
+    "1318",
+    "76,7%",
+    "13,4%",
+    "1370 9,5%"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "GeoKW",
+    "Firefoksie",
+    "App Store",
+    "Chrome"
+   ],
+   "emotki": [
+    "💻"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Geoforum",
+     "tytuł": "Wtyczka GeoKW ma niemal 14,5 tysięcy użytkowników",
+     "url": "https://geoforum.pl/news/37621/wtyczka-geokw-ma-niemal-14-5-tysiecy-uzytkownikow"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.608,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.0,
+     "eksponowanie": 0.72,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.538,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
   },
   {
    "dział": {
@@ -1410,15 +1423,115 @@
    "czas_czytania_min": 1,
    "tryb": "extractive",
    "ranking": {
-    "wynik": 4.048,
+    "wynik": 3.298,
     "składowe": {
      "potwierdzenia": 0.0,
      "ranga_źródła": 1.0,
-     "eksponowanie": 0.81,
+     "eksponowanie": 0.36,
      "słowa_kluczowe": 0.7,
-     "świeżość": 0.538,
+     "świeżość": 0.238,
      "treściwość": 0.5,
      "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "popkultura",
+    "nazwa": "Popkultura",
+    "emoji": "🎬",
+    "opis": "film, seriale, muzyka, gry i to, o czym mówi internet"
+   },
+   "nagłówek": "Don McLean, singer of American Pie, dies at 81",
+   "lead": "US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81.",
+   "język_źródła": "en",
+   "opublikowano": "2026-12-11T01:06:31+00:00",
+   "źródło": {
+    "nazwa": "BBC Kultura",
+    "url": "https://www.bbc.co.uk/news/articles/cmregl3w379wo?at_medium=RSS&at_campaign=rss",
+    "domena": "bbc.co.uk"
+   },
+   "obraz": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ac6b/live/373840a0-f4fe-11f1-822d-57100dd59d2c.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "This mythological hit – widely understood to be about early rock’n’roll – stands alone in a way that pop songs rarely do I nside the Tin and Lint, a bar in my home town of Saratoga Springs in upstate New York, there is a plaque next to a booth where, they claim, Don McLean began writing his legendary song American Pie.",
+      "In a 2011 interview , McLean set the record straight: the song was written in Cold Spring, New York (130 miles away from Saratoga Springs), as well as in Philadelphia.",
+      "The confusion could have stemmed from two factors: as a younger man, McLean did play shows at Caffe Lena, a folk venue about two blocks away from the Tin and Lint; and both towns have “Spring” in their name (I grew up in an old house on Spring Street, and in retrospect should have found a way to claim that McLean wrote a verse there).",
+      "My wife, meanwhile, reports a longstanding rumor that the song’s reference to “drinking whiskey and rye” evolved from “drinking whiskey in Rye” – referring to a town not far from New Rochelle, where McLean was born.",
+      "These lovingly commemorated lies, whether wilfully opportunistic or genuinely believed, do say something about McLean’s greatest hit: American Pie is a song expansive enough for countless people to lay claim to it, in one way or another.",
+      "The musician, whose hit American Pie became one of the most debated songs of the 1970s, died of cardiac arrest Don McLean, the singer-songwriter whose enigmatic 1971 hit American Pie became one of the most enduring and debated songs in American music, has died at the age of 81.",
+      "The Vincent singer died of cardiac arrest brought on by complications of heart disease on Thursday at Desert regional medical center in Palm Springs, California, his brand manager, Kirt Webster, confirmed. “Don was more than a songwriter, he was a musical genius,” Webster wrote. “His stylistic ways and approach to crafting a song was unparalleled."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "81",
+    "130",
+    "42",
+    "10",
+    "12",
+    "50"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "The Guardian Culture",
+     "ujęcie": "It spent four weeks at the top of Billboard charts in 1972, and for 50 years stood as the longest song to ever reach No 1 on the Hot 100.",
+     "url": "https://www.theguardian.com/music/2026/dec/10/don-mclean-dies-american-pie"
+    },
+    {
+     "źródło": "Pitchfork",
+     "ujęcie": "Don McLean , the singer-songwriter best known for his folk epic “American Pie,” died today, December 10, of a heart attack.",
+     "url": "https://pitchfork.com/story/don-mclean-chronicler-of-the-60s-with-american-pie-dies-at-81/"
+    }
+   ],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "American Pie",
+    "Don McLean",
+    "McLean"
+   ],
+   "emotki": [],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "BBC Kultura",
+     "tytuł": "Don McLean, singer of American Pie, dies at 81",
+     "url": "https://www.bbc.co.uk/news/articles/cmregl3w379wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian Music",
+     "tytuł": "Don McLean’s American Pie is a song so big that it’ll never die | Jesse Hassenger",
+     "url": "https://www.theguardian.com/music/2026/dec/11/don-mclean-death-american-pie-a-song-so-big-it-will-never-die"
+    },
+    {
+     "nazwa": "The Guardian Culture",
+     "tytuł": "Don McLean, American Pie and Vincent singer-songwriter, dies aged 81",
+     "url": "https://www.theguardian.com/music/2026/dec/10/don-mclean-dies-american-pie"
+    },
+    {
+     "nazwa": "Pitchfork",
+     "tytuł": "Don McLean, Chronicler of the ’60s With “American Pie,” Dies at 81",
+     "url": "https://pitchfork.com/story/don-mclean-chronicler-of-the-60s-with-american-pie-dies-at-81/"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 8.427,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 1.672,
+     "eksponowanie": 1.53,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.575,
+     "treściwość": 0.5,
+     "język_działu": 0.0
     }
    },
    "miejsce": 1
@@ -1430,39 +1543,54 @@
     "emoji": "🎬",
     "opis": "film, seriale, muzyka, gry i to, o czym mówi internet"
    },
-   "nagłówek": "\"Razem we Wszechświecie\" z Timothéem Chalametem i Seleną Gomez. Oto zwiastun",
-   "lead": "Koniec roku przynosi nam nowy zwiastun filmu \" Razem we Wszechświecie \" – nowej animowanej propozycji studia Illumination. W głosowych rolach głównych oryginalnej wersji filmu pojawią się <a class='internal' href='/person/Timoth%C3%A9e+Chalamet-1543772' title='Timothée",
-   "język_źródła": "pl",
-   "opublikowano": "2026-12-09T19:43:00+00:00",
+   "nagłówek": "'It doesn't feel real yet': Robert Pattinson on Bond - as he makes his Dune debut",
+   "lead": "He was speaking at the UK premiere for Dune: Part Three alongside co-stars Timothée Chalamet and Zendaya.",
+   "język_źródła": "en",
+   "opublikowano": "2026-12-09T22:53:02+00:00",
    "źródło": {
-    "nazwa": "Filmweb",
-    "url": "https://www.filmweb.pl/news/%22Razem+we+Wszech%C5%9Bwiecie%22+%E2%80%93+zwiastun.+Chalamet+i+Gomez+w+familijnym+science-fiction-170083",
-    "domena": "filmweb.pl"
+    "nazwa": "BBC Kultura",
+    "url": "https://www.bbc.co.uk/news/articles/cm879qxlp57qo?at_medium=RSS&at_campaign=rss",
+    "domena": "bbc.co.uk"
    },
-   "obraz": "https://fwcdn.pl/nph/2920047/2026/80065_1.16.jpg",
-   "sekcje": [],
+   "obraz": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7bfe/live/630fcaf0-f426-11f1-98bd-7b8833281694.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Robert Pattinson has spoken to the media for the first time about being cast as 007, saying: “It’s so beyond my imagination.” Pattinson was responding to reporters’ questions before the UK premiere of Dune: Part Three, in which he plays villainous shape-shifter Scytale.",
+      "Pattinson told the BBC that “it doesn’t really feel real yet” as he is still working on the sequel to the hit superhero film The Batman, which is now in production in the UK.",
+      "He added that he very much approved of the hiring of Dune director Denis Villeneuve for Bond. “Denis is the most incredible director … when you watch [Dune: Part Three], the idea of him making a Bond movie is so perfect …",
+      "I can’t wait.” Pattinson was announced in November as the seventh actor to play 007 in an official Bond movie, after a drawn-out casting process that saw him competing against Jack Lowden, Josh O’Connor, Nicholas Hoult and Callum Turner on a final shortlist.",
+      "The as-yet-untitled new film will the first to be shot since Amazon MGM Studios bought the rights to the series for more than $1bn (£790m) in 2025 . “I don’t quite understand what’s happening to me this year,” Pattinson also told ITV , referring to his high-profile run of films in 2026.",
+      "These included marital comedy The Drama opposite Zendaya, the supporting role of Antinous in Christopher Nolan’s The Odyssey and reality-show thriller Primetime, as well as Dune: Part Three.",
+      "The actor laughed off social media posts that joked he was being cast in every big Hollywood project and taking other actors' work, as he promoted Dune: Part Three at the London premiere."
+     ]
+    }
+   ],
    "dlaczego_to_ważne": "",
    "liczby": [
-    "1543772"
+    "007",
+    "790",
+    "20"
    ],
-   "inne_spojrzenia": [],
+   "inne_spojrzenia": [
+    {
+     "źródło": "The Guardian Film",
+     "ujęcie": "Pattinson told reporters he had yet to process being cast as the next James Bond, saying the decision was 'beyond [his] imagination'.",
+     "url": "https://www.theguardian.com/film/video/2026/dec/10/i-didnt-take-that-many-robert-pattinson-reacts-to-job-theft-memes-after-bond-reveal-video"
+    }
+   ],
    "pojęcia": [],
    "tło": null,
    "tagi": [
-    "Wszechświecie",
-    "Timothéem Chalametem",
-    "Seleną Gomez",
-    "Illumination"
+    "Timothée Chalamet",
+    "Robert Pattinson",
+    "Dune Part Three",
+    "Zendaya"
    ],
-   "emotki": [
-    "🎬"
-   ],
+   "emotki": [],
    "wszystkie_źródła": [
-    {
-     "nazwa": "Filmweb",
-     "tytuł": "\"Razem we Wszechświecie\" z Timothéem Chalametem i Seleną Gomez. Oto zwiastun",
-     "url": "https://www.filmweb.pl/news/%22Razem+we+Wszech%C5%9Bwiecie%22+%E2%80%93+zwiastun.+Chalamet+i+Gomez+w+familijnym+science-fiction-170083"
-    },
     {
      "nazwa": "BBC Kultura",
      "tytuł": "'It doesn't feel real yet': Robert Pattinson on Bond - as he makes his Dune debut",
@@ -1470,113 +1598,28 @@
     },
     {
      "nazwa": "The Guardian Film",
-     "tytuł": "Dune: Part Three review – Denis Villeneuve’s stunningly spectacular sci-fi fable reaches its monumental conclusion",
-     "url": "https://www.theguardian.com/film/2026/dec/09/dune-part-three-review-timothee-chalamet-zendaya-robert-pattinsond-denis-villeneuve"
+     "tytuł": "‘I don’t quite understand what’s happening to me’: Robert Pattinson talks about Bond in public for first time",
+     "url": "https://www.theguardian.com/film/2026/dec/10/robert-pattinson-next-james-bond-dune-part-three"
+    },
+    {
+     "nazwa": "The Guardian Film",
+     "tytuł": "'I didn't take that many!': Robert Pattinson reacts to job theft memes after Bond reveal – video",
+     "url": "https://www.theguardian.com/film/video/2026/dec/10/i-didnt-take-that-many-robert-pattinson-reacts-to-job-theft-memes-after-bond-reveal-video"
     }
    ],
-   "liczba_źródeł": 3,
+   "liczba_źródeł": 2,
    "czas_czytania_min": 1,
    "tryb": "extractive",
    "ranking": {
-    "wynik": 8.551,
+    "wynik": 5.862,
     "składowe": {
-     "potwierdzenia": 3.8,
-     "ranga_źródła": 1.537,
-     "eksponowanie": 0.99,
-     "słowa_kluczowe": 0.7,
-     "świeżość": 0.524,
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.545,
+     "eksponowanie": 0.45,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.417,
      "treściwość": 0.5,
-     "język_działu": 0.5
-    }
-   },
-   "miejsce": 1
-  },
-  {
-   "dział": {
-    "id": "popkultura",
-    "nazwa": "Popkultura",
-    "emoji": "🎬",
-    "opis": "film, seriale, muzyka, gry i to, o czym mówi internet"
-   },
-   "nagłówek": "Barack Obama opublikował listę filmów, które warto obejrzeć. Są na niej \"Ojczyzna\" i \"Możliwa miłość\"",
-   "lead": "Barack Obama podzielił się z obserwatorami swoimi filmowymi rekomendacjami. Były prezydent Stanów Zjednoczonych opublikował na Instagramie listę 18 tytułów, które warto nadrobić w najbliższych tygodniach.",
-   "język_źródła": "pl",
-   "opublikowano": "2026-12-09T09:14:00+00:00",
-   "źródło": {
-    "nazwa": "Filmweb",
-    "url": "https://www.filmweb.pl/news/Barack+Obama+opublikowa%C5%82+list%C4%99+film%C3%B3w%2C+kt%C3%B3re+warto+obejrze%C4%87.+Jest+na+niej+%22Ojczyzna%22+i+%22Mo%C5%BCliwa+mi%C5%82o%C5%9B%C4%87%22-170071",
-    "domena": "filmweb.pl"
-   },
-   "obraz": "https://fwcdn.pl/nph/1032473/2026/80029_1.16.jpg",
-   "sekcje": [
-    {
-     "tytuł": "Co się stało",
-     "rodzaj": "akapity",
-     "treść": [
-      "Wśród nich znalazła się \"<a class='internal' href='/film/Ojczyzna-2026-10074985'"
-     ]
-    },
-    {
-     "tytuł": "Szczegóły i liczby",
-     "rodzaj": "punkty",
-     "treść": [
-      "Barack Obama, 44. prezydent Stanów Zjednoczonych, jest nie tylko politykiem i laureatem Pokojowej Nagrody Nobla.",
-      "Demokrata może się pochwalić zamiłowaniem do sztuki - jest systematycznym konsumentem kultury, o czym co roku przypomina u schyłku grudnia.",
-      "Rok 2026 obfitował w masę ciekawych wydań, muzycznych eksperymentów i pozycji, które często wpływały na świat również pod względem społecznym czy politycznym.",
-      "Jak co roku, korzystając jeszcze z echa popularnego zestawienia Spotify Wrapped, Barack Obama postanowił podzielić się piosenkami, które umiliły mu upływający rok."
-     ]
-    }
-   ],
-   "dlaczego_to_ważne": "",
-   "liczby": [
-    "18",
-    "10074985",
-    "44",
-    "26"
-   ],
-   "inne_spojrzenia": [],
-   "pojęcia": [],
-   "tło": null,
-   "tagi": [
-    "Stanów Zjednoczonych",
-    "Barack Obama",
-    "Instagramie",
-    "Ojczyzna"
-   ],
-   "emotki": [
-    "🎬",
-    "🏛️"
-   ],
-   "wszystkie_źródła": [
-    {
-     "nazwa": "Filmweb",
-     "tytuł": "Barack Obama opublikował listę filmów, które warto obejrzeć. Są na niej \"Ojczyzna\" i \"Możliwa miłość\"",
-     "url": "https://www.filmweb.pl/news/Barack+Obama+opublikowa%C5%82+list%C4%99+film%C3%B3w%2C+kt%C3%B3re+warto+obejrze%C4%87.+Jest+na+niej+%22Ojczyzna%22+i+%22Mo%C5%BCliwa+mi%C5%82o%C5%9B%C4%87%22-170071"
-    },
-    {
-     "nazwa": "Interia Muzyka",
-     "tytuł": "Obama publikuje tę listę od lat. Teraz zamieścił na niej sławne nazwisko",
-     "url": "https://muzyka.interia.pl/pop/news-kogo-w-2026-roku-sluchal-barack-obama-te-utwory-odtwarzalem,nId,23585729"
-    },
-    {
-     "nazwa": "Pitchfork",
-     "tytuł": "Barack Obama’s Songs of 2026: Tinashe, Ratboys, Kelela",
-     "url": "https://pitchfork.com/story/barack-obamas-songs-of-2026-tinashe-ratboys-kelela/"
-    }
-   ],
-   "liczba_źródeł": 3,
-   "czas_czytania_min": 1,
-   "tryb": "extractive",
-   "ranking": {
-    "wynik": 7.171,
-    "składowe": {
-     "potwierdzenia": 3.8,
-     "ranga_źródła": 1.393,
-     "eksponowanie": 0.27,
-     "słowa_kluczowe": 0.35,
-     "świeżość": 0.422,
-     "treściwość": 0.436,
-     "język_działu": 0.5
+     "język_działu": 0.0
     }
    },
    "miejsce": 2
@@ -1588,14 +1631,14 @@
  "statystyki": {
   "kanały_ok": 70,
   "kanały_błędne": 1,
-  "znaki_tłumaczone": 19916,
+  "znaki_tłumaczone": 19786,
   "niedziałające_kanały": [
    {
     "url": "https://www.crazynauka.pl/feed/",
     "powód": "brak wpisów / nieznany format"
    }
   ],
-  "działy": 15,
-  "artykuły_w_oknie": 65
+  "działy": 16,
+  "artykuły_w_oknie": 51
  }
 }
