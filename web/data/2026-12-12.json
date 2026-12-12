@@ -1,0 +1,1668 @@
+{
+ "wersja": "1.0.0",
+ "wydanie": "2026-12-12",
+ "dotyczy_dnia": "2026-12-11",
+ "wygenerowano": "2026-12-12T21:28:42+00:00",
+ "strefa": "Europe/Warsaw",
+ "tryb": "ekstrakcyjny",
+ "demo": false,
+ "pozycje": [
+  {
+   "dział": {
+    "id": "polska",
+    "nazwa": "Polska",
+    "emoji": "🇵🇱",
+    "opis": "polityka, gospodarka, handel, sprawy krajowe"
+   },
+   "nagłówek": "Nie wychodziła z mieszkania przez 27 lat. Jest akt oskarżenia przeciwko rodzicom pani Mirelli",
+   "lead": "Kilka tygodni temu prokuratura zarzuciła rodzicom pani Mirelli znęcanie się psychiczne nad córką, narażenie jej na ciężki uszczerbek na zdrowiu, doprowadzenie do długotrwałej choroby i nieudzielenie pomocy . Jak informowali śledczy, matka nie przyznała się do winy, ojciec teoretycznie się przyznał, natomiast w…",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-11T12:41:00+00:00",
+   "źródło": {
+    "nazwa": "RMF24",
+    "url": "https://www.rmf24.pl/regiony/slaskie/news-nie-wychodzila-z-mieszkania-przez-27-lat-jest-akt-oskarzenia,nIdn,1029935",
+    "domena": "rmf24.pl"
+   },
+   "obraz": "https://rmf.rmffm.pl/news/attachments/a3/b7/zdjecie-ilustracyjne-636x421-a3b70218.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "W piątek zakończyło się sporządzanie aktu oskarżenia.",
+      "Dokument ten zostanie przesłany do sądu prawdopodobnie w poniedziałek – przekazała szefowa Prokuratury Rejonowej w Chorzowie Sabina Kuśmierska.",
+      "Sprawa wyszła na jaw w lipcu ubiegłego roku.",
+      "Policja otrzymała zgłoszenie o kłótni domowej w jednym z bloków w Świętochłowicach.",
+      "Podczas interwencji okazało się, że w mieszkaniu przebywa starsze małżeństwo wraz z córką Mirellą, której sąsiedzi nie widzieli od wielu lat.",
+      "43-latka miała problemy z poruszaniem się i widoczne obrzęki na nogach.",
+      "Policjanci wezwali pogotowie ratunkowe.",
+      "Po kilku tygodniach spędzonych w szpitalu wróciła do mieszkania rodziców.",
+      "Jak powiedziała PAP prok."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Organy ścigania zajęły się tą sprawą w lipcu 2025 roku, kiedy policja otrzymała zgłoszenie o kłótni domowej w jednym z bloków w Świętochłowicach (woj. śląskie).",
+      "Podczas interwencji okazało się, że we wskazanym przez sąsiadów mieszkaniu przebywa małżeństwo w wieku 82 lat wraz z córką Mirellą, której sąsiedzi nie widzieli od wielu lat.",
+      "43-latka mała problemy z poruszaniem się i widoczne obrzęki na nogach, dlatego policjanci wezwali pogotowie ratunkowe.",
+      "Chorzowska prokuratura zakończyła w piątek (11 grudnia) sporządzanie aktu oskarżenia przeciwko rodzicom pani Mirelli."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Mirela, Mirella – imię żeńskie, pochodzące z dialektu prowansalskiego języka oksytańskiego, od imienia Mirèio. Zostało ono użyte po raz pierwszy w jednym z poematów przez poetę Frédérica Mistrala, który wywiódł Mirèio prawdopodobnie od słowa mirar, w dialekcie prowansalskim oznaczającego „podziwiana”. Mirela może także stanowić skrócenie włoskiego imienia Mirabella."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Mirela",
+     "url": "https://pl.wikipedia.org/wiki/Mirela"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "43",
+    "27 lat",
+    "30 lat",
+    "82 lat",
+    "11",
+    "15 lat"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Mirela",
+    "opis": "imię żeńskie",
+    "tekst": "Mirela, Mirella – imię żeńskie, pochodzące z dialektu prowansalskiego języka oksytańskiego, od imienia Mirèio. Zostało ono użyte po raz pierwszy w jednym z poematów przez poetę Frédérica Mistrala, który wywiódł Mirèio prawdopodobnie od słowa mirar, w dialekcie prowansalskim oznaczającego „podziwiana”. Mirela może także stanowić skrócenie włoskiego imienia Mirabella.",
+    "url": "https://pl.wikipedia.org/wiki/Mirela",
+    "język": "pl"
+   },
+   "tagi": [
+    "Mirella",
+    "Świętochłowicach",
+    "Chorzowie Sabina Kuśmierska",
+    "Ośrodek Pomocy Społecznej"
+   ],
+   "emotki": [
+    "⚖️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "RMF24",
+     "tytuł": "Nie wychodziła z mieszkania przez 27 lat. Jest akt oskarżenia przeciwko rodzicom pani Mirelli",
+     "url": "https://www.rmf24.pl/regiony/slaskie/news-nie-wychodzila-z-mieszkania-przez-27-lat-jest-akt-oskarzenia,nIdn,1029935"
+    },
+    {
+     "nazwa": "Gazeta.pl",
+     "tytuł": "Prokuratura oskarża rodziców pani Mirelli. To kobieta, która zniknęła na 27 lat",
+     "url": "https://wiadomosci.gazeta.pl/polska/7,198073,33176977,prokuratura-oskarza-rodzicow-pani-mirelli-to-kobieta-ktora.html"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.262,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.3,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.495,
+     "treściwość": 0.367,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "polska",
+    "nazwa": "Polska",
+    "emoji": "🇵🇱",
+    "opis": "polityka, gospodarka, handel, sprawy krajowe"
+   },
+   "nagłówek": "Prezydent Nawrocki przyjechał na pogrzeb Jerzego z Gdańska. Sprawa kawalerki wciąż żywa",
+   "lead": "O śmierci Jerzego Ż. z Gdańska informował w minioną sobotę „Super Express\" - mężczyzna zmarł 4 grudnia w wieku 79 lat. Dziennik podał, że pogrzeb z prywatnych pieniędzy organizuje Karol Nawrocki - informację tę potwierdził PAP rzecznik prezydenta Rafał Leśkiewicz.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-11T12:45:00+00:00",
+   "źródło": {
+    "nazwa": "RMF24",
+    "url": "https://www.rmf24.pl/regiony/trojmiasto/news-prezydent-nawrocki-przyjechal-na-pogrzeb-jerzego-z-gdanska-s,nIdn,1029941",
+    "domena": "rmf24.pl"
+   },
+   "obraz": "https://rmf.rmffm.pl/news/attachments/f7/47/karol-nawrocki-piotr-gierszewski-fot-636x421-f7470bd5.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Ceremonię poprzedziła msza święta w kościele pw.",
+      "Chrystusa Króla przy ul. bł. ks.",
+      "Franciszka Rogaczewskiego.",
+      "Na uroczystości obecny był także szef gabinetu prezydenta Paweł Szefernaker.",
+      "O relacjach Karola Nawrockiego z Jerzym Ż. zrobiło się głośno w trakcie kampanii przed wyborami prezydenckimi w 2025 roku.",
+      "W maju portal Onet ujawnił, że ówczesny kandydat popierany przez Prawo i Sprawiedliwość, wbrew deklaracji z debaty prezydenckiej w „Super Expressie”, posiadał nie jedno, a dwa mieszkania w Gdańsku.",
+      "Poza lokalem, w którym mieszkał z rodziną, Nawrocki był właścicielem również kawalerki.",
+      "Jak informował Onet, w 2017 roku jej ówczesny właściciel Jerzy Ż. przekazał mieszkanie Karolowi Nawrockiemu i jego żonie w ramach umowy dożywocia.",
+      "W zamian małżeństwo miało zapewnić mężczyźnie opiekę i utrzymanie."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "O decyzji prezydent Karol Nawrocki poinformował w piątek (11 grudnia).",
+      "Przepisy wprowadzają ogólnopolski zakaz sprzedaży alkoholu między godziną 22 a 6, przy czym wyłączone z niego będą lokale gastronomiczne oraz lotniska.",
+      "Samorządy zyskają prawo do wydłużenia zakazu maksymalnie od godziny 21 do 9.",
+      "Ustawa wprowadza również ogólny zakaz reklamy alkoholu, za którego złamanie grozi kara grzywny od 30 tysięcy do miliona złotych albo ograniczenie wolności.",
+      "Zabronione staną się także upusty, rabaty i programy lojalnościowe, co oznacza likwidację akcji promocyjnych w rodzaju \"6 plus 6\" lub \"12 plus 12\".",
+      "Promocja będzie dozwolona również wewnątrz hurtowni, lokali gastronomicznych i sklepów monopolowych, a do końca 2030 roku sklepy będą mogły używać lodówek i wyposażenia z logotypami producentów alkoholu."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Karol Tadeusz Nawrocki is a Polish historian and politician who has served as the president of Poland since 2025. He served as the director of the Institute of National Remembrance (IPN) from 2021 to 2025, and was the director of the Museum of the Second World War in Gdańsk from 2017 to 2021."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Karol Nawrocki",
+     "url": "https://en.wikipedia.org/wiki/Karol_Nawrocki"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "79 lat",
+    "13",
+    "11",
+    "22",
+    "21",
+    "30 tysięcy"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "RMF24",
+     "ujęcie": "Prezydent Karol Nawrocki podpisał siedem ustaw, dwie zawetował",
+     "url": "https://www.rmf24.pl/fakty/polska/news-prezydent-karol-nawrocki-podpisal-siedem-ustaw-dwie-zawetowa,nIdn,1029955"
+    }
+   ],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Karol Nawrocki",
+    "opis": "President of Poland since 2025",
+    "tekst": "Karol Tadeusz Nawrocki is a Polish historian and politician who has served as the president of Poland since 2025. He served as the director of the Institute of National Remembrance (IPN) from 2021 to 2025, and was the director of the Museum of the Second World War in Gdańsk from 2017 to 2021.",
+    "url": "https://en.wikipedia.org/wiki/Karol_Nawrocki",
+    "język": "en"
+   },
+   "tagi": [
+    "Jerzego",
+    "Jerzy",
+    "Karola Nawrockiego",
+    "Karol Nawrocki"
+   ],
+   "emotki": [
+    "🏛️",
+    "⚖️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "RMF24",
+     "tytuł": "Prezydent Nawrocki przyjechał na pogrzeb Jerzego z Gdańska. Sprawa kawalerki wciąż żywa",
+     "url": "https://www.rmf24.pl/regiony/trojmiasto/news-prezydent-nawrocki-przyjechal-na-pogrzeb-jerzego-z-gdanska-s,nIdn,1029941"
+    },
+    {
+     "nazwa": "RMF24",
+     "tytuł": "Prezydent Karol Nawrocki podpisał siedem ustaw, dwie zawetował",
+     "url": "https://www.rmf24.pl/fakty/polska/news-prezydent-karol-nawrocki-podpisal-siedem-ustaw-dwie-zawetowa,nIdn,1029955"
+    },
+    {
+     "nazwa": "Gazeta.pl",
+     "tytuł": "Ustawa o nocnej prohibicji i zakazie reklamy alkoholu. Jest podpis Nawrockiego",
+     "url": "https://wiadomosci.gazeta.pl/polityka/7,198012,33176535,ustawa-o-nocnej-prohibicji-i-zakazie-reklamy-alkoholu-jest.html"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.24,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.472,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.423,
+     "treściwość": 0.245,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "swiat",
+    "nazwa": "Świat",
+    "emoji": "🌍",
+    "opis": "polityka międzynarodowa, dyplomacja, handel globalny"
+   },
+   "nagłówek": "Zobacz: Eisenkot jest nowym premierem Izraela, więc co teraz z Netanjahu?",
+   "lead": "Były dowódca izraelskich sił zbrojnych Gadi Eisenkot zastąpił Benjamina Netanjahu na stanowisku premiera i zapowiedział „zmianę kursu” kraju.",
+   "język_źródła": "en",
+   "opublikowano": "2026-12-10T22:12:55+00:00",
+   "źródło": {
+    "nazwa": "BBC News",
+    "url": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
+    "domena": "bbc.co.uk"
+   },
+   "obraz": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c8ac/live/c9313750-f4e5-11f1-a177-cdd300155b36.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "W dzisiejszym newsletterze: Upadek Benjamina Netanjahu oznacza zmianę w sposobie sprawowania rządów w kraju, ale dopiero okaże się, co uda się osiągnąć nowemu premierowi, Gadiemu Eisenkotowi. Dzień dobry.",
+      "Benjamin Netanjahu, który przez trzy kadencje spędził u władzy prawie 20 lat – co czyni go najdłużej urzędującym przywódcą w historii Izraela – został zmuszony do przejścia do opozycji.",
+      "Niewiele osób lepiej rozumie wyzwania, przed którymi stoi nowa administracja, niż Ehud Olmert, premier Izraela w latach 2006–2009, a obecnie aktywny krytyk Netanjahu.",
+      "Wczoraj wieczorem w Knesecie panował chaos, gdy Gadi Eisenkot wygrał kluczowe głosowanie koalicyjne stosunkiem głosów 58 do 50.",
+      "Zasubskrybuj tutaj, aby otrzymywać go na swoją skrzynkę odbiorczą, i posłuchaj podcastu Up First, aby dowiedzieć się wszystkiego, co musisz wiedzieć na początek dnia.",
+      "Benjamin Netanjahu, który przez 19 z ostatnich 30 lat pełnił funkcję premiera, stał się teraz liderem opozycji.",
+      "Twarz pasażera odbija się w oknie pociągu, a w tle widać billboard partii Jaszar Gadiego Eisenkota na dworcu kolejowym w Tel Awiwie, 7 grudnia 2026 roku."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Gad „Gadi” Eisenkot jest izraelskim politykiem i byłym oficerem wojskowym, który od 10 grudnia 2026 roku pełni funkcję premiera Izraela. Zanim rozpoczął karierę polityczną, w latach 2015–2019 był 21. szefem Sztabu Generalnego Sił Obronnych Izraela (IDF). W 2023 roku został mianowany ministrem bez teki w gabinecie wojennym utworzonym po atakach z 7 października. Po rezygnacji założył partię Jaszar, aby wziąć udział w wyborach do Knesetu w 2026 roku."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Gadi Eisenkot",
+     "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "20",
+    "58",
+    "50",
+    "27",
+    "120",
+    "75,000"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Gadi Eisenkot",
+    "opis": "Prime Minister of Israel since 2026",
+    "tekst": "Gad \"Gadi\" Eisenkot is an Israeli politician and former military officer who has served as Prime Minister of Israel since 10 December 2026. He was the 21st chief of staff of the Israel Defense Forces (IDF) from 2015 to 2019, before entering politics. In 2023, he was appointed a minister without portfolio in the war cabinet formed after the October 7 attacks. After resigning, he founded the Yashar party to contest the 2026 Knesset election.",
+    "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot",
+    "język": "en"
+   },
+   "tagi": [
+    "Benjamin Netanyahu",
+    "Gadi Eisenkot",
+    "Netanyahu",
+    "Eisenkot"
+   ],
+   "emotki": [
+    "🏛️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "BBC News",
+     "tytuł": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
+     "url": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian",
+     "tytuł": "‘The damage to Israel is huge’: Ehud Olmert on Netanyahu’s legacy and hopes for Eisenkot",
+     "url": "https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change"
+    },
+    {
+     "nazwa": "NPR",
+     "tytuł": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
+     "url": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 6.991,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 1.68,
+     "eksponowanie": 0.27,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.391,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "swiat",
+    "nazwa": "Świat",
+    "emoji": "🌍",
+    "opis": "polityka międzynarodowa, dyplomacja, handel globalny"
+   },
+   "nagłówek": "Erytrea grozi Wielkiej Brytanii „działaniami odwetowymi” w związku z zakazem wizowym",
+   "lead": "Rząd Erytrei oskarżył minister spraw wewnętrznych o przedstawienie jego stanowiska w sprawie powrotów migrantów w sposób niezgodny z prawdą.",
+   "język_źródła": "en",
+   "opublikowano": "2026-12-11T19:32:10+00:00",
+   "źródło": {
+    "nazwa": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
+    "domena": "bbc.co.uk"
+   },
+   "obraz": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/717e/live/440bc720-f599-11f1-8f17-fd95af60f585.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Brytyjskie Ministerstwo Spraw Wewnętrznych zakazało wjazdu wszystkim osobom przybywającym z Erytrei po tym, jak kraj ten odmówił przyjęcia z powrotem osób, którym odmówiono azylu. Erytrea potępiła decyzję Wielkiej Brytanii o zawieszeniu wydawania wiz wszystkim obywatelom tego wschodnioafrykańskiego kraju.",
+      "Yemane Meskel, minister informacji Erytrei, powiedział w piątek agencji informacyjnej Agence France-Presse, że rząd jego kraju nie akceptuje przymusowej repatriacji uchodźców.",
+      "Powiedział, że Wielka Brytania jest odpowiedzialna za dużą liczbę Erytrejczyków przybywających na jej wybrzeża z powodu swojej „błędnej polityki” polegającej na automatycznym przyznawaniu azylu Erytrejczykom, którzy unikają służby wojskowej lub uciekają przed nią.",
+      "Yemane twierdził, że od 40% do 60% osób ubiegających się o azyl fałszywie podawało się za Erytrejczyków, aby skorzystać z przyspieszonych procedur azylowych.",
+      "Dodał: „Tutejszy rząd zdecydowanie sprzeciwiał się tej błędnej polityce, która sprzyjała handlowi ludźmi i w zasadzie sprowadzała się do strategicznego wyludniania”. Brytyjscy urzędnicy zakwestionowali doniesienia o twierdzeniach Yemane’a, jakoby Wielka Brytania automatycznie przyznawała azyl obywatelom Erytrei oraz że od 40% do 60% osób ubiegających się o azyl fałszywie podaje się za Erytrejczyków."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "40%",
+    "60%",
+    "25,000",
+    "84%",
+    "77",
+    "33"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Home Secretary",
+    "Eritrean"
+   ],
+   "emotki": [],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "BBC News",
+     "tytuł": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+     "url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian",
+     "tytuł": "Eritrea condemns UK’s visa ban after clash over migrant returns",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.641,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.53,
+     "eksponowanie": 0.9,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.482,
+     "treściwość": 0.479,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "sport-swiat",
+    "nazwa": "Sport na świecie",
+    "emoji": "🌐",
+    "opis": "wielkie ligi, turnieje i rekordy poza Polską"
+   },
+   "nagłówek": "Anglia zmierzy się z Kolumbią i Danią – pełne losowanie Mistrzostw Świata i droga „Lwy” do finału",
+   "lead": "W grupie na Mistrzostwa Świata Kobiet 2027 Anglia została wylosowana z Danią, Kolumbią i Marokiem.",
+   "język_źródła": "en",
+   "opublikowano": "2026-12-11T17:44:45+00:00",
+   "źródło": {
+    "nazwa": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
+    "domena": "bbc.co.uk"
+   },
+   "obraz": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c997/live/da87ec70-f5b6-11f1-8195-9b194497d3ab.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Losowanie Mistrzostw Świata Kobiet 2027: relacja na żywo Reprezentacja kobiet ze Stanów Zjednoczonych zmierzy się z dawno znanymi rywalkami – Szwecją, Irlandią i Filipinami – w fazie grupowej Mistrzostw Świata, które odbędą się przyszłego lata w Brazylii. Drugi mecz fazy grupowej zostanie rozegrany 4 lipca.",
+      "Amerykanie po raz pierwszy zobaczyli swoją drogę na Mistrzostwach Świata podczas piątkowego losowania w Muzeum Sztuki Nowoczesnej w Rio de Janeiro, gdzie prezes FIFA, Gianni Infantino, i grupa osób odgrywających role drugoplanowe rozpoczęli 195-dniowe odliczanie do meczu otwarcia, który odbędzie się 24 czerwca na stadionie Maracanã i w którym zmierzą się Brazylia i Nowa Zelandia.",
+      "Jednak obecność Szwecji przywoła koszmary – Szwedki wyeliminowały Amerykanki z mistrzostw świata 2023 w 1/8 finału w rzutach karnych, co było najwcześniejszym odpadnięciem Amerykanek z turnieju w historii.",
+      "Również w tym przypadku historia Mistrzostw Świata jest bogata – Stany Zjednoczone zagrały ze Szwecją w każdym z siedmiu ostatnich Mistrzostw Świata kobiet i w ośmiu z dziesięciu turniejów ogółem. „Mecz ze Szwecją jest nieunikniony” – powiedziała Netflixowi trenerka reprezentacji USA, Emma Hayes. „Myślę, że fani obu drużyn pomyśleli sobie: »Oczywiście, że trafimy na siebie«”. Stany Zjednoczone i Irlandia rozegrały cztery mecze od 2023 roku, przy czym Amerykanki wygrały wszystkie trzy mecze towarzyskie, a dwa ostatnie wynikiem 4:0. „Irlandia zasłużenie awansowała” – powiedziała Hayes o drużynie Carli Ward. „To twarda, uparta drużyna, z którą trudno się gra.",
+      "Przez większość 35-letniej historii Mistrzostw Świata w piłce nożnej drużyna USA była przeciwnikiem, którego inne zespoły najbardziej obawiały się mieć w swojej grupie.",
+      "Amerykanki wygrały ten turniej cztery razy, więcej niż jakikolwiek inny kraj, a w 2024 roku zdobyły złoty medal olimpijski zaledwie kilka miesięcy po tym, jak ich trenerką została Emma Hayes.",
+      "„Lwice” zmierzą się również z Kolumbią i Marokiem w grupie B. Amerykanki wznowią rywalizację ze Szwecją. Australia zagra z Hiszpanią w meczach otwarcia grupy C. To ważny tydzień dla piłki nożnej kobiet na naszej stronie internetowej."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "195",
+    "24",
+    "16",
+    "10",
+    "35",
+    "28"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Women's World Cup",
+    "Denmark Colombia",
+    "World Cup",
+    "Lionesses"
+   ],
+   "emotki": [],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "BBC Sport",
+     "tytuł": "England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian Sport",
+     "tytuł": "Women’s World Cup 2027 draw: USWNT to face Sweden, Republic of Ireland and Philippines in group stage",
+     "url": "https://www.theguardian.com/football/2026/dec/11/womens-world-cup-2027-draw-uswnt"
+    },
+    {
+     "nazwa": "The Guardian Sport",
+     "tytuł": "Women’s World Cup 2027 draw: England handed Denmark test; USA face Ireland and Sweden – as it happened",
+     "url": "https://www.theguardian.com/football/live/2026/dec/11/womens-world-cup-2027-draw-live-updates"
+    },
+    {
+     "nazwa": "The Guardian Football",
+     "tytuł": "Women’s World Cup draw: group-by-group analysis for the 2027 tournament",
+     "url": "https://www.theguardian.com/football/2026/dec/11/womens-world-cup-2027-draw-group-by-group-analysis"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.888,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.817,
+     "eksponowanie": 0.45,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.521,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "sport-swiat",
+    "nazwa": "Sport na świecie",
+    "emoji": "🌐",
+    "opis": "wielkie ligi, turnieje i rekordy poza Polską"
+   },
+   "nagłówek": "Joshua pokonuje Fury'ego, a superwalka w Cardiff rozczarowuje kibiców",
+   "lead": "Anthony Joshua pokonał na punkty przygaszonego Tysona Fury'ego, zostając po raz trzeci mistrzem świata w wadze ciężkiej. Ten decydujący dla współczesnego brytyjskiego boksu pojedynek zakończył się w Cardiff w atmosferze rozczarowania i przy akompaniamencie gwizdów.",
+   "język_źródła": "en",
+   "opublikowano": "2026-12-12T04:30:10+00:00",
+   "źródło": {
+    "nazwa": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/boxing/videos/crd619jj0dl0o?at_medium=RSS&at_campaign=rss",
+    "domena": "bbc.co.uk"
+   },
+   "obraz": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e366/live/a13173b0-f5e3-11f1-a11e-7d1d67700488.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Trzykrotny mistrz świata wygrywa decyzją większości sędziów. Sędzia mówi weteranom: „To nudne” podczas walki w parterze. Przeczytaj relację rundę po rundzie autorstwa Bryana Armena Grahama. Anthony Joshua pokonał na punkty zmęczonego i pozbawionego energii Tysona Fury’ego w 12 rundach, co zaprzeczyło powszechnym przewidywaniom, że ich pojedynek w wadze ciężkiej zakończy się nokautem.",
+      "Zamiast tego Joshua okazał się wyraźnym i zasłużonym zwycięzcą nudnej walki, a dwóch sędziów, Steve Gray i Jon Latham, przyznało mu zwycięstwo różnicą 116–112, co wydawało się hojne wobec Fury'ego.",
+      "Michael Alexander w niewytłumaczalny sposób uznał wynik za remis 114:114, co byłoby karykaturą, gdyby rozstrzygało o chaotycznej i nudnej walce, w której Joshua przynajmniej próbował narzucić tempo i zadawał bardziej wymowne ciosy.",
+      "Nawet bez wygranej przez nokaut, której tak pragnął, i musząc zadowolić się decyzją większości sędziów, Joshua udowodnił w Cardiff, że jest lepszym zawodnikiem.",
+      "W pewnym momencie sędzia, Howard Foster, był tak zirytowany, że powiedział: „Walczcie, ludzie was wygwizdują, na miłość boską”. Promieniejący Joshua po walce wykrzyknął z radości na ringu: „Przyszliśmy, zobaczyliśmy, zwyciężyliśmy…"
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "12",
+    "116",
+    "112",
+    "114",
+    "10",
+    "1.40"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Cardiff",
+    "Anthony Joshua",
+    "Tyson Fury",
+    "British"
+   ],
+   "emotki": [
+    "🥊"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "BBC Sport",
+     "tytuł": "Joshua beats Fury as Cardiff superfight disappoints fans",
+     "url": "https://www.bbc.co.uk/sport/boxing/videos/crd619jj0dl0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian Sport",
+     "tytuł": "Anthony Joshua beats Tyson Fury on points as heavyweight grudge match falls flat",
+     "url": "https://www.theguardian.com/sport/2026/dec/12/anthony-joshua-beats-tyson-fury-on-points-as-heavyweight-grudge-match-falls-flat"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.014,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.48,
+     "eksponowanie": 0.54,
+     "słowa_kluczowe": 0.0,
+     "świeżość": 0.594,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Joshua beats Fury as Cardiff superfight disappoints fans",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "technologia",
+    "nazwa": "Technologia i nauka",
+    "emoji": "🧪",
+    "opis": "AI, inżynieria, medycyna, biologia — co właśnie stało się możliwe"
+   },
+   "nagłówek": "Drugi zwiastun Wiedźmina 4 jest zachwycający. Aż żal, że każą jeszcze tyle czekać",
+   "lead": "GTA 6 w końcu się ukazało i spełniło pokładane oczekiwania z nawiązką, więc teraz można mieć nowy obiekt westchnień. Niedawno Paweł Grabowski przewidywał , że wyczekiwanie na polski hit pod względem emocji dorównywać będzie produkcji Rockstara i po nowym zwiastunie można tylko przyznać mu rację.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-11T07:07:00+00:00",
+   "źródło": {
+    "nazwa": "Spider's Web",
+    "url": "https://spidersweb.pl/2026/12/wiedzmin-4-nowy-zwiastun-2026.html",
+    "domena": "spidersweb.pl"
+   },
+   "obraz": "https://cdn-sw.spidersweb.pl/2026/12/wiedzmin-4-zwiastun.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Apetyt już rośnie, a do premiery tak daleko.",
+      "\"Gdy Ciri z pomocą stali, srebra i magii stawia czoła bestiom, nadciągająca Koniunkcja Sfer wywołuje mroczne anomalie zagrażające życiu na całym Kontynencie\" - opisuje nowy filmowy zwiastun CD Projekt RED.",
+      "Jak wyjaśniał napis, \"materiał z silnika gry, prerenderowany w Unreal Engine 5\".",
+      "Aż chciałoby się zapuścić w te wszystkie lasy, łąki i pola, po których biega i walczy Ciri.",
+      "Tu GTA 6 zawiesiło poprzeczkę bardzo wysoko i pewnie wymagać się będzie prawdziwie żyjących mieszkańców, pochłoniętych swoimi sprawami.",
+      "To zawsze było czuć w serii Wiedźmin, ale GTA 6 przesunęło granicę.",
+      "Na zwiastunie pojawiają się znane twarze - choćby Iorweth i jeszcze jedna bardzo znajoma osobistość - ale i tak bardziej zaintrygowały postaci, w które wcielają się Lady Gaga, Matthew Lewis oraz Travis Fimmel.",
+      "Artystka wcieli się w rolę Aurelii Vanderhoff, \"nilfgaardzkiej gubernatorki Cintry, która skrywa potworny sekret\" - zwiastun co nieco na ten temat zresztą mówi.",
+      "CD Projekt RED zapowiada, że to jedna z kluczowych postaci w nowo zaprezentowanym regionie - Cintrze."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Wszystkie zwiastuny The Game Awards 2026."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Cirilla Fiona Elen Riannon, zdrobniale Ciri – postać fikcyjna, jedna z bohaterek cyklu wiedźmińskiego Andrzeja Sapkowskiego. Księżniczka Cintry, córka Pavetty i Duny’ego z Erlenwaldu, wnuczka Calanthe, Dziecko Niespodzianka Geralta z Rivi, Dziecię Starszej Krwi, nosicielka genu Lary, Lwiątko z Cintry."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Ciri",
+     "url": "https://pl.wikipedia.org/wiki/Ciri"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "3.8 billion",
+    "24",
+    "1 billion",
+    "1.5 billion",
+    "2.4",
+    "2.3"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Spider's Web",
+     "ujęcie": "Nie tylko Wiedźmin 4 zachwycił",
+     "url": "https://spidersweb.pl/2026/12/the-game-awards-zwiastuny.html"
+    }
+   ],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Ciri",
+    "opis": "bohaterka sagi wiedźmińskiej Andrzeja Sapkowskiego",
+    "tekst": "Cirilla Fiona Elen Riannon, zdrobniale Ciri – postać fikcyjna, jedna z bohaterek cyklu wiedźmińskiego Andrzeja Sapkowskiego. Księżniczka Cintry, córka Pavetty i Duny’ego z Erlenwaldu, wnuczka Calanthe, Dziecko Niespodzianka Geralta z Rivi, Dziecię Starszej Krwi, nosicielka genu Lary, Lwiątko z Cintry.",
+    "url": "https://pl.wikipedia.org/wiki/Ciri",
+    "język": "pl"
+   },
+   "tagi": [
+    "Ciri",
+    "Projekt",
+    "Travis Fimmel",
+    "Wiedźmina"
+   ],
+   "emotki": [
+    "🎮"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Spider's Web",
+     "tytuł": "Drugi zwiastun Wiedźmina 4 jest zachwycający. Aż żal, że każą jeszcze tyle czekać",
+     "url": "https://spidersweb.pl/2026/12/wiedzmin-4-nowy-zwiastun-2026.html"
+    },
+    {
+     "nazwa": "Spider's Web",
+     "tytuł": "Wszystkie zwiastuny The Game Awards 2026. Nie tylko Wiedźmin 4 zachwycił",
+     "url": "https://spidersweb.pl/2026/12/the-game-awards-zwiastuny.html"
+    },
+    {
+     "nazwa": "Spider's Web",
+     "tytuł": "Odebrał nagrodę na The Game Awards. Ze sceny wezwał do bojkotu Xboksa",
+     "url": "https://spidersweb.pl/2026/12/the-game-awards-2026-bojkot-xbox-game-pass.html"
+    },
+    {
+     "nazwa": "Phys.org Technology",
+     "tytuł": "Megahit 'Grand Theft Auto VI' wins Game of the Year at Game Awards",
+     "url": "https://techxplore.com/news/2026-12-megahit-grand-theft-auto-vi.html"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 4.566,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.55,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.0,
+     "świeżość": 0.367,
+     "treściwość": 0.249,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "technologia",
+    "nazwa": "Technologia i nauka",
+    "emoji": "🧪",
+    "opis": "AI, inżynieria, medycyna, biologia — co właśnie stało się możliwe"
+   },
+   "nagłówek": "Cyberatak sparaliżował kraj. Urzędnicy nie mogą pomóc",
+   "lead": "Czesi, którzy zaplanowali na piątek wizytę w urzędzie w celu wyrobienia dowodu osobistego, paszportu czy prawa jazdy, muszą niestety zmienić plany. W wyniku cyberataku tamtejsze Ministerstwo Spraw Wewnętrznych zdecydowało się odłączyć część swoich systemów informatycznych.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-11T19:09:00+00:00",
+   "źródło": {
+    "nazwa": "Spider's Web",
+    "url": "https://spidersweb.pl/2026/12/czechy-cyberatak-edoklady-mobywatel.html",
+    "domena": "spidersweb.pl"
+   },
+   "obraz": "https://cdn-sw.spidersweb.pl/2026/12/cyberatak-czechy-dowody-osobiste-uslugi-cyfrowe.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Problemy dotknęły również czeskiego odpowiednika mObywatela.",
+      "W czwartek tuż przed godz.",
+      "18 czeskie MSW poinformowało o trwającym cyberataku i konieczności wdrożenia nadzwyczajnych środków bezpieczeństwa.",
+      "Przestały działać również witryny policji i straży pożarnej, Portál občana, za pośrednictwem którego Czesi załatwiają sprawy urzędowe przez internet, oraz usługi związane z eDoklady - aplikacją pozwalającą potwierdzać tożsamość za pomocą smartfona.",
+      "Na szczęście podstawowa działalność służb ratunkowych nie została zakłócona, a numery alarmowe pozostały dostępne.",
+      "W piątek rano okazało się, że problemy obejmują także obsługę obywateli w placówkach administracji publicznej.",
+      "Pracownicy urzędów nie mogli wykonywać czynności związanych z ewidencją ludności ani obsługiwać spraw dotyczących dokumentów tożsamości i praw jazdy.",
+      "W ministerstwie zebrał się sztab kryzysowy koordynujący przywracanie poszczególnych systemów do działania.",
+      "W piątek przed południem czeski minister spraw wewnętrznych Lubomír Metnar poinformował, że w nocy udało się przywrócić działanie podstawowych rejestrów państwowych, a następnie krajowego systemu identyfikacji elektronicznej."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Wiecie, że Szwajcarzy pozwalają na przekazywanie śledczym danych użytkowników z Unii Europejskiej bez pytania władz o zgodę w każdej sprawie?",
+      "Proton już zapowiedział, że jego to \"nie dotyczy\", aczkolwiek w jego FAQ-ach jest informacja o tym, że może udostępnić dane na podstawie szwajcarskich nakazów.",
+      "Proton napisał o tym w serwisie X 7 grudnia, a dwa dni później jego rzecznik wyjaśnił, o co konkretnie chodzi w rozmowie z TechRadarem .",
+      "UE od sierpnia stosuje rozporządzenie 2023/1543 o dowodach elektronicznych w sprawach karnych."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Czesi – naród zachodniosłowiański zamieszkujący głównie obszar Czech i będący ich głównym składnikiem ludnościowym; mniejsze zbiorowości występują także w USA, Kanadzie, Niemczech, Słowacji, Argentynie, Australii, Austrii, Szwajcarii i in. Przynależność do narodu czeskiego deklaruje ok. 12 mln osób."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Czesi",
+     "url": "https://pl.wikipedia.org/wiki/Czesi"
+    }
+   ],
+   "dlaczego_to_ważne": "Zdecydowano się odłączyć systemy informatyczne resortu, co pociągnęło za sobą znacznie poważniejsze konsekwencje niż niedostępność jego strony internetowej.",
+   "liczby": [
+    "18",
+    "29",
+    "2 mln",
+    "11",
+    "1543",
+    "271"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Czesi",
+    "opis": "naród zachodniosłowiański zamieszkujący głównie obszar Czech",
+    "tekst": "Czesi – naród zachodniosłowiański zamieszkujący głównie obszar Czech i będący ich głównym składnikiem ludnościowym; mniejsze zbiorowości występują także w USA, Kanadzie, Niemczech, Słowacji, Argentynie, Australii, Austrii, Szwajcarii i in. Przynależność do narodu czeskiego deklaruje ok. 12 mln osób.",
+    "url": "https://pl.wikipedia.org/wiki/Czesi",
+    "język": "pl"
+   },
+   "tagi": [
+    "Czesi",
+    "AndreyPopov Getty Images Canva Pro Redaktor Spider's Web",
+    "Ministerstwo Spraw Wewnętrznych",
+    "Ministerstwo Cyfryzacji"
+   ],
+   "emotki": [
+    "🏛️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Spider's Web",
+     "tytuł": "Cyberatak sparaliżował kraj. Urzędnicy nie mogą pomóc",
+     "url": "https://spidersweb.pl/2026/12/czechy-cyberatak-edoklady-mobywatel.html"
+    },
+    {
+     "nazwa": "Antyweb",
+     "tytuł": "Proton sprzeciwił się Unii Europejskiej. Urzędnicy nic nie mogą zrobić",
+     "url": "https://antyweb.pl/proton-unia-przekazywanie-danych"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 4.458,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.135,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.0,
+     "świeżość": 0.477,
+     "treściwość": 0.446,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "fizyka",
+    "nazwa": "Fizyka",
+    "emoji": "⚛️",
+    "opis": "cząstki, materia, energia, kwanty — świat na najgłębszym poziomie"
+   },
+   "nagłówek": "Chaotyczne układy kwantowe mogą stanowić najdokładniejsze stopery",
+   "lead": "Lokalna kwantowa informacja Fishera dotycząca upływu czasu jest matematycznie powiązana z szybkością zmiany miary splątania. W symulowanym łańcuchu spinowym zaburzony spin był najbardziej wrażliwy na upływ czasu w pobliżu kwantowego przejścia fazowego, gdzie splątanie zachodziło najszybciej.",
+   "język_źródła": "en",
+   "opublikowano": "2026-12-11T20:20:06+00:00",
+   "źródło": {
+    "nazwa": "Phys.org",
+    "url": "https://phys.org/news/2026-12-chaotic-quantum-precise-stopwatches.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/chaotic-quantum-system.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Ta wrażliwość zanikała wraz z rozprzestrzenianiem się informacji w łańcuchu.",
+      "To podsumowanie zostało wygenerowane automatycznie przy użyciu sztucznej inteligencji.",
+      "Pełne zastrzeżenie Gdy wiele cząstek w układzie kwantowym oddziałuje ze sobą, informacja, która pojawia się w jednym obszarze, może rozprzestrzeniać się na pozostałą część układu.",
+      "W krótkim czasie odzyskanie informacji z któregokolwiek elementu staje się niezwykle trudne – jest to cecha charakterystyczna chaosu kwantowego.",
+      "Mimo to niewielka część systemu może działać jak „stoper”, jeśli jej stan zmienia się na tyle często, że pozwala odróżnić jedną chwilę od następnej.",
+      "W ramach nowych badań opublikowanych w czasopiśmie „Physical Review Letters” zespół pod kierunkiem Sebastiana Deffnera z Uniwersytetu Maryland w hrabstwie Baltimore wykazał matematyczny związek między tym, jak wrażliwie ta część rejestruje czas, a tym, jak szybko zmienia się miara splątania.",
+      "Ich wynik sugeruje, że najbardziej chaotyczne układy kwantowe mogłyby ostatecznie umożliwić stworzenie najbardziej precyzyjnych stoperów.",
+      "Mieszanie informacji jest kluczową cechą chaosu kwantowego, ale jak dotąd rzadko było brane pod uwagę w kontekście kwantowego odmierzania czasu.",
+      "W niektórych wcześniejszych badaniach naukowcy stwierdzili, że małe części systemu mogą działać gorzej podczas szacowania czasu, gdy informacje rozprzestrzeniają się w pozostałej części systemu."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Joseph Michael Deffner był niemieckim filologiem klasycznym i lingwistą, znanym z badań nad językiem cakonijskim."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Michael Deffner",
+     "url": "https://en.wikipedia.org/wiki/Michael_Deffner"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "10.1103",
+    "10.48550"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Michael Deffner",
+    "opis": "German classical philologist and linguist (1848–1934)",
+    "tekst": "Joseph Michael Deffner was a German classical philologist and linguist, known for his studies exploring the Tsakonian language.",
+    "url": "https://en.wikipedia.org/wiki/Michael_Deffner",
+    "język": "en"
+   },
+   "tagi": [
+    "Physical Review Letters",
+    "Deffner's",
+    "Science",
+    "Fisher"
+   ],
+   "emotki": [
+    "⚛️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org",
+     "tytuł": "Chaotic quantum systems could make the most precise stopwatches",
+     "url": "https://phys.org/news/2026-12-chaotic-quantum-precise-stopwatches.html"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.342,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.2,
+     "eksponowanie": 0.45,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.492,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Chaotic quantum systems could make the most precise stopwatches",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "fizyka",
+    "nazwa": "Fizyka",
+    "emoji": "⚛️",
+    "opis": "cząstki, materia, energia, kwanty — świat na najgłębszym poziomie"
+   },
+   "nagłówek": "Porządki antyferromagnetyczne wykazują wyraźną ultraszybką dynamikę spinową pod wpływem wzbudzenia laserowego",
+   "lead": "Pod wpływem identycznego ultraszybkiego wzbudzenia laserowego sygnał Kerra w warstwach antyferromagnetycznych typu C z YVO 3 szybko osłabł, a następnie stopniowo powrócił do stanu wyjściowego. W stanie typu G sygnał odwrócił się po około 100 ps i pozostawał dodatni przez kilkaset pikosekund.",
+   "język_źródła": "en",
+   "opublikowano": "2026-12-11T20:40:08+00:00",
+   "źródło": {
+    "nazwa": "Phys.org",
+    "url": "https://phys.org/news/2026-12-antiferromagnetic-distinct-ultrafast-dynamics-laser.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/ultrafast-magnetic-res.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Odwrócenie osłabło, gdy temperatura zbliżyła się do reorientacji spinu przy 145 K i nie występowało w stanie typu C.",
+      "To podsumowanie zostało wygenerowane automatycznie przy użyciu sztucznej inteligencji.",
+      "Pełne zastrzeżenie Naukowcy odkryli, że dwa różne typy uporządkowania antyferromagnetycznego w cienkich warstwach YVO 3 wykazują wyraźnie odmienną dynamikę spinową w tych samych warunkach ultraszybkiego wzbudzenia laserowego.",
+      "Badanie, prowadzone przez profesora Shenga Zhigao z Laboratorium Wysokich Pól Magnetycznych Instytutów Nauk Fizycznych w Hefei (HFIPS) Chińskiej Akademii Nauk (CAS), zostało opublikowane w czasopiśmie „Chinese Physics Letters” 1 grudnia.",
+      "Materiały antyferromagnetyczne są obiecujące dla urządzeń spintronicznych nowej generacji, ponieważ nie generują prawie żadnych pól magnetycznych rozproszonych i mogą reagować na zmiany z ultraszybkimi prędkościami.",
+      "Zrozumienie, w jaki sposób ich uporządkowanie magnetyczne zmienia się w odpowiedzi na światło, jest ważne dla opracowania metod optycznych służących do sterowania tymi materiałami.",
+      "Pomiary wykazały, że materiał ulega uporządkowaniu magnetycznemu w temperaturze około 200 K i reorientacji spinowej w temperaturze około 145 K.",
+      "Naukowcy wykorzystali ultraszybki system pomiaru magnetooptycznego wyposażony w nadprzewodzący magnes SM1 w obiekcie Steady High Magnetic Field Facility.",
+      "Wykorzystując spektroskopię efektu Kerr’a magnetooptycznego z rozdzielczością czasową (TR-MOKE) w polu magnetycznym o natężeniu 7 T, naukowcy śledzili, jak oba stany magnetyczne reagowały na wzbudzenie laserem."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "100",
+    "145",
+    "200",
+    "10.1088",
+    "0256",
+    "307"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "C-type",
+    "G-type",
+    "Kerr",
+    "Ultrafast Photoinduced Spin Reconfiguration"
+   ],
+   "emotki": [
+    "🎬",
+    "🔬"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org",
+     "tytuł": "Antiferromagnetic orders show distinct ultrafast spin dynamics under laser excitation",
+     "url": "https://phys.org/news/2026-12-antiferromagnetic-distinct-ultrafast-dynamics-laser.html"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.26,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.2,
+     "eksponowanie": 0.63,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.496,
+     "treściwość": 0.234,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Antiferromagnetic orders show distinct ultrafast spin dynamics under laser excitation",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "astronomia",
+    "nazwa": "Astronomia",
+    "emoji": "🔭",
+    "opis": "kosmos, misje, teleskopy i to, co widać nad głową"
+   },
+   "nagłówek": "Niebo w tym tygodniu od 11 do 18 grudnia: szczyt aktywności roju Geminidów",
+   "lead": "Piątek, 11 grudnia O godzinie 1:45 Księżyc znajdzie się w apogeum, czyli w najdalszym punkcie swojej orbity od Ziemi. W tym momencie nasz satelita będzie oddalony o 406 419 kilometrów.",
+   "język_źródła": "en",
+   "opublikowano": "2026-12-11T09:00:00+00:00",
+   "źródło": {
+    "nazwa": "Astronomy Magazine",
+    "url": "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-december-11-to-18-2026/",
+    "domena": "astronomy.com"
+   },
+   "obraz": null,
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Dziś wieczorem o 18:00 Saturn osiągnie punkt bezruchu w gwiazdozbiorze Wieloryba.",
+      "czasu EST, kończąc swój ruch wsteczny po niebie.",
+      "Po dzisiejszym dniu Saturn powróci Czytaj dalej „Niebo w tym tygodniu od 11 do 18 grudnia: maksimum aktywności roju Geminidów” Post „Niebo w tym tygodniu od 11 do 18 grudnia: maksimum aktywności roju Geminidów” pojawił się najpierw na łamach Astronomy Magazine."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "10 grudnia: Tytan znajduje się na północ od Saturna Skieruj wzrok na Jowisza dziś nad ranem około 2:00.",
+      "czasu EST (wciąż późno 10 grudnia tylko w strefie czasowej PST), aby przygotować się do tranzytu w cieniu.",
+      "W tym czasie planeta wznosi się na wschodzie. Czytaj dalej „Niebo dziś, w piątek 11 grudnia: Kallisto i Io spotykają się na swojej drodze”. Post „Niebo dziś, w piątek 11 grudnia: Kallisto i Io spotykają się na swojej drodze” pojawił się najpierw w magazynie Astronomy.",
+      "Litera V leży obecnie na boku, jak pokazano poniżej pod datą 14 grudnia. ■ Na porannym niebie Mars znajduje się nieco dalej od Regulusa niż tydzień temu, a Jowisz jest nieco bliżej Regulusa.",
+      "Jednak obie planety zwalniają w stosunku do gwiazd. Zarówno Jowisz, jak i Mars znajdują się blisko swoich wschodnich punktów stacjonarnych, zbliżając się do swoich lutowych opozycji. ■ Jaka jest kolejna, po Plejadach i Hajadach, najbardziej znana gromada gwiazd w konstelacji Byka?",
+      "Zobacz artykuł „Explore the Shadows of Jupiter's Moons” (Odkrywaj cienie księżyców Jowisza) i/lub tabelę na stronie 48 grudniowego wydania czasopisma „Sky & Telescope”. ■ Głowa Meduzy.",
+      "Zobacz historię Matta i jego horoskop na stronie 43 grudniowego wydania. ■ Urodziny Beethovena i księżyc w pierwszej kwadrze (dokładnie o 00:43 dziś w nocy)."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Geminidy to obfity rój meteorów, którego ciałem macierzystym jest 3200 Fajton. Z tego względu ten rój, podobnie jak Kwadrantydy, jest jedynym spośród głównych rojów meteorów, który nie pochodzi z komety. Meteory z tego roju poruszają się powoli. Można je obserwować w grudniu, a ich aktywność zwykle osiąga szczyt w okresie od 4 do 16 grudnia, przy czym najbardziej intensywna jest poranek 14 grudnia. Obecne roje generują do 120–160 meteorów na godzinę w optymalnych warunkach, a ich aktywność osiąga szczyt około godziny 2:00 lub 3:00. Geminidy zostały po raz pierwszy zaobserwowane w 1862 roku, znacznie później niż inne roje meteorów, takie jak Perseidy i Leonidy."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Geminids",
+     "url": "https://en.wikipedia.org/wiki/Geminids"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "11",
+    "45",
+    "252,537",
+    "406,419",
+    "18",
+    "10"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Geminids",
+    "opis": "Meteor shower",
+    "tekst": "The Geminids are a prolific meteor shower, the parent body of which is 3200 Phaethon. Because of this, it would make this shower, along with the Quadrantids, the only major meteor showers not originating from a comet. The meteors from this shower are slow; they can be seen in December and usually peak around December 4–16, with the date of highest intensity being the morning of December 14. Current showers produce up to 120–160 meteors per hour under optimal conditions, peaking at around 2:00 or 3:00. Geminids were first observed in 1862, much later than other showers such as the Perseids and Leonids.",
+    "url": "https://en.wikipedia.org/wiki/Geminids",
+    "język": "en"
+   },
+   "tagi": [
+    "December",
+    "Geminid",
+    "Week",
+    "Sky"
+   ],
+   "emotki": [
+    "☄️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Astronomy Magazine",
+     "tytuł": "The Sky This Week from December 11 to 18: The Geminid meteor shower peaks",
+     "url": "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-december-11-to-18-2026/"
+    },
+    {
+     "nazwa": "Astronomy Magazine",
+     "tytuł": "The Sky Today on Friday, December 11: Callisto and Io cross paths",
+     "url": "https://www.astronomy.com/observing/the-sky-today-friday-december-11-2026/"
+    },
+    {
+     "nazwa": "Sky & Telescope News",
+     "tytuł": "This Week's Sky at a Glance, December 11 – 20",
+     "url": "https://skyandtelescope.org/astronomy-news/this-weeks-sky-at-a-glance-december-11-20/"
+    },
+    {
+     "nazwa": "Sky & Telescope News",
+     "tytuł": "Watch for Lunar Impact Flashes during the Geminid Meteor Shower",
+     "url": "https://skyandtelescope.org/astronomy-news/watch-for-lunar-impact-flashes-during-the-geminid-meteor-shower/"
+    },
+    {
+     "nazwa": "Sky & Telescope News",
+     "tytuł": "Geminid Meteor Shower — Terrific Timing for the Year's Richest Display",
+     "url": "https://skyandtelescope.org/astronomy-news/geminid-joy-terrific-timing-for-years-richest-meteor-shower/"
+    },
+    {
+     "nazwa": "Universe Today",
+     "tytuł": "From Frost to Fire: Catching the December 2026 Geminid Meteors",
+     "url": "https://www.universetoday.com/articles/from-frost-to-fire-catching-the-december-2026-geminid-meteors"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 10.563,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 1.83,
+     "eksponowanie": 3.24,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.493,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "The Sky This Week from December 11 to 18: The Geminid meteor shower peaks",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "astronomia",
+    "nazwa": "Astronomia",
+    "emoji": "🔭",
+    "opis": "kosmos, misje, teleskopy i to, co widać nad głową"
+   },
+   "nagłówek": "Asteroidy misji Hera dostrzeżone w linii",
+   "lead": "Sonda Hera sfotografowała Dimorphosa przechodzącego przed Didymosem, przez co asteroidy wydają się stykać, mimo że dzieli je około 1 km. Usiana głazami strona Dimorphosa, znajdująca się naprzeciwko miejsca uderzenia sondy DART, wydaje się w dużej mierze niezmieniona.",
+   "język_źródła": "en",
+   "opublikowano": "2026-12-11T21:20:04+00:00",
+   "źródło": {
+    "nazwa": "Phys.org Astronomy",
+    "url": "https://phys.org/news/2026-12-hera-asteroids-glimpsed-alignment.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/asteroids-in-alignment.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "To podsumowanie zostało wygenerowane automatycznie przy użyciu sztucznej inteligencji.",
+      "Pełne zastrzeżenie Na tych najnowszych zdjęciach z misji Hera Europejskiej Agencji Kosmicznej poświęconej obronie planetarnej dwa asteroidy wydają się łączyć w jeden.",
+      "Księżyc Dimorphos o średnicy 151 m wygląda jak wzniesienie na powierzchni asteroidy Didymos o średnicy 730 m, wokół której krąży – ale w rzeczywistości te dwa ciała niebieskie znajdują się w odległości kilometra od siebie w kosmosie.",
+      "„Widok Dimorphosa przed Didymosem w taki sposób uświadamia, jak mały jest on naprawdę w porównaniu ze swoją planetoidą macierzystą” – mówi Patrick Michel, główny badacz misji Hera i dyrektor ds. badań w CNRS / Observatoire de la Côte d'Azur.",
+      "„To jak Księżyc krążący wokół Ziemi, ale w o wiele mniejszej skali i o zupełnie innym aspekcie geologicznym.",
+      "„A gdy pomyśleć, że to właśnie ten najmniejszy jest głównym celem badań sondy Hera, a także obiektem pierwszej próby odchylenia trajektorii asteroidy – plus planowanego w przyszłości lądowania jednego z CubeSatów sondy Hera – widać, jak trudne jest dotarcie do tego niewielkiego celu oddalonego o miliony kilometrów w głębokim kosmosie!” Na tych zdjęciach, wykonanych przez monochromatyczną kamerę Asteroid Framing Camera sondy Hera z odległości 27 km (17 mil) 10 grudnia",
+      "7 statek kosmiczny jest zorientowany tak, że grzbiet równikowy Didymosa jest widoczny od góry do dołu.",
+      "W innych miejscach większej asteroidy widać liczne duże głazy, a także to, co wygląda na osuwiska zbiegające się w rejonie równika.",
+      "Naukowcy wysuwają teorię, że siła odśrodkowa wynikająca z szybkiego, 2,2-godzinnego obrotu Didymosa może powodować przepływ materii w kierunku grzbietu równikowego – i że odłamki wyrzucone z równika w przeszłości mogły przyczynić się do powstania Dimorphosa."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Po raz pierwszy w historii europejskiej misji w dalszy kosmos sonda kosmiczna Hera Europejskiej Agencji Kosmicznej uruchomiła swoje silniki manewrowe, aby zmienić kurs bez nadzoru ze strony naziemnego centrum kontroli na Ziemi, wykorzystując własne kamery do obliczenia i wykonania manewru.",
+      "Misja Hera Europejskiej Agencji Kosmicznej (ESA) rozpoczęła się w listopadzie 2026 r. od wejścia na orbitę wokół asteroidy Didymos i jej księżyca Dimorphos oraz rozpoczęcia ich badania.",
+      "Dimorphos to asteroida, w którą uderzyła sonda DART w 2022 roku.",
+      "11 grudnia 2026 r. ESA udostępniła dwa nowe zdjęcia przedstawiające dwie asteroidy ustawione w linii.",
+      "Hera znajdowała się w odległości 27 km od asteroid, gdy zarejestrowała te obrazy 7 grudnia 2026 roku.",
+      "25 listopada 2026 r. ESA opublikowała zdjęcia skutków uderzenia sondy DART w asteroidę w 2022 r."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "(65803) Didymos I Dimorphos – księżyc planetoidy (65803) Didymos. Był on celem misji kosmicznej Double Asteroid Redirection Test (DART) agencji NASA i ma być obserwowany przez misję Hera Europejskiej Agencji Kosmicznej."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Dimorphos",
+     "url": "https://pl.wikipedia.org/wiki/Dimorphos"
+    }
+   ],
+   "dlaczego_to_ważne": "Dokładniejsze zdjęcia pomogą ustalić, czy uderzenie spowodowało przesunięcie się wyróżniającej się formacji zwanej „rybim ogonem”.",
+   "liczby": [
+    "1 km",
+    "151",
+    "495",
+    "730",
+    "2,400",
+    "0.6"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Dimorphos",
+    "opis": "księżyc planetoidy",
+    "tekst": "(65803) Didymos I Dimorphos – księżyc planetoidy (65803) Didymos. Był on celem misji kosmicznej Double Asteroid Redirection Test (DART) agencji NASA i ma być obserwowany przez misję Hera Europejskiej Agencji Kosmicznej.",
+    "url": "https://pl.wikipedia.org/wiki/Dimorphos",
+    "język": "pl"
+   },
+   "tagi": [
+    "Dimorphos",
+    "Didymos",
+    "Hera's",
+    "Hera"
+   ],
+   "emotki": [
+    "☄️",
+    "⚔️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org Astronomy",
+     "tytuł": "Hera's asteroids glimpsed in alignment",
+     "url": "https://phys.org/news/2026-12-hera-asteroids-glimpsed-alignment.html"
+    },
+    {
+     "nazwa": "Phys.org Astronomy",
+     "tytuł": "Deep-space first: Hera asteroid mission learns to fly itself",
+     "url": "https://phys.org/news/2026-12-deep-space-hera-asteroid-mission.html"
+    },
+    {
+     "nazwa": "EarthSky",
+     "tytuł": "Hera mission shares 2 cool new pics of asteroid and its moonlet",
+     "url": "https://earthsky.org/space/hera-mission-dart-asteroid-impact/"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 6.867,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.522,
+     "eksponowanie": 1.08,
+     "słowa_kluczowe": 1.4,
+     "świeżość": 0.504,
+     "treściwość": 0.461,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Hera's asteroids glimpsed in alignment",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "geografia",
+    "nazwa": "Geografia",
+    "emoji": "🗺️",
+    "opis": "Ziemia, klimat, oceany, wulkany, mapy i granice"
+   },
+   "nagłówek": "W jakim stopniu kraje afrykańskie wspierają ochronę przyrody? Według nowego indeksu ONZ Benin zajmuje drugie miejsce na świecie",
+   "lead": "Andrew Thatcher, Chevonne Reynolds, Laura Pereira, Niké Wesch, Sènankpon Tcheton, Steve Balaka Opiyo, The Conversation W rankingu Nature Relationship Index Benin zajął drugie miejsce, a Burkina Faso – ósme spośród 152 krajów, przy czym żaden kraj afrykański nie znalazł się w ostatniej dziesiątce. Wyniki wykazały niewielki związek z rozwojem społeczno-gospodarczym.",
+   "język_źródła": "en",
+   "opublikowano": "2026-12-10T20:00:11+00:00",
+   "źródło": {
+    "nazwa": "Phys.org Earth",
+    "url": "https://phys.org/news/2026-12-african-countries-nature-index-benin.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/how-well-do-african-co.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Wyniki krajowe nie uwzględniają nierówności w dostępie do przyrody i tylko częściowo odzwierciedlają lokalną różnorodność biologiczną oraz działania na rzecz ochrony przyrody podejmowane przez społeczności lokalne.",
+      "Pełne oświadczenie o wyłączeniu odpowiedzialności W niedawno opublikowanym Raporcie ONZ o Rozwoju Społecznym 2026 wprowadzono nową kartę wyników, w której szczegółowo opisano, w jaki sposób kraje tworzą warunki sprzyjające wspólnemu rozwojowi ludzi i przyrody.",
+      "Nowy Wskaźnik Relacji z Przyrodą uzupełnia Wskaźnik Rozwoju Społecznego, wykraczając poza kwestie zdrowia, edukacji i standardu życia ludzi, aby uwzględnić sposób, w jaki poszczególne kraje dbają o przyrodę.",
+      "Oba te wskaźniki razem pomagają pokazać, w jakich obszarach kraje mogą poprawić jakość życia zarówno ludzi, jak i przyrody.",
+      "Wskaźnik rozwoju społecznego, wprowadzony przez Organizację Narodów Zjednoczonych w 1990 roku, stanowił odejście od stosowania wzrostu gospodarczego jako głównej miary postępu społecznego, odzwierciedlając pogląd, że rozwój polega na ogólnej poprawie jakości życia ludzi.",
+      "Nowy Wskaźnik Relacji z Przyrodą jest podobny w tym sensie, że wykracza poza aktualne problemy, które koncentrują się głównie na szkodach wyrządzanych środowisku, aby zmierzyć, czy kraje rzeczywiście budują pozytywne relacje z przyrodą.",
+      "Raport podważa tezę, że rozwój zawsze odbywa się kosztem przyrody.",
+      "Pomaga krajom zobaczyć, w jaki sposób mogą poprawić swoje relacje z przyrodą, porównać swoje postępy i uczyć się od siebie nawzajem.",
+      "Klasyfikuje 152 kraje pod względem dostępności, poszanowania i ochrony przyrody w każdym z nich."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Zachodnioafrykańskie państwo Benin zajmuje drugie miejsce po Finlandii w rankingu Nature Relationship Index (NRI) – nowo opracowanym wskaźniku, który ma na celu uchwycenie warunków, w jakich zarówno ludzie, jak i świat przyrody mogą się rozwijać. „Większość wskaźników, które uwzględniają przyrodę w ramach rozwoju, skupia się na jednej stronie tej relacji: na szkodach, jakie ludzie wyrządzają przyrodzie, lub na szkodach, jakie degradacja przyrody wyrządza ludziom” – powiedział Erle Ellis, naukowiec zajmujący się ochroną środowiska na Uniwersytecie Maryland w USA. w USA i jeden z twórców indeksu. „Indeks relacji z naturą skupia się natomiast na warunkach, które pozwalają na pomyślny rozwój obu stron.",
+      "Mierzy on wyniki krajowe, a nie postrzeganie lub intencje ludzi”. W rankingu uwzględniono 152 kraje i terytoria, oceniając ich sposób współdziałania i współistnienia z innymi mieszkańcami Ziemi.",
+      "Benin radzi sobie szczególnie dobrze, ponieważ ma gospodarkę, którą autorzy indeksu opisują jako „ogólnie przyjazną dla klimatu i bioróżnorodności”. W ocenie tej uwzględnia się takie czynniki, jak emisje na mieszkańca oraz ryzyko utraty różnorodności biologicznej związane ze strukturą konsumpcji.",
+      "W Beninie ponad jedna trzecia powierzchni lądowej jest wyznaczona jako obszar chroniony, co przekracza cel 30% ochrony lądów wyznaczony na 2030 rok w ramach Globalnych Ram Bioróżnorodności Kunming-Montreal.",
+      "„Przyroda została w dużej mierze oddzielona od tych paradygmatów, chociaż to właśnie na niej zasadniczo polegamy, aby zaspokajać nasze potrzeby i zapewniać dobrostan ludzi” – powiedziała Laura Pereira, badaczka zajmująca się kwestiami zrównoważonego rozwoju na Uniwersytecie Witwatersrand w RPA. „To naprawdę dobra okazja, aby docenić te części świata, które nadal są w stanie zaspokajać potrzeby ludzi, jednocześnie utrzymując silne więzi z naturą”. Pereira jest współautorką artykułu z 2025 roku, który stanowi podstawę dla roku"
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "South African Defence Forces – siły zbrojne Republiki Południowej Afryki, powstałe w 1957 roku, zastępując Union Defence Force i istniejące do 1994, kiedy to zostały przekształcone w South African National Defence Force."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: South African Defence Forces",
+     "url": "https://pl.wikipedia.org/wiki/South_African_Defence_Forces"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "152",
+    "10",
+    "142",
+    "136",
+    "30",
+    "263"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "South African Defence Forces",
+    "opis": "",
+    "tekst": "South African Defence Forces – siły zbrojne Republiki Południowej Afryki, powstałe w 1957 roku, zastępując Union Defence Force i istniejące do 1994, kiedy to zostały przekształcone w South African National Defence Force.",
+    "url": "https://pl.wikipedia.org/wiki/South_African_Defence_Forces",
+    "język": "pl"
+   },
+   "tagi": [
+    "Nature Relationship Index",
+    "African",
+    "Benin",
+    "Human Development Index"
+   ],
+   "emotki": [
+    "🚀"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org Earth",
+     "tytuł": "How well do African countries support nature? A new UN index puts Benin second in the world",
+     "url": "https://phys.org/news/2026-12-african-countries-nature-index-benin.html"
+    },
+    {
+     "nazwa": "Mongabay",
+     "tytuł": "Benin outperforms nearly all industrialized nations on new Nature Index",
+     "url": "https://news.mongabay.com/2026/12/benin-outperforms-nearly-all-industrialized-nations-on-new-nature-index/"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 3,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.201,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.307,
+     "eksponowanie": 0.9,
+     "słowa_kluczowe": 0.0,
+     "świeżość": 0.594,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "How well do African countries support nature? A new UN index puts Benin second in the world",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "geografia",
+    "nazwa": "Geografia",
+    "emoji": "🗺️",
+    "opis": "Ziemia, klimat, oceany, wulkany, mapy i granice"
+   },
+   "nagłówek": "Wtyczka GeoKW ma niemal 14,5 tysięcy użytkowników",
+   "lead": "Z wtyczki GeoKW, ułatwiającej przeglądanie treści ksiąg wieczystych i lokalizowanie nieruchomości na mapie, korzysta już 14 356 użytkowników. Od 11 listopada przybyło ich 1318.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-11T00:00:00+00:00",
+   "źródło": {
+    "nazwa": "Geoforum",
+    "url": "https://geoforum.pl/news/37621/wtyczka-geokw-ma-niemal-14-5-tysiecy-uzytkownikow",
+    "domena": "geoforum.pl"
+   },
+   "obraz": null,
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Według danych z 11 grudnia 2026 r. największą grupę stanowią użytkownicy przeglądarek Chrome i Edge 11 015 osób 76,7% .",
+      "W Operze z wtyczki korzysta 1928 osób 13,4% , a w Firefoksie 1370 9,5% .",
+      "Najmłodsza jest wersja dla Safari na komputerach Mac, dostępna w App Store od listopada."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "14 356",
+    "11",
+    "1318",
+    "76,7%",
+    "13,4%",
+    "1370 9,5%"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "GeoKW",
+    "Firefoksie",
+    "App Store",
+    "Chrome"
+   ],
+   "emotki": [
+    "💻"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Geoforum",
+     "tytuł": "Wtyczka GeoKW ma niemal 14,5 tysięcy użytkowników",
+     "url": "https://geoforum.pl/news/37621/wtyczka-geokw-ma-niemal-14-5-tysiecy-uzytkownikow"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.308,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.0,
+     "eksponowanie": 0.72,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.238,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "popkultura",
+    "nazwa": "Popkultura",
+    "emoji": "🎬",
+    "opis": "film, seriale, muzyka, gry i to, o czym mówi internet"
+   },
+   "nagłówek": "Gra Roku 2021 dostanie sequel. Pierwszy zwiastun",
+   "lead": "W 2021 roku podczas gali The Game Awards \" It Takes Two \" zostało grą roku. Pięć lat później podczas gali The Game Awards oficjalnie ogłoszono, że gra doczeka się kontynuacji.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-11T11:37:00+00:00",
+   "źródło": {
+    "nazwa": "Filmweb",
+    "url": "https://www.filmweb.pl/news/Gro+Roku+2021+dostanie+sequel.+Pierwszy+zwiastun-170129",
+    "domena": "filmweb.pl"
+   },
+   "obraz": "https://fwcdn.pl/nph/867323/2026/80174_1.16.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Kto tym razem mu partneruje? \"<a class='internal'"
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "13",
+    "360",
+    "1.7 million"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Game Awards",
+    "Takes Two"
+   ],
+   "emotki": [],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Filmweb",
+     "tytuł": "Gra Roku 2021 dostanie sequel. Pierwszy zwiastun",
+     "url": "https://www.filmweb.pl/news/Gro+Roku+2021+dostanie+sequel.+Pierwszy+zwiastun-170129"
+    },
+    {
+     "nazwa": "BBC Kultura",
+     "tytuł": "GTA 6 sweeps 2026 Game Awards... and Lady Gaga makes a surprise appearance",
+     "url": "https://www.bbc.co.uk/news/articles/cwz0k2rrz3g3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian Culture",
+     "tytuł": "‘It will force players to confront life, death, and human ambition’: after 13 years, what’s next for BioShock?",
+     "url": "https://www.theguardian.com/games/2026/dec/11/bioshock-2028-memento-mori"
+    },
+    {
+     "nazwa": "The Guardian Culture",
+     "tytuł": "GTA VI sweeps the board at Game Awards 2026 with eight wins",
+     "url": "https://www.theguardian.com/games/2026/dec/11/gta-vi-sweeps-the-board-at-game-awards-2026-with-eight-wins"
+    },
+    {
+     "nazwa": "Pitchfork",
+     "tytuł": "The Weeknd and Justice Premiere New Song in GTA VI Universe",
+     "url": "https://pitchfork.com/story/the-weeknd-and-justice-premiere-new-song-in-gta-vi-universe/"
+    }
+   ],
+   "liczba_źródeł": 4,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 11.038,
+    "składowe": {
+     "potwierdzenia": 5.7,
+     "ranga_źródła": 1.837,
+     "eksponowanie": 1.35,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.451,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "popkultura",
+    "nazwa": "Popkultura",
+    "emoji": "🎬",
+    "opis": "film, seriale, muzyka, gry i to, o czym mówi internet"
+   },
+   "nagłówek": "Don McLean nie żyje. \"American Pie\" na zawsze zmieniło historię muzyki",
+   "lead": "Zmarł Don McLean, amerykański piosenkarz i autor tekstów, którego nazwisko na zawsze zapisało się w historii muzyki dzięki ponadczasowemu przebojowi \"American Pie\". Ośmiominutowa ballada, która przed laty podbiła świat, stała się symbolem amerykańskiej kultury i doczekała się niezliczonych interpretacji.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-11T14:05:19+00:00",
+   "źródło": {
+    "nazwa": "Onet Kultura",
+    "url": "https://kultura.onet.pl/muzyka/american-pie-to-cos-wiecej-niz-piosenka-zmarly-artysta-wyjawil-jej-sekret/r32vyr0",
+    "domena": "kultura.onet.pl"
+   },
+   "obraz": "https://cdn.kultura.onet.pl/1/wEBk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8wOGY3YjZmN2IxZDY2OTc5MDFmMTE0NDQ5MGRjMjcwMi5qcGeSlQMAEs0OJs0H95MFzQlgzQZA3gACoTAHoTEE",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "W dokumencie \"The Day the Music Died\" artysta szczegółowo opowiedział o jej genezie i znaczeniu, odsłaniając tajemnice, które przez dekady rozpalały wyobraźnię słuchaczy."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "81",
+    "130",
+    "42",
+    "10",
+    "12",
+    "50"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Zmarł Don McLean",
+    "American Pie",
+    "Music Died",
+    "Pie"
+   ],
+   "emotki": [
+    "🎵"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Onet Kultura",
+     "tytuł": "Don McLean nie żyje. \"American Pie\" na zawsze zmieniło historię muzyki",
+     "url": "https://kultura.onet.pl/muzyka/american-pie-to-cos-wiecej-niz-piosenka-zmarly-artysta-wyjawil-jej-sekret/r32vyr0"
+    },
+    {
+     "nazwa": "BBC Kultura",
+     "tytuł": "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie",
+     "url": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "BBC Kultura",
+     "tytuł": "Don McLean, singer of American Pie, dies at 81",
+     "url": "https://www.bbc.co.uk/news/articles/cmregl3w379wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian Music",
+     "tytuł": "Don McLean’s American Pie is a song so big that it’ll never die | Jesse Hassenger",
+     "url": "https://www.theguardian.com/music/2026/dec/11/don-mclean-death-american-pie-a-song-so-big-it-will-never-die"
+    },
+    {
+     "nazwa": "The Guardian Culture",
+     "tytuł": "Don McLean, American Pie and Vincent singer-songwriter, dies aged 81",
+     "url": "https://www.theguardian.com/music/2026/dec/10/don-mclean-dies-american-pie"
+    },
+    {
+     "nazwa": "Pitchfork",
+     "tytuł": "Don McLean, Chronicler of the ’60s With “American Pie,” Dies at 81",
+     "url": "https://pitchfork.com/story/don-mclean-chronicler-of-the-60s-with-american-pie-dies-at-81/"
+    }
+   ],
+   "liczba_źródeł": 4,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 10.376,
+    "składowe": {
+     "potwierdzenia": 5.7,
+     "ranga_źródła": 2.002,
+     "eksponowanie": 0.9,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.424,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  }
+ ],
+ "braki": [
+  "sport-pl"
+ ],
+ "statystyki": {
+  "kanały_ok": 70,
+  "kanały_błędne": 1,
+  "znaki_tłumaczone": 18154,
+  "niedziałające_kanały": [
+   {
+    "url": "https://www.crazynauka.pl/feed/",
+    "powód": "brak wpisów / nieznany format"
+   }
+  ],
+  "działy": 16,
+  "artykuły_w_oknie": 47
+ }
+}
