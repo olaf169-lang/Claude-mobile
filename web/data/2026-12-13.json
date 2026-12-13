@@ -1,0 +1,1473 @@
+{
+ "wersja": "1.0.0",
+ "wydanie": "2026-12-13",
+ "dotyczy_dnia": "2026-12-12",
+ "wygenerowano": "2026-12-13T20:49:01+00:00",
+ "strefa": "Europe/Warsaw",
+ "tryb": "ekstrakcyjny",
+ "demo": false,
+ "pozycje": [
+  {
+   "dział": {
+    "id": "polska",
+    "nazwa": "Polska",
+    "emoji": "🇵🇱",
+    "opis": "polityka, gospodarka, handel, sprawy krajowe"
+   },
+   "nagłówek": "Trump nie spełni swoich gróźb. Jest podpis pod kluczową ustawą",
+   "lead": "Donald Trump podpisał prowizorium budżetowe, dzięki czemu nie dojdzie do przerwy w funkcjonowaniu rządu federalnego. Tym samym nie powinny zostać spełnione groźby prezydenta USA, który jeszcze w poniedziałek zapowiedział, że wycofa amerykańskie wojska z Europy i zakończy wspieranie Ukrainy, jeśli \"demokraci wymuszą…",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-12T20:55:33+00:00",
+   "źródło": {
+    "nazwa": "Interia Fakty",
+    "url": "https://wydarzenia.interia.pl/zagranica/news-trump-nie-spelni-swoich-grozb-jest-podpis-pod-kluczowa-ustaw,nId,23587250",
+    "domena": "wydarzenia.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000NMQH23O70E210-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Prezydent USA Donald Trump poinformował w sobotę, że podpisał ustawę przedłużającą tymczasowy budżet do 19 marca.",
+      "Dzięki temu rząd federalny uniknie przerwy w funkcjonowaniu , a Trump nie zrealizuje groźby wycofania wojsk z Europy .",
+      "Trump poinformował o podpisaniu ustawy podczas rozmowy z dziennikarzami przed odlotem do New Jersey na mecz drużyn futbolowych akademii US Army i Marynarki Wojennej. - To zostało załatwione - oznajmił.",
+      "Dotychczasowy prowizoryczny budżet wygasł w nocy z piątku na sobotę.",
+      "Kongres przegłosował ustawę na trzy godziny przed tym terminem .",
+      "Senat przyjął ustawę stosunkiem głosów 82-14.",
+      "W środę tę samą ustawę przegłosowała Izba Reprezentantów przy poparciu ponad dwóch trzecich kongresmenów z obu partii.",
+      "Ustawa zawiera przedłużenie obecnego prowizorycznego budżetu do 19 marca , a także całoroczny budżet agencji związanych ze sprawami weteranów, budowy obiektów wojskowych oraz władzy ustawodawczej.",
+      "Jeszcze w poniedziałek Trump groził, że w przypadku shutdownu wycofa wojska USA m.in. z Europy i Azji oraz wstrzyma pomoc dla Ukrainy ."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Donald Trump przekazał informację o złożeniu podpisu pod ustawą w sobotę (12 grudnia) podczas rozmowy z dziennikarzami przed wylotem do New Jersey na mecz futbolu amerykańskiego. - To zostało załatwione - powiedział.",
+      "Kongres uchwalił nowe przepisy na trzy godziny przed upływem tego terminu: w środę (9 grudnia) dokument poparła ponad dwiema trzecimi głosów Izba Reprezentantów z udziałem polityków obu partii, a następnie przyjął go Senat stosunkiem głosów 82 do 14.",
+      "Dzięki podpisowi prezydenta Stany Zjednoczone w praktyce uniknęły tzw. shutdownu, czyli paraliżu finansowania administracji federalnej.",
+      "Ustawa przedłuża obowiązywanie obecnego prowizorium budżetowego do 19 marca.",
+      "W poniedziałek (7 grudnia) prezydent USA zapowiedział, że brak porozumienia budżetowego zmusi Waszyngton do wycofania żołnierzy oraz odcięcia wsparcia dla sojuszników, a odpowiedni rozkaz w tej sprawie miał przygotować szef Pentagonu Pete Hegseth."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "Nie jest jasne, kiedy doszło do podpisu, jednak niezależnie od tego Stanom Zjednoczonym udało się uniknąć w praktyce przerwy w finansowaniu administracji federalnej i tzw. shutdownu .",
+   "liczby": [
+    "19",
+    "82",
+    "14",
+    "12",
+    "98 proc.",
+    "43 dni"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Ukrainy",
+    "Europy",
+    "Trump",
+    "USA"
+   ],
+   "emotki": [
+    "🏛️",
+    "⚔️",
+    "💰"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Fakty",
+     "tytuł": "Trump nie spełni swoich gróźb. Jest podpis pod kluczową ustawą",
+     "url": "https://wydarzenia.interia.pl/zagranica/news-trump-nie-spelni-swoich-grozb-jest-podpis-pod-kluczowa-ustaw,nId,23587250"
+    },
+    {
+     "nazwa": "Gazeta.pl",
+     "tytuł": "USA nie zrealizują gróźb o wycofaniu wojsk? Trump podpisał budżet, nie dojdzie do shutdownu",
+     "url": "https://wiadomosci.gazeta.pl/swiat/7,198075,33177757,usa-nie-zrealizuja-grozb-o-wycofaniu-wojsk-trump-podpisal-budzet.html"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.858,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.15,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 1.4,
+     "świeżość": 0.499,
+     "treściwość": 0.409,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "polska",
+    "nazwa": "Polska",
+    "emoji": "🇵🇱",
+    "opis": "polityka, gospodarka, handel, sprawy krajowe"
+   },
+   "nagłówek": "Putin złożył Zełenskiemu propozycję, o to samo zabiegał Trump. \"Niepoważne\"",
+   "lead": "Propozycja Władimira Putina, aby Wołodymyr Zełenski przyjechał do Moskwy na spotkanie z nim, jest niepoważna - stwierdził rzecznik ukraińskiego MSZ Heorhij Tychyj. Wcześniej rosyjski przywódca zaproponował prezydentowi Ukrainy taką rozmowę.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-12T21:12:08+00:00",
+   "źródło": {
+    "nazwa": "Interia Fakty",
+    "url": "https://wydarzenia.interia.pl/ukraina-rosja/news-putin-zlozyl-zelenskiemu-propozycje-o-to-samo-zabiegal-trump,nId,23587249",
+    "domena": "wydarzenia.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000NMQHICIKD292M-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Do tematu wrócił też Donald Trump, który podczas telefonicznej dyskusji wezwał Zełenskiego, aby ten udał się do Moskwy na negocjacje pokojowe z Putinem - donosi \"Financial Times\".",
+      "Według źródeł gazety amerykański przywódca w trakcie rozmowy momentami był \"głośny i zirytowany\".",
+      "Miał również oskarżyć prezydenta Ukrainy o \" utrudnianie wysiłków pokojowych \".",
+      "Zełenski próbował poruszyć z Trumpem kwestię przekazania Ukrainie dodatkowych pocisków przechwytujących Patriot , ale prezydent USA \"jasno dał do zrozumienia, że Ukraina nie powinna spodziewać się dalszych dostaw\" - czytamy.",
+      "O rozmowie prezydentów USA i Ukrainy wcześniej rozpisywał się Axios, wprost podając, że trwająca około 50 minut dyskusja \" nie należała do łatwych \".",
+      "Wśród tematów rozmowy znalazły się tymczasowe zawieszenie broni oraz wymiana jeńców między Ukrainą a Rosją .",
+      "Prezydent USA momentami podnosił głos .",
+      "W pewnym momencie nawiązał do wywiadu telewizyjnego z pewną Ukrainką, według której wszyscy młodzi mężczyźni w Ukrainie zginęli lub zostali ranni podczas wojny. - Niech pan przyjedzie do Ukrainy i przekona się na własne oczy - zareagował na słowa amerykańskiego przywódcy Wołodymyr Zełenski.",
+      "Trump stwierdził także, że według Elona Muska Zełenski wcale nie chce zakończenia wojny z Rosją."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Według relacji dziennika \"Financial Times\", do burzliwej rozmowy między przywódcami USA i Ukrainy doszło w piątek (11 grudnia) tuż po wcześniejszym kontakcie Donalda Trumpa z Władimirem Putinem.",
+      "Europejskie i ukraińskie źródła gazety wskazują, że amerykański prezydent podnosił głos, wielokrotnie podważał wolę Ukrainy do zakończenia wojny oraz wzywał Zełenskiego do szybkiego porozumienia i podróży do rosyjskiej stolicy.",
+      "Portal Axios podał, że dyskusja trwała 50 minut i była \"burzliwa\".",
+      "\"Kiedy Zełenski poskarżył się, że nie został zaproszony na szczyt G20 w Miami w przyszłym tygodniu, Trump stwierdził, że wydarzenie będzie skupione na gospodarce i sztucznej inteligencji, a nie na wojnie w Ukrainie\" - twierdzi portal Axios.",
+      "Podczas piątkowych (11 grudnia) rozmów przywódcy omówili również kwestię tymczasowego wstrzymania walk."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Wołodymyr Ołeksandrowycz Zełenski – ukraiński polityk, satyryk, aktor, scenarzysta, prezenter telewizyjny, producent filmowy i przedsiębiorca, z wykształcenia prawnik. Od 2019 prezydent Ukrainy."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Wołodymyr Zełenski",
+     "url": "https://pl.wikipedia.org/wiki/Wo%C5%82odymyr_Ze%C5%82enski"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "50",
+    "20",
+    "31",
+    "11",
+    "24",
+    "26"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Wołodymyr Zełenski",
+    "opis": "ukraiński polityk, prezydent Ukrainy od 2019 roku, wcześniej aktor i satyryk",
+    "tekst": "Wołodymyr Ołeksandrowycz Zełenski – ukraiński polityk, satyryk, aktor, scenarzysta, prezenter telewizyjny, producent filmowy i przedsiębiorca, z wykształcenia prawnik. Od 2019 prezydent Ukrainy.",
+    "url": "https://pl.wikipedia.org/wiki/Wo%C5%82odymyr_Ze%C5%82enski",
+    "język": "pl"
+   },
+   "tagi": [
+    "Ukrainy",
+    "Ukrainie",
+    "Zełenski",
+    "Putinem"
+   ],
+   "emotki": [
+    "🏛️",
+    "⚔️",
+    "🤝"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Fakty",
+     "tytuł": "Putin złożył Zełenskiemu propozycję, o to samo zabiegał Trump. \"Niepoważne\"",
+     "url": "https://wydarzenia.interia.pl/ukraina-rosja/news-putin-zlozyl-zelenskiemu-propozycje-o-to-samo-zabiegal-trump,nId,23587249"
+    },
+    {
+     "nazwa": "Gazeta.pl",
+     "tytuł": "Burzliwa rozmowa prezydentów USA i Ukrainy. Trump kazał Zełenskiemu \"jechać do Moskwy\"",
+     "url": "https://wiadomosci.gazeta.pl/swiat/7,198075,33177647,burzliwa-rozmowa-prezydentow-usa-i-ukrainy-trump-kazal-zelenskiemu.html"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.253,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.15,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.503,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "swiat",
+    "nazwa": "Świat",
+    "emoji": "🌍",
+    "opis": "polityka międzynarodowa, dyplomacja, handel globalny"
+   },
+   "nagłówek": "Ocaleni z wybuchu w Serbii opowiadają, jak obudzili się przy akompaniamencie krzyków i wstrząsów, które kołysały domami",
+   "lead": "Po nocnej eksplozji w Bariču pod Belgradem ogłoszono trzydniową żałobę narodową.",
+   "język_źródła": "en",
+   "opublikowano": "2026-12-12T19:36:43+00:00",
+   "źródło": {
+    "nazwa": "BBC Europe",
+    "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+    "domena": "bbc.co.uk"
+   },
+   "obraz": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b761/live/43d8cad0-f64a-11f1-a11e-7d1d67700488.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "W wybuchu zginęło co najmniej 11 osób, a 1700 zostało rannych. Do tragedii doszło w czasie, gdy Serbia przechodzi trudną transformację polityczną.",
+      "Felix Contreras z NPR rozmawia z doświadczonym dziennikarzem Guyem De Launeyem o potężnej eksplozji w zakładzie produkującym broń w pobliżu stolicy Serbii, Belgradu.",
+      "FELIX CONTRERAS, PROWADZĄCY: Dzisiaj w Serbii doszło do przerażającej sytuacji, gdy w wczesnych godzinach porannych potężna eksplozja rozświetliła niebo nad Belgradem.",
+      "Wybuch miał miejsce w zakładzie produkującym broń w mieście położonym zaledwie 18 mil (ok. 29 km) od stolicy.",
+      "Na wielu filmach i zdjęciach opublikowanych w internecie widać, jak fabryka ogarnięta jest płomieniami na krótko przed tym, jak kłęby dymu i ognia wznoszą się na wysokość setek metrów, a następnie słychać potężny huk.",
+      "W oświadczeniu premier Serbii poinformował, że w wyniku wybuchu zginęło 11 osób, a ponad 1700 zostało rannych, przy czym liczby te mogą wzrosnąć."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "11",
+    "1,700",
+    "18",
+    "200"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Belgrade",
+    "Three",
+    "Barič"
+   ],
+   "emotki": [],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "BBC Europe",
+     "tytuł": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+     "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "BBC Europe",
+     "tytuł": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+     "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "Politico Europe",
+     "tytuł": "Deadly Serbian arms factory blast hits a country with no government",
+     "url": "https://www.politico.eu/article/serbia-prva-iskra-factory-explosion-country-no-government/"
+    },
+    {
+     "nazwa": "NPR",
+     "tytuł": "Massive explosion rips through Serbian sky early Saturday morning",
+     "url": "https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 7.52,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 1.637,
+     "eksponowanie": 1.35,
+     "słowa_kluczowe": 0.0,
+     "świeżość": 0.528,
+     "treściwość": 0.205,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "swiat",
+    "nazwa": "Świat",
+    "emoji": "🌍",
+    "opis": "polityka międzynarodowa, dyplomacja, handel globalny"
+   },
+   "nagłówek": "Były prezydent Katalonii po powrocie z egzylu do Hiszpanii ponownie wzywa do niepodległości",
+   "lead": "Carles Puigdemont uciekł do Belgii, aby uniknąć aresztowania po tym, jak jego rząd regionalny zorganizował referendum niepodległościowe w 2017 roku.",
+   "język_źródła": "en",
+   "opublikowano": "2026-12-12T13:56:31+00:00",
+   "źródło": {
+    "nazwa": "BBC Europe",
+    "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+    "domena": "bbc.co.uk"
+   },
+   "obraz": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b316/live/1c2f5120-f622-11f1-a177-cdd300155b36.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Emilio Morenatti/AP ukryj podpis BARCELONA, Hiszpania – Carles Puigdemont, który uciekł do Belgii po tym, jak prawie dekadę temu stanął na czele skazanej na porażkę próby uzyskania przez Katalonię niepodległości od Hiszpanii, wrócił w sobotę do kraju po tym, jak sędzia, który od lat domagał się jego ekstradycji, wycofał nakaz jego aresztowania.",
+      "63-letni Puigdemont, były przewodniczący rządu północno-wschodniego regionu Hiszpanii, do niedawna ukrywał się przed hiszpańskim wymiarem sprawiedliwości.",
+      "Mieszkał w Waterloo w Belgii, gdzie określał się mianem politycznego emigranta po nieudanej deklaracji niepodległości Katalonii w 2017 roku.",
+      "Około 200 zwolenników podróżujących z Puigdemontem zaśpiewało hymn Katalonii, gdy samolot wylądował.",
+      "Puigdemont powiedział dziennikarzom w samolocie, że dotrzymał obietnicy, by „nigdy się nie poddawać, nigdy się nie poddawać i (nadal) walczyć pomimo wszelkich trudności”. Wysmiewany przez wielu Hiszpanów, Puigdemont wzbudził gorącą lojalność wśród katalońskich separatystów."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "63",
+    "200",
+    "62",
+    "12",
+    "350"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Carles Puigdemont",
+    "Belgium",
+    "Spain"
+   ],
+   "emotki": [
+    "🗳️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "BBC Europe",
+     "tytuł": "Ex-Catalan president renews independence call after returning to Spain from exile",
+     "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "NPR",
+     "tytuł": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+     "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.002,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.3,
+     "eksponowanie": 0.81,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.414,
+     "treściwość": 0.228,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Ex-Catalan president renews independence call after returning to Spain from exile",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "sport-swiat",
+    "nazwa": "Sport na świecie",
+    "emoji": "🌐",
+    "opis": "wielkie ligi, turnieje i rekordy poza Polską"
+   },
+   "nagłówek": "Losowanie Mistrzostw Świata Kobiet 2027: Anglia zmierzy się z Danią; USA zagrają z Irlandią i Szwecją – relacja z wydarzenia",
+   "lead": "W ciągu najbliższych kilku godzin przedstawimy Wam nową analizę poszczególnych grup. Na koniec relacja z Australii, gdzie Matildy wylosowały trudnych przeciwników i w pierwszym meczu Mistrzostw Świata zmierzą się z obrońcami tytułu, Hiszpankami. A oto kilka słów na temat losowania w grupie H, w której znalazła się reprezentacja USA, wraz z cytatami od…",
+   "język_źródła": "en",
+   "opublikowano": "2026-12-11T18:33:02+00:00",
+   "źródło": {
+    "nazwa": "The Guardian Sport",
+    "url": "https://www.theguardian.com/football/live/2026/dec/11/womens-world-cup-2027-draw-live-updates",
+    "domena": "theguardian.com"
+   },
+   "obraz": "https://i.guim.co.uk/img/media/19e6da7d36bfbcdaa93c6587aef810e09e606f8e/164_0_3961_3168/master/3961.jpg?width=140&quality=85&auto=format&fit=max&s=fbee1b5d4556c99bfd9dcf84361613b1",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Zdumiewający fakt: Stany Zjednoczone i Szwecja spotkały się dotychczas na ośmiu z dziesięciu Mistrzostw Świata Kobiet w historii.",
+      "Cała ta rozmowa o tym, że „grupa śmierci” może w rzeczywistości być jedną z kilku grup, jest powodem, dla którego wielu z nas opowiada się za formatem mistrzostw świata z udziałem 32 drużyn.",
+      "Warto też zauważyć, że w przeciwieństwie do ubiegłorocznego losowania grup mistrzostw świata mężczyzn w Waszyngtonie, tym razem Gianni Infantino zachowywał się stosunkowo dyskretnie.",
+      "Infantino rzadko jednak unika rozgłosu i przewidział, że przyszłego lata odbędzie się najlepszy w historii turniej kobiet, oczywiście nie zapominając o marce FIFA. „Będziemy świadkami najlepszych w historii Mistrzostw Świata FIFA kobiet” – powiedział. „Witamy na historycznych Mistrzostwach Świata, pierwszych Mistrzostwach Świata w Ameryce Południowej.",
+      "Sprzedaliśmy już pół miliona biletów, co jest niesamowite”. Inne wiadomości z Mistrzostw Świata, od Matta Hughesa z Rio: Oto stosunkowo neutralny sposób na próbę określenia „grupy śmierci”: średnie miejsca w rankingu FIFA.",
+      "Nie można kierować się wyłącznie liczbami – na przykład grupa C jest zniekształcona przez skrajne przeciwieństwa: Hiszpanię na 1. miejscu i Malawi na 99. miejscu, najniższym spośród wszystkich drużyn kwalifikujących się i najniższym spośród wszystkich drużyn *w historii* Mistrzostw Świata Kobiet.",
+      "„Lwice” wygrały wszystkie cztery mecze z Danią od 2009 roku. W ćwierćfinale Mistrzostw Świata 2023 zmierzyły się z Kolumbią (zajmującą 22. miejsce w rankingu światowym, która niedawno przegrała z Australią i zremisowała z nią). Nigdy nie grały z Marokiem. Podsumowując: Anglia powinna mieć łatwą drogę do fazy pucharowej.",
+      "Będą musiały zmierzyć się z reprezentacją Australii, która jest prawdopodobnie lepsza, niż wskazuje na to jej 15. miejsce w rankingu i pozycja tuż nad dolną granicą koszyka 2, a także z głodną sukcesu Argentyną i z Malawi, w której składzie znajdują się dwie najlepsze napastniczki na świecie – siostry Chawinga.",
+      "W grupie G: To trudne losowanie dla reprezentacji Meksyku, która wreszcie wraca na Mistrzostwa Świata po nieobecności od 2015 roku."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "W grupie na Mistrzostwa Świata Kobiet 2027 Anglia trafiła do jednej grupy z Danią, Kolumbią i Marokiem.",
+      "W jaki sposób każda z drużyn zakwalifikowała się do turnieju, kto będzie faworytem do awansu do fazy pucharowej i na jakie mecze warto zwrócić uwagę. Brazylia rozpocznie swoje zmagania na Mistrzostwach Świata na stadionie Maracanã meczem z współgospodyniami turnieju w 2023 roku, Nową Zelandią. Losowanie było przychylne dla gospodarzy.",
+      "Drużyna nie wzięła udziału w edycji turnieju w 2023 roku, nie zakwalifikowała się do Mistrzostw Świata w 2019 roku i nie została dopuszczona do kwalifikacji do Mistrzostw Świata w 2015 roku po tym, jak kilku zawodników nie przeszło kontroli antydopingowych.",
+      "Jednak po porażce 2:1 z Australią w ćwierćfinale Pucharu Azji pokonali Tajwan w meczu play-in, zdobywając tym samym miejsce w Brazylii.",
+      "Perspektywy Brazylii na awans są bardzo dobre i miejmy nadzieję, że przekonają Martę do udziału w jej siódmym mundialu w wieku 41 lat.",
+      "Duńska talizmanowa zawodniczka Pernille Harder miała udany rok w Bayernie Monachium, kończąc ubiegły sezon jako druga najlepsza strzelczyni Bundesligi, ale w reprezentacji jest wiele utalentowanych zawodniczek, w tym pomocniczka Tottenhamu Olivia Holdt.",
+      "Chociaż Dania odpadła z turnieju w 2023 roku już w 1/8 finału, co było rozczarowujące, ostatnio prezentuje się imponująco, pokonując Szwecję i Kanadę w roku, w którym nie poniosła żadnej porażki."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Mistrzostwa świata to globalne zawody sportowe, w których uczestnicy – zazwyczaj reprezentacje narodowe lub osoby reprezentujące swoje kraje – rywalizują o tytuł mistrza świata. Imprezą najbardziej kojarzoną z tą nazwą są Mistrzostwa Świata FIFA w piłce nożnej, których historia sięga 1930 roku. Od tego czasu odbyło się wiele imprez sportowych o nazwie „puchar świata”, takich jak Puchar Świata ICC w krykiecie mężczyzn, Puchar Świata ICC T20 w krykiecie mężczyzn, Puchar Świata w rugby, Puchar Świata w rugby ligowym, Puchar Świata w koszykówce i Puchar Świata w hokeju."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: World cup",
+     "url": "https://en.wikipedia.org/wiki/World_cup"
+    }
+   ],
+   "dlaczego_to_ważne": "Anglia trafiła do trudnej grupy na Mistrzostwach Świata, w której będzie walczyć o pierwsze w historii zwycięstwo w turnieju. W grupie B zmierzy się z Danią, Kolumbią i Marokiem.",
+   "liczby": [
+    "195",
+    "10",
+    "32",
+    "99",
+    "22",
+    "2 15"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "World cup",
+    "opis": "International sports competition where competitors represent their nation",
+    "tekst": "A world cup is a global sporting competition in which the participant entities – usually international teams or individuals representing their countries – compete for the title of world champion. The event most associated with the name is the FIFA World Cup for association football, which dates back to 1930. Since then there have been a number of sporting events labeled \"world cup\", such as the ICC Men's Cricket World Cup, the ICC Men's T20 World Cup, the Rugby World Cup, Rugby League World Cup, Basketball World Cup, and the Hockey World Cup.",
+    "url": "https://en.wikipedia.org/wiki/World_cup",
+    "język": "en"
+   },
+   "tagi": [
+    "World Cup",
+    "Group",
+    "USA",
+    "Fifa"
+   ],
+   "emotki": [
+    "⚽"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "The Guardian Sport",
+     "tytuł": "Women’s World Cup 2027 draw: England handed Denmark test; USA face Ireland and Sweden – as it happened",
+     "url": "https://www.theguardian.com/football/live/2026/dec/11/womens-world-cup-2027-draw-live-updates"
+    },
+    {
+     "nazwa": "BBC Football",
+     "tytuł": "England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian Football",
+     "tytuł": "Women’s World Cup draw: group-by-group analysis for the 2027 tournament",
+     "url": "https://www.theguardian.com/football/2026/dec/11/womens-world-cup-2027-draw-group-by-group-analysis"
+    },
+    {
+     "nazwa": "The Guardian Football",
+     "tytuł": "England to follow Tuchel template at Women’s World Cup base in Brazil",
+     "url": "https://www.theguardian.com/football/2026/dec/12/sarina-wiegman-england-follow-thomas-tuchel-template-womens-world-cup-base-brazil"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 3,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.222,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.68,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.442,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Women’s World Cup 2027 draw: England handed Denmark test; USA face Ireland and Sweden – as it happened",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "sport-swiat",
+    "nazwa": "Sport na świecie",
+    "emoji": "🌐",
+    "opis": "wielkie ligi, turnieje i rekordy poza Polską"
+   },
+   "nagłówek": "Liverpool rozczarowany bezbramkowym remisem z Leedsem na Anfield",
+   "lead": "Liverpool w dalszym ciągu prezentuje się przeciętnie – na Anfield w Premier League zremisował bezbramkowo z Leeds United.",
+   "język_źródła": "en",
+   "opublikowano": "2026-12-12T19:59:25+00:00",
+   "źródło": {
+    "nazwa": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/videos/c9gkl02n066zo?at_medium=RSS&at_campaign=rss",
+    "domena": "bbc.co.uk"
+   },
+   "obraz": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dd48/live/7b0abfa0-f64e-11f1-a11e-7d1d67700488.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Wywalczony punkt na Anfield zasłużył na powtórkę z zachowania uradowanego, ale zmagającego się z trudnościami trenera Leeds. „Byłem bardzo zadowolony z naszej gry, a kibice prosili o to [o gesty uniesienia pięści], więc przypiszę to grypie, którą przechodziłem w tym tygodniu, i wszystkim środkom przeciwbólowym, które dostałem od działu medycznego” – powiedział Farke o swojej radości po meczu. „Chcieliśmy wygrać, ale to i tak świetny wynik dla nas na Anfield, jednym z najtrudniejszych miejsc w Europie, do jakich można się udać”. Ale nie w tym sezonie?",
+      "Doskonałe refleksy Jamesa Trafforda, pewna gra gości i nieprzekonujące próby Liverpoolu pod bramką były głównymi przyczynami tego, że Liverpool po raz czwarty w tym sezonie nie zdobył gola w Premier League na Anfield.",
+      "Liverpool znacznie poprawił swoją grę po przerwie, ale z powracającym do składu Codym Gakpo, który nie trafiał w cel, niewidocznym Alexanderem Isakiem i znakomicie spisującym się Traffordem, kilka obiecujących sytuacji zostało niewykorzystanych."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "125",
+    "80",
+    "50"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Anfield Liverpool's",
+    "Premier League",
+    "Leeds United",
+    "Anfield"
+   ],
+   "emotki": [
+    "⚽",
+    "🏛️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "BBC Sport",
+     "tytuł": "Liverpool frustrated by Leeds in goalless draw at Anfield",
+     "url": "https://www.bbc.co.uk/sport/football/videos/c9gkl02n066zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian Football",
+     "tytuł": "Liverpool and Leeds go toe-to-toe but miss late chances to land winning blow",
+     "url": "https://www.theguardian.com/football/2026/dec/12/liverpool-leeds-premier-league-match-report"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.045,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.458,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.487,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Liverpool frustrated by Leeds in goalless draw at Anfield",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "technologia",
+    "nazwa": "Technologia i nauka",
+    "emoji": "🧪",
+    "opis": "AI, inżynieria, medycyna, biologia — co właśnie stało się możliwe"
+   },
+   "nagłówek": "Oto GPT-6.3 Astra. Od teraz Twoja AI widzi, słyszy i rozumie",
+   "lead": "Czy tym razem OpenAI spełni oczekiwania fanów sztucznej inteligencji? Niewykluczone, bo nowy model jest prawdziwą \"bestią\".",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-12T13:45:31+00:00",
+   "źródło": {
+    "nazwa": "Antyweb",
+    "url": "https://antyweb.pl/gpt-6-3-astra-premiera",
+    "domena": "antyweb.pl"
+   },
+   "obraz": "https://static.antyweb.pl/img/w_full/wp-content/uploads/2026/12/gpt-6.3.jpeg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Ale to nie wszystko, bo GPT-6.3 Astra potrafi analizować filmy w zupełnie inny sposób, niż wcześniej.",
+      "Jest w stanie wychwycić zmianę tonu głosu i powiązać dźwięk z tym, co dzieje się na ekranie.",
+      "Może też, dla pewności, jeszcze raz wrócić do konkretnych kilku sekund filmu i znajdującej się tam rozmowy po to, by przyjrzeć się konkretnemu wydarzeniu.",
+      "Owszem, GPT-4o już był w stanie przetwarzać dźwięk: całkiem \"dawno\" temu.",
+      "Nie była to jednak rzecz idealnie działająca w ramach pierwszego multimodalnego modelu od OpenAI.",
+      "Robienie transkrypcji z 4o kończyło się w wielu momentach irytacją: bo część ginęła, część AI sobie dopowiadała, a my zostawaliśmy z \"bajką\", zamiast z konkretną informacją o tym, co w ogóle się w pliku dźwiękowym działo.",
+      "Poprzednie modele Astra analizowały nagrania z pomocą narzędzi, które spisywały wypowiedzi lub \"naokoło\" przez analizę klatka po klatce.",
+      "Teraz do możliwości modelu dochodzi sam dźwięk, ale już nie tak, jak wcześniej.",
+      "W ramach Computer Use jako umiejętności oraz mojego własnego skilla i łączności przez MCP z DaVinci Resolve, najpewnie będę w stanie robić jeszcze lepsze materiały."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "OpenAI – amerykańskie przedsiębiorstwo i laboratorium badawcze założone 8 grudnia 2015, specjalizujące się w dziedzinie sztucznej inteligencji. Celem organizacji jest rozwijanie ogólnej sztucznej inteligencji mającej przynosić korzyści całej ludzkości. OpenAI opracowało między innymi ChatGPT, DALL-E, Sorę oraz modele z rodziny GPT."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: OpenAI",
+     "url": "https://pl.wikipedia.org/wiki/OpenAI"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "6.3",
+    "512",
+    "6.2",
+    "40",
+    "1200",
+    "9,6"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "OpenAI",
+    "opis": "amerykańska organizacja badawcza w dziedzinie sztucznej inteligencji",
+    "tekst": "OpenAI – amerykańskie przedsiębiorstwo i laboratorium badawcze założone 8 grudnia 2015, specjalizujące się w dziedzinie sztucznej inteligencji. Celem organizacji jest rozwijanie ogólnej sztucznej inteligencji mającej przynosić korzyści całej ludzkości. OpenAI opracowało między innymi ChatGPT, DALL-E, Sorę oraz modele z rodziny GPT.",
+    "url": "https://pl.wikipedia.org/wiki/OpenAI",
+    "język": "pl"
+   },
+   "tagi": [
+    "Astra",
+    "OpenAI",
+    "FrontierCode-AA",
+    "Persistent"
+   ],
+   "emotki": [
+    "🤖",
+    "🎬"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Antyweb",
+     "tytuł": "Oto GPT-6.3 Astra. Od teraz Twoja AI widzi, słyszy i rozumie",
+     "url": "https://antyweb.pl/gpt-6-3-astra-premiera"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 2.659,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 0.9,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.409,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "technologia",
+    "nazwa": "Technologia i nauka",
+    "emoji": "🧪",
+    "opis": "AI, inżynieria, medycyna, biologia — co właśnie stało się możliwe"
+   },
+   "nagłówek": "Oto, co Unia chce zrobić z Twoimi danymi. Odda je za nic?",
+   "lead": "Dzieją się ciekawe rzeczy. W projekcie zmian w RODO Komisja Europejska wymieniała prawo sprzeciwu w zakresie wykorzystywania naszych danych do trenowania modeli sztucznej inteligencji.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-12T15:30:49+00:00",
+   "źródło": {
+    "nazwa": "Antyweb",
+    "url": "https://antyweb.pl/europa-dane-regulacje",
+    "domena": "antyweb.pl"
+   },
+   "obraz": "https://static.antyweb.pl/img/w_full/wp-content/uploads/2026/12/christian-lue-8Yw6tsB8tnc-unsplash.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Natomiast Rada UE wykreśliła ów fragment i odesłała nas do przepisu, który, w pewnym zakresie, daje firmom możliwość używania ich pomimo sprzeciwu.",
+      "Europejska Rada Ochrony Danych w opinii z grudnia 2024 roku każe brać pod uwagę fakt tego, czego mogliście rozsądnie (to akurat pojęcie szerokie) spodziewać, publikując wpis dany wpis, na przykład na Facebooku.",
+      "Jest to jednak tylko jeden z elementów oceny, czy twórca modelu sztucznej inteligencji jest w stanie powoływać się na tzw. \"uzasadniony interes\".",
+      "Trzeba jego granice określić i wykazać, że do osiągnięcia danego celu niezbędne jest przetworzenie tych danych.",
+      "Trzeba też określić, czy nie stoi to w sprzeczności z innymi, wyższymi prawami i interesami.",
+      "Rada UE wskazuje jednak, że sam fakt rozwijania modeli AI, nie będzie wystarczył.",
+      "W kwietniu 2025 roku Meta zdobyła się na tłumaczenie tego, po co mogą być jej nasze dane.",
+      "W swoim materiale wskazała, że dzięki temu AI będzie w stanie zrozumieć lokalne żarty (model będzie w stanie \"ogarnąć\" kawały o polskim Sejmie), sarkazm czy regionalizmy.",
+      "My to wiemy, model może mieć problem."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Europejska Rada Ochrony Danych – organ, którego celem jest zapewnienie spójnego stosowania ogólnego rozporządzenia o ochronie danych RODO oraz promowanie współpracy między organami ochrony danych osobowych UE. Z dniem 25 maja 2018 r. EROD zastąpiła Grupę Roboczą Art. 29."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Europejska Rada Ochrony Danych",
+     "url": "https://pl.wikipedia.org/wiki/Europejska_Rada_Ochrony_Danych"
+    }
+   ],
+   "dlaczego_to_ważne": "Dla przykładu: co oznacza, że pies \"dał nogę\".",
+   "liczby": [
+    "88",
+    "21"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Europejska Rada Ochrony Danych",
+    "opis": "",
+    "tekst": "Europejska Rada Ochrony Danych – organ, którego celem jest zapewnienie spójnego stosowania ogólnego rozporządzenia o ochronie danych RODO oraz promowanie współpracy między organami ochrony danych osobowych UE. Z dniem 25 maja 2018 r. EROD zastąpiła Grupę Roboczą Art. 29.",
+    "url": "https://pl.wikipedia.org/wiki/Europejska_Rada_Ochrony_Danych",
+    "język": "pl"
+   },
+   "tagi": [
+    "Rada Ochrony Danych",
+    "Unia",
+    "Europejski Inspektor Ochrony Danych",
+    "Komisja Europejska"
+   ],
+   "emotki": [
+    "🗺️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Antyweb",
+     "tytuł": "Oto, co Unia chce zrobić z Twoimi danymi. Odda je za nic?",
+     "url": "https://antyweb.pl/europa-dane-regulacje"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 2.596,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 0.9,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.431,
+     "treściwość": 0.415,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "fizyka",
+    "nazwa": "Fizyka",
+    "emoji": "⚛️",
+    "opis": "cząstki, materia, energia, kwanty — świat na najgłębszym poziomie"
+   },
+   "nagłówek": "Rozpad bozonu Higgsa występujący raz na 5000 przypadków może ujawnić fundamentalną tajemnicę natury",
+   "lead": "Fizycy z kolaboracji ATLAS w CERN-ie uzyskali jak dotąd najdokładniejszy pomiar wyjątkowo rzadkiego procesu, w którym bozon Higgsa rozpada się na dwie cząstki zwane mionami. Analizując kompletne zbiory danych z dwóch głównych okresów działania Wielkiego Zderzacza Hadronów (zebrane w latach…",
+   "język_źródła": "en",
+   "opublikowano": "2026-12-12T13:45:03+00:00",
+   "źródło": {
+    "nazwa": "ScienceDaily Physics",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm",
+    "domena": "sciencedaily.com"
+   },
+   "obraz": "https://www.sciencedaily.com/images/1920/neutrino-quantum-particle.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Po odkryciu bozonu Higgsa w 2012 roku fizycy z ATLAS-a starali się dokładnie zrozumieć, w jaki sposób ta niezwykła cząstka wchodzi w interakcje z innymi cząstkami elementarnymi.",
+      "Zgodnie ze Standardowym Modelem fizyki cząstek elementarnych, cząstki elementarne zwane fermionami uzyskują swoją masę poprzez oddziaływania z polem Higgsa.",
+      "Siłę tych oddziaływań opisują wielkości zwane „sprzężeniami Yukawy”. Cięższe fermiony silniej oddziałują z polem.",
+      "Naukowcy zweryfikowali tę zależność z dokładnością około 10% dla trzech najcięższych fermionów należących do trzeciego pokolenia: kwarku górnego, kwarku dolnego i leptonu tau.",
+      "Jednak rozszerzenie tych pomiarów na lżejsze cząstki drugiej generacji okazało się znacznie trudniejsze.",
+      "Rozpad bozonu Higgsa na dwa miony (H→μμ) daje fizykom najlepszą okazję do zmierzenia w Wielkim Zderzaczu Hadronów (LHC) sprzężenia Yukawy fermionu drugiej generacji.",
+      "Zgodnie z mechanizmem Brout-Englert-Higgs to właśnie to oddziaływanie odpowiada za nadanie mionowi masy.",
+      "Wykrycie i dokładny pomiar rozpadu zapewniłoby zatem bezpośrednie i niezależne sprawdzenie sposobu, w jaki cząstki drugiej generacji zyskują masę.",
+      "Model standardowy przewiduje, że tylko około jeden na 5000 bozonów Higgsa ulegnie rozpadowi na parę mionów."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Model standardowy fizyki cząstek elementarnych to teoria opisująca trzy z czterech znanych fundamentalnych oddziaływań we Wszechświecie i klasyfikująca wszystkie znane cząstki elementarne. Powstawał etapami przez drugą połowę XX wieku dzięki pracy wielu naukowców z całego świata, a jego obecna postać została sfinalizowana w połowie lat 70. po eksperymentalnym potwierdzeniu istnienia kwarków. Od tego czasu dowody na istnienie kwarku t (1995), neutrina tau (2000) i bozonu Higgsa (2012) jeszcze bardziej wzmocniły wiarygodność Modelu Standardowego. Ponadto Model Standardowy z dużą dokładnością przewidział różne właściwości słabych prądów neutralnych oraz bozonów W i Z."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Standard Model",
+     "url": "https://en.wikipedia.org/wiki/Standard_Model"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "4.3",
+    "10%",
+    "5,000",
+    "0.02%",
+    "307",
+    "140"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Standard Model",
+    "opis": "Theory of forces and subatomic particles",
+    "tekst": "The Standard Model of particle physics is the theory describing three of the four known fundamental forces in the universe and classifying all known elementary particles. It was developed in stages throughout the latter half of the 20th century, through the work of many scientists worldwide, with the current formulation being finalized in the mid-1970s upon experimental confirmation of the existence of quarks. Since then, proof of the top quark (1995), the tau neutrino (2000), and the Higgs boson (2012) have added further credence to the Standard Model. In addition, the Standard Model has predicted with great accuracy the various properties of weak neutral currents and the W and Z bosons.",
+    "url": "https://en.wikipedia.org/wiki/Standard_Model",
+    "język": "en"
+   },
+   "tagi": [
+    "Higgs",
+    "Standard Model",
+    "Collaboration",
+    "Run"
+   ],
+   "emotki": [
+    "⚛️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "ScienceDaily Physics",
+     "tytuł": "A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.347,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.05,
+     "eksponowanie": 0.81,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.409,
+     "treściwość": 0.378,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "fizyka",
+    "nazwa": "Fizyka",
+    "emoji": "⚛️",
+    "opis": "cząstki, materia, energia, kwanty — świat na najgłębszym poziomie"
+   },
+   "nagłówek": "Chaotyczne układy kwantowe mogą stanowić najdokładniejsze stopery",
+   "lead": "Lokalna kwantowa informacja Fishera dotycząca upływu czasu jest matematycznie powiązana z szybkością zmiany miary splątania. W symulowanym łańcuchu spinowym zaburzony spin był najbardziej wrażliwy na upływ czasu w pobliżu kwantowego przejścia fazowego, gdzie splątanie przebiegało najszybciej.",
+   "język_źródła": "en",
+   "opublikowano": "2026-12-11T20:20:06+00:00",
+   "źródło": {
+    "nazwa": "Phys.org",
+    "url": "https://phys.org/news/2026-12-chaotic-quantum-precise-stopwatches.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/chaotic-quantum-system.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Ta wrażliwość zanikała wraz z rozpowszechnianiem się informacji w łańcuchu dostaw.",
+      "To podsumowanie zostało wygenerowane automatycznie przy użyciu sztucznej inteligencji.",
+      "Pełne zastrzeżenie Gdy wiele cząstek w układzie kwantowym oddziałuje ze sobą, informacja, która pojawia się w jednym obszarze, może rozprzestrzeniać się na pozostałą część układu.",
+      "W krótkim czasie odzyskanie informacji z któregokolwiek elementu staje się niezwykle trudne – jest to cecha charakterystyczna chaosu kwantowego.",
+      "Mimo to niewielka część systemu może działać jak „stoper”, jeśli jej stan zmienia się wystarczająco często, aby odróżnić jedną chwilę od następnej.",
+      "W ramach nowych badań opublikowanych w czasopiśmie Physical Review Letters zespół kierowany przez Sebastiana Deffnera z Uniwersytetu Maryland w hrabstwie Baltimore wykazał matematyczny związek między tym, jak wrażliwie ta część rejestruje czas, a tym, jak szybko zmienia się miara splątania.",
+      "Ich wynik sugeruje, że najbardziej chaotyczne układy kwantowe mogłyby ostatecznie umożliwić stworzenie najbardziej precyzyjnych stoperów.",
+      "Mieszanie informacji jest kluczową cechą chaosu kwantowego, ale jak dotąd rzadko było brane pod uwagę w kontekście kwantowego odmierzania czasu.",
+      "W niektórych wcześniejszych badaniach naukowcy stwierdzili, że małe części systemu mogą działać gorzej podczas szacowania czasu, gdy informacje rozprzestrzeniają się w pozostałej części systemu."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Joseph Michael Deffner był niemieckim filologiem klasycznym i lingwistą, znanym z badań nad językiem cakonijskim."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Michael Deffner",
+     "url": "https://en.wikipedia.org/wiki/Michael_Deffner"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "10.1103",
+    "10.48550"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Michael Deffner",
+    "opis": "German classical philologist and linguist (1848–1934)",
+    "tekst": "Joseph Michael Deffner was a German classical philologist and linguist, known for his studies exploring the Tsakonian language.",
+    "url": "https://en.wikipedia.org/wiki/Michael_Deffner",
+    "język": "en"
+   },
+   "tagi": [
+    "Physical Review Letters",
+    "Deffner's",
+    "Science",
+    "Fisher"
+   ],
+   "emotki": [
+    "⚛️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org",
+     "tytuł": "Chaotic quantum systems could make the most precise stopwatches",
+     "url": "https://phys.org/news/2026-12-chaotic-quantum-precise-stopwatches.html"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.042,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.2,
+     "eksponowanie": 0.45,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.192,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Chaotic quantum systems could make the most precise stopwatches",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "astronomia",
+    "nazwa": "Astronomia",
+    "emoji": "🔭",
+    "opis": "kosmos, misje, teleskopy i to, co widać nad głową"
+   },
+   "nagłówek": "W \"Radiu Planet i Komet\" lecą Geminidy!",
+   "lead": "I nawet jeśli pogoda się nie dopasuje, to one i tak polecą z nieba, a my opowiemy o najobfitszym roju meteorów w całym roku. Spojrzymy też na Urana, który właśnie wkroczył w najlepszy czas do obserwacji.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-12T12:00:41+00:00",
+   "źródło": {
+    "nazwa": "Urania",
+    "url": "https://www.urania.edu.pl/wiadomosci/w-radiu-planet-i-komet-leca-geminidy",
+    "domena": "urania.edu.pl"
+   },
+   "obraz": null,
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Ogłosimy najnowsze odkrycie w Europejskim Obserwatorium Południowym i podsumujemy niedawne forum kosmiczne w Toruniu.",
+      "A wszystko to w \"Radiu Planet i Komet\" z Polskiego Radia PiK w niedzielę 13 grudnia o 21:05."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "13",
+    "21",
+    "05",
+    "14",
+    "18%",
+    "17"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Radiu Planet",
+    "Komet",
+    "Europejskim Obserwatorium Południowym",
+    "Polskiego Radia PiK"
+   ],
+   "emotki": [
+    "🪐",
+    "☄️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Urania",
+     "tytuł": "W \"Radiu Planet i Komet\" lecą Geminidy!",
+     "url": "https://www.urania.edu.pl/wiadomosci/w-radiu-planet-i-komet-leca-geminidy"
+    },
+    {
+     "nazwa": "EarthSky",
+     "tytuł": "Geminid meteor shower peaks December 13-14 mornings",
+     "url": "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-geminid-meteor-shower/"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 6.106,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.292,
+     "eksponowanie": 1.17,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.394,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "astronomia",
+    "nazwa": "Astronomia",
+    "emoji": "🔭",
+    "opis": "kosmos, misje, teleskopy i to, co widać nad głową"
+   },
+   "nagłówek": "Szczegółowy obraz zmieniającej się galaktytyki autorstwa Romana",
+   "lead": "Teleskop kosmiczny Roman uchwycił strumienie gwiazd wokół galaktyki Fornax A – pozostałości po zderzeniach galaktyk, które rozpoczęły się około 3 miliardów lat temu. Jedna słaba pętla zawiera pozostałości rozerwanej galaktyki karłowatej.",
+   "język_źródła": "en",
+   "opublikowano": "2026-12-12T03:20:03+00:00",
+   "źródło": {
+    "nazwa": "Phys.org Astronomy",
+    "url": "https://phys.org/news/2026-12-roman-view-galaxy.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/fornax-a-ngc-1316-and.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Rozróżnienie poszczególnych gwiazd pomaga odróżnić szczątki pochodzące z różnych galaktyk macierzystych i zrekonstruować historię ich połączenia.",
+      "Pełne zastrzeżenie Pierwsze zdjęcia z Teleskopu Kosmicznego Nancy Grace Roman (NGRST) wywołały ogromny entuzjazm, gdy zostały opublikowane na początku tego tygodnia.",
+      "Kolorowe i zachwycające obrazy Mgławicy Oriona i kompleksu Mgławicy Kil – to one pobudziły ośrodki odpowiedzialne za odczuwanie zachwytu w naszych mózgach.",
+      "Jednak jeden z mniej kolorowych obrazów opowiada historię równie fascynującą, nawet jeśli nie jest tak krzykliwa jak niektóre inne wczesne obrazy Romana.",
+      "Szczegółowe zdjęcie galaktyki Fornax A wykonane przez teleskop ukazuje jej złożoną historię.",
+      "Na zdjęciu widać strumienie gwiazd wyrzucane w wyniku trwającego połączenia, które rozpoczęło się miliardy lat temu.",
+      "Fornax A, znana również jako NGC 1316, jest członkiem gromady galaktyk w gwiazdozbiorze Pieca, oddalonej o około 62 miliony lat świetlnych.",
+      "Jak na gromadę galaktyk jest ona blisko, dlatego jest przedmiotem wielu bogatych w informacje naukowe obserwacji.",
+      "Gromada w Pecie wykazuje oznaki połączenia z inną podgrupą, a ponieważ Fornax A jest jej najjaśniejszym członkiem, sfotografowanie jej za pomocą NGRST było oczywiste."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Pierwsze zdjęcia z Teleskopu Kosmicznego Nancy Grace Roman (NGRST) wywołały ogromny entuzjazm, gdy zostały opublikowane na początku tego tygodnia.",
+      "Jednak jeden z mniej kolorowych obrazów opowiada historię równie fascynującą, nawet jeśli nie jest tak krzykliwa jak niektóre inne wczesne obrazy Romana.",
+      "Fornax A, znana również jako NGC 1316, jest członkiem gromady galaktyk w gwiazdozbiorze Pieca, oddalonej o około 62 miliony lat świetlnych."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Gromada w Piecach to gromada galaktyk znajdująca się w odległości 19 megaparseków (62 milionów lat świetlnych). Jego szacunkowa masa wynosi (7±2)×1013 mas Słońca, co czyni go drugą najbogatszą gromadą galaktyk w promieniu 100 milionów lat świetlnych, po znacznie większej Gromadzie w Pannie. Może być związana z pobliską Grupą Erydana. Znajduje się ona głównie w konstelacji Pieca, a jej południowe granice częściowo wchodzą w konstelację Erydanu. Zajmuje obszar nieba o średnicy około 6°, czyli około 28 stopni kwadratowych."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Fornax Cluster",
+     "url": "https://en.wikipedia.org/wiki/Fornax_Cluster"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "3 billion",
+    "1316",
+    "62 million",
+    "590",
+    "100",
+    "1317"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Fornax Cluster",
+    "opis": "Galaxy cluster in the constellation Fornax",
+    "tekst": "The Fornax Cluster is a cluster of galaxies lying at a distance of 19 megaparsecs (62 million light-years). It has an estimated mass of (7±2)×1013 solar masses, making it the second richest galaxy cluster within 100 million light-years, after the considerably larger Virgo Cluster. It may be associated with the nearby Eridanus Group. It lies primarily in the constellation Fornax, with its southern boundaries partially crossing into the constellation of Eridanus, and covers an area of sky about 6° across or about 28 sq degrees.",
+    "url": "https://en.wikipedia.org/wiki/Fornax_Cluster",
+    "język": "en"
+   },
+   "tagi": [
+    "Fornax",
+    "Fornax Cluster",
+    "Roman's",
+    "Milky Way"
+   ],
+   "emotki": [
+    "🌌",
+    "🔭"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org Astronomy",
+     "tytuł": "Roman's detailed view of a changing galaxy",
+     "url": "https://phys.org/news/2026-12-roman-view-galaxy.html"
+    },
+    {
+     "nazwa": "Universe Today",
+     "tytuł": "The Roman's Detailed View of a Changing Galaxy",
+     "url": "https://www.universetoday.com/articles/the-romans-detailed-view-of-a-changing-galaxy"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.989,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.35,
+     "eksponowanie": 1.26,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.279,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Roman's detailed view of a changing galaxy",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "geografia",
+    "nazwa": "Geografia",
+    "emoji": "🗺️",
+    "opis": "Ziemia, klimat, oceany, wulkany, mapy i granice"
+   },
+   "nagłówek": "Naukowcy budują rzekę w budynku kampusu, aby zbadać, jak ewoluują cieki wodne",
+   "lead": "W pomieszczeniu znajduje się model rzeki z piaskowym dnem, który symuluje powodzie w celu zbadania, w jaki sposób krzywizna koryta wpływa na powstawanie skrótów, które tworzą się, gdy woda wyżłabia sobie skrót przez równinę zalewową. Pomiary erozji i osadzania się materiału mogą stanowić podstawę do opracowania modeli migracji rzek i być wskazówką przy ich renaturalizacji.",
+   "język_źródła": "en",
+   "opublikowano": "2026-12-12T16:00:01+00:00",
+   "źródło": {
+    "nazwa": "Phys.org Earth Sciences",
+    "url": "https://phys.org/news/2026-12-scientists-river-campus-waterways-evolve.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/photograph-of-a-meande.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "To podsumowanie zostało wygenerowane automatycznie przy użyciu sztucznej inteligencji.",
+      "Pełne zastrzeżenie W laboratorium w Blessey Hall na Uniwersytecie Tulane woda wiruje i wylewa się z brzegów rzeki w pomieszczeniu.",
+      "Sterowany komputerowo system symuluje powodzie, a precyzyjne przyrządy kartograficzne mierzą ruch wody w rzeczce wijącej się przez piaskową nieckę.",
+      "Eksperymentalną rzekę, o wielkości mniej więcej salonu, można przejść w kilka kroków.",
+      "Jednak pomimo niewielkich rozmiarów w porównaniu z naturalnymi ciekami wodnymi, badania przeprowadzone w tym miejscu są początkiem szerszych działań mających na celu modelowanie sposobu, w jaki rzeki na całym świecie wycinają nowe koryta poprzez odcięcia, zwłaszcza podczas powodzi – powiedział Kyle Straub, profesor i kierownik Katedry Nauk o Ziemi i Środowisku na Wydziale Nauk Ścisłych i Inżynierii.",
+      "Rzeka może tworzyć dwa rodzaje meandrów: meander szyjkowy powstaje, gdy rzeka zasadniczo wpada w samą siebie i przecina wąski pas lądu między dwoma zakolami, skracając swój bieg.",
+      "Do odcięcia progu dochodzi, gdy woda tworzy nowe, bardziej proste koryto w poprzek równiny zalewowej, powodując, że rzeka opuszcza zakręt.",
+      "„Szczegółowo badamy, jak zakrzywiony jest kanał podczas tworzenia tych kanałów zsuwni” – powiedział Straub.",
+      "„Pracujemy również nad opracowaniem modeli numerycznych opisujących, jak rzeki zmieniają swój bieg w czasie”. Jeden z aspektów badań będzie dotyczył tego, dlaczego niektóre rzeki, takie jak Rio Grande, są podatne na odcięcia szyjne, podczas gdy inne znane są z odcięć zsuwowych."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Rzeka Missisipi jest główną rzeką największego dorzecza w Stanach Zjednoczonych. Jest to druga co do długości rzeka w Stanach Zjednoczonych po Missourim. Od swojego tradycyjnego źródła, jeziora Itasca w północnej Minnesocie, płynie zasadniczo na południe na odcinku 2340 mil (3770 km) do delty rzeki Missisipi w Zatoce Meksykańskiej. Dzięki licznym dopływom zlewnia Missisipi obejmuje w całości lub częściowo 32 stany USA i dwie prowincje Kanady położone między Górami Skalistymi a  Appalachami. Rzeka graniczy ze stanami Minnesota, Wisconsin, Iowa, Illinois, Missouri, Kentucky, Tennessee, Arkansas, Missisipi i Luizjana lub przepływa przez ich terytorium. Główny bieg rzeki znajduje się całkowicie na terenie Stanów Zjednoczonych; całkowita powierzchnia zlewni wynosi 1 151 000 mil kw. (2 980 000 km²), z czego tylko około jeden procent leży w Kanadzie. Missisipi zajmuje dziesiąte miejsce wśród największych rzek świata pod względem przepływu wody, a …"
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Mississippi River",
+     "url": "https://en.wikipedia.org/wiki/Mississippi_River"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Mississippi River",
+    "opis": "Major river in the United States",
+    "tekst": "The Mississippi River is the primary river of the largest drainage basin in the United States. It is the second-longest river in the U.S. after the Missouri. From its traditional source of Lake Itasca in northern Minnesota, it flows generally south for 2,340 miles (3,770 km) to the Mississippi River Delta in the Gulf of Mexico. With its many tributaries, the Mississippi's watershed drains all or parts of 32 U.S. states and two Canadian provinces between the Rocky and Appalachian mountains. The river either borders or passes through the states of Minnesota, Wisconsin, Iowa, Illinois, Missouri, Kentucky, Tennessee, Arkansas, Mississippi, and Louisiana. The main stem is entirely within the United States; the total drainage basin is 1,151,000 mi2 (2,980,000 km2), of which only about one percent is in Canada. The Mississippi ranks as the world's tenth-largest river by discharge flow, and the…",
+    "url": "https://en.wikipedia.org/wiki/Mississippi_River",
+    "język": "en"
+   },
+   "tagi": [
+    "Straub",
+    "Mississippi River",
+    "Science",
+    "Environmental Sciences"
+   ],
+   "emotki": [],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org Earth Sciences",
+     "tytuł": "Scientists build a river in a campus building to study how waterways evolve",
+     "url": "https://phys.org/news/2026-12-scientists-river-campus-waterways-evolve.html"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.326,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.05,
+     "eksponowanie": 0.81,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.438,
+     "treściwość": 0.328,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Scientists build a river in a campus building to study how waterways evolve",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "geografia",
+    "nazwa": "Geografia",
+    "emoji": "🗺️",
+    "opis": "Ziemia, klimat, oceany, wulkany, mapy i granice"
+   },
+   "nagłówek": "Dolina Śmierci lśni, gdy po rekordowych opadach deszczu ponownie pojawia się starożytne jezioro",
+   "lead": "Historyczna powódź przywróciła do życia jezioro Manly i przekształciła suche, popękane solniska w srebrzyste lustro. Park Narodowy Doliny Śmierci, słynący z dramatycznych i surowych krajobrazów pustynnych, przeszedł metamorfozę po rekordowych opadach deszczu w ubiegłym tygodniu. Rozległe, położone nisko solniska, które rozciągają się na powierzchni około 200 km²…",
+   "język_źródła": "en",
+   "opublikowano": "2026-12-12T15:00:37+00:00",
+   "źródło": {
+    "nazwa": "The Guardian Environment",
+    "url": "https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly",
+    "domena": "theguardian.com"
+   },
+   "obraz": "https://i.guim.co.uk/img/media/1ec18537f1c5a4de7602ff46d6abd33cf0f36729/845_0_2309_1848/master/2309.jpg?width=140&quality=85&auto=format&fit=max&s=67c071f8a2a2e972c10f1f008e5169c0",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Jezioro Manly niegdyś pokrywało obszar, który obecnie uważa się za najniżej położone i najbardziej suche miejsce w Ameryce Północnej.",
+      "Jezioro polodowcowe miało prawie 160 km długości i 180 m głębokości, zanim powoli uległo zmieniającym się warunkom, gdy epoka lodowcowa plejstocenu ustąpiła miejsca holocenowi ponad 10 000 lat temu.",
+      "Obecnie ogromna dolina, zasilana wodami spływającymi z lodowców pokrywających pasmo górskie Sierra Nevada między 128 000 a 186 000 lat temu, przez większość roku jest popękana i w stanie suszy.",
+      "Nawet gdy jezioro Manly znów się pojawi, będzie ono dalekie od tego, czym było w okresie swojej świetności.",
+      "Ten nietrwały zbiornik wodny ma zaledwie kilka centymetrów głębokości – i nie utrzyma się długo.",
+      "Chociaż wszelkie formy żeglugi są zabronione – mogłaby ona zaszkodzić delikatnemu krajobrazowi – w tym tygodniu park przywrócił dostęp do tego obszaru, umożliwiając odwiedzającym podziwianie tego zjawiska.",
+      "Pierwsze 17 mil drogi Badwater Road zostało ponownie otwartych – poinformowali urzędnicy w poście na Instagramie, ostrzegając jednocześnie, że jazda po parku jest nadal niebezpieczna ze względu na uszkodzenia spowodowane trudnymi warunkami pogodowymi oraz zalegające błoto, gruz i miękkie pobocza dróg. „Wiele dróg gruntowych pozostaje nieprzejezdnych i może pozostać zamkniętych, dopóki całkowicie nie wyschną” – napisali urzędnicy, radząc odwiedzającym, aby przed zaplanowaniem wizyty sprawdzili warunki panujące w parku.",
+      "W ostatnich latach jezioro Manly pojawia się częściej.",
+      "W 2025 roku burze trwające od września do listopada spowodowały, że w ciągu zaledwie dwóch miesięcy na równinach spadło więcej opadów niż zazwyczaj w ciągu całego roku w parku."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Dolina to wydłużony, nisko położony obszar, często rozciągający się między wzgórzami lub górami i zazwyczaj posiadający rzekę lub strumień płynący od jednego końca do drugiego. Większość dolin powstaje w wyniku erozji powierzchni ziemi przez rzeki lub strumienie w ciągu bardzo długiego okresu. Niektóre doliny powstają w wyniku erozji spowodowanej przez lód lodowcowy. Lodowce te mogą nadal występować w dolinach w wysokich górach lub na obszarach polarnych."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Valley",
+     "url": "https://en.wikipedia.org/wiki/Valley"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "200",
+    "100",
+    "600",
+    "10,000",
+    "128,000",
+    "186,000"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Valley",
+    "opis": "Low area between hills, often with a river running through it",
+    "tekst": "A valley is an elongated low area often running between hills or mountains and typically containing a river or stream running from one end to the other. Most valleys are formed by erosion of the land surface by rivers or streams over a very long period. Some valleys are formed through erosion by glacial ice. These glaciers may remain present in valleys in high mountains or polar areas.",
+    "url": "https://en.wikipedia.org/wiki/Valley",
+    "język": "en"
+   },
+   "tagi": [
+    "Death Valley",
+    "Lake Manly",
+    "Manly",
+    "North America"
+   ],
+   "emotki": [
+    "🧊"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "The Guardian Environment",
+     "tytuł": "Death Valley gleams as an ancient lake reappears after record rainfall",
+     "url": "https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.225,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.05,
+     "eksponowanie": 0.9,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.425,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Death Valley gleams as an ancient lake reappears after record rainfall",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "popkultura",
+    "nazwa": "Popkultura",
+    "emoji": "🎬",
+    "opis": "film, seriale, muzyka, gry i to, o czym mówi internet"
+   },
+   "nagłówek": "Gotye pozwał Doechii na grube miliony. Poszło o wykorzystanie jego wielkiego hitu",
+   "lead": "Gotye, autor światowego przeboju \"Somebody That I Used to Know\", pozwał amerykańską raperkę Doechii na 10 mln dol. Artysta twierdzi, że jego utwór został wykorzystany w popularnej piosence \"Anxiety\" bez odpowiedniej zgody, a on sam nie otrzymał z tego tytułu \"ani jednego dolara\".",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-12T11:42:26+00:00",
+   "źródło": {
+    "nazwa": "Onet Kultura",
+    "url": "https://kultura.onet.pl/muzyka/wiadomosci/gotye-pozwal-doechii-na-10-mln-dol-poszlo-o-wielki-przeboj/qrm5vpy",
+    "domena": "kultura.onet.pl"
+   },
+   "obraz": "https://cdn.kultura.onet.pl/1/7JLk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy85NWM5ZWVkNzdhNGRiMDRlOTVlZjI0NDljOTYyMzEzNi5wbmeSlQMAAM0HgM0EOJMFzQlgzQZA3gACoTAHoTEE",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Spór, który początkowo próbowano rozwiązać polubownie, trafił ostatecznie do sądu."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "10 mln",
+    "100",
+    "59",
+    "2.7",
+    "80%",
+    "60%"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Doechii",
+    "Somebody",
+    "Anxiety",
+    "Gotye"
+   ],
+   "emotki": [
+    "⚖️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Onet Kultura",
+     "tytuł": "Gotye pozwał Doechii na grube miliony. Poszło o wykorzystanie jego wielkiego hitu",
+     "url": "https://kultura.onet.pl/muzyka/wiadomosci/gotye-pozwal-doechii-na-10-mln-dol-poszlo-o-wielki-przeboj/qrm5vpy"
+    },
+    {
+     "nazwa": "BBC Kultura",
+     "tytuł": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian Culture",
+     "tytuł": "Gotye sues Doechii for $10m, claiming uncleared sampling in Anxiety",
+     "url": "https://www.theguardian.com/music/2026/dec/11/gotye-sues-doechii-sampling-anxiety"
+    },
+    {
+     "nazwa": "Pitchfork",
+     "tytuł": "Gotye Sues Doechii for $10 Million Over “Anxiety” Sample",
+     "url": "https://pitchfork.com/story/gotye-seeks-dollar10-million-from-doechii-over-anxiety-sample/"
+    }
+   ],
+   "liczba_źródeł": 4,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 10.539,
+    "składowe": {
+     "potwierdzenia": 5.7,
+     "ranga_źródła": 1.665,
+     "eksponowanie": 1.44,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.384,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  }
+ ],
+ "braki": [
+  "sport-pl"
+ ],
+ "statystyki": {
+  "kanały_ok": 70,
+  "kanały_błędne": 1,
+  "znaki_tłumaczone": 18580,
+  "niedziałające_kanały": [
+   {
+    "url": "https://www.crazynauka.pl/feed/",
+    "powód": "brak wpisów / nieznany format"
+   }
+  ],
+  "działy": 15,
+  "artykuły_w_oknie": 30
+ }
+}
