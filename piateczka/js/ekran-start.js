@@ -3,7 +3,7 @@
    ========================================================================== */
 
 import { GRACZE, gracz, SEZON, poPolsku, najblizszyWtorek, dzisiajIso, krotkaData } from './dane.js';
-import { klasyfikacja, zbierz, wieczorRozegrany, mvpWieczoru, miejsceGracza, TRYBY,
+import { klasyfikacja, zbierz, wieczorRozegrany, mvpWieczoru, miejsceGracza, TRYBY, rekordyWieczoru,
   mecze as meczeZ, meczKompletny } from './liczenie.js';
 import { zamkniety } from './zamek.js';
 import { graczMiesiaca, przydomekGracza, godlo, historiaMvp } from './tytuly.js';
@@ -12,7 +12,7 @@ import { bez, odmianaWygranych, odmiana } from './ui.js';
 import { kolorGracza } from './wykresy.js';
 import { zapros } from './pochwal.js';
 import { pokazStatystyki } from './staty-gracza.js';
-import { ranking } from './elo.js';
+import { ranking, przelicz } from './elo.js';
 
 const KAFELKI = [
   { href: '#/tabela',    ikona: '📊', nazwa: 'Tabela',    opis: 'Debel i singiel osobno' },
@@ -133,9 +133,9 @@ export function kartaCoTeraz(wieczory, { kompakt = false } = {}) {
   const dzis = dzisiajIso();
   const dzisiejszy = wieczory.find((w) => w.data === dzis) ?? null;
   const nastepny = najblizszyWtorek();
-  const karta = ({ nad, tytul, detal, href, przycisk, zywa = false }) => kompakt ? `
+  const karta = ({ nad, tytul, detal, href, przycisk, zywa = false, uwaga = '' }) => kompakt ? `
     <a class="karta teraz-pasek" href="${href}">
-      <span class="teraz-pasek-tekst"><span class="teraz-nad">${nad}</span><b>${tytul}</b></span>
+      <span class="teraz-pasek-tekst"><span class="teraz-nad">${nad}</span><b>${tytul}</b>${uwaga ? `<em>${uwaga}</em>` : ''}</span>
       <span class="teraz-pasek-akcja">${przycisk} ›</span>
     </a>` : `
     <section class="karta karta-teraz${zywa ? ' karta-teraz-zywa' : ''}">
@@ -179,6 +179,7 @@ export function kartaCoTeraz(wieczory, { kompakt = false } = {}) {
       ? `Ten wtorek jest wolny: ${bez(wolne)}.`
       : `Za ${dni} ${odmiana(dni, 'dzień', 'dni', 'dni')}. Gracie w inny dzień? Wpiszcie wynik od razu.`,
     href: '#/wieczor', przycisk: 'Wpisz wynik',
+    uwaga: wolne ? `Wolne: ${bez(wolne)}` : `za ${dni} ${odmiana(dni, 'dzień', 'dni', 'dni')}`,
   });
 }
 
@@ -254,12 +255,42 @@ function kartaTwojeStaty(wieczory, ja, wybory) {
           : `<span class="ty-miejsce ty-brak"><b>·</b></span><span class="ty-tryb-detal">jeszcze nie grasz</span>`}
         </button>`).join('')}
     </div>
+    ${paskOstatniego(sezonowe, ja)}
     ${liczby}
     <button class="ty-cta" type="button" data-kafel="staty">
       <span>Wszystkie statystyki</span><i aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"
         fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></i>
     </button>
   </section>`;
+}
+
+/** „Ostatni wieczór”: co dał ostatni dograny wieczór tej osoby. Bez tego
+    nowy wynik często był niewidoczny: kto już stał na 1. miejscu, nie
+    widział żadnej zmiany, a strzałka awansu z poprzedniego wieczoru wręcz
+    znikała, więc wyglądało, jakby wieczór się nie policzył (zgłoszone
+    2026-12-21, wieczór 15.12: dwa wygrane deble). */
+function paskOstatniego(sezonowe, ja) {
+  const ostatni = sezonowe.filter(wieczorRozegrany)
+    .sort((a, b) => b.data.localeCompare(a.data))
+    .find((w) => rekordyWieczoru(w).get(ja)?.mecze > 0);
+  if (!ostatni) return '';
+  const r = rekordyWieczoru(ostatni).get(ja);
+  const bez = sezonowe.filter((w) => w.data !== ostatni.data);
+  // Zmiana Formy liczona wprost: rating z tym wieczorem minus bez niego,
+  // w każdym trybie, który tego dnia był grany.
+  const zmiany = TRYBY.map((t) => ({ t, d: przelicz(sezonowe, t.id).rating[ja] - przelicz(bez, t.id).rating[ja] }))
+    .filter((x) => Math.round(x.d) !== 0);
+  const mvp = mvpWieczoru(ostatni)?.gracze.includes(ja);
+  const klasa = r.meczeW > r.meczeP ? 'plus' : r.meczeW < r.meczeP ? 'minus' : '';
+  return `<a class="ty-ostatnio" href="#/podsumowanie/${ostatni.data}">
+    <span class="ty-ostatnio-nad">Ostatni wieczór · ${krotkaData(ostatni.data)}</span>
+    <span class="ty-ostatnio-tresc">
+      <b class="${klasa}">${r.meczeW}:${r.meczeP}</b> w meczach
+      ${zmiany.map(({ t, d }) => `<span>Forma ${t.id === 'debel' ? 'D' : 'S'} <b class="${d > 0 ? 'plus' : 'minus'}">${d > 0 ? '+' : ''}${Math.round(d)}</b></span>`).join('')}
+      ${mvp ? '<span class="ty-ostatnio-mvp">👑 MVP</span>' : ''}
+    </span>
+    <i aria-hidden="true">›</i>
+  </a>`;
 }
 
 /** „Statystyki graczy”: pozostała trójka jako kafle. Dotknięcie otwiera ten

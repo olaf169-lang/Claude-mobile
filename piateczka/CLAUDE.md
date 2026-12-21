@@ -302,6 +302,12 @@ ekipy. Jeśli ruszasz reguły, przypomnij mu o tym wprost.
 - **Trzy liczby na karcie Startu to mini-kafle z grafiką**: pierścień
   skuteczności, wygrane:przegrane z paskiem zieleń/czerwień, korona MVP (złota,
   gdy MVP > 0). Same cyfry w rzędzie wyglądały blado (uwaga 2026-11-29).
+- **Pasek „Ostatni wieczór” w karcie Startu** (`paskOstatniego`): wynik dnia
+  (W:P), zmiana Formy w każdym granym trybie (rating z wieczorem minus bez niego)
+  i 👑 MVP; prowadzi do podsumowania wieczoru. Powód: dwa wygrane deble 15.12
+  „jakby się nie policzyły”, bo lider nie widział żadnej zmiany, a strzałka ▲
+  z poprzedniego wieczoru znikała (2026-12-21). Liczenie było dobre: niezależne
+  przeliczenie z surowych danych dało identyczną tabelę.
 - **„Statystyki graczy” pod kartą Startu** (`kartaGracze`): pozostała trójka jako
   kafle (godło, miejsca D/S, pasek skuteczności), dotknięcie otwiera ich panel.
 - **Podsumowanie gracza** (`js/podsumowanie-gracza.js`, czysta logika): na górze
