@@ -1,0 +1,1783 @@
+{
+ "wersja": "1.0.0",
+ "wydanie": "2026-12-26",
+ "dotyczy_dnia": "2026-12-25",
+ "wygenerowano": "2026-12-26T12:19:07+00:00",
+ "strefa": "Europe/Warsaw",
+ "tryb": "ekstrakcyjny",
+ "demo": false,
+ "pozycje": [
+  {
+   "dział": {
+    "id": "polska",
+    "nazwa": "Polska",
+    "emoji": "🇵🇱",
+    "opis": "polityka, gospodarka, handel, sprawy krajowe"
+   },
+   "nagłówek": "Finlandia zestrzeliła rosyjski pocisk nad swoim terytorium. Prezydent ostrzega przed ryzykiem eskalacji",
+   "lead": "Fińskie siły powietrzne zestrzeliły obiekt, który naruszył przestrzeń powietrzną kraju. Jak ocenił prezydent Finlandii Alexander Stubb, z bardzo dużym prawdopodobieństwem był to rosyjski pocisk manewrujący wyposażony w ładunek wybuchowy.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-25T14:37:00+00:00",
+   "źródło": {
+    "nazwa": "Business Insider Polska",
+    "url": "https://businessinsider.com.pl/wiadomosci/finski-mysliwiec-zestrzelil-rosyjski-pocisk-naruszyl-przestrzen-powietrzna-finlandii/8qv5nv2",
+    "domena": "businessinsider.com.pl"
+   },
+   "obraz": "https://cdn.businessinsider.com.pl/1/YvQk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8zMTk3M2NmMjQ3ZWQ3NWYxYTM1NjdmODhkYzU0MjFhNy5qcGeSlQMAP80H0M0EZZMFzQlgzQZA3gACoTAHoTEE",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Helsinki podkreślają jednak, że nie ma obecnie przesłanek wskazujących, że incydent był celowym działaniem wymierzonym przeciwko Finlandii."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Rosyjski samolot jest podejrzewany o naruszenie przestrzeni powietrznej Finlandii - poinformowało tamtejsze Ministerstwo Obrony.",
+      "Wcześniej w Finlandii doszło do zestrzelenia pocisku - prawdopodobnie rosyjskiego Ch-101.",
+      "Podejrzewa się, że była to r osyjska rakieta typu Ch-101, wystrzelona z samolotu .",
+      "Obiekt zestrzelony w środę w fińskiej przestrzeni powietrznej był najprawdopodobniej rosyjskim pociskiem manewrującym z ładunkiem wybuchowym - przekazał prezydent Finlandii Alexander Stubb.",
+      "W środę (23 grudnia) fińskie Siły Powietrzne wykryły i zaczęły śledzić obiekt, który zmierzał w kierunku kraju.",
+      "Po tym, jak znalazł się w fińskiej przestrzeni powietrznej, obserwowały go myśliwce F/A-18 Hornet.",
+      "11.55 (10.55 czasu polskiego) w przestrzeni powietrznej nad gminą Pihtipudas w środkowej części kraju."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "101",
+    "23",
+    "18",
+    "11.55",
+    "10.55",
+    "25"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Interia Fakty",
+     "ujęcie": "Szef resortu Antti Hakkanen przekazał, że \"natychmiast rozpoczęto dochodzenie w tej sprawie\".",
+     "url": "https://wydarzenia.interia.pl/zagranica/news-kolejne-naruszenie-przestrzeni-powietrznej-w-finlandii-wskaz,nId,23592829"
+    },
+    {
+     "źródło": "Gazeta.pl",
+     "ujęcie": "Ministerstwo Obrony Finlandii poinformowało o podejrzeniu kolejnego naruszenia przestrzeni powietrznej.",
+     "url": "https://wiadomosci.gazeta.pl/polityka/7,198012,33194232,rosyjski-samolot-mogl-wtargnac-do-finlandii-natychmiast-wszczelismy.html"
+    }
+   ],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Finlandii Alexander Stubb",
+    "Finlandii",
+    "Fińskie"
+   ],
+   "emotki": [
+    "🏛️",
+    "🗺️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Business Insider Polska",
+     "tytuł": "Finlandia zestrzeliła rosyjski pocisk nad swoim terytorium. Prezydent ostrzega przed ryzykiem eskalacji",
+     "url": "https://businessinsider.com.pl/wiadomosci/finski-mysliwiec-zestrzelil-rosyjski-pocisk-naruszyl-przestrzen-powietrzna-finlandii/8qv5nv2"
+    },
+    {
+     "nazwa": "Interia Fakty",
+     "tytuł": "Kolejne naruszenie w Finlandii. Podejrzewają rosyjski samolot",
+     "url": "https://wydarzenia.interia.pl/zagranica/news-kolejne-naruszenie-przestrzeni-powietrznej-w-finlandii-wskaz,nId,23592829"
+    },
+    {
+     "nazwa": "Interia Fakty",
+     "tytuł": "Obiekt zestrzelony nad Finlandią. \"Rosyjski pocisk manewrujący\"",
+     "url": "https://wydarzenia.interia.pl/zagranica/news-obiekt-zestrzelony-w-przestrzeni-powietrznej-finlandii-rosyj,nId,23592742"
+    },
+    {
+     "nazwa": "Gazeta.pl",
+     "tytuł": "Naruszenie przestrzeni Finlandii. Prezydent: To prawdopodobnie rosyjski pocisk",
+     "url": "https://wiadomosci.gazeta.pl/swiat/7,198077,33194135,naruszenie-przestrzeni-finlandii-prezydent-to-prawdopodobnie.html"
+    },
+    {
+     "nazwa": "Gazeta.pl",
+     "tytuł": "Rosyjski samolot mógł wtargnąć do Finlandii. \"Natychmiast wszczęliśmy dochodzenie\"",
+     "url": "https://wiadomosci.gazeta.pl/polityka/7,198012,33194232,rosyjski-samolot-mogl-wtargnac-do-finlandii-natychmiast-wszczelismy.html"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 7.633,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 1.65,
+     "eksponowanie": 0.36,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.502,
+     "treściwość": 0.471,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "polska",
+    "nazwa": "Polska",
+    "emoji": "🇵🇱",
+    "opis": "polityka, gospodarka, handel, sprawy krajowe"
+   },
+   "nagłówek": "Cyberatak na Urząd Miasta Krakowa. Część ważnych dla mieszkańców usług nie działa",
+   "lead": "Krakowski magistrat poinformował w czwartek o wykryciu incydentu cyberbezpieczeństwa, który dotknął infrastrukturę teleinformatyczną Urzędu Miasta Krakowa. W ramach działań zabezpieczających zdecydowano się na czasowe ograniczenie dostępności części systemów informatycznych , w tym kluczowych usług aplikacji mKraków…",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-24T20:30:00+00:00",
+   "źródło": {
+    "nazwa": "RMF24",
+    "url": "https://www.rmf24.pl/regiony/krakow/news-cyberatak-na-urzad-miasta-krakowa-czesc-waznych-dla-mieszkan,nIdn,1031674",
+    "domena": "rmf24.pl"
+   },
+   "obraz": "https://rmf.rmffm.pl/news/attachments/76/bf/rynek-glowny-w-krakowie-636x421-76bfde35.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "W wyniku incydentu mieszkańcy Krakowa muszą liczyć się z utrudnieniami w korzystaniu z miejskiej aplikacji mKraków.",
+      "Niedostępne są m.in. usługa Karty Krakowskiej, karty KKR3+, bilety okresowe (zarówno zakup, jak i okazywanie do kontroli już aktywnych biletów) oraz rozkłady jazdy komunikacji miejskiej w ramach aplikacji mKraków.",
+      "Jak zapewnia Urząd Miasta Krakowa, o zdarzeniu natychmiast powiadomiono odpowiednie służby oraz krajowy zespół reagowania na incydenty bezpieczeństwa komputerowego CSIRT NASK.",
+      "Miejskie służby informatyczne prowadzą intensywne działania mające na celu zabezpieczenie infrastruktury, ustalenie zakresu i skutków incydentu oraz bezpieczne przywrócenie dostępności usług.",
+      "Trwa również weryfikacja, czy w wyniku ataku doszło do wycieku danych osobowych mieszkańców.",
+      "Magistrat zapewnia, że o wszystkich ustaleniach i postępach w przywracaniu usług będzie informować na bieżąco.",
+      "W związku z okresem świątecznym – w Wigilię oraz dwa dni Bożego Narodzenia – nie są pobierane opłaty za postój na Obszarze Płatnego Parkowania w Krakowie .",
+      "To dobra wiadomość dla kierowców, którzy w tym czasie nie muszą martwić się o dodatkowe formalności."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Co więcej, są problemy z korzystaniem z komunikacji publicznej, jeśli chodzi o okazywanie biletów i sprawdzanie rozkładów jazdy.",
+      "Jak przekazał w komunikacie Urząd Miasta Krakowa , w ramach działań zabezpieczających czasowo ograniczono dostępność części systemów informatycznych , w tym wybranych usług aplikacji mKraków oraz portalu Open Data .",
+      "\"O zdarzeniu powiadomiono właściwe służby oraz krajowy zespół reagowania na incydenty bezpieczeństwa komputerowego CSIRT NASK \" - zakomunikowano.",
+      "Według przekazanych informacji miejskie służby informatyczne prowadzą działania mające na celu zabezpieczenie infrastruktury, ustalenie zakresu i skutków incydentu oraz bezpieczne przywrócenie dostępności usług.",
+      "Nie działają m.in. usługa Karty Krakowskiej, karty KKR3+ (Krakowska Karta Rodzinna 3+), bilety okresowe (w tym kupowanie biletów oraz okazywanie do kontroli aktywnych biletów) i rozkłady jazdy w ramach aplikacji mKraków.",
+      "Służby informatyczne sprawdzają, czy doszło do wycieku danych osobowych, zabezpieczają infrastrukturę oraz prowadzą działania, które doprowadzą do przywrócenia usług.",
+      "W czwartek 17 grudnia zaatakowano infrastrukturę informatyczną Orlenu."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Urząd Miasta Krakowa (UMK) – biuro organów wykonawczych miasta Krakowa. Oficjalną siedzibą urzędu miasta jest Pałac Wielopolskich w Krakowie przy placu Wszystkich Świętych 3-4. UMK wykonuje zadania powierzone przez Prezydenta Miasta Krakowa oraz realizuje uchwały Rady Miasta Krakowa."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Urząd Miasta Krakowa",
+     "url": "https://pl.wikipedia.org/wiki/Urz%C4%85d_Miasta_Krakowa"
+    }
+   ],
+   "dlaczego_to_ważne": "To oznacza poważne komplikacje dla osób korzystających na co dzień z miejskich udogodnień.",
+   "liczby": [
+    "17",
+    "18",
+    "21",
+    "5 tysięcy",
+    "4,5 tys."
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Interia Fakty",
+     "ujęcie": "Wykryto incydent cyberbezpieczeństwa dotyczący infrastruktury teleinformatycznej - powiadomił Urząd Miasta Krakowa.",
+     "url": "https://wydarzenia.interia.pl/malopolskie/news-cyberatak-na-systemy-magistratu-krakowa-czesc-uslug-nie-dzia,nId,23592671"
+    },
+    {
+     "źródło": "Gazeta.pl",
+     "ujęcie": "\"O zdarzeniu powiadomiono właściwe służby oraz krajowy zespół reagowania na incydenty bezpieczeństwa komputerowego CSIRT NASK\" - informuje urząd miasta.",
+     "url": "https://wiadomosci.gazeta.pl/polska/7,198073,33193986,cyberatak-na-urzad-miasta-krakowa-nie-dziala-czesc-uslug.html"
+    }
+   ],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Urząd Miasta Krakowa",
+    "opis": "",
+    "tekst": "Urząd Miasta Krakowa (UMK) – biuro organów wykonawczych miasta Krakowa. Oficjalną siedzibą urzędu miasta jest Pałac Wielopolskich w Krakowie przy placu Wszystkich Świętych 3-4. UMK wykonuje zadania powierzone przez Prezydenta Miasta Krakowa oraz realizuje uchwały Rady Miasta Krakowa.",
+    "url": "https://pl.wikipedia.org/wiki/Urz%C4%85d_Miasta_Krakowa",
+    "język": "pl"
+   },
+   "tagi": [
+    "Urząd Miasta Krakowa",
+    "Obszarze Płatnego Parkowania",
+    "Urzędu Miasta Krakowa",
+    "Karty Krakowskiej"
+   ],
+   "emotki": [
+    "💻"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "RMF24",
+     "tytuł": "Cyberatak na Urząd Miasta Krakowa. Część ważnych dla mieszkańców usług nie działa",
+     "url": "https://www.rmf24.pl/regiony/krakow/news-cyberatak-na-urzad-miasta-krakowa-czesc-waznych-dla-mieszkan,nIdn,1031674"
+    },
+    {
+     "nazwa": "Interia Fakty",
+     "tytuł": "Cyberatak na systemy magistratu Krakowa. Część usług nie działa",
+     "url": "https://wydarzenia.interia.pl/malopolskie/news-cyberatak-na-systemy-magistratu-krakowa-czesc-uslug-nie-dzia,nId,23592671"
+    },
+    {
+     "nazwa": "Gazeta.pl",
+     "tytuł": "Cyberatak na Urząd Miasta Krakowa. Nie działa część usług",
+     "url": "https://wiadomosci.gazeta.pl/polska/7,198073,33193986,cyberatak-na-urzad-miasta-krakowa-nie-dziala-czesc-uslug.html"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 6.699,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 1.45,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.2,
+     "treściwość": 0.399,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "swiat",
+    "nazwa": "Świat",
+    "emoji": "🌍",
+    "opis": "polityka międzynarodowa, dyplomacja, handel globalny"
+   },
+   "nagłówek": "Ostra reakcja Chin na groźby Trumpa wobec Kuby. „USA muszą natychmiast zaprzestać”",
+   "lead": "Ministerstwo spraw zagranicznych Chin zaapelowało do Stanów Zjednoczonych o natychmiastowe zaprzestanie gróźb interwencji zbrojnej na Kubie. Pekin zapowiedział, że będzie „zdecydowanie wspierać” wyspę w obliczu wszelkich naruszeń jej suwerenności.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-25T09:08:00+00:00",
+   "źródło": {
+    "nazwa": "RMF24 Świat",
+    "url": "https://www.rmf24.pl/fakty/swiat/news-ostra-reakcja-chin-na-grozby-trumpa-wobec-kuby-usa-musza-nat,nIdn,1031690",
+    "domena": "rmf24.pl"
+   },
+   "obraz": "https://rmf.rmffm.pl/news/attachments/d2/0e/donald-trump-fot-636x421-d20e2fa8.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Stany Zjednoczone muszą wysłuchać apeli społeczności międzynarodowej i natychmiast zaprzestać gróźb użycia siły wobec Kuby, a także wszelkich form blokady i sankcji wobec tego kraju.",
+      "Chiny będą nadal zdecydowanie wspierać Kubę w obronie jej suwerenności narodowej i sprzeciwie wobec wszelkiej ingerencji zagranicznej – podkreślił rzecznik chińskiego MSZ Guo Jiakun.",
+      "Ostre stanowisko Pekinu to reakcja na wypowiedź prezydenta USA Donalda Trumpa, który dzień wcześniej zapowiedział, że „w ciągu najbliższych tygodni” podejmie decyzję, czy operacja zbrojna na Kubie jest konieczna.",
+      "Stany Zjednoczone od początku 2026 roku zwiększyły presję na Hawanę, wprowadzając niemal całkowitą blokadę naftową .",
+      "Uderzyło to w kluczowe sektory kubańskiej gospodarki, w tym turystykę i górnictwo, a także doprowadziło do powszechnych przerw w dostawach prądu i niedoborów podstawowych produktów.",
+      "Chiny stanowczo potępiły te działania, uznając je za niezgodne z prawem i próbę „sabotowania” współpracy między Pekinem a Hawaną."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Zamach na Donalda Trumpa w Pensylwanii – usiłowanie zabójstwa 45. prezydenta Stanów Zjednoczonych oraz kandydata w kampanii prezydenckiej Donalda Trumpa, które miało miejsce 13 lipca 2024 roku w mieście Butler w stanie Pensylwania."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Zamach na Donalda Trumpa w Pensylwanii",
+     "url": "https://pl.wikipedia.org/wiki/Zamach_na_Donalda_Trumpa_w_Pensylwanii"
+    }
+   ],
+   "dlaczego_to_ważne": "W listopadzie amerykańskie sankcje po raz pierwszy objęły również chińskie przedsiębiorstwa, które Waszyngton oskarża o dostarczanie sprzętu elektronicznego kubańskiej armii.",
+   "liczby": [
+    "24, 2026",
+    "20"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Zamach na Donalda Trumpa w Pensylwanii",
+    "opis": "zamach na 45. prezydenta Stanów Zjednoczonych oraz kandydata w trwającej kampanii prezydenckiej Donalda Trumpa, który miał miejsce 13 lipca 2024 roku w mieście Butler w stanie Pensylwania",
+    "tekst": "Zamach na Donalda Trumpa w Pensylwanii – usiłowanie zabójstwa 45. prezydenta Stanów Zjednoczonych oraz kandydata w kampanii prezydenckiej Donalda Trumpa, które miało miejsce 13 lipca 2024 roku w mieście Butler w stanie Pensylwania.",
+    "url": "https://pl.wikipedia.org/wiki/Zamach_na_Donalda_Trumpa_w_Pensylwanii",
+    "język": "pl"
+   },
+   "tagi": [
+    "Zjednoczone",
+    "Kubie",
+    "Chin",
+    "Kuby"
+   ],
+   "emotki": [
+    "🏛️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "RMF24 Świat",
+     "tytuł": "Ostra reakcja Chin na groźby Trumpa wobec Kuby. „USA muszą natychmiast zaprzestać”",
+     "url": "https://www.rmf24.pl/fakty/swiat/news-ostra-reakcja-chin-na-grozby-trumpa-wobec-kuby-usa-musza-nat,nIdn,1031690"
+    },
+    {
+     "nazwa": "BBC News",
+     "tytuł": "China warns of global economic chaos over US chip law",
+     "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "NPR",
+     "tytuł": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+     "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 7.951,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 1.658,
+     "eksponowanie": 0.63,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.413,
+     "treściwość": 0.25,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "swiat",
+    "nazwa": "Świat",
+    "emoji": "🌍",
+    "opis": "polityka międzynarodowa, dyplomacja, handel globalny"
+   },
+   "nagłówek": "Spacer kosmiczny w wigilię Bożego Narodzenia przerwany z powodu „wybrednego” złącza na Międzynarodowej Stacji Kosmicznej",
+   "lead": "Dwóch astronautów wypłynęło na zewnątrz, aby wykonać pilną misję, ale nie udało im się odłączyć jednego z czterech przewodów amoniaku od uszkodzonej pompy chłodziwa.",
+   "język_źródła": "en",
+   "opublikowano": "2026-12-24T20:54:43+00:00",
+   "źródło": {
+    "nazwa": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+    "domena": "bbc.co.uk"
+   },
+   "obraz": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6f8/live/525d6c80-ffd4-11f1-857b-116d6e26972c.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Najbardziej ucierpiała północno-wschodnia część kraju. Do tej pory opóźnionych zostało ponad 2700 lotów, a 400 odwołano.",
+      "Sąd ds. warunkowego zwolnienia z aresztu w Nowej Południowej Walii jest jedną z nielicznych australijskich instytucji, w których sędziowie, adwokaci i oskarżeni spotykają się online z całego stanu. Otrzymuj nasze wiadomości z ostatniej chwili e-mailem, pobierz bezpłatną aplikację lub słuchaj codziennego podcastu informacyjnego. Podczas gdy miliony Australijczyków zasiadają przy stole ze swoimi rodzinami na świąteczny obiad, inni tkwią w celach na komisariatach policji, czekając, aż sędziowie w cyberprzestrzeni zadecydują o ich losie.",
+      "Sądy ds. kaucji w Nowej Południowej Walii są jednymi z nielicznych instytucji w Australii, które nadal działają w Dzień Bożego Narodzenia.",
+      "W całym stanie komornicy, adwokaci z urzędu, funkcjonariusze policji i sędziowie logują się do 10 różnych wideokonferencji, przy czym każda sala sądowa online obejmuje inny obszar stanu.",
+      "Osoby aresztowane w wigilię Bożego Narodzenia są łączone z rozmowcami z cel komisariatów policji położonych nawet tak daleko, jak Broken Hill.",
+      "Tysiące lotów w wigilię Bożego Narodzenia zostało zakłóconych z powodu ulewnego deszczu, silnego wiatru i opadów śniegu, które w czwartek nawiedziły znaczną część Stanów Zjednoczonych.",
+      "Aplikacja do śledzenia lotów FlightAware poinformowała, że w całym kraju odwołano 563 loty, a ponad 4400 innych zostało opóźnionych, w wielu przypadkach z powodu trudnych warunków pogodowych."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "2,700",
+    "400",
+    "10",
+    "41",
+    "36",
+    "563"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "International Space Station Two",
+    "Eve"
+   ],
+   "emotki": [],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "BBC News",
+     "tytuł": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+     "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "BBC News",
+     "tytuł": "US storms leave thousands without power and travel disrupted on Christmas Day",
+     "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian",
+     "tytuł": "Even on Christmas Day, the wheels of justice turn as people make their bid for freedom in online courtrooms",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-wheels-of-justice-in-cyberspace-as-prisoners-make-bid-for-freedom-ntwnfb"
+    },
+    {
+     "nazwa": "Deutsche Welle",
+     "tytuł": "Storms spark US holiday travel chaos",
+     "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-world-4025-rdf"
+    },
+    {
+     "nazwa": "NPR",
+     "tytuł": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
+     "url": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel"
+    }
+   ],
+   "liczba_źródeł": 4,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 10.353,
+    "składowe": {
+     "potwierdzenia": 5.7,
+     "ranga_źródła": 2.04,
+     "eksponowanie": 1.26,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.503,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "sport-pl",
+    "nazwa": "Sport w Polsce",
+    "emoji": "🏅",
+    "opis": "badminton, tenis, piłka nożna, siatkówka, lekkoatletyka i reszta"
+   },
+   "nagłówek": "Świątek już zaczęła sezon. Dwa sety w bitwie o półfinał z Paolini w Korei",
+   "lead": "Trzy najwyżej klasyfikowane tenisistki w rankingu WTA (Rybakina, Andriejewa, Sabalenka), do tego sześciokrotna (Świątek) i czterokrotna (Osaka) triumfatorki Wielkich Szlemów. I jeszcze Jasmine Paolini, była finalistka Wimbledonu i Roland Garros.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-25T11:29:48+00:00",
+   "źródło": {
+    "nazwa": "Interia Sport",
+    "url": "https://sport.interia.pl/iga-swiatek/news-swiatek-juz-zaczela-sezon-dwa-sety-w-bitwie-o-polfinal-z-pao,nId,23592725",
+    "domena": "sport.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000NOAA61ODSW4W8-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Organizatorzy turnieju The Six w Inchon w Korei Południowej przygotowali fanom tenisa z tego kraju niezwykłe emocje u progu startu sezonu 2027.",
+      "Rywalizacja w turnieju toczyła się o ponad milion dolarów, dla triumfatorki jest 500 tysięcy, przy czym zapewne sporo musieli dołożyć za sam przyjazd gwiazd na to wydarzenie.",
+      "Dwie najwyżej notowane zawodniczki po WTA Finals - Rybakina oraz Andriejewa - zostały rozstawione o zwolnione z gry w 1/4 finału.",
+      "Rywalkę Kazaszki wyłoniło poranne starcie Sabalenki z Osaką.",
+      "Od początku do końca zdecydowanie lepsza była Białorusinka, wygrała 6:3, 6:1 , otwiera się w nowym oknie .",
+      "Trzy godziny później w Naver Arena at Inspire do rywalizacji ruszyły Świątek i Paolini.",
+      "Choć to niby tylko towarzyska potyczka, to jednak obie nie grały tym razem \"pod publiczkę\".",
+      "Lepsza miała w sobotę zmierzyć z Mirrą Andriejewą, dla przegranej turniej już się kończył.",
+      "Świątek wygrała losowanie przed tym spotkaniem - od razu wybrała serwis."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Jasmine Paolini – włoska tenisistka, złota medalistka igrzysk olimpijskich z Paryża (2024) w grze podwójnej, mistrzyni French Open 2025 w grze podwójnej kobiet, finalistka French Open 2024 i Wimbledonu 2024 w grze pojedynczej oraz French Open 2024 w grze podwójnej kobiet."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Jasmine Paolini",
+     "url": "https://pl.wikipedia.org/wiki/Jasmine_Paolini"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "500 tysięcy",
+    "3, 6",
+    "160",
+    "170 km",
+    "15",
+    "40"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "TVP Sport",
+     "ujęcie": "Iga Świątek pokonała Jasmine Paoloni i awansowała do półfinału w Inczhon",
+     "url": "https://sport.tvp.pl/97223383/iga-swiatek-pokonala-jasmine-paoloni-i-awansowala-do-polfinalu-w-inczhon"
+    }
+   ],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Jasmine Paolini",
+    "opis": "włoska tenisistka",
+    "tekst": "Jasmine Paolini – włoska tenisistka, złota medalistka igrzysk olimpijskich z Paryża (2024) w grze podwójnej, mistrzyni French Open 2025 w grze podwójnej kobiet, finalistka French Open 2024 i Wimbledonu 2024 w grze pojedynczej oraz French Open 2024 w grze podwójnej kobiet.",
+    "url": "https://pl.wikipedia.org/wiki/Jasmine_Paolini",
+    "język": "pl"
+   },
+   "tagi": [
+    "Świątek",
+    "Mirrą Andriejewą",
+    "Jasmine",
+    "Polski"
+   ],
+   "emotki": [
+    "🎾"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Świątek już zaczęła sezon. Dwa sety w bitwie o półfinał z Paolini w Korei",
+     "url": "https://sport.interia.pl/iga-swiatek/news-swiatek-juz-zaczela-sezon-dwa-sety-w-bitwie-o-polfinal-z-pao,nId,23592725"
+    },
+    {
+     "nazwa": "TVP Sport",
+     "tytuł": "Iga Świątek pokonała Jasmine Paoloni i awansowała do półfinału w Inczhon",
+     "url": "https://sport.tvp.pl/97223383/iga-swiatek-pokonala-jasmine-paoloni-i-awansowala-do-polfinalu-w-inczhon"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.881,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.2,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 1.4,
+     "świeżość": 0.381,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "sport-pl",
+    "nazwa": "Sport w Polsce",
+    "emoji": "🏅",
+    "opis": "badminton, tenis, piłka nożna, siatkówka, lekkoatletyka i reszta"
+   },
+   "nagłówek": "Porażka Chwalińskiej w Shenzhen. Wszystko jasne ws. kolejnego meczu Polki",
+   "lead": "Iga Świątek oraz Maja Chwalińska zdecydowanie nie mogą mówić o spokojnym świątecznym wypoczynku. Obydwie tenisistki udały się bowiem do Azji, gdzie obecnie biorą udział w dwóch turniejach pokazowych.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-25T16:56:11+00:00",
+   "źródło": {
+    "nazwa": "Interia Sport",
+    "url": "https://sport.interia.pl/tenis/news-porazka-chwalinskiej-w-shenzhen-wszystko-jasne-ws-kolejnego,nId,23592797",
+    "domena": "sport.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000NG7NUQRKK66DA-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "W przypadku Świątek mowa o turnieju The Six, rozgrywanym w Inchon pod Seulem.",
+      "Tam 25 grudnia Raszynianka zmierzyła się z Jasmine Paolini, pokonując Włoszkę wynikiem 2:0 (6:4, 7:5) .",
+      "To dało Polce awans do półfinału zmagań, gdzie czeka już na nią rywalizacja z Mirrą Andriejewą .",
+      "Tego samego dnia swój mecz inaugurujący turniej WTCC Tennis Super Cup rozgrywała także Maja Chwalińska.",
+      "Finalistka tegorocznego Rolanda Garrosa podjęła w Shenzhen reprezentantkę gospodarzy - Xiyu Wang .",
+      "Starcie w nietypowej formule nie poszło jednak po myśli tenisistki z kraju nad Wisłą.",
+      "Przegrała je bowiem wynikiem 3:0 (4:2, 4:1, 4:1) .",
+      "Dla Mai Chwalińskiej to dopiero pierwsze z trzech spotkań, które rozegra ona w ramach turnieju WTCC Tennis Super Cup.",
+      "Na kolejną potyczkę Polki nie musimy natomiast czekać przesadnie długo."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Druga polska rakieta w rankingu WTA przegrała z Xiyu Wang 2:4, 1:4, 1:4."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Maja Ewa Chwalińska – polska tenisistka, reprezentantka kraju w rozgrywkach Pucharu Federacji. Zwyciężczyni jednego turnieju WTA w grze pojedynczej. Finalistka French Open 2026. Trzecia polska zawodniczka, która wygrała turniej rangi WTA 1000."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Maja Chwalińska",
+     "url": "https://pl.wikipedia.org/wiki/Maja_Chwali%C5%84ska"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "25",
+    "4, 7",
+    "2, 4",
+    "1, 4",
+    "26",
+    "30"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Interia Sport",
+     "ujęcie": "Nie tylko Iga Świątek pod koniec grudnia rozegrała pierwszą międzynarodową potyczkę po kilkutygodniowym urlopie.",
+     "url": "https://sport.interia.pl/tenis/news-chwalinska-wciaz-nie-ma-spokoju-powrocil-problem-wszystkie-o,nId,23592789"
+    },
+    {
+     "źródło": "TVP Sport",
+     "ujęcie": "Maja Chwalińska przegrała pierwszy mecz w turnieju pokazowym w Shenzhen",
+     "url": "https://sport.tvp.pl/97225126/maja-chwalinska-przegrala-pierwszy-mecz-w-turnieju-pokazowym-w-shenzhen"
+    }
+   ],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Maja Chwalińska",
+    "opis": "polska tenisistka",
+    "tekst": "Maja Ewa Chwalińska – polska tenisistka, reprezentantka kraju w rozgrywkach Pucharu Federacji. Zwyciężczyni jednego turnieju WTA w grze pojedynczej. Finalistka French Open 2026. Trzecia polska zawodniczka, która wygrała turniej rangi WTA 1000.",
+    "url": "https://pl.wikipedia.org/wiki/Maja_Chwali%C5%84ska",
+    "język": "pl"
+   },
+   "tagi": [
+    "Chwalińska",
+    "Tennis Super Cup",
+    "Shenzhen",
+    "Rolanda Garrosa"
+   ],
+   "emotki": [
+    "🎾"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Porażka Chwalińskiej w Shenzhen. Wszystko jasne ws. kolejnego meczu Polki",
+     "url": "https://sport.interia.pl/tenis/news-porazka-chwalinskiej-w-shenzhen-wszystko-jasne-ws-kolejnego,nId,23592797"
+    },
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Powrócił słynny problem Chwalińskiej. Porażka Polki to nie wszystko",
+     "url": "https://sport.interia.pl/tenis/news-chwalinska-wciaz-nie-ma-spokoju-powrocil-problem-wszystkie-o,nId,23592789"
+    },
+    {
+     "nazwa": "TVP Sport",
+     "tytuł": "Maja Chwalińska przegrała pierwszy mecz w turnieju pokazowym w Shenzhen",
+     "url": "https://sport.tvp.pl/97225126/maja-chwalinska-przegrala-pierwszy-mecz-w-turnieju-pokazowym-w-shenzhen"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.756,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.357,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.449,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "sport-swiat",
+    "nazwa": "Sport na świecie",
+    "emoji": "🌐",
+    "opis": "wielkie ligi, turnieje i rekordy poza Polską"
+   },
+   "nagłówek": "Nie żyje rekordzista kraju i uczestnik igrzysk olimpijskich. Miał 28 lat",
+   "lead": "Clarence Munyai w 2018 roku ustanowił rekord Republiki Południowej Afryki uzyskując czas 19,69 podczas biegu w Pretorii . W 2022 roku na Mauritiusie sięgnął po brązowy medal w biegu na 200 metrów.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-25T20:07:50+00:00",
+   "źródło": {
+    "nazwa": "Interia Sport",
+    "url": "https://sport.interia.pl/lekkoatletyka/news-nagla-smierc-afrykanskiej-gwiazdy-byl-wolniejszy-od-bolta-ty,nId,23592821",
+    "domena": "sport.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000NOAP38X2HA03H-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Munyai brał udział w igrzyskach olimpijskich w Rio w 2016 roku oraz Tokio w 2021 roku.",
+      "Biegacz był członkiem sztafety RPA, która straciła złote krążki wywalczone na dystansie 4x100 metrów podczas mistrzostw świata sztafet w 2021.",
+      "Na Stadionie Śląskim w Chorzowie czwórka w składzie Thando Dlodlo, Gift Leotlela, Clarence Munyai i Akani Simbine wyprzedziła na linii mety Brazylijczyków o zaledwie 0,01 sekundy, uzyskując czas 38,71 sek.",
+      "Po weryfikacji sędziowskiej obydwie sztafety zostały zdyskwalifikowane za błędy w strefie zmian, wobec czego złote medale zawisły na szyjach reprezentantów Włoch.",
+      "Clarence Munyai w 2026 roku zaprzestał udziału w tradycyjnych zawodach lekkoatletycznych na poczet startów w Igrzyskach Rozszerzonych , w których zawodnicy mogą startować po zastosowaniu środków dopingujących pod nadzorem lekarzy.",
+      "Pierwsza edycja odbyła się w maju tego roku w Las Vegas w USA.",
+      "28-letni biegacz zmarł w czwartek, 24 grudnia w wieku zaledwie 28 lat.",
+      "O śmierci sportowca poinformowała jego rodzina.",
+      "\"Clarence był ukochanym synem, bratem i członkiem rodziny, a jego odejście pozostawiło wielką pustkę w naszych sercach\" - czytamy w oświadczeniu cytowanym przez \"The Guardian\"."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "19,69",
+    "200",
+    "0,01",
+    "38,71",
+    "28",
+    "24"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Thando Dlodlo Gift Leotlela Clarence Munyai",
+    "Athletics South Africa Jean Verster",
+    "Republiki Południowej Afryki",
+    "Igrzyskach Rozszerzonych"
+   ],
+   "emotki": [
+    "🏅",
+    "📈"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Nie żyje rekordzista kraju i uczestnik igrzysk olimpijskich. Miał 28 lat",
+     "url": "https://sport.interia.pl/lekkoatletyka/news-nagla-smierc-afrykanskiej-gwiazdy-byl-wolniejszy-od-bolta-ty,nId,23592821"
+    },
+    {
+     "nazwa": "The Guardian Sport",
+     "tytuł": "Clarence Munyai, South Africa’s 200m record holder, dies aged 28",
+     "url": "https://www.theguardian.com/sport/2026/dec/25/clarence-munyai-south-africa-200m-record-holder-dies-aged-28"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 6.148,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.35,
+     "eksponowanie": 0.36,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.489,
+     "treściwość": 0.499,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "sport-swiat",
+    "nazwa": "Sport na świecie",
+    "emoji": "🌐",
+    "opis": "wielkie ligi, turnieje i rekordy poza Polską"
+   },
+   "nagłówek": "\"Nabiera rozpędu\". Sensacyjne wieści ws. Lewandowskiego i Bayernu",
+   "lead": "Temat powrotu Roberta Lewandowskiego został zintensyfikowany w światowych mediach w dniu, gdy piłkarz wraz z rodziną był obecny na uroczystości odsłonięcia muralu upamiętniającego jego samego w miejscu, gdzie dorastał jego ojciec - na warszawskich Bielanach. Kapitan reprezentacji Polski otwarcie przyznał, iż w obliczu…",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-25T19:06:45+00:00",
+   "źródło": {
+    "nazwa": "Interia Sport",
+    "url": "https://sport.interia.pl/robert-lewandowski/news-w-swieta-gruchnely-wiesci-ws-lewandowskiego-i-bayernu-dzieje,nId,23592817",
+    "domena": "sport.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000NIZUVSUVX0853-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Piłkarz spędził osiem sezonów na Allianz Arenie, sześciokrotnie sięgając po koronę króla strzelców.",
+      "Do naszego piłkarza należy także rekord w ilości zdobytych bramek w jednym sezonie Bundesligi (41 goli). - Moja pierwsza reakcja była prosta - oczywiście, dlaczego miałbym nie pomóc?",
+      "Mam z Bayernem bardzo dobre wspomnienia i dużo temu klubowi zawdzięczam.",
+      "Dlatego z wielką chęcią zaangażowałbym się w pomoc - przyznał wówczas Lewandowski. - Oczywiście zdawałem sobie sprawę, że ze względu na wiele różnych okoliczności realizacja takiego scenariusza mogłaby być trudna.",
+      "Gdyby jednak do tego doszło, nie tylko byłbym gotowy pomóc, ale też doradzić, w jakim kierunku Bayern powinien pójść - dodał piłkarz.",
+      "W kontekście potencjalnego transferu \"Lewego\" do Monachium wypowiadał się m.in. prezes Jan-Christian Dreesen. - Robert spędził u nas niesamowite lata i zrobił bardzo wiele dla tego klubu.",
+      "Zawsze będziemy go za to doceniać i zawsze jest tutaj mile widziany - skomentował.",
+      "W piątkowe popołudnie temat Polaka rozpędził \"The Touchline\" na platformie X.com, pisząc wprost o \"pociągu Lewandowskiego do Monachium\". \" Pociąg Roberta Lewandowskiego do Bayernu Monachium powoli nabiera rozpędu!",
+      "Klub desperacko potrzebuje strzelca bramek, bo zdobywca Złotej Piłki (Harry Kane) doznał kontuzji i wróci dopiero w marcu/kwietniu."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Robert Lewandowski – polski piłkarz, występujący na pozycji środkowego napastnika w amerykańskim klubie Chicago Fire. Od 2008 reprezentant Polski, w latach 2014–2025 i ponownie od 2025 kapitan reprezentacji Polski."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Robert Lewandowski",
+     "url": "https://pl.wikipedia.org/wiki/Robert_Lewandowski"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "41",
+    "38 lat",
+    "19",
+    "14",
+    "34"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Robert Lewandowski",
+    "opis": "polski piłkarz",
+    "tekst": "Robert Lewandowski – polski piłkarz, występujący na pozycji środkowego napastnika w amerykańskim klubie Chicago Fire. Od 2008 reprezentant Polski, w latach 2014–2025 i ponownie od 2025 kapitan reprezentacji Polski.",
+    "url": "https://pl.wikipedia.org/wiki/Robert_Lewandowski",
+    "język": "pl"
+   },
+   "tagi": [
+    "Monachium",
+    "Monachium Pociąg Roberta Lewandowskiego",
+    "Jan-Christian Dreesen Robert",
+    "Złotej Piłki Harry Kane"
+   ],
+   "emotki": [
+    "⚽"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "\"Nabiera rozpędu\". Sensacyjne wieści ws. Lewandowskiego i Bayernu",
+     "url": "https://sport.interia.pl/robert-lewandowski/news-w-swieta-gruchnely-wiesci-ws-lewandowskiego-i-bayernu-dzieje,nId,23592817"
+    },
+    {
+     "nazwa": "BBC Sport",
+     "tytuł": "Arsenal back in for Vinicius Jr - Friday's gossip",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.526,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.45,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.476,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "technologia",
+    "nazwa": "Technologia i nauka",
+    "emoji": "🧪",
+    "opis": "AI, inżynieria, medycyna, biologia — co właśnie stało się możliwe"
+   },
+   "nagłówek": "AI wpływa na sposób pisania ludzi",
+   "lead": "AI wpływa na sposób pisania ludzi tryton pt., 12/25/2026 - 12:20 3 minuty",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-25T11:20:00+00:00",
+   "źródło": {
+    "nazwa": "Nauka w Polsce",
+    "url": "https://naukawpolsce.pl/aktualnosci/news%2C116534%2Cai-wplywa-na-sposob-pisania-ludzi.html",
+    "domena": "naukawpolsce.pl"
+   },
+   "obraz": null,
+   "sekcje": [],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "12",
+    "25",
+    "20 3"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [],
+   "emotki": [],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Nauka w Polsce",
+     "tytuł": "AI wpływa na sposób pisania ludzi",
+     "url": "https://naukawpolsce.pl/aktualnosci/news%2C116534%2Cai-wplywa-na-sposob-pisania-ludzi.html"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 2.44,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.2,
+     "eksponowanie": 0.27,
+     "słowa_kluczowe": 0.0,
+     "świeżość": 0.379,
+     "treściwość": 0.091,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "technologia",
+    "nazwa": "Technologia i nauka",
+    "emoji": "🧪",
+    "opis": "AI, inżynieria, medycyna, biologia — co właśnie stało się możliwe"
+   },
+   "nagłówek": "Masz Androida? Pamiętaj o 24-godzinnej zasadzie Google",
+   "lead": "Jeżeli planujecie w najbliższych dniach wymienić smartfona na nowszy model, a dotychczasowe urządzenie sprzedać lub przekazać komuś z rodziny, koniecznie pamiętajcie o ważnym zaleceniu Google. W przeciwnym razie możecie niepotrzebnie narobić sobie problemów.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-25T05:00:29+00:00",
+   "źródło": {
+    "nazwa": "Antyweb",
+    "url": "https://antyweb.pl/masz-androida-pamietaj-o-24-godzinnej-zasadzie-google",
+    "domena": "antyweb.pl"
+   },
+   "obraz": "https://static.antyweb.pl/img/w_full/wp-content/uploads/2026/05/Google-logo.jpeg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Zapewne niejeden miłośnik technologii znajdzie w tym roku nowego smartfona pod choinką.",
+      "Przeniesienie danych pomiędzy urządzeniami jest obecnie stosunkowo prostym zadaniem, jednak odpowiednie przygotowanie starego telefonu do przekazania kolejnej osobie wymaga od nas wykonania kilku dodatkowych czynności.",
+      "Google zwraca uwagę na jedną szczególnie istotną kwestię.",
+      "Zanim przywrócicie telefon do ustawień fabrycznych, upewnijcie się, że pamiętacie hasło do powiązanego z urządzeniem konta Google.",
+      "Najprościej sprawdzić to, próbując zalogować się na swoje konto za pośrednictwem przeglądarki internetowej - na przykład na komputerze.",
+      "Co jednak w sytuacji, gdy nie pamiętamy hasła?",
+      "Google w oficjalnej dokumentacji zaleca, aby po zresetowaniu hasła do konta odczekać pełne 24 godziny przed przystąpieniem do przywracania ustawień fabrycznych smartfona.",
+      "Wszystko to ma związek z mechanizmami zabezpieczającymi urządzenia z Androidem przed nieautoryzowanym dostępem.",
+      "Jednym z nich jest Factory Reset Protection (FRP), czyli ochrona przed nieautoryzowanym przywróceniem ustawień fabrycznych."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "Samo wykasowanie zawartości smartfona nie musi bowiem oznaczać, że będzie można skonfigurować go od podstaw bez podania danych logowania do wcześniej powiązanego z nim konta Google.",
+   "liczby": [
+    "24 godziny",
+    "70%"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Google",
+    "Factory Reset Protection",
+    "Google Jeżeli",
+    "Androidem"
+   ],
+   "emotki": [
+    "💻",
+    "🏛️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Antyweb",
+     "tytuł": "Masz Androida? Pamiętaj o 24-godzinnej zasadzie Google",
+     "url": "https://antyweb.pl/masz-androida-pamietaj-o-24-godzinnej-zasadzie-google"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 2.373,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 0.9,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.3,
+     "treściwość": 0.323,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "fizyka",
+    "nazwa": "Fizyka",
+    "emoji": "⚛️",
+    "opis": "cząstki, materia, energia, kwanty — świat na najgłębszym poziomie"
+   },
+   "nagłówek": "Zmiana koloru lasera przekierowuje elektrony z pojedynczej cząsteczki bez przesuwania wiązki",
+   "lead": "Zmiana długości fali lasera z 415 na 390 nm bez przesuwania wiązki spowodowała odwracalną zmianę wzorca emisji elektronów z pojedynczej cząsteczki C₆₀ z owalu na dwa płaty. Symulacje powiązały płaty z obszarami emisji oddalonymi od siebie o około 0,6 nm, co wskazuje, że długość fali może kontrolować, w których miejscach elektrony uciekają przy…",
+   "język_źródła": "en",
+   "opublikowano": "2026-12-24T17:20:01+00:00",
+   "źródło": {
+    "nazwa": "Phys.org",
+    "url": "https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/changing-the-color-of.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "To podsumowanie zostało wygenerowane automatycznie przy użyciu sztucznej inteligencji.",
+      "Pełne zastrzeżenie Naukowcy pod kierunkiem Hirofumiego Yanagisawy z Uniwersytetu w Shizuoka odkryli sposób na kontrolowanie miejsca, z którego elektrony uciekają z pojedynczej cząsteczki, wykorzystując kolor światła.",
+      "W skład zespołu wchodzili Hirotaka Kitoh-Nishioka z Uniwersytetu Kindai oraz Neill Lambert z Centrum Informatyki Kwantowej RIKEN.",
+      "Zespół utrzymywał laser skupiony na tym samym miejscu.",
+      "Jednak niewielka zmiana długości fali spowodowała zmianę wzoru elektronów docierających do detektora z owalu na dwa odrębne płaty.",
+      "Badanie zostało opublikowane w czasopiśmie Nature Communications.",
+      "Ultraszybkie impulsy światła mogą wyzwolić to uwolnienie w precyzyjnie kontrolowanych momentach, co otwiera możliwość działania przełączników od 1000 do 1 miliona razy szybciej niż przełączników stosowanych w dzisiejszych komputerach.",
+      "Aby zmieścić wiele takich przełączników na niewielkiej przestrzeni, naukowcy muszą również kontrolować, skąd wypływają elektrony.",
+      "Jednym ze sposobów kontrolowania miejsca emisji elektronów jest przesuwanie punktu, w którym światło jest najbardziej intensywne."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Nature Communications to recenzowane, ogólnodostępne czasopismo naukowe wydawane przez Nature Portfolio od 2010 roku. Jest to czasopismo multidyscyplinarne, obejmujące nauki przyrodnicze, w tym fizykę, chemię, nauki o Ziemi, medycynę i biologię. Czasopismo ma redakcje w Londynie, Berlinie, Nowym Jorku i Szanghaju."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Nature Communications",
+     "url": "https://en.wikipedia.org/wiki/Nature_Communications"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "415",
+    "390",
+    "0.6",
+    "1,000",
+    "1 million",
+    "60"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Nature Communications",
+    "opis": "Scientific journal",
+    "tekst": "Nature Communications is a peer-reviewed, open access, scientific journal published by Nature Portfolio since 2010. It is a multidisciplinary journal that covers the natural sciences, including physics, chemistry, earth sciences, medicine, and biology. The journal has editorial offices in London, Berlin, New York City, and Shanghai.",
+    "url": "https://en.wikipedia.org/wiki/Nature_Communications",
+    "język": "en"
+   },
+   "tagi": [
+    "Nature Communications",
+    "Hirofumi Yanagisawa",
+    "Shizuoka University",
+    "Photon-energy-programmable"
+   ],
+   "emotki": [
+    "⚛️",
+    "🔬"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org",
+     "tytuł": "Changing laser color redirects electrons from a single molecule without moving the beam",
+     "url": "https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.274,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.2,
+     "eksponowanie": 0.72,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.154,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Changing laser color redirects electrons from a single molecule without moving the beam",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "fizyka",
+    "nazwa": "Fizyka",
+    "emoji": "⚛️",
+    "opis": "cząstki, materia, energia, kwanty — świat na najgłębszym poziomie"
+   },
+   "nagłówek": "Jakie właściwości molekularne pozwalają nam wykrywać zapachy?",
+   "lead": "Cechy strukturalne, wibracyjne i elektroniczne najlepiej przewidywały różne kategorie zapachów, podczas gdy niektóre zapachy były lepiej przewidywane przez kombinację tych cech. Reakcje ludzkich receptorów węchowych wykazały powiązania z różnymi rodzajami cech, jednak powiązania te nie pozwalają ustalić, jakie właściwości receptory wykrywają bezpośrednio.",
+   "język_źródła": "en",
+   "opublikowano": "2026-12-25T12:00:01+00:00",
+   "źródło": {
+    "nazwa": "Phys.org",
+    "url": "https://phys.org/news/2026-12-molecular-properties.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/which-molecular-proper.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "To podsumowanie zostało wygenerowane automatycznie przy użyciu sztucznej inteligencji.",
+      "Pełne oświadczenie o wyłączeniu odpowiedzialności Zapachy są rejestrowane w mózgu, gdy unoszące się w powietrzu cząsteczki aktywują receptory w nosie, a mózg interpretuje powstały w ten sposób wzór sygnałów.",
+      "Jednak naukowcy od dawna dyskutują o tym, które właściwości molekularne przekładają się na sygnały zapachowe.",
+      "Według nowego badania opublikowanego w czasopiśmie „Physical Review E” różne kategorie zapachów opierają się na różnych właściwościach w zakresie ich wykrywania, a niektóre z nich opierają się na odrębnej kombinacji właściwości.",
+      "Naukowcy nie mają pewności, czy receptory w nosie odróżniają cząsteczki zapachowe głównie ze względu na ich kształt, sposób, w jaki wibrują, właściwości elektroniczne, takie jak rozmieszczenie elektronów, czy też na podstawie kombinacji tych właściwości.",
+      "W związku z tym większość badań nad przewidywaniem zapachów koncentrowała się na strukturze molekularnej, zakładając, że cząsteczki pasują do określonych receptorów jak elementy układanki.",
+      "Jednak sama struktura nigdy nie wydawała się dawać pełnego obrazu tego, jak wykrywane są zapachy.",
+      "Badania strukturalne wykazały również, że niektóre receptory mają elastyczne kieszenie wiążące, co komplikuje pogląd, że cząsteczki zapachowe pasują jak klucze do sztywnych zamków.",
+      "Inne eksperymenty wykazały, że jedna cząsteczka zapachowa może aktywować kilka receptorów i że jeden receptor może reagować na kilka cząsteczek."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Tytuł magistra to podyplomowy stopień naukowy przyznawany przez uniwersytety lub uczelnie wyższe po ukończeniu studiów potwierdzających opanowanie lub posiadanie zaawansowanej wiedzy w określonej dziedzinie nauki lub obszarze praktyki zawodowej. Studia magisterskie zazwyczaj wymagają wcześniejszego ukończenia studiów licencjackich, niezależnie od tego, czy odbywały się one jako odrębny kierunek, czy też w ramach studiów zintegrowanych. Oczekuje się, że w ramach studiowanego kierunku absolwenci studiów magisterskich będą posiadać zaawansowaną wiedzę na temat specjalistycznego zbioru zagadnień teoretycznych i stosowanych; umiejętności wysokiego poziomu w zakresie analizy, oceny krytycznej lub zastosowań profesjonalnych; a także zdolność do rozwiązywania złożonych problemów oraz rygorystycznego i niezależnego myślenia."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Master's degree",
+     "url": "https://en.wikipedia.org/wiki/Master's_degree"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "3,445",
+    "113",
+    "10",
+    "2604.09758"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Master's degree",
+    "opis": "Postgraduate educational qualification",
+    "tekst": "A master's degree is a postgraduate academic degree awarded by universities or colleges upon completion of a course of study demonstrating mastery or a high-order overview of a specific field of study or area of professional practice. A master's degree normally requires previous study at the bachelor's level, either as a separate degree or as part of an integrated course. Within the area studied, master's graduates are expected to possess advanced knowledge of a specialized body of theoretical and applied topics; high order skills in analysis, critical evaluation, or professional application; and the ability to solve complex problems and think rigorously and independently.",
+    "url": "https://en.wikipedia.org/wiki/Master's_degree",
+    "język": "en"
+   },
+   "tagi": [
+    "Physical Review",
+    "Master's",
+    "Understanding",
+    "Heterogeneous"
+   ],
+   "emotki": [
+    "🔬"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org",
+     "tytuł": "Which molecular properties allow us to detect smells? It depends on the smell",
+     "url": "https://phys.org/news/2026-12-molecular-properties.html"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 2.988,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.2,
+     "eksponowanie": 0.9,
+     "słowa_kluczowe": 0.0,
+     "świeżość": 0.388,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Which molecular properties allow us to detect smells? It depends on the smell",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "astronomia",
+    "nazwa": "Astronomia",
+    "emoji": "🔭",
+    "opis": "kosmos, misje, teleskopy i to, co widać nad głową"
+   },
+   "nagłówek": "Niebo w tym tygodniu od 25 grudnia do 1 stycznia: Boże Narodzenie przynosi długie, ciemne noce",
+   "lead": "Prace konserwacyjne prowadzone w nocy 16 grudnia 2026 r. obejmowały aktualizację zabezpieczeń logowania. Wszyscy użytkownicy będą musieli zresetować swoje hasło, aby nadal mieć dostęp do treści na stronie, nawet jeśli są dziś nadal zalogowani.",
+   "język_źródła": "en",
+   "opublikowano": "2026-12-25T06:00:00+00:00",
+   "źródło": {
+    "nazwa": "Astronomy Magazine",
+    "url": "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-december-25-2026-to-january-1-2027/",
+    "domena": "astronomy.com"
+   },
+   "obraz": "https://www.astronomy.com/wp-content/uploads/2026/12/christmas-tree-cluster.jpg?resize=1200,630",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "W razie potrzeby wyloguj się i skorzystaj z linku „Nie pamiętam hasła” na ekranie logowania, aby utworzyć nowe hasło."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "W drugim kierunku Pas Oriona wskazuje w dół, na miejsce, gdzie wkrótce wzejdzie lśniący Syriusz, najjaśniejsza ze wszystkich gwiazd. ■ Czy Ty, Twój znajomy lub członek rodziny otrzymaliście teleskop w prezencie świątecznym?",
+      "Gdy świt 27 dnia zaczyna przeganiać noc, układ ten przechyla się wysoko na południowy zachód, jak pokazano poniżej. ■ Późnym wieczorem i rankiem 28 czerwca Jowisz, Regulus i Mars pokonają na niebie tę samą trajektorię, co poprzedniej nocy, ale tym razem Księżyc w fazie ubywania będzie jaśniej świecił pośród nich.",
+      "Jeśli mieszkasz gdziekolwiek w Ameryce Północnej lub Środkowej, skieruj dziś wieczorem swój teleskop na Jowisza między 4:10 a 5:53 rano.",
+      "Jowisz i Mars (wielkości gwiazdowe –2,4 i +0,1) wschodzą na wschodzie-północnym wschodzie odpowiednio około godziny 20:30 i 21:30 (w zależności od tego, jak daleko na wschód lub zachód od środka strefy czasowej mieszkasz).",
+      "W lutym znajdą się w opozycji: Jowisz w nocy z 10 na 11 lutego, a Mars 19 lutego."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "16, 2026",
+    "27",
+    "28",
+    "30",
+    "41",
+    "10"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Christmastime",
+    "Overnight",
+    "December",
+    "Password"
+   ],
+   "emotki": [],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Astronomy Magazine",
+     "tytuł": "The Sky This Week from December 25 to January 1: Christmastime brings long, dark nights",
+     "url": "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-december-25-2026-to-january-1-2027/"
+    },
+    {
+     "nazwa": "Sky & Telescope News",
+     "tytuł": "This Week's Sky at a Glance, December 25 – January 3",
+     "url": "https://skyandtelescope.org/astronomy-news/observing-news/this-weeks-sky-at-a-glance-december-18-27-2/"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 6.321,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.208,
+     "eksponowanie": 1.35,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.313,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "The Sky This Week from December 25 to January 1: Christmastime brings long, dark nights",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "astronomia",
+    "nazwa": "Astronomia",
+    "emoji": "🔭",
+    "opis": "kosmos, misje, teleskopy i to, co widać nad głową"
+   },
+   "nagłówek": "Planeta, która przez 11 lat chowała się na zdjęciach. Beta Pictoris d wreszcie znaleziona",
+   "lead": "Beta Pictoris d, trzecia planeta układu, przez 11 lat ukrywała się w archiwalnych zdjęciach VLT i Webba. To najsłabsza egzoplaneta sfotografowana bezpośrednio z Ziemi.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-25T08:00:00+00:00",
+   "źródło": {
+    "nazwa": "Puls Kosmosu",
+    "url": "https://www.pulskosmosu.pl/2026/12/planeta-ktora-przez-11-lat-chowala-sie-na-zdjeciach-beta-pictoris-d-wreszcie-znaleziona/",
+    "domena": "pulskosmosu.pl"
+   },
+   "obraz": null,
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Artykuł Planeta, która przez 11 lat chowała się na zdjęciach.",
+      "Beta Pictoris d wreszcie znaleziona pochodzi z serwisu Puls Kosmosu ."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Beta Pictoris b – planeta pozasłoneczna okrążająca gwiazdę Beta Pictoris położoną w gwiazdozbiorze Malarza. Została zaobserwowana bezpośrednio przez teleskopy."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Beta Pictoris b",
+     "url": "https://pl.wikipedia.org/wiki/Beta_Pictoris_b"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "11 lat"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Beta Pictoris b",
+    "opis": "planeta pozasłoneczna",
+    "tekst": "Beta Pictoris b – planeta pozasłoneczna okrążająca gwiazdę Beta Pictoris położoną w gwiazdozbiorze Malarza. Została zaobserwowana bezpośrednio przez teleskopy.",
+    "url": "https://pl.wikipedia.org/wiki/Beta_Pictoris_b",
+    "język": "pl"
+   },
+   "tagi": [
+    "Pictoris",
+    "Beta Pictoris",
+    "Puls Kosmosu",
+    "Planeta"
+   ],
+   "emotki": [
+    "🪐",
+    "🔭"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Puls Kosmosu",
+     "tytuł": "Planeta, która przez 11 lat chowała się na zdjęciach. Beta Pictoris d wreszcie znaleziona",
+     "url": "https://www.pulskosmosu.pl/2026/12/planeta-ktora-przez-11-lat-chowala-sie-na-zdjeciach-beta-pictoris-d-wreszcie-znaleziona/"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.962,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 0.9,
+     "eksponowanie": 0.45,
+     "słowa_kluczowe": 1.4,
+     "świeżość": 0.338,
+     "treściwość": 0.374,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "geografia",
+    "nazwa": "Geografia",
+    "emoji": "🗺️",
+    "opis": "Ziemia, klimat, oceany, wulkany, mapy i granice"
+   },
+   "nagłówek": "Pływające drony wykorzystują światło UV do oczyszczania amerykańskich jezior z niebezpiecznych glonów",
+   "lead": "Zjawisko zakwitu glonów, nasilone przez zmiany klimatyczne i intensywne rolnictwo, zwykle wymaga stosowania toksycznych substancji chemicznych w celu jego zwalczania. W małym biurze na zachód od centrum Columbus trzech badaczy obserwuje ekran, na którym wyświetlane są tysiące punktów danych przesyłanych z pływającego drona, który oczyszcza wodę w jeziorze w północnym Ohio.",
+   "język_źródła": "en",
+   "opublikowano": "2026-12-25T12:00:53+00:00",
+   "źródło": {
+    "nazwa": "The Guardian Environment",
+    "url": "https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones",
+    "domena": "theguardian.com"
+   },
+   "obraz": "https://i.guim.co.uk/img/media/dc6698bc7f7668e0fc7da2b5ffdfdd936161d275/0_0_1784_1428/master/1784.jpg?width=140&quality=85&auto=format&fit=max&s=6e2b370b25bdb4ce967cecd43aba3c5b",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Technologia ta pojawia się w krytycznym momencie dla jakości wody na Środkowym Zachodzie USA i w regionie Wielkich Jezior.",
+      "Wysoki poziom intensywnego rolnictwa, spuścizna działalności przemysłowej i rozrastające się ośrodki miejskie sprawiają, że Środkowy Zachód należy do regionów USA najbardziej dotkniętych zjawiskiem zakwitów szkodliwych glonów, które pojawiają się w gorące letnie miesiące.",
+      "Piętnaście cieków wodnych w obszarze zlewiska Wielkich Jezior jest obecnie objętych działaniami Agencji Ochrony Środowiska ze względu na degradację środowiska.",
+      "Szkodliwe zakwity glonów w zachodniej części jeziora Erie stały się tak dużym problemem, że Narodowa Służba Pogodowa (National Weather Service) wprowadziła system prognozowania.",
+      "Jeziora śródlądowe, które są źródłem wody pitnej dla setek tysięcy ludzi, takie jak Grand Lake St Marys w północno-zachodnim Ohio, należą do najbardziej dotkniętych szkodliwym zakwitem glonów.",
+      "W dużej mierze z powodu spływu nawozów rolniczych w zachodniej części jeziora Erie występują jedne z największych i najbardziej niebezpiecznych zakwitów glonów w Stanach Zjednoczonych. Dziesięć lat temu miasto Toledo zostało zmuszone do wydania około 500 milionów dolarów na nowy system oczyszczania wody z powodu toksycznego poziomu glonów w miejskim ujęciu wody pitnej.",
+      "Badanie opublikowane w 2017 roku wykazało, że straty w wartości nieruchomości położonych wokół trzech jezior w Ohio, dotkniętych silnym zakwitem glonów, wyniosły dziesiątki milionów dolarów. Inne badanie wykazało, że spadek liczby wydanych zezwoleń na połowy spowodowany zanieczyszczeniem wody w zachodniej części jeziora Erie w latach 2011–2014 kosztował stan ponad 5,5 mln USD.",
+      "Latem ubiegłego roku zarząd Cleveland MetroParks, który nadzoruje dziesiątki stawów, jezior i dróg wodnych na 18 terenach, zlecił firmie Caddis oczyszczenie wody w jednym ze swoich stawów publicznych. „To nowo odtworzony staw o powierzchni dwóch akrów, specjalnie zaprojektowany jako miejsce, w którym ludzie mogą poznać takie formy rekreacji, jak kajakarstwo, pływanie na desce SUP i wędkarstwo, a w szczególności jako miejsce szkolenia nowych wiosłarzy” – mówi Jenn Grieser, dyrektor ds. zasobów naturalnych w Cleveland MetroParks. „[Dlatego] Chcemy zapewnić jak najwyższą jakość wody”. Dron spełnił swoje zadanie: organizacja odnotowała 80% zmniejszenie zużycia chemicznych środków czyszczących na obszarach, na których był używany dron.",
+      "Pracownicy MetroParks używali siarczanu miedzi do zwalczania rozrostu glonów, ale był on stosowany tylko od strony brzegu, a pracownicy musieli używać środków ochrony indywidualnej."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Wielkie Jeziora, zwane także Wielkimi Jeziorami Ameryki Północnej, to szereg dużych, połączonych ze sobą jezior słodkowodnych rozciągających się wzdłuż granicy kanadyjsko-amerykańskiej. Pięć jezior to Górne, Michigan, Huron, Erie i Ontario. Szlak wodny Wielkich Jezior umożliwia współczesne podróżowanie i żeglugę po wodach jezior. Jeziora łączą się ostatecznie z Oceanem Atlantyckim za pośrednictwem rzeki Świętego Wawrzyńca, która stanowi ich główny odpływ. Jeziora są również połączone z dorzeczem rzeki Missisipi poprzez Drogę Wodną stanu Illinois."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Great Lakes",
+     "url": "https://en.wikipedia.org/wiki/Great_Lakes"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "6,800",
+    "1,800",
+    "500",
+    "5.5",
+    "18",
+    "80%"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Great Lakes",
+    "opis": "Group of lakes in North America",
+    "tekst": "The Great Lakes, also called the Great Lakes of North America, are a series of large interconnected freshwater lakes spanning the Canada–United States border. The five lakes are Superior, Michigan, Huron, Erie, and Ontario. The Great Lakes Waterway enables modern travel and shipping by water among the lakes. The lakes connect ultimately to the Atlantic Ocean via the Saint Lawrence River as their primary drainage outflow. The lakes are also connected to the Mississippi River basin through the Illinois Waterway.",
+    "url": "https://en.wikipedia.org/wiki/Great_Lakes",
+    "język": "en"
+   },
+   "tagi": [
+    "Byrd",
+    "Great Lakes",
+    "Caddis",
+    "Ohio"
+   ],
+   "emotki": [
+    "🔬"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "The Guardian Environment",
+     "tytuł": "Floating drones use UV light to clear US lakes of dangerous algae",
+     "url": "https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.098,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.05,
+     "eksponowanie": 0.81,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.388,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Floating drones use UV light to clear US lakes of dangerous algae",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "geografia",
+    "nazwa": "Geografia",
+    "emoji": "🗺️",
+    "opis": "Ziemia, klimat, oceany, wulkany, mapy i granice"
+   },
+   "nagłówek": "Według ekspertów w wyniku podwójnego trzęsienia ziemi w Wenezueli mogło zginąć prawie 35 tysięcy osób",
+   "lead": "Model oparty na ocenach szkód w około 1000 budynków i 5000 symulacji oszacował liczbę ofiar śmiertelnych podwójnego trzęsienia ziemi w Wenezueli na 34 800, podczas gdy oficjalna liczba ofiar wynosi 6509. Szacunki wahały się od 27 000 do 40 000, przy czym około dwie trzecie zgonów przypisano co najmniej zawaleniu się budynków mieszkalnych…",
+   "język_źródła": "en",
+   "opublikowano": "2026-12-25T11:40:02+00:00",
+   "źródło": {
+    "nazwa": "Phys.org Earth Sciences",
+    "url": "https://phys.org/news/2026-12-expert-venezuela-twin-quakes.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-twin-earthquakes-t.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "To podsumowanie zostało wygenerowane automatycznie przy użyciu sztucznej inteligencji.",
+      "Pełne oświadczenie o wyłączeniu odpowiedzialności Według informacji przekazanych w czwartek agencji AFP przez firmę konsultingową Anova, która zbadała 1 000 uszkodzonych budynków, dwa trzęsienia ziemi, które nawiedziły Wenezuelę w czerwcu, mogły zabić blisko 35 000 osób, czyli około pięciokrotnie więcej niż wynosi oficjalna liczba ofiar.",
+      "Kolejne po sobie trzęsienia ziemi o sile 7,2 i 7,5 stopnia w skali Richtera spowodowały 24 czerwca spustoszenie w nadmorskim stanie La Guaira, zamieniając setki budynków w gruz.",
+      "Ostatni oficjalny bilans ofiar śmiertelnych podany przez rząd tymczasowej prezydent Delcy Rodriguez 8 sierpnia",
+      "Rząd nigdy nie podał liczby osób zaginionych, ale władze lokalne w La Guaira oszacowały, że zaginęło jeszcze kilka tysięcy osób.",
+      "Firma Anova, która przeprowadza badania ilościowe oparte na modelach statystycznych, wykonała 5000 symulacji trzęsień ziemi, aby określić najbardziej prawdopodobny scenariusz.",
+      "Przeprowadzono badania terenowe w około 1000 uszkodzonych budynków, aby stworzyć model prawdopodobieństwa uwzględniający liczbę mieszkańców La Guairy, dane satelitarne dotyczące liczby osób obecnych w momencie trzęsień ziemi oraz szacunkową śmiertelność w każdym budynku na podstawie jego wielkości i stanu technicznego.",
+      "„Kiedy mówię, że liczba 34 800 to wynik końcowy, nie oznacza to, że jest to jedyny możliwy wynik, ale że jest to szacunkowa wartość centralna uzyskana na podstawie 5000 symulacji” – powiedział agencji AFP sześć miesięcy po katastrofie Omar Zambrano, główny ekonomista Anovy, ceniony autorytet w Wenezueli.",
+      "Najniższa liczba, jaka wynikała z badania, to 27 000, a najwyższa – 40 000."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Wenezuela, oficjalnie Boliwariańska Republika Wenezueli, to kraj położony na północnym wybrzeżu Ameryki Południowej, składający się z kontynentalnego lądu oraz licznych wysp i wysepek na Morzu Karaibskim. Zajmuje powierzchnię 912 050 km² (352 140 mil kw.), a jej populację w 2025 r. szacuje się na 31,8 miliona. Stolicą i największym skupiskiem miejskim jest Caracas. Terytorium kontynentalne graniczy od północy z Morzem Karaibskim i Oceanem Atlantyckim, od zachodu z Kolumbią, od południa z Brazylią, od wschodu z Gujaną, a od północnego wschodu z Trynidadem i Tobago. Wenezuela składa się z 23 stanów, Dystryktu Stołecznego oraz Terytoriów Federalnych obejmujących wyspy przybrzeżne Wenezueli. Wenezuela należy do najbardziej zurbanizowanych krajów Ameryki Łacińskiej, a szacunkowy wskaźnik urbanizacji w 2022 roku wynosił 88,4%. Zdecydowana większość Wenezuelczyków mieszka na obszarach miejskich na północy kraju, w tym w…"
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Venezuela",
+     "url": "https://en.wikipedia.org/wiki/Venezuela"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "1,000",
+    "5,000",
+    "34,800",
+    "6,509",
+    "27,000",
+    "40,000"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Venezuela",
+    "opis": "Country in South America",
+    "tekst": "Venezuela, officially the Bolivarian Republic of Venezuela, is a country on the northern coast of South America, consisting of a continental landmass and various islands and islets in the Caribbean Sea. It comprises an area of 912,050 km2 (352,140 sq mi), with a population estimated at 31.8 million in 2025. The capital and largest urban agglomeration is Caracas. The continental territory is bordered on the north by the Caribbean Sea and the Atlantic Ocean, on the west by Colombia, on the south by Brazil, on the east by Guyana, and on the northeast by Trinidad and Tobago. Venezuela consists of 23 states, the Capital District, and the Federal Dependencies covering Venezuela's offshore islands. Venezuela is among the most urbanized countries in Latin America, with an estimated urbanization rate of 88.4% in 2022. The vast majority of Venezuelans live in urban areas in the north, including in…",
+    "url": "https://en.wikipedia.org/wiki/Venezuela",
+    "język": "en"
+   },
+   "tagi": [
+    "La Guaira",
+    "Venezuela",
+    "Venezuela's",
+    "June"
+   ],
+   "emotki": [
+    "🔬"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org Earth Sciences",
+     "tytuł": "Expert study says Venezuela's twin quakes may have killed almost 35,000",
+     "url": "https://phys.org/news/2026-12-expert-venezuela-twin-quakes.html"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 2.946,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.05,
+     "eksponowanie": 0.9,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.383,
+     "treściwość": 0.263,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Expert study says Venezuela's twin quakes may have killed almost 35,000",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "popkultura",
+    "nazwa": "Popkultura",
+    "emoji": "🎬",
+    "opis": "film, seriale, muzyka, gry i to, o czym mówi internet"
+   },
+   "nagłówek": "Jaki George Michael był prywatnie? \"Całe życie opierało się na strachu\"",
+   "lead": "25 grudnia 2026 r. mija 10 lat od śmierci George'a Michaela, która wstrząsnęła światem show-biznesu. Brytyjski wokalista odszedł w wieku 53 lat, pozostawiając po sobie przeboje, takie jak \"Careless Whisper\" czy szczególnie uwielbiane w grudniu \"Last Christmas\" (nagrane w Wham!).",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-25T04:55:05+00:00",
+   "źródło": {
+    "nazwa": "Interia Muzyka",
+    "url": "https://muzyka.interia.pl/pop/news-mija-10-lat-od-smierci-george-a-michaela-od-sukcesu-last-chr,nId,23591874",
+    "domena": "muzyka.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000NO2Y71AGDHEIF-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Choć gwiazdor zdobył międzynarodową popularność i odnosił sukces za sukcesem, prywatnie mierzył się z samotnością i walką o prawo do bycia w pełni sobą.",
+      "George Michael uznawany był za jedną z największych gwiazd muzyki pop, którą wymieniano obok nazwisk, takich jak Michael Jackson czy Madonna .",
+      "Karierę rozpoczął w duecie Wham!, który stworzył wraz z Andrewem Ridgeleyem w latach 80.",
+      "Muzycy wylansowali wspólnie przeboje, takie jak \"Wake Me Up Before You Go-Go\", \"Everything She Wants\" czy \"Last Christmas\", czyli hit będący nieodłącznym elementem każdych świąt.",
+      "Nie wszyscy wiedzą natomiast, że piosenka ma niewiele wspólnego z Bożym Narodzeniem - wokalista napisał ją w lutym 1984 r., w mieszkaniu swoich rodziców, gdzie starał się pozbierać po złamanym sercu , ani myśląc o świątecznych szlagierach.",
+      "Sukces Wham! był bezsprzeczny - grupa w zaledwie pięć lat zyskała ogromną popularność, sprzedając 20 mln albumów i 15 mln singli na całym świecie.",
+      "Jego debiutancki solowy album \"Faith\", wydany w 1987 r., uczynił z piosenkarza światową supergwiazdę.",
+      "Wówczas krytycy docenili nie tylko wokal artysty, ale także zdolności kompozytorskie i producenckie.",
+      "Płyta utrzymywała się na szczycie amerykańskiej listy Billboard 200 aż przez 12 tygodni i przyniosła wokaliście nagrodę Grammy w kategorii Album Roku."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "George Michael, właśc. Georgios Kyriacos Panayiotou – brytyjski piosenkarz, producent muzyczny i kompozytor muzyki pop i soul pochodzenia grecko-cypryjskiego i angielskiego. W 2023 wprowadzony pośmiertnie do Rock and Roll Hall of Fame."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: George Michael",
+     "url": "https://pl.wikipedia.org/wiki/George_Michael"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "25",
+    "10 lat",
+    "53 lat",
+    "80",
+    "20 mln",
+    "15 mln"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "George Michael",
+    "opis": "brytyjski piosenkarz (1963–2016)",
+    "tekst": "George Michael, właśc. Georgios Kyriacos Panayiotou – brytyjski piosenkarz, producent muzyczny i kompozytor muzyki pop i soul pochodzenia grecko-cypryjskiego i angielskiego. W 2023 wprowadzony pośmiertnie do Rock and Roll Hall of Fame.",
+    "url": "https://pl.wikipedia.org/wiki/George_Michael",
+    "język": "pl"
+   },
+   "tagi": [
+    "George Michael",
+    "Wham",
+    "George'a Michaela",
+    "Last Christmas"
+   ],
+   "emotki": [
+    "🎵"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Muzyka",
+     "tytuł": "Jaki George Michael był prywatnie? \"Całe życie opierało się na strachu\"",
+     "url": "https://muzyka.interia.pl/pop/news-mija-10-lat-od-smierci-george-a-michaela-od-sukcesu-last-chr,nId,23591874"
+    },
+    {
+     "nazwa": "BBC Kultura",
+     "tytuł": "Wham's Last Christmas makes history as the 75th Christmas number one",
+     "url": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian Music",
+     "tytuł": "The 10 best experimental albums of 2026",
+     "url": "https://www.theguardian.com/music/2026/dec/25/the-10-best-experimental-albums-of-2026"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 8.871,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 1.492,
+     "eksponowanie": 1.8,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.429,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "popkultura",
+    "nazwa": "Popkultura",
+    "emoji": "🎬",
+    "opis": "film, seriale, muzyka, gry i to, o czym mówi internet"
+   },
+   "nagłówek": "Abrakadabra to czary i magia? \"Harry Potter\" – pierwsze wrażenia",
+   "lead": "Czy perypetie Harry’ego Pottera wciąż mają w sobie pierwiastek magii? Młody czarodziej wraca – tym razem na małym ekranie – i możemy to sprawdzić na własną rękę.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-25T10:02:00+00:00",
+   "źródło": {
+    "nazwa": "Filmweb",
+    "url": "https://www.filmweb.pl/news/Abrakadabra+to+czary+i+magia+%22Harry+Potter%22+%E2%80%93+pierwsze+wra%C5%BCenia-170270",
+    "domena": "filmweb.pl"
+   },
+   "obraz": "https://fwcdn.pl/nph/1985708/2026/80488_1.16.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Na HBO zadebiutowały już dwa pierwsze odcinki pierwszego sezonu serialu, w którym w tytułowego bohater wciela się <a class='internal'"
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Produkcja \" Harry Potter i Kamień Filozoficzny \" debiutuje dwoma odcinkami dziś, w pierwszy dzień świąt, 25 grudnia 2026 roku .",
+      "W Polsce, na antenie HBO oraz w serwisie <a href='https://www3.smartadserver.com/h/cc?imgid=42768633' class='external'",
+      "— Nie ma czegoś takiego jak magia — powiedział wujek Vernon Harry’emu Potterowi w pierwszym filmie o młodym czarodzieju stworzonym przez J.K.",
+      "Siła brytyjskiego aktorstwa w filmach o Harrym Potterze była imponująca — tutaj nie ma nikogo, kto dorównałby powadze Maggie Smith, Richarda Harrisa czy Michaela Gambona, a w obsadzie brakuje też nazwisk tej klasy co Julie Walters, Fiona Shaw, Richard Griffiths czy John Cleese."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "25",
+    "42768633"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Onet Kultura",
+     "ujęcie": "Film ją miał, Nowy serial HBO już nie.",
+     "url": "https://kultura.onet.pl/wiadomosci/nowy-harry-potter-nie-ma-tej-magii-jaka-mialy-filmy-opinia/w230y0j"
+    }
+   ],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Harry’ego Pottera",
+    "Potter"
+   ],
+   "emotki": [
+    "🎬"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Filmweb",
+     "tytuł": "Abrakadabra to czary i magia? \"Harry Potter\" – pierwsze wrażenia",
+     "url": "https://www.filmweb.pl/news/Abrakadabra+to+czary+i+magia+%22Harry+Potter%22+%E2%80%93+pierwsze+wra%C5%BCenia-170270"
+    },
+    {
+     "nazwa": "Filmweb",
+     "tytuł": "Już dziś premiera dwóch odcinków serialu HBO Original \"Harry Potter i Kamień Filozoficzny\"",
+     "url": "https://www.filmweb.pl/news/Ju%C5%BC+dzi%C5%9B+premiera+dw%C3%B3ch+odcink%C3%B3w+serialu+HBO+Original+%22Harry+Potter+i+Kamie%C5%84+Filozoficzny%22-170298"
+    },
+    {
+     "nazwa": "Onet Kultura",
+     "tytuł": "\"Nowy Harry Potter nie ma tej magii, jaką miały filmy\" [OPINIA]",
+     "url": "https://kultura.onet.pl/wiadomosci/nowy-harry-potter-nie-ma-tej-magii-jaka-mialy-filmy-opinia/w230y0j"
+    },
+    {
+     "nazwa": "BBC Kultura",
+     "tytuł": "Harry Potter fans and critics give their verdicts on new TV show",
+     "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 8.848,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 1.68,
+     "eksponowanie": 0.99,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.459,
+     "treściwość": 0.369,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  }
+ ],
+ "braki": [],
+ "statystyki": {
+  "kanały_ok": 71,
+  "kanały_błędne": 2,
+  "znaki_tłumaczone": 12682,
+  "niedziałające_kanały": [
+   {
+    "url": "https://www.nature.com/nature.rss",
+    "powód": "HTTP 503"
+   },
+   {
+    "url": "https://www.politico.eu/feed/",
+    "powód": "HTTP 403"
+   }
+  ],
+  "działy": 18,
+  "artykuły_w_oknie": 41
+ }
+}

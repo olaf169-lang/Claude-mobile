@@ -1,8 +1,8 @@
 {
  "wersja": "1.0.0",
- "wydanie": "2026-12-25",
- "dotyczy_dnia": "2026-12-24",
- "wygenerowano": "2026-12-25T12:59:14+00:00",
+ "wydanie": "2026-12-26",
+ "dotyczy_dnia": "2026-12-25",
+ "wygenerowano": "2026-12-26T12:19:07+00:00",
  "strefa": "Europe/Warsaw",
  "tryb": "ekstrakcyjny",
  "demo": false,
@@ -14,130 +14,109 @@
     "emoji": "🇵🇱",
     "opis": "polityka, gospodarka, handel, sprawy krajowe"
    },
-   "nagłówek": "„Marta jest zażenowana”. Prezydent Nawrocki o sprawie ułaskawień i „medialnej grze operacyjnej”",
-   "lead": "Prezydent Nawrocki w wyemitowanej w środę, a przeprowadzonej w poniedziałek, rozmowie „Jankowski Kontra” na kanale internetowym Polsat News został zapytany o kwestię „rzekomych ułaskawień”. 16 grudnia Onet pisał, iż prokuratura ma świadka opowiadającego o „mechanizmie załatwiania ułaskawień” w KPRP poprzez wpłaty na…",
+   "nagłówek": "Finlandia zestrzeliła rosyjski pocisk nad swoim terytorium. Prezydent ostrzega przed ryzykiem eskalacji",
+   "lead": "Fińskie siły powietrzne zestrzeliły obiekt, który naruszył przestrzeń powietrzną kraju. Jak ocenił prezydent Finlandii Alexander Stubb, z bardzo dużym prawdopodobieństwem był to rosyjski pocisk manewrujący wyposażony w ładunek wybuchowy.",
    "język_źródła": "pl",
-   "opublikowano": "2026-12-24T06:45:00+00:00",
+   "opublikowano": "2026-12-25T14:37:00+00:00",
    "źródło": {
-    "nazwa": "RMF24",
-    "url": "https://www.rmf24.pl/fakty/polityka/news-marta-jest-zazenowana-prezydent-nawrocki-o-sprawie-ulaskawie,nIdn,1031622",
-    "domena": "rmf24.pl"
+    "nazwa": "Business Insider Polska",
+    "url": "https://businessinsider.com.pl/wiadomosci/finski-mysliwiec-zestrzelil-rosyjski-pocisk-naruszyl-przestrzen-powietrzna-finlandii/8qv5nv2",
+    "domena": "businessinsider.com.pl"
    },
-   "obraz": "https://rmf.rmffm.pl/news/attachments/62/83/EN_01689646_0010-3bd82f27-636x421-6283b4d1.jpg",
+   "obraz": "https://cdn.businessinsider.com.pl/1/YvQk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8zMTk3M2NmMjQ3ZWQ3NWYxYTM1NjdmODhkYzU0MjFhNy5qcGeSlQMAP80H0M0EZZMFzQlgzQZA3gACoTAHoTEE",
    "sekcje": [
     {
      "tytuł": "Co się stało",
      "rodzaj": "akapity",
      "treść": [
-      "Portal pisał m.in., że o możliwości „kupienia ułaskawienia od Nawrockiego poprzez wpłatę na Fundację Pierwszej Damy” rozmawiać mieli Mateusz P., opisany jako syn trójmiejskiego cukiernika zaprzyjaźnionego z parą prezydencką, oraz Paweł Cz. – skazany taksówkarz.",
-      "Do tych publikacji szeroko odnosili się i dementowali je przedstawiciele KPRP – w tym również szef prezydenckiej kancelarii Zbigniew Bogucki, który między innymi w poniedziałek ujawnił nazwiska osób ułaskawionych dotychczas przez prezydenta.",
-      "W środę poinformowano, że prezydent zastosował prawo łaski wobec dwóch osób skazanych za przestępstwo kradzieży.",
-      "Są to odpowiednio ósma i dziewiąta decyzja ułaskawieniowa od początku prezydentury Nawrockiego .",
-      "Prośby o ułaskawienie obu tych osób uzyskały pozytywną opinię sądów orzekających w ich sprawach.",
-      "Po publikacji Onetu głos zabrała także m.in. fundacja Marty Nawrockiej.",
-      "W wydanym w czwartek oświadczeniu jej prezes Tomasz Krzemiński przekazał, że „dotychczas żaden przedstawiciel prokuratury nie kontaktował się bezpośrednio z fundacją” w celu pozyskania danych o jej darczyńcach.",
-      "Podkreślił, że w przypadku otrzymania „stosownego i zgodnego z prawem żądania” fundacja udostępni wymagane informacje właściwym organom.",
-      "Zdaje sobie sprawę, że jest to rodzaj medialnej gry operacyjnej, która jest wymierzona we mnie i w nią - powiedział prezydent."
+      "Helsinki podkreślają jednak, że nie ma obecnie przesłanek wskazujących, że incydent był celowym działaniem wymierzonym przeciwko Finlandii."
      ]
     },
     {
      "tytuł": "Szczegóły i liczby",
      "rodzaj": "punkty",
      "treść": [
-      "Prezydent Nawrocki podpisał ustawę budżetową na 2027 rok",
-      "„Ustawa budżetowa jest szczególnym aktem prawnym, wobec którego Konstytucja RP nie przewiduje zastosowania prezydenckiego weta.",
-      "Decyzja Prezydenta RP wynika z troski o stabilność funkcjonowania państwa i bezpieczeństwo finansowe obywateli” – podkreślił Leśkiewicz we wpisie na platformie X.",
-      "Przyszłoroczny budżet zakłada realny wzrost PKB na poziomie 3 proc. oraz średnioroczną inflację wynoszącą 2,8 proc.",
-      "Dochody budżetu państwa zaplanowano na 696,4 mld zł , wydatki na 977,6 mld zł , a deficyt nie może przekroczyć 281,2 mld zł .",
-      "Wśród głównych źródeł wpływów podatkowych przewidziano 363,7 mld zł z podatku VAT , 94,6 mld zł z CIT oraz 33,4 mld zł z PIT .",
-      "W rozmowie z prezydentem Karolem Nawrockim na youtubowym kanale Polsat News prowadzący Grzegorz Jankowski zapytał głowę państwa o plany Pałacu Prezydenckiego dotyczące reformy konstytucji."
+      "Rosyjski samolot jest podejrzewany o naruszenie przestrzeni powietrznej Finlandii - poinformowało tamtejsze Ministerstwo Obrony.",
+      "Wcześniej w Finlandii doszło do zestrzelenia pocisku - prawdopodobnie rosyjskiego Ch-101.",
+      "Podejrzewa się, że była to r osyjska rakieta typu Ch-101, wystrzelona z samolotu .",
+      "Obiekt zestrzelony w środę w fińskiej przestrzeni powietrznej był najprawdopodobniej rosyjskim pociskiem manewrującym z ładunkiem wybuchowym - przekazał prezydent Finlandii Alexander Stubb.",
+      "W środę (23 grudnia) fińskie Siły Powietrzne wykryły i zaczęły śledzić obiekt, który zmierzał w kierunku kraju.",
+      "Po tym, jak znalazł się w fińskiej przestrzeni powietrznej, obserwowały go myśliwce F/A-18 Hornet.",
+      "11.55 (10.55 czasu polskiego) w przestrzeni powietrznej nad gminą Pihtipudas w środkowej części kraju."
      ]
-    },
-    {
-     "tytuł": "Tło",
-     "rodzaj": "akapity",
-     "treść": [
-      "Karol Tadeusz Nawrocki – polski historyk, polityk, działacz społeczny i samorządowy, doktor nauk humanistycznych. Prezydent Rzeczypospolitej Polskiej od 6 sierpnia 2025."
-     ],
-     "język": "pl",
-     "przypis": "Wikipedia: Karol Nawrocki",
-     "url": "https://pl.wikipedia.org/wiki/Karol_Nawrocki"
     }
    ],
-   "dlaczego_to_ważne": "Natomiast trzy sprawy to, jak mówił, nazwiska, które zostały ujawnione po raz pierwszy; dodał, że wnioski te spotkały się z pozytywną opinią sądu i Prokuratora Generalnego.",
+   "dlaczego_to_ważne": "",
    "liczby": [
-    "16",
-    "30 mln zł",
-    "112",
-    "350 mln zł",
-    "7 dni",
-    "3 proc."
+    "101",
+    "23",
+    "18",
+    "11.55",
+    "10.55",
+    "25"
    ],
    "inne_spojrzenia": [
     {
-     "źródło": "Bankier.pl",
-     "ujęcie": "Prezydent Karol Nawrocki podpisał ustawę budżetową na 2027 r. - poinformował w środę rzecznik głowy państwa Rafał Leśkiewicz.",
-     "url": "https://www.bankier.pl/wiadomosc/2812-mld-zl-deficytu-i-rekordowe-wydatki-budzet-na-2027-r-z-podpisem-prezydenta-9243804.html"
+     "źródło": "Interia Fakty",
+     "ujęcie": "Szef resortu Antti Hakkanen przekazał, że \"natychmiast rozpoczęto dochodzenie w tej sprawie\".",
+     "url": "https://wydarzenia.interia.pl/zagranica/news-kolejne-naruszenie-przestrzeni-powietrznej-w-finlandii-wskaz,nId,23592829"
     },
     {
      "źródło": "Gazeta.pl",
-     "ujęcie": "Dziennikarz zapytał, czy prezydent opowiada się za wprowadzeniem systemu prezydenckiego według reguły \"cała władza w ręce prezydenta\".",
-     "url": "https://wiadomosci.gazeta.pl/polityka/7,198012,33193453,nawrocki-chce-wiecej-wladzy-i-systemu-prezydenckiego-niech.html"
+     "ujęcie": "Ministerstwo Obrony Finlandii poinformowało o podejrzeniu kolejnego naruszenia przestrzeni powietrznej.",
+     "url": "https://wiadomosci.gazeta.pl/polityka/7,198012,33194232,rosyjski-samolot-mogl-wtargnac-do-finlandii-natychmiast-wszczelismy.html"
     }
    ],
    "pojęcia": [],
-   "tło": {
-    "hasło": "Karol Nawrocki",
-    "opis": "polski historyk i polityk, 7. prezydent III RP (od 2025)",
-    "tekst": "Karol Tadeusz Nawrocki – polski historyk, polityk, działacz społeczny i samorządowy, doktor nauk humanistycznych. Prezydent Rzeczypospolitej Polskiej od 6 sierpnia 2025.",
-    "url": "https://pl.wikipedia.org/wiki/Karol_Nawrocki",
-    "język": "pl"
-   },
+   "tło": null,
    "tagi": [
-    "Nawrocki",
-    "Jankowski Kontra",
-    "Nawrockiego",
-    "Polsat"
+    "Finlandii Alexander Stubb",
+    "Finlandii",
+    "Fińskie"
    ],
    "emotki": [
     "🏛️",
-    "⚖️",
-    "📺"
+    "🗺️"
    ],
    "wszystkie_źródła": [
     {
-     "nazwa": "RMF24",
-     "tytuł": "„Marta jest zażenowana”. Prezydent Nawrocki o sprawie ułaskawień i „medialnej grze operacyjnej”",
-     "url": "https://www.rmf24.pl/fakty/polityka/news-marta-jest-zazenowana-prezydent-nawrocki-o-sprawie-ulaskawie,nIdn,1031622"
+     "nazwa": "Business Insider Polska",
+     "tytuł": "Finlandia zestrzeliła rosyjski pocisk nad swoim terytorium. Prezydent ostrzega przed ryzykiem eskalacji",
+     "url": "https://businessinsider.com.pl/wiadomosci/finski-mysliwiec-zestrzelil-rosyjski-pocisk-naruszyl-przestrzen-powietrzna-finlandii/8qv5nv2"
     },
     {
-     "nazwa": "RMF24",
-     "tytuł": "Prezydent Nawrocki podpisał ustawę budżetową na 2027 rok",
-     "url": "https://www.rmf24.pl/fakty/polityka/news-prezydent-nawrocki-podpisal-ustawe-budzetowa-na-2027-rok,nIdn,1031594"
+     "nazwa": "Interia Fakty",
+     "tytuł": "Kolejne naruszenie w Finlandii. Podejrzewają rosyjski samolot",
+     "url": "https://wydarzenia.interia.pl/zagranica/news-kolejne-naruszenie-przestrzeni-powietrznej-w-finlandii-wskaz,nId,23592829"
     },
     {
-     "nazwa": "Bankier.pl",
-     "tytuł": "281,2 mld zł deficytu i rekordowe wydatki. Budżet na 2027 r. z podpisem prezydenta",
-     "url": "https://www.bankier.pl/wiadomosc/2812-mld-zl-deficytu-i-rekordowe-wydatki-budzet-na-2027-r-z-podpisem-prezydenta-9243804.html"
+     "nazwa": "Interia Fakty",
+     "tytuł": "Obiekt zestrzelony nad Finlandią. \"Rosyjski pocisk manewrujący\"",
+     "url": "https://wydarzenia.interia.pl/zagranica/news-obiekt-zestrzelony-w-przestrzeni-powietrznej-finlandii-rosyj,nId,23592742"
     },
     {
      "nazwa": "Gazeta.pl",
-     "tytuł": "Nawrocki chce więcej władzy i systemu prezydenckiego. \"Niech Polacy zdecydują\"",
-     "url": "https://wiadomosci.gazeta.pl/polityka/7,198012,33193453,nawrocki-chce-wiecej-wladzy-i-systemu-prezydenckiego-niech.html"
+     "tytuł": "Naruszenie przestrzeni Finlandii. Prezydent: To prawdopodobnie rosyjski pocisk",
+     "url": "https://wiadomosci.gazeta.pl/swiat/7,198077,33194135,naruszenie-przestrzeni-finlandii-prezydent-to-prawdopodobnie.html"
+    },
+    {
+     "nazwa": "Gazeta.pl",
+     "tytuł": "Rosyjski samolot mógł wtargnąć do Finlandii. \"Natychmiast wszczęliśmy dochodzenie\"",
+     "url": "https://wiadomosci.gazeta.pl/polityka/7,198012,33194232,rosyjski-samolot-mogl-wtargnac-do-finlandii-natychmiast-wszczelismy.html"
     }
    ],
    "liczba_źródeł": 3,
-   "czas_czytania_min": 2,
+   "czas_czytania_min": 1,
    "tryb": "extractive",
    "ranking": {
-    "wynik": 7.65,
+    "wynik": 7.633,
     "składowe": {
      "potwierdzenia": 3.8,
-     "ranga_źródła": 1.637,
-     "eksponowanie": 0.0,
-     "słowa_kluczowe": 1.05,
-     "świeżość": 0.322,
-     "treściwość": 0.341,
+     "ranga_źródła": 1.65,
+     "eksponowanie": 0.36,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.502,
+     "treściwość": 0.471,
      "język_działu": 0.5
     }
    },
@@ -257,13 +236,13 @@
    "czas_czytania_min": 2,
    "tryb": "extractive",
    "ranking": {
-    "wynik": 7.089,
+    "wynik": 6.699,
     "składowe": {
      "potwierdzenia": 3.8,
      "ranga_źródła": 1.45,
-     "eksponowanie": 0.09,
+     "eksponowanie": 0.0,
      "słowa_kluczowe": 0.35,
-     "świeżość": 0.5,
+     "świeżość": 0.2,
      "treściwość": 0.399,
      "język_działu": 0.5
     }
@@ -277,115 +256,92 @@
     "emoji": "🌍",
     "opis": "polityka międzynarodowa, dyplomacja, handel globalny"
    },
-   "nagłówek": "Ukraina odpowiedziała Rosji potężnym atakiem tuż przed zawieszeniem broni",
-   "lead": "O ukraińskim ataku dronów piszą lokalne rosyjskie media, które cytuje serwis Meduza. Według portalu 161.ru nalot rozpoczął się nieco ponad dwie godziny przed wejściem w życie bożonarodzeniowego zawieszenia broni.",
+   "nagłówek": "Ostra reakcja Chin na groźby Trumpa wobec Kuby. „USA muszą natychmiast zaprzestać”",
+   "lead": "Ministerstwo spraw zagranicznych Chin zaapelowało do Stanów Zjednoczonych o natychmiastowe zaprzestanie gróźb interwencji zbrojnej na Kubie. Pekin zapowiedział, że będzie „zdecydowanie wspierać” wyspę w obliczu wszelkich naruszeń jej suwerenności.",
    "język_źródła": "pl",
-   "opublikowano": "2026-12-23T20:55:00+00:00",
+   "opublikowano": "2026-12-25T09:08:00+00:00",
    "źródło": {
     "nazwa": "RMF24 Świat",
-    "url": "https://www.rmf24.pl/fakty/swiat/news-ukraina-odpowiedziala-rosji-poteznym-atakiem-tuz-przed-zawie,nIdn,1031613",
+    "url": "https://www.rmf24.pl/fakty/swiat/news-ostra-reakcja-chin-na-grozby-trumpa-wobec-kuby-usa-musza-nat,nIdn,1031690",
     "domena": "rmf24.pl"
    },
-   "obraz": "https://rmf.rmffm.pl/news/attachments/47/1e/pozar-w-rostowie-nad-donem-po-ukrainskim-ataku-dronow-fot-636x421-471ebab2.jpg",
+   "obraz": "https://rmf.rmffm.pl/news/attachments/d2/0e/donald-trump-fot-636x421-d20e2fa8.jpg",
    "sekcje": [
     {
      "tytuł": "Co się stało",
      "rodzaj": "akapity",
      "treść": [
-      "Syreny alarmowe w Rostowie nad Donem zawyły o godz.",
-      "21:40 czasu lokalnego, a mieszkańcy słyszeli głośne eksplozje .",
-      "Mer Rostowa nad Donem Aleksandr Skriabin poinformował, że w dzielnicy pierwomajskiej spadł dron, „powodując zniszczenia na ziemi”.",
-      "„Na miejscu pracują służby ratunkowe” - dodał.",
-      "Gubernator obwodu rostowskiego Jurij Slusar poinformował, że w wyniku ukraińskiego ataku są ofiary śmiertelne .",
-      "Nie podał jednak dokładnej liczby.",
-      "W sieci pojawiło się mnóstwo zdjęć i nagrań pożarów, do których miało dojść w wyniku uderzenia ukraińskich dronów.",
-      "Proukraiński kanał „Exilenova+” opublikował zdjęcia, na których widać uszkodzone wieżowce.",
-      "Drony zboczyły z obranej trasy prawdopodobnie w wyniku rosyjskich systemów walki elektronicznej - czytamy we wpisie."
+      "Stany Zjednoczone muszą wysłuchać apeli społeczności międzynarodowej i natychmiast zaprzestać gróźb użycia siły wobec Kuby, a także wszelkich form blokady i sankcji wobec tego kraju.",
+      "Chiny będą nadal zdecydowanie wspierać Kubę w obronie jej suwerenności narodowej i sprzeciwie wobec wszelkiej ingerencji zagranicznej – podkreślił rzecznik chińskiego MSZ Guo Jiakun.",
+      "Ostre stanowisko Pekinu to reakcja na wypowiedź prezydenta USA Donalda Trumpa, który dzień wcześniej zapowiedział, że „w ciągu najbliższych tygodni” podejmie decyzję, czy operacja zbrojna na Kubie jest konieczna.",
+      "Stany Zjednoczone od początku 2026 roku zwiększyły presję na Hawanę, wprowadzając niemal całkowitą blokadę naftową .",
+      "Uderzyło to w kluczowe sektory kubańskiej gospodarki, w tym turystykę i górnictwo, a także doprowadziło do powszechnych przerw w dostawach prądu i niedoborów podstawowych produktów.",
+      "Chiny stanowczo potępiły te działania, uznając je za niezgodne z prawem i próbę „sabotowania” współpracy między Pekinem a Hawaną."
      ]
     },
     {
      "tytuł": "Tło",
      "rodzaj": "akapity",
      "treść": [
-      "Inwazja Rosji na Ukrainę, wojna rosyjsko-ukraińska – pełnoskalowa inwazja na Ukrainę rozpoczęta 24 lutego 2022 roku przez Rosję, stanowiąca eskalację wojny trwającej od 2014 roku. Została poprzedzona rosyjskimi żądaniami wykluczenia możliwości dalszego poszerzania NATO i redukcji potencjału militarnego sojuszu w Europie Środkowo-Wschodniej do stanu sprzed 1997 roku."
+      "Zamach na Donalda Trumpa w Pensylwanii – usiłowanie zabójstwa 45. prezydenta Stanów Zjednoczonych oraz kandydata w kampanii prezydenckiej Donalda Trumpa, które miało miejsce 13 lipca 2024 roku w mieście Butler w stanie Pensylwania."
      ],
      "język": "pl",
-     "przypis": "Wikipedia: Inwazja Rosji na Ukrainę",
-     "url": "https://pl.wikipedia.org/wiki/Inwazja_Rosji_na_Ukrain%C4%99"
+     "przypis": "Wikipedia: Zamach na Donalda Trumpa w Pensylwanii",
+     "url": "https://pl.wikipedia.org/wiki/Zamach_na_Donalda_Trumpa_w_Pensylwanii"
     }
    ],
-   "dlaczego_to_ważne": "",
+   "dlaczego_to_ważne": "W listopadzie amerykańskie sankcje po raz pierwszy objęły również chińskie przedsiębiorstwa, które Waszyngton oskarża o dostarczanie sprzętu elektronicznego kubańskiej armii.",
    "liczby": [
-    "161",
-    "21",
-    "40",
-    "36",
-    "240",
-    "13"
+    "24, 2026",
+    "20"
    ],
-   "inne_spojrzenia": [
-    {
-     "źródło": "RMF24 Świat",
-     "ujęcie": "Zawieszenie broni w Ukrainie.",
-     "url": "https://www.rmf24.pl/fakty/swiat/news-zawieszenie-broni-w-ukrainie-zelenski-nie-ma-atakow-sa-narus,nIdn,1031636"
-    },
-    {
-     "źródło": "Onet Świat",
-     "ujęcie": "Donald Trump został zapytany o świąteczne zawieszenie broni w Ukrainie.",
-     "url": "https://wiadomosci.onet.pl/swiat/donald-trump-o-rozejmie-w-ukrainie-mam-nadzieje-ze-nie-zostanie-zlamany/wgqptx9"
-    }
-   ],
+   "inne_spojrzenia": [],
    "pojęcia": [],
    "tło": {
-    "hasło": "Inwazja Rosji na Ukrainę",
-    "opis": "inwazja na Ukrainę rozpoczęta 24 lutego 2022 roku przez Federację Rosyjską",
-    "tekst": "Inwazja Rosji na Ukrainę, wojna rosyjsko-ukraińska – pełnoskalowa inwazja na Ukrainę rozpoczęta 24 lutego 2022 roku przez Rosję, stanowiąca eskalację wojny trwającej od 2014 roku. Została poprzedzona rosyjskimi żądaniami wykluczenia możliwości dalszego poszerzania NATO i redukcji potencjału militarnego sojuszu w Europie Środkowo-Wschodniej do stanu sprzed 1997 roku.",
-    "url": "https://pl.wikipedia.org/wiki/Inwazja_Rosji_na_Ukrain%C4%99",
+    "hasło": "Zamach na Donalda Trumpa w Pensylwanii",
+    "opis": "zamach na 45. prezydenta Stanów Zjednoczonych oraz kandydata w trwającej kampanii prezydenckiej Donalda Trumpa, który miał miejsce 13 lipca 2024 roku w mieście Butler w stanie Pensylwania",
+    "tekst": "Zamach na Donalda Trumpa w Pensylwanii – usiłowanie zabójstwa 45. prezydenta Stanów Zjednoczonych oraz kandydata w kampanii prezydenckiej Donalda Trumpa, które miało miejsce 13 lipca 2024 roku w mieście Butler w stanie Pensylwania.",
+    "url": "https://pl.wikipedia.org/wiki/Zamach_na_Donalda_Trumpa_w_Pensylwanii",
     "język": "pl"
    },
    "tagi": [
-    "Donem",
-    "Ukrainy Wołodymyr Zełenski",
-    "Donem Aleksandr Skriabin",
-    "Stanów Zjednoczonych"
+    "Zjednoczone",
+    "Kubie",
+    "Chin",
+    "Kuby"
    ],
    "emotki": [
-    "🚑"
+    "🏛️"
    ],
    "wszystkie_źródła": [
     {
      "nazwa": "RMF24 Świat",
-     "tytuł": "Ukraina odpowiedziała Rosji potężnym atakiem tuż przed zawieszeniem broni",
-     "url": "https://www.rmf24.pl/fakty/swiat/news-ukraina-odpowiedziala-rosji-poteznym-atakiem-tuz-przed-zawie,nIdn,1031613"
+     "tytuł": "Ostra reakcja Chin na groźby Trumpa wobec Kuby. „USA muszą natychmiast zaprzestać”",
+     "url": "https://www.rmf24.pl/fakty/swiat/news-ostra-reakcja-chin-na-grozby-trumpa-wobec-kuby-usa-musza-nat,nIdn,1031690"
     },
     {
-     "nazwa": "RMF24 Świat",
-     "tytuł": "Zawieszenie broni w Ukrainie. Zełenski: Nie ma ataków, są naruszenia",
-     "url": "https://www.rmf24.pl/fakty/swiat/news-zawieszenie-broni-w-ukrainie-zelenski-nie-ma-atakow-sa-narus,nIdn,1031636"
+     "nazwa": "BBC News",
+     "tytuł": "China warns of global economic chaos over US chip law",
+     "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
     },
     {
-     "nazwa": "Onet Świat",
-     "tytuł": "Donald Trump komentuje zawieszenie broni w Ukrainie. \"Byłoby fantastycznie\"",
-     "url": "https://wiadomosci.onet.pl/swiat/donald-trump-o-rozejmie-w-ukrainie-mam-nadzieje-ze-nie-zostanie-zlamany/wgqptx9"
-    },
-    {
-     "nazwa": "The Guardian",
-     "tytuł": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
-     "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+     "nazwa": "NPR",
+     "tytuł": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+     "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
     }
    ],
    "liczba_źródeł": 3,
    "czas_czytania_min": 1,
    "tryb": "extractive",
    "ranking": {
-    "wynik": 7.709,
+    "wynik": 7.951,
     "składowe": {
      "potwierdzenia": 3.8,
-     "ranga_źródła": 1.665,
-     "eksponowanie": 0.0,
+     "ranga_źródła": 1.658,
+     "eksponowanie": 0.63,
      "słowa_kluczowe": 0.7,
-     "świeżość": 0.544,
-     "treściwość": 0.5,
+     "świeżość": 0.413,
+     "treściwość": 0.25,
      "język_działu": 0.5
     }
    },
@@ -398,326 +354,320 @@
     "emoji": "🌍",
     "opis": "polityka międzynarodowa, dyplomacja, handel globalny"
    },
-   "nagłówek": "„Jesteśmy w stanie ciągłej gotowości bojowej”: niespokojne Święta Bożego Narodzenia w pobliżu ukraińskiej linii frontu po rozpoczęciu zawieszenia broni",
-   "lead": "Żołnierze stacjonujący w pobliżu Sumy powiedzieli BBC, że nie będą się wahać, jeśli okaże się, że siły rosyjskie przygotowują się do ataku.",
+   "nagłówek": "Spacer kosmiczny w wigilię Bożego Narodzenia przerwany z powodu „wybrednego” złącza na Międzynarodowej Stacji Kosmicznej",
+   "lead": "Dwóch astronautów wypłynęło na zewnątrz, aby wykonać pilną misję, ale nie udało im się odłączyć jednego z czterech przewodów amoniaku od uszkodzonej pompy chłodziwa.",
    "język_źródła": "en",
-   "opublikowano": "2026-12-24T20:56:02+00:00",
+   "opublikowano": "2026-12-24T20:54:43+00:00",
    "źródło": {
     "nazwa": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+    "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
     "domena": "bbc.co.uk"
    },
-   "obraz": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b83/live/71de7e80-ffe0-11f1-857b-116d6e26972c.jpg",
+   "obraz": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6f8/live/525d6c80-ffd4-11f1-857b-116d6e26972c.jpg",
    "sekcje": [
     {
      "tytuł": "Szczegóły i liczby",
      "rodzaj": "punkty",
      "treść": [
-      "Ukraiński przywódca twierdzi, że nie było ataków rakietowych, ale oskarża Moskwę o ostrzały artyleryjskie i zrzucanie amunicji z dronów. Zełenski wzywa do dwutygodniowego zawieszenia broni z okazji Bożego Narodzenia. Wołodymyr Zełenski oskarżył Rosję o naruszenie zawieszenia broni, twierdząc, że w miejscowościach na linii frontu zginęli ludzie, ale dodał, że w większości miejsc jest „spokojnie”.",
-      "W poście na platformie X prezydent Ukrainy napisał: „Od początku dnia nie odnotowano żadnych rosyjskich ataków rakietowych, użycia bomb lotniczych ani masowych ataków dronów”.",
-      "Pierwsze z trzech zawieszeń broni wynegocjowanych przez USA weszło w życie w środę o godzinie 23:01 czasu kijowskiego i będzie obowiązywać do końca dnia Bożego Narodzenia.",
-      "Zełenski wezwał do przedłużenia przerwy w działaniach wojennych o całe dwa tygodnie, dodając: „Jeszcze lepiej byłoby, gdyby po tych zawieszeniach broni nie doszło do wznowienia wojny”. Apel ten poparło pięć mocarstw europejskich – Wielka Brytania, Francja, Włochy, Niemcy i Polska – oraz UE, które w wspólnym oświadczeniu stwierdziły, że bożonarodzeniowy rozejm na Ukrainie daje „wyjątkową” szansę na zakończenie trwającej prawie pięć lat wojny.",
-      "Ukraina otrzymała ciała 251 poległych żołnierzy w ramach wymiany z Rosją, jak poinformowała ukraińska Służba Bezpieczeństwa (SBU), podczas gdy Moskwa podała, że sprowadziła do kraju 22 żołnierzy zabitych na wojnie.",
-      "W nocy, gdy weszło w życie bożonarodzeniowe zawieszenie broni, Kushner napisał na platformie X: „Nadal pracujemy nad zakończeniem ostatniej fazy wymiany i sprowadzeniem kolejnych 1400 jeńców wojennych do ich rodzin na święta”.",
-      "Zasubskrybuj tutaj, aby otrzymywać go na swoją skrzynkę odbiorczą, i posłuchaj podcastu Up First, aby dowiedzieć się wszystkiego, co musisz wiedzieć na początek dnia."
+      "Najbardziej ucierpiała północno-wschodnia część kraju. Do tej pory opóźnionych zostało ponad 2700 lotów, a 400 odwołano.",
+      "Sąd ds. warunkowego zwolnienia z aresztu w Nowej Południowej Walii jest jedną z nielicznych australijskich instytucji, w których sędziowie, adwokaci i oskarżeni spotykają się online z całego stanu. Otrzymuj nasze wiadomości z ostatniej chwili e-mailem, pobierz bezpłatną aplikację lub słuchaj codziennego podcastu informacyjnego. Podczas gdy miliony Australijczyków zasiadają przy stole ze swoimi rodzinami na świąteczny obiad, inni tkwią w celach na komisariatach policji, czekając, aż sędziowie w cyberprzestrzeni zadecydują o ich losie.",
+      "Sądy ds. kaucji w Nowej Południowej Walii są jednymi z nielicznych instytucji w Australii, które nadal działają w Dzień Bożego Narodzenia.",
+      "W całym stanie komornicy, adwokaci z urzędu, funkcjonariusze policji i sędziowie logują się do 10 różnych wideokonferencji, przy czym każda sala sądowa online obejmuje inny obszar stanu.",
+      "Osoby aresztowane w wigilię Bożego Narodzenia są łączone z rozmowcami z cel komisariatów policji położonych nawet tak daleko, jak Broken Hill.",
+      "Tysiące lotów w wigilię Bożego Narodzenia zostało zakłóconych z powodu ulewnego deszczu, silnego wiatru i opadów śniegu, które w czwartek nawiedziły znaczną część Stanów Zjednoczonych.",
+      "Aplikacja do śledzenia lotów FlightAware poinformowała, że w całym kraju odwołano 563 loty, a ponad 4400 innych zostało opóźnionych, w wielu przypadkach z powodu trudnych warunków pogodowych."
      ]
     }
    ],
    "dlaczego_to_ważne": "",
    "liczby": [
-    "346",
-    "11.01",
-    "48",
-    "251",
-    "22",
-    "1,400"
+    "2,700",
+    "400",
+    "10",
+    "41",
+    "36",
+    "563"
    ],
    "inne_spojrzenia": [],
    "pojęcia": [],
    "tło": null,
    "tagi": [
-    "Uneasy Christmas",
-    "Ukraine",
-    "Russian",
-    "Troops"
+    "International Space Station Two",
+    "Eve"
    ],
-   "emotki": [
-    "⚔️",
-    "🕊️"
-   ],
+   "emotki": [],
    "wszystkie_źródła": [
     {
      "nazwa": "BBC News",
-     "tytuł": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-     "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
+     "tytuł": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+     "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "BBC News",
+     "tytuł": "US storms leave thousands without power and travel disrupted on Christmas Day",
+     "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
     },
     {
      "nazwa": "The Guardian",
-     "tytuł": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
-     "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates"
+     "tytuł": "Even on Christmas Day, the wheels of justice turn as people make their bid for freedom in online courtrooms",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-wheels-of-justice-in-cyberspace-as-prisoners-make-bid-for-freedom-ntwnfb"
     },
     {
-     "nazwa": "BBC Europe",
-     "tytuł": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
-     "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "nazwa": "BBC Europe",
-     "tytuł": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
-     "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss"
+     "nazwa": "Deutsche Welle",
+     "tytuł": "Storms spark US holiday travel chaos",
+     "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-world-4025-rdf"
     },
     {
      "nazwa": "NPR",
-     "tytuł": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-     "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires"
-    },
-    {
-     "nazwa": "NPR",
-     "tytuł": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-     "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
+     "tytuł": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
+     "url": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel"
     }
    ],
-   "liczba_źródeł": 3,
+   "liczba_źródeł": 4,
    "czas_czytania_min": 1,
    "tryb": "extractive",
    "ranking": {
-    "wynik": 9.374,
+    "wynik": 10.353,
     "składowe": {
-     "potwierdzenia": 3.8,
-     "ranga_źródła": 2.175,
-     "eksponowanie": 1.35,
+     "potwierdzenia": 5.7,
+     "ranga_źródła": 2.04,
+     "eksponowanie": 1.26,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.503,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "sport-pl",
+    "nazwa": "Sport w Polsce",
+    "emoji": "🏅",
+    "opis": "badminton, tenis, piłka nożna, siatkówka, lekkoatletyka i reszta"
+   },
+   "nagłówek": "Świątek już zaczęła sezon. Dwa sety w bitwie o półfinał z Paolini w Korei",
+   "lead": "Trzy najwyżej klasyfikowane tenisistki w rankingu WTA (Rybakina, Andriejewa, Sabalenka), do tego sześciokrotna (Świątek) i czterokrotna (Osaka) triumfatorki Wielkich Szlemów. I jeszcze Jasmine Paolini, była finalistka Wimbledonu i Roland Garros.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-25T11:29:48+00:00",
+   "źródło": {
+    "nazwa": "Interia Sport",
+    "url": "https://sport.interia.pl/iga-swiatek/news-swiatek-juz-zaczela-sezon-dwa-sety-w-bitwie-o-polfinal-z-pao,nId,23592725",
+    "domena": "sport.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000NOAA61ODSW4W8-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Organizatorzy turnieju The Six w Inchon w Korei Południowej przygotowali fanom tenisa z tego kraju niezwykłe emocje u progu startu sezonu 2027.",
+      "Rywalizacja w turnieju toczyła się o ponad milion dolarów, dla triumfatorki jest 500 tysięcy, przy czym zapewne sporo musieli dołożyć za sam przyjazd gwiazd na to wydarzenie.",
+      "Dwie najwyżej notowane zawodniczki po WTA Finals - Rybakina oraz Andriejewa - zostały rozstawione o zwolnione z gry w 1/4 finału.",
+      "Rywalkę Kazaszki wyłoniło poranne starcie Sabalenki z Osaką.",
+      "Od początku do końca zdecydowanie lepsza była Białorusinka, wygrała 6:3, 6:1 , otwiera się w nowym oknie .",
+      "Trzy godziny później w Naver Arena at Inspire do rywalizacji ruszyły Świątek i Paolini.",
+      "Choć to niby tylko towarzyska potyczka, to jednak obie nie grały tym razem \"pod publiczkę\".",
+      "Lepsza miała w sobotę zmierzyć z Mirrą Andriejewą, dla przegranej turniej już się kończył.",
+      "Świątek wygrała losowanie przed tym spotkaniem - od razu wybrała serwis."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Jasmine Paolini – włoska tenisistka, złota medalistka igrzysk olimpijskich z Paryża (2024) w grze podwójnej, mistrzyni French Open 2025 w grze podwójnej kobiet, finalistka French Open 2024 i Wimbledonu 2024 w grze pojedynczej oraz French Open 2024 w grze podwójnej kobiet."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Jasmine Paolini",
+     "url": "https://pl.wikipedia.org/wiki/Jasmine_Paolini"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "500 tysięcy",
+    "3, 6",
+    "160",
+    "170 km",
+    "15",
+    "40"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "TVP Sport",
+     "ujęcie": "Iga Świątek pokonała Jasmine Paoloni i awansowała do półfinału w Inczhon",
+     "url": "https://sport.tvp.pl/97223383/iga-swiatek-pokonala-jasmine-paoloni-i-awansowala-do-polfinalu-w-inczhon"
+    }
+   ],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Jasmine Paolini",
+    "opis": "włoska tenisistka",
+    "tekst": "Jasmine Paolini – włoska tenisistka, złota medalistka igrzysk olimpijskich z Paryża (2024) w grze podwójnej, mistrzyni French Open 2025 w grze podwójnej kobiet, finalistka French Open 2024 i Wimbledonu 2024 w grze pojedynczej oraz French Open 2024 w grze podwójnej kobiet.",
+    "url": "https://pl.wikipedia.org/wiki/Jasmine_Paolini",
+    "język": "pl"
+   },
+   "tagi": [
+    "Świątek",
+    "Mirrą Andriejewą",
+    "Jasmine",
+    "Polski"
+   ],
+   "emotki": [
+    "🎾"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Świątek już zaczęła sezon. Dwa sety w bitwie o półfinał z Paolini w Korei",
+     "url": "https://sport.interia.pl/iga-swiatek/news-swiatek-juz-zaczela-sezon-dwa-sety-w-bitwie-o-polfinal-z-pao,nId,23592725"
+    },
+    {
+     "nazwa": "TVP Sport",
+     "tytuł": "Iga Świątek pokonała Jasmine Paoloni i awansowała do półfinału w Inczhon",
+     "url": "https://sport.tvp.pl/97223383/iga-swiatek-pokonala-jasmine-paoloni-i-awansowala-do-polfinalu-w-inczhon"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.881,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.2,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 1.4,
+     "świeżość": 0.381,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "sport-pl",
+    "nazwa": "Sport w Polsce",
+    "emoji": "🏅",
+    "opis": "badminton, tenis, piłka nożna, siatkówka, lekkoatletyka i reszta"
+   },
+   "nagłówek": "Porażka Chwalińskiej w Shenzhen. Wszystko jasne ws. kolejnego meczu Polki",
+   "lead": "Iga Świątek oraz Maja Chwalińska zdecydowanie nie mogą mówić o spokojnym świątecznym wypoczynku. Obydwie tenisistki udały się bowiem do Azji, gdzie obecnie biorą udział w dwóch turniejach pokazowych.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-25T16:56:11+00:00",
+   "źródło": {
+    "nazwa": "Interia Sport",
+    "url": "https://sport.interia.pl/tenis/news-porazka-chwalinskiej-w-shenzhen-wszystko-jasne-ws-kolejnego,nId,23592797",
+    "domena": "sport.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000NG7NUQRKK66DA-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "W przypadku Świątek mowa o turnieju The Six, rozgrywanym w Inchon pod Seulem.",
+      "Tam 25 grudnia Raszynianka zmierzyła się z Jasmine Paolini, pokonując Włoszkę wynikiem 2:0 (6:4, 7:5) .",
+      "To dało Polce awans do półfinału zmagań, gdzie czeka już na nią rywalizacja z Mirrą Andriejewą .",
+      "Tego samego dnia swój mecz inaugurujący turniej WTCC Tennis Super Cup rozgrywała także Maja Chwalińska.",
+      "Finalistka tegorocznego Rolanda Garrosa podjęła w Shenzhen reprezentantkę gospodarzy - Xiyu Wang .",
+      "Starcie w nietypowej formule nie poszło jednak po myśli tenisistki z kraju nad Wisłą.",
+      "Przegrała je bowiem wynikiem 3:0 (4:2, 4:1, 4:1) .",
+      "Dla Mai Chwalińskiej to dopiero pierwsze z trzech spotkań, które rozegra ona w ramach turnieju WTCC Tennis Super Cup.",
+      "Na kolejną potyczkę Polki nie musimy natomiast czekać przesadnie długo."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Druga polska rakieta w rankingu WTA przegrała z Xiyu Wang 2:4, 1:4, 1:4."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Maja Ewa Chwalińska – polska tenisistka, reprezentantka kraju w rozgrywkach Pucharu Federacji. Zwyciężczyni jednego turnieju WTA w grze pojedynczej. Finalistka French Open 2026. Trzecia polska zawodniczka, która wygrała turniej rangi WTA 1000."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Maja Chwalińska",
+     "url": "https://pl.wikipedia.org/wiki/Maja_Chwali%C5%84ska"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "25",
+    "4, 7",
+    "2, 4",
+    "1, 4",
+    "26",
+    "30"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Interia Sport",
+     "ujęcie": "Nie tylko Iga Świątek pod koniec grudnia rozegrała pierwszą międzynarodową potyczkę po kilkutygodniowym urlopie.",
+     "url": "https://sport.interia.pl/tenis/news-chwalinska-wciaz-nie-ma-spokoju-powrocil-problem-wszystkie-o,nId,23592789"
+    },
+    {
+     "źródło": "TVP Sport",
+     "ujęcie": "Maja Chwalińska przegrała pierwszy mecz w turnieju pokazowym w Shenzhen",
+     "url": "https://sport.tvp.pl/97225126/maja-chwalinska-przegrala-pierwszy-mecz-w-turnieju-pokazowym-w-shenzhen"
+    }
+   ],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Maja Chwalińska",
+    "opis": "polska tenisistka",
+    "tekst": "Maja Ewa Chwalińska – polska tenisistka, reprezentantka kraju w rozgrywkach Pucharu Federacji. Zwyciężczyni jednego turnieju WTA w grze pojedynczej. Finalistka French Open 2026. Trzecia polska zawodniczka, która wygrała turniej rangi WTA 1000.",
+    "url": "https://pl.wikipedia.org/wiki/Maja_Chwali%C5%84ska",
+    "język": "pl"
+   },
+   "tagi": [
+    "Chwalińska",
+    "Tennis Super Cup",
+    "Shenzhen",
+    "Rolanda Garrosa"
+   ],
+   "emotki": [
+    "🎾"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Porażka Chwalińskiej w Shenzhen. Wszystko jasne ws. kolejnego meczu Polki",
+     "url": "https://sport.interia.pl/tenis/news-porazka-chwalinskiej-w-shenzhen-wszystko-jasne-ws-kolejnego,nId,23592797"
+    },
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Powrócił słynny problem Chwalińskiej. Porażka Polki to nie wszystko",
+     "url": "https://sport.interia.pl/tenis/news-chwalinska-wciaz-nie-ma-spokoju-powrocil-problem-wszystkie-o,nId,23592789"
+    },
+    {
+     "nazwa": "TVP Sport",
+     "tytuł": "Maja Chwalińska przegrała pierwszy mecz w turnieju pokazowym w Shenzhen",
+     "url": "https://sport.tvp.pl/97225126/maja-chwalinska-przegrala-pierwszy-mecz-w-turnieju-pokazowym-w-shenzhen"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.756,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.357,
+     "eksponowanie": 0.0,
      "słowa_kluczowe": 1.05,
-     "świeżość": 0.499,
-     "treściwość": 0.5,
-     "język_działu": 0.0
-    }
-   },
-   "oryginalny_nagłówek": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-   "tłumaczenie": {
-    "z": "en",
-    "silnik": "MyMemory"
-   },
-   "miejsce": 2
-  },
-  {
-   "dział": {
-    "id": "sport-pl",
-    "nazwa": "Sport w Polsce",
-    "emoji": "🏅",
-    "opis": "badminton, tenis, piłka nożna, siatkówka, lekkoatletyka i reszta"
-   },
-   "nagłówek": "Paweł Wąsek nie jest katolikiem. Tak spędza Święta Bożego Narodzenia",
-   "lead": "Polscy kibice skoków narciarskich w zdecydowanej wiekszości doskonale wiedzą już, że legendy tej dyscypliny w naszym kraju, bo takimi są Adam Małysz i Piotr Żyła , są wyznania ewangelicko-augsburskiego. Luteranami w Polsce jest niespełna 60 tysięcy osób i należy do nich jeszcze jeden polski skoczek narciarski.",
-   "język_źródła": "pl",
-   "opublikowano": "2026-12-24T14:43:24+00:00",
-   "źródło": {
-    "nazwa": "Interia Sport",
-    "url": "https://sport.interia.pl/sportowe-zycie/news-pawel-wasek-nie-jest-katolikiem-tak-spedza-swieta-bozego-nar,nId,23591147",
-    "domena": "sport.interia.pl"
-   },
-   "obraz": "https://i.iplsc.com/-/000NNTUNLL8AS7KB-C321.webp",
-   "sekcje": [
-    {
-     "tytuł": "Co się stało",
-     "rodzaj": "akapity",
-     "treść": [
-      "Jego w zasadzie już niebawem również będziemy nazywać legendą.",
-      "W 2026 roku zdobył on bowiem srebrny medal igrzysk olimpijskich w konkursie duetów do spółki z Kacprem Tomasiakiem .",
-      "Paweł Wąsek , bo o nim mowa, jako członek kościoła ewangelicko-augsburskiego Święta Bożego Narodzenia spędzi inaczej niż większość Polaków, krórzy są katolikami.",
-      "Małysz zdradza, co mu dała jego religia.",
-      "JP II Pierwsza różnica dotyczy postu w Wigilię.",
-      "W wielu domach jada się potrawy mięsne, choć w Polsce z przyzwyczajenia często serwuje się dania postne, głównie ryby.",
-      "Rzadkością jest również opłatek , który w domach zastępowany jest wspólną modlitwą i chlebem.",
-      "Na Śląsku Cieszyńskim często pojawiają się szulki - cynamonowe wafelki zwinięte w rulon.",
-      "Trzecia różnica polega na braku znanej wśród większości Polaków Pasterki ."
-     ]
-    },
-    {
-     "tytuł": "Szczegóły i liczby",
-     "rodzaj": "punkty",
-     "treść": [
-      "Bardziej coroczną tradycję pielęgnują piłkarze Liverpoolu, którzy odwiedzili pacjentów jednego z największych szpitali dziecięcych w Wielkiej Brytanii.",
-      "W materiale \"Sportowego Wieczoru\" gwiazdy światowego, ale i naszego rodzimego futbolu wracają do domowych tradycji, rodzinnego stołu i celebrowaniu Wigilii świąt Bożego Narodzenia.",
-      "Polska biatlonistka w rozmowie z TVP Sport opowiedziała o góralskich tradycjach, rodzinnych zwyczajach i ulubionych potrawach wigilijnych.",
-      "W tym roku nie będzie miała jednak zbyt wiele czasu na świętowanie – już 29 grudnia wyruszy na kolejne zawody Pucharu Świata."
-     ]
-    },
-    {
-     "tytuł": "Tło",
-     "rodzaj": "akapity",
-     "treść": [
-      "Paweł Wąsek – polski skoczek narciarski, reprezentant klubu WSS Wisła. Srebrny medalista olimpijski w konkursie duetów z 2026. Zwycięzca Letniego Grand Prix 2024 oraz FIS Cup 2016/2017. Uczestnik mistrzostw świata w narciarstwie klasycznym i lotach narciarskich. Medalista mistrzostw Polski."
-     ],
-     "język": "pl",
-     "przypis": "Wikipedia: Paweł Wąsek",
-     "url": "https://pl.wikipedia.org/wiki/Pawe%C5%82_W%C4%85sek"
-    }
-   ],
-   "dlaczego_to_ważne": "",
-   "liczby": [
-    "60 tysięcy",
-    "59 tys.",
-    "25",
-    "29"
-   ],
-   "inne_spojrzenia": [
-    {
-     "źródło": "TVP Sport",
-     "ujęcie": "Święta jeszcze się nie zaczęły, a konkurs na \"Mikołaja sezonu\" jest właściwie rozstrzygnięty.",
-     "url": "https://sport.tvp.pl/97203766/przy-choince-i-z-czapka-sw-mikolaja-czyli-jak-swieta-spedzaja-pilkarze-wideo"
-    }
-   ],
-   "pojęcia": [],
-   "tło": {
-    "hasło": "Paweł Wąsek",
-    "opis": "polski skoczek narciarski",
-    "tekst": "Paweł Wąsek – polski skoczek narciarski, reprezentant klubu WSS Wisła. Srebrny medalista olimpijski w konkursie duetów z 2026. Zwycięzca Letniego Grand Prix 2024 oraz FIS Cup 2016/2017. Uczestnik mistrzostw świata w narciarstwie klasycznym i lotach narciarskich. Medalista mistrzostw Polski.",
-    "url": "https://pl.wikipedia.org/wiki/Pawe%C5%82_W%C4%85sek",
-    "język": "pl"
-   },
-   "tagi": [
-    "Polsce",
-    "Wąsek",
-    "Święta Bożego Narodzenia Polscy",
-    "Święta Bożego Narodzenia"
-   ],
-   "emotki": [
-    "🎿"
-   ],
-   "wszystkie_źródła": [
-    {
-     "nazwa": "Interia Sport",
-     "tytuł": "Paweł Wąsek nie jest katolikiem. Tak spędza Święta Bożego Narodzenia",
-     "url": "https://sport.interia.pl/sportowe-zycie/news-pawel-wasek-nie-jest-katolikiem-tak-spedza-swieta-bozego-nar,nId,23591147"
-    },
-    {
-     "nazwa": "TVP Sport",
-     "tytuł": "Przy choince i z czapką Świętego Mikołaja. Czyli jak święta spędzają piłkarze [WIDEO]",
-     "url": "https://sport.tvp.pl/97203766/przy-choince-i-z-czapka-sw-mikolaja-czyli-jak-swieta-spedzaja-pilkarze-wideo"
-    },
-    {
-     "nazwa": "TVP Sport",
-     "tytuł": "Święta po góralsku. Joanna Jakieła zdradziła, jak spędza Boże Narodzenie [WIDEO]",
-     "url": "https://sport.tvp.pl/97203811/swieta-po-goralsku-joanna-jakiela-zdradzila-jak-spedza-boze-narodzenie-wideo"
-    }
-   ],
-   "liczba_źródeł": 2,
-   "czas_czytania_min": 1,
-   "tryb": "extractive",
-   "ranking": {
-    "wynik": 5.372,
-    "składowe": {
-     "potwierdzenia": 1.9,
-     "ranga_źródła": 1.35,
-     "eksponowanie": 0.0,
-     "słowa_kluczowe": 0.7,
-     "świeżość": 0.422,
-     "treściwość": 0.5,
-     "język_działu": 0.5
-    }
-   },
-   "miejsce": 1
-  },
-  {
-   "dział": {
-    "id": "sport-pl",
-    "nazwa": "Sport w Polsce",
-    "emoji": "🏅",
-    "opis": "badminton, tenis, piłka nożna, siatkówka, lekkoatletyka i reszta"
-   },
-   "nagłówek": "Bartosz Kurek wraca do Polski! Oficjalnie ogłoszono. Oto jego nowy klub",
-   "lead": "Dość nieoczekiwanie jakiś czas temu pojawiły się informacje o ewentualnym powrocie Bartosza Kurka do Polski. Jeden z najlepszych siatkarzy w historii dyscypliny po dwóch latach spędzonych w Tokio Great Bears miał być zdecydowany na zmianę klubowych barw, a kierunek był jasny.",
-   "język_źródła": "pl",
-   "opublikowano": "2026-12-24T09:34:30+00:00",
-   "źródło": {
-    "nazwa": "Interia Sport",
-    "url": "https://sport.interia.pl/siatkowka/ekstraklasa-mezczyzn/news-wielki-powrot-bartosza-kurka-faktem-jest-komunikat-polskiego,nId,23592572",
-    "domena": "sport.interia.pl"
-   },
-   "obraz": "https://i.iplsc.com/-/000NNQQMSVY87C5N-C321.webp",
-   "sekcje": [
-    {
-     "tytuł": "Co się stało",
-     "rodzaj": "akapity",
-     "treść": [
-      "Nieoczekiwanym faworytem do jego pozyskania został Energa Trefl Gdańsk, czyli raczej średniak TAURON Ligi.",
-      "Choć wydawało się, że umowa faktycznie może zostać sfinalizowana , to na oficjalny komunikat należało poczekać - najpewniej do końca obecnej kampanii - 2026/2027.",
-      "Zwykle kluby ogłaszają rozstania oraz pozyskanie danych siatkarzy w trakcie przerwy od sezonu.",
-      "Tymczasem \"Gdańskie Lwy\" swoim kibicom dały ogromny prezent.",
-      "I także kibicom całej polskiej siatkówki.",
-      "Wszystko za sprawą nieoczekiwanego, wigilijnego komunikatu.",
-      "W same święta Trefl poinformował, że Bartosz Kurek zostanie zawodnikiem gdańskiego zespołu.",
-      "Umowa między klubem a siatkarzem będzie obowiązywać przez dwa lata - od sezonu 2027/2028.",
-      "W ten sposób rok olimpijski atakujący spędzi w naszym kraju, w rodzimej lidze. - W Japonii prezenty już odpakowane, więc i my mamy dla Was coś pod choinkę!"
-     ]
-    },
-    {
-     "tytuł": "Tło",
-     "rodzaj": "akapity",
-     "treść": [
-      "Bartosz Kamil Kurek – polski siatkarz grający na pozycji atakującego, do 2018 roku na pozycji przyjmującego. Reprezentant Polski od 2007 roku, wicemistrz olimpijski (2024), mistrz (2018) i wicemistrz świata (2022), dwukrotny mistrz Europy, wielokrotny medalista zawodów międzynarodowych i krajowych oraz wielokrotny zdobywca nagród indywidualnych m.in. MVP mistrzostw świata 2018. Od czerwca 2022 roku do kwietnia 2026 kapitan reprezentacji Polski."
-     ],
-     "język": "pl",
-     "przypis": "Wikipedia: Bartosz Kurek",
-     "url": "https://pl.wikipedia.org/wiki/Bartosz_Kurek"
-    }
-   ],
-   "dlaczego_to_ważne": "",
-   "liczby": [
-    "38"
-   ],
-   "inne_spojrzenia": [
-    {
-     "źródło": "TVP Sport",
-     "ujęcie": "Bartosz Kurek zawodnikiem Trefla Gdańsk!",
-     "url": "https://sport.tvp.pl/97212560/bartosz-kurek-zawodnikiem-trefla-gdansk-dwuletnia-umowa-reprezentanta-polski"
-    }
-   ],
-   "pojęcia": [],
-   "tło": {
-    "hasło": "Bartosz Kurek",
-    "opis": "polski siatkarz",
-    "tekst": "Bartosz Kamil Kurek – polski siatkarz grający na pozycji atakującego, do 2018 roku na pozycji przyjmującego. Reprezentant Polski od 2007 roku, wicemistrz olimpijski (2024), mistrz (2018) i wicemistrz świata (2022), dwukrotny mistrz Europy, wielokrotny medalista zawodów międzynarodowych i krajowych oraz wielokrotny zdobywca nagród indywidualnych m.in. MVP mistrzostw świata 2018. Od czerwca 2022 roku do kwietnia 2026 kapitan reprezentacji Polski.",
-    "url": "https://pl.wikipedia.org/wiki/Bartosz_Kurek",
-    "język": "pl"
-   },
-   "tagi": [
-    "Tokio Great Bears",
-    "Bartosz Kurek",
-    "Polski",
-    "ZAKS-y Kędzierzyn-Koźle"
-   ],
-   "emotki": [
-    "🏐"
-   ],
-   "wszystkie_źródła": [
-    {
-     "nazwa": "Interia Sport",
-     "tytuł": "Bartosz Kurek wraca do Polski! Oficjalnie ogłoszono. Oto jego nowy klub",
-     "url": "https://sport.interia.pl/siatkowka/ekstraklasa-mezczyzn/news-wielki-powrot-bartosza-kurka-faktem-jest-komunikat-polskiego,nId,23592572"
-    },
-    {
-     "nazwa": "TVP Sport",
-     "tytuł": "Bartosz Kurek zawodnikiem Trefla Gdańsk! Dwuletnia umowa reprezentanta Polski",
-     "url": "https://sport.tvp.pl/97212560/bartosz-kurek-zawodnikiem-trefla-gdansk-dwuletnia-umowa-reprezentanta-polski"
-    },
-    {
-     "nazwa": "TVP Sport",
-     "tytuł": "Bartosz Jurecki wraca do LOTTO Superligi. Przejmie WKS Śląsk Wrocław",
-     "url": "https://sport.tvp.pl/97212361/bartosz-jurecki-wraca-do-lotto-superligi-przejmie-wks-slask-wroclaw"
-    }
-   ],
-   "liczba_źródeł": 2,
-   "czas_czytania_min": 1,
-   "tryb": "extractive",
-   "ranking": {
-    "wynik": 4.621,
-    "składowe": {
-     "potwierdzenia": 1.9,
-     "ranga_źródła": 1.35,
-     "eksponowanie": 0.0,
-     "słowa_kluczowe": 0.0,
-     "świeżość": 0.371,
+     "świeżość": 0.449,
      "treściwość": 0.5,
      "język_działu": 0.5
     }
@@ -731,188 +681,180 @@
     "emoji": "🌐",
     "opis": "wielkie ligi, turnieje i rekordy poza Polską"
    },
-   "nagłówek": "Draper nie wróci do gry w Australii po kontuzji",
-   "lead": "Jack Draper postanawia nie wracać do gry po kontuzji w styczniu podczas Australian Open.",
-   "język_źródła": "en",
-   "opublikowano": "2026-12-24T18:41:07+00:00",
+   "nagłówek": "Nie żyje rekordzista kraju i uczestnik igrzysk olimpijskich. Miał 28 lat",
+   "lead": "Clarence Munyai w 2018 roku ustanowił rekord Republiki Południowej Afryki uzyskując czas 19,69 podczas biegu w Pretorii . W 2022 roku na Mauritiusie sięgnął po brązowy medal w biegu na 200 metrów.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-25T20:07:50+00:00",
    "źródło": {
-    "nazwa": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/tennis/articles/cqj66kwld70do?at_medium=RSS&at_campaign=rss",
-    "domena": "bbc.co.uk"
+    "nazwa": "Interia Sport",
+    "url": "https://sport.interia.pl/lekkoatletyka/news-nagla-smierc-afrykanskiej-gwiazdy-byl-wolniejszy-od-bolta-ty,nId,23592821",
+    "domena": "sport.interia.pl"
    },
-   "obraz": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f74f/live/a26500f0-ffc3-11f1-9f13-292da05c728c.jpg",
+   "obraz": "https://i.iplsc.com/-/000NOAP38X2HA03H-C321.webp",
    "sekcje": [
     {
-     "tytuł": "Szczegóły i liczby",
-     "rodzaj": "punkty",
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
      "treść": [
-      "Brytyjczyk nie grał od sierpnia z powodu stłuczenia kości. Draper planuje „stopniowo wracać do formy”, zamiast od razu grać w turnieju wielkoszlemowym. Jack Draper nie wystąpi w nadchodzącym Australian Open, ponieważ pracuje nad powrotem do formy po długotrwałych problemach zdrowotnych – ogłosił Brytyjczyk w czwartek za pośrednictwem mediów społecznościowych.",
-      "Pojawiły się doniesienia, że Draper weźmie udział w kwalifikacjach w Melbourne, ale teraz planuje rozpocząć sezon w Europie.",
-      "Wielkoszlemowy turniej Australian Open 2027 odbędzie się w dniach 17–31 stycznia w Melbourne Park. „Mój okres przygotowawczy przebiega naprawdę dobrze i z każdym dniem, z każdym tygodniem czuję się coraz silniejsza.",
-      "„Jestem podekscytowana i bardzo gotowa, by wrócić do rywalizacji” – napisała 25-latka. „To długi sezon i wierzę, że dzięki temu w 2027 roku będę mógł regularnie wracać na kort”. „Niemniej jednak będziemy nadal pracować i budować formę. Postanowiliśmy, że opuszczę turniej w Australii i rozpocznę sezon około połowy/końca stycznia w Europie, a następnie będę stopniowo nabierać formy, zamiast od razu przystępować do turnieju wielkoszlemowego”. Draper zaliczył swój najlepszy występ w turnieju wielkoszlemowym w Nowym Jorku dwa lata temu, kiedy dotarł do Półfinały",
-      "Offspinner Todd Murphy zagra w pierwszym meczu testowym w Australii, zastępując legspinnera Mitcha Swepsona. Kapitan Pat Cummins i inny gwiazdor wśród szybkich kręgli, Josh Hazlewood, wrócą na mecz testowy w Boxing Day, gdy Australia będzie starała się uniknąć historycznej porażki w serii z Nową Zelandią.",
-      "Najważniejsze tematy do omówienia, gdy 10 drużyn szkockiej Premiership zagra w Boxing Day, w tym dwie czołowe drużyny: Rangers i Celtic.",
-      "Ich ostatnia forma – dwa zwycięstwa w sześciu meczach ligowych – pozostawia jednak wiele do życzenia. Po raz czwarty w ciągu pięciu lat Arsenal jest liderem Premier League w okresie świątecznym."
+      "Munyai brał udział w igrzyskach olimpijskich w Rio w 2016 roku oraz Tokio w 2021 roku.",
+      "Biegacz był członkiem sztafety RPA, która straciła złote krążki wywalczone na dystansie 4x100 metrów podczas mistrzostw świata sztafet w 2021.",
+      "Na Stadionie Śląskim w Chorzowie czwórka w składzie Thando Dlodlo, Gift Leotlela, Clarence Munyai i Akani Simbine wyprzedziła na linii mety Brazylijczyków o zaledwie 0,01 sekundy, uzyskując czas 38,71 sek.",
+      "Po weryfikacji sędziowskiej obydwie sztafety zostały zdyskwalifikowane za błędy w strefie zmian, wobec czego złote medale zawisły na szyjach reprezentantów Włoch.",
+      "Clarence Munyai w 2026 roku zaprzestał udziału w tradycyjnych zawodach lekkoatletycznych na poczet startów w Igrzyskach Rozszerzonych , w których zawodnicy mogą startować po zastosowaniu środków dopingujących pod nadzorem lekarzy.",
+      "Pierwsza edycja odbyła się w maju tego roku w Las Vegas w USA.",
+      "28-letni biegacz zmarł w czwartek, 24 grudnia w wieku zaledwie 28 lat.",
+      "O śmierci sportowca poinformowała jego rodzina.",
+      "\"Clarence był ukochanym synem, bratem i członkiem rodziny, a jego odejście pozostawiło wielką pustkę w naszych sercach\" - czytamy w oświadczeniu cytowanym przez \"The Guardian\"."
      ]
     }
    ],
    "dlaczego_to_ważne": "",
    "liczby": [
-    "17",
-    "31",
-    "25",
-    "1000",
-    "159",
-    "19"
-   ],
-   "inne_spojrzenia": [],
-   "pojęcia": [],
-   "tło": null,
-   "tagi": [
-    "Australia Jack Draper",
-    "Australian Open",
-    "January"
-   ],
-   "emotki": [],
-   "wszystkie_źródła": [
-    {
-     "nazwa": "BBC Sport",
-     "tytuł": "Draper will not make injury comeback in Australia",
-     "url": "https://www.bbc.co.uk/sport/tennis/articles/cqj66kwld70do?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "nazwa": "The Guardian Sport",
-     "tytuł": "Jack Draper to miss Australian Open as he continues recovery from arm injury",
-     "url": "https://www.theguardian.com/sport/2026/dec/24/tennis-jack-draper-misses-australian-open-arm-injury"
-    },
-    {
-     "nazwa": "The Guardian Sport",
-     "tytuł": "Australia make four changes for Boxing Day Test, with Pat Cummins back as captain",
-     "url": "https://www.theguardian.com/sport/2026/dec/25/australia-make-four-changes-for-boxing-day-test-with-pat-cummins-back-as-captain"
-    },
-    {
-     "nazwa": "BBC Football",
-     "tytuł": "The big Boxing Day Scottish Premiership questions",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cjy55yrk7r6zo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "nazwa": "The Guardian Football",
-     "tytuł": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
-     "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta"
-    },
-    {
-     "nazwa": "Sky Sports",
-     "tytuł": "Draper to skip Australian Open as comeback delayed",
-     "url": "https://www.skysports.com/tennis/news/12040/13627322/jack-draper-british-tennis-player-to-miss-australian-open-as-comeback-from-arm-injury-delayed"
-    }
-   ],
-   "liczba_źródeł": 3,
-   "czas_czytania_min": 1,
-   "tryb": "extractive",
-   "ranking": {
-    "wynik": 7.851,
-    "składowe": {
-     "potwierdzenia": 3.8,
-     "ranga_źródła": 2.132,
-     "eksponowanie": 0.18,
-     "słowa_kluczowe": 0.7,
-     "świeżość": 0.539,
-     "treściwość": 0.5,
-     "język_działu": 0.0
-    }
-   },
-   "oryginalny_nagłówek": "Draper will not make injury comeback in Australia",
-   "tłumaczenie": {
-    "z": "en",
-    "silnik": "MyMemory"
-   },
-   "miejsce": 1
-  },
-  {
-   "dział": {
-    "id": "sport-swiat",
-    "nazwa": "Sport na świecie",
-    "emoji": "🌐",
-    "opis": "wielkie ligi, turnieje i rekordy poza Polską"
-   },
-   "nagłówek": "Saracens pozyskują filara reprezentacji Anglii i Lionsa Sincklera",
-   "lead": "Filar reprezentacji Anglii oraz drużyny British and Irish Lions, Kyle Sinckler, będzie mógł wystąpić w trzecim Pucharze Świata po podpisaniu rocznego kontraktu z klubem Saracens.",
-   "język_źródła": "en",
-   "opublikowano": "2026-12-24T13:17:18+00:00",
-   "źródło": {
-    "nazwa": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cqvggxk33k30o?at_medium=RSS&at_campaign=rss",
-    "domena": "bbc.co.uk"
-   },
-   "obraz": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5e62/live/fe36af50-ff96-11f1-9dfe-497ae87e6995.jpg",
-   "sekcje": [
-    {
-     "tytuł": "Szczegóły i liczby",
-     "rodzaj": "punkty",
-     "treść": [
-      "Filar ponownie kwalifikuje się do gry w reprezentacji Anglii przed Mistrzostwami Świata 2027 roku „Wyjechałem, żeby doskonalić swoje umiejętności.",
-      "„Zawsze zamierzałem wrócić”. Angielski filar młyna Kyle Sinckler przejdzie z francuskiego klubu Toulon do Saracens na mocy rocznej umowy na sezon 2027/28 – ogłosił w czwartek angielski klub z Premiership.",
-      "Filar młyna, który 68 razy reprezentował Anglię i dwukrotnie brał udział w tournée British & Irish Lions, zdobył dwa tytuły w turnieju Six Nations i był członkiem drużyn, które dotarły do finału Pucharu Świata w rugby w 2019 roku i zajęły trzecie miejsce w 2023 roku.",
-      "33-letni były zawodnik Harlequins i Bristolu, grający w pierwszej linii, praktycznie zawiesił swoją karierę reprezentacyjną, przenosząc się do Francji w 2024 roku, ponieważ Anglia nie powołuje zawodników grających w zagranicznych klubach.",
-      "Czas spędzony poza Anglią dał mi nową perspektywę i wiem, że mam tam jeszcze sprawy do załatwienia”. Sinckler wystąpił w sześciu meczach testowych w barwach zespołu Lions podczas tournée po Nowej Zelandii w 2017 roku i po Republice Południowej Afryki w 2021 roku.",
-      "Pomógł również drużynie Toulon dotrzeć do półfinału Pucharu Europy Mistrzów Klubowych w zeszłym sezonie. „Oprócz jakości, jaką wnosi do stałych fragmentów gry, jest on silnym zawodnikiem niosącym piłkę, który naprawdę dobrze rozumie grę i potrafi włączyć do niej osoby znajdujące się wokół niego” – powiedział główny trener Saracens, Joe Shaw. „Grał na jednych z najważniejszych aren światowego rugby w barwach reprezentacji Anglii oraz zespołu British & Irish Lions. Uważamy, że doświadczenie, które zdobył w trakcie swojej kariery, będzie niezwykle cenne dla naszej grupy”.",
-      "33-latek rozegrał 68 meczów międzypaństwowych od swojego debiutu w 2016 roku, wygrywając Turniej Sześciu Narodów w 2017 i 2020 roku oraz występując na mistrzostwach świata w 2019 i 2023 roku."
-     ]
-    }
-   ],
-   "dlaczego_to_ważne": "",
-   "liczby": [
+    "19,69",
+    "200",
+    "0,01",
+    "38,71",
     "28",
-    "68",
-    "33",
-    "13"
+    "24"
    ],
    "inne_spojrzenia": [],
    "pojęcia": [],
    "tło": null,
    "tagi": [
-    "Sinckler England",
-    "Kyle Sinckler",
-    "Irish Lions",
-    "World Cup"
+    "Thando Dlodlo Gift Leotlela Clarence Munyai",
+    "Athletics South Africa Jean Verster",
+    "Republiki Południowej Afryki",
+    "Igrzyskach Rozszerzonych"
    ],
-   "emotki": [],
+   "emotki": [
+    "🏅",
+    "📈"
+   ],
    "wszystkie_źródła": [
     {
-     "nazwa": "BBC Sport",
-     "tytuł": "Saracens sign England and Lions prop Sinckler",
-     "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cqvggxk33k30o?at_medium=RSS&at_campaign=rss"
+     "nazwa": "Interia Sport",
+     "tytuł": "Nie żyje rekordzista kraju i uczestnik igrzysk olimpijskich. Miał 28 lat",
+     "url": "https://sport.interia.pl/lekkoatletyka/news-nagla-smierc-afrykanskiej-gwiazdy-byl-wolniejszy-od-bolta-ty,nId,23592821"
     },
     {
      "nazwa": "The Guardian Sport",
-     "tytuł": "‘Unfinished business’: Kyle Sinckler to join Saracens from Toulon on one-year deal",
-     "url": "https://www.theguardian.com/sport/2026/dec/24/kyle-sinckler-saracens-toulon-england-rugby-union"
-    },
-    {
-     "nazwa": "Sky Sports",
-     "tytuł": "Sinckler eligible for England at 2027 World Cup after joining Saracens",
-     "url": "https://www.skysports.com/rugby-union/news/12040/13627319/england-rugby-union-kyle-sinckler-eligible-for-2027-world-cup-after-joining-saracens-from-french-club-toulon"
+     "tytuł": "Clarence Munyai, South Africa’s 200m record holder, dies aged 28",
+     "url": "https://www.theguardian.com/sport/2026/dec/25/clarence-munyai-south-africa-200m-record-holder-dies-aged-28"
     }
    ],
-   "liczba_źródeł": 3,
+   "liczba_źródeł": 2,
    "czas_czytania_min": 1,
    "tryb": "extractive",
    "ranking": {
-    "wynik": 7.435,
+    "wynik": 6.148,
     "składowe": {
-     "potwierdzenia": 3.8,
-     "ranga_źródła": 1.63,
-     "eksponowanie": 0.0,
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.35,
+     "eksponowanie": 0.36,
      "słowa_kluczowe": 1.05,
-     "świeżość": 0.455,
-     "treściwość": 0.5,
-     "język_działu": 0.0
+     "świeżość": 0.489,
+     "treściwość": 0.499,
+     "język_działu": 0.5
     }
    },
-   "oryginalny_nagłówek": "Saracens sign England and Lions prop Sinckler",
-   "tłumaczenie": {
-    "z": "en",
-    "silnik": "MyMemory"
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "sport-swiat",
+    "nazwa": "Sport na świecie",
+    "emoji": "🌐",
+    "opis": "wielkie ligi, turnieje i rekordy poza Polską"
+   },
+   "nagłówek": "\"Nabiera rozpędu\". Sensacyjne wieści ws. Lewandowskiego i Bayernu",
+   "lead": "Temat powrotu Roberta Lewandowskiego został zintensyfikowany w światowych mediach w dniu, gdy piłkarz wraz z rodziną był obecny na uroczystości odsłonięcia muralu upamiętniającego jego samego w miejscu, gdzie dorastał jego ojciec - na warszawskich Bielanach. Kapitan reprezentacji Polski otwarcie przyznał, iż w obliczu…",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-25T19:06:45+00:00",
+   "źródło": {
+    "nazwa": "Interia Sport",
+    "url": "https://sport.interia.pl/robert-lewandowski/news-w-swieta-gruchnely-wiesci-ws-lewandowskiego-i-bayernu-dzieje,nId,23592817",
+    "domena": "sport.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000NIZUVSUVX0853-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Piłkarz spędził osiem sezonów na Allianz Arenie, sześciokrotnie sięgając po koronę króla strzelców.",
+      "Do naszego piłkarza należy także rekord w ilości zdobytych bramek w jednym sezonie Bundesligi (41 goli). - Moja pierwsza reakcja była prosta - oczywiście, dlaczego miałbym nie pomóc?",
+      "Mam z Bayernem bardzo dobre wspomnienia i dużo temu klubowi zawdzięczam.",
+      "Dlatego z wielką chęcią zaangażowałbym się w pomoc - przyznał wówczas Lewandowski. - Oczywiście zdawałem sobie sprawę, że ze względu na wiele różnych okoliczności realizacja takiego scenariusza mogłaby być trudna.",
+      "Gdyby jednak do tego doszło, nie tylko byłbym gotowy pomóc, ale też doradzić, w jakim kierunku Bayern powinien pójść - dodał piłkarz.",
+      "W kontekście potencjalnego transferu \"Lewego\" do Monachium wypowiadał się m.in. prezes Jan-Christian Dreesen. - Robert spędził u nas niesamowite lata i zrobił bardzo wiele dla tego klubu.",
+      "Zawsze będziemy go za to doceniać i zawsze jest tutaj mile widziany - skomentował.",
+      "W piątkowe popołudnie temat Polaka rozpędził \"The Touchline\" na platformie X.com, pisząc wprost o \"pociągu Lewandowskiego do Monachium\". \" Pociąg Roberta Lewandowskiego do Bayernu Monachium powoli nabiera rozpędu!",
+      "Klub desperacko potrzebuje strzelca bramek, bo zdobywca Złotej Piłki (Harry Kane) doznał kontuzji i wróci dopiero w marcu/kwietniu."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Robert Lewandowski – polski piłkarz, występujący na pozycji środkowego napastnika w amerykańskim klubie Chicago Fire. Od 2008 reprezentant Polski, w latach 2014–2025 i ponownie od 2025 kapitan reprezentacji Polski."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Robert Lewandowski",
+     "url": "https://pl.wikipedia.org/wiki/Robert_Lewandowski"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "41",
+    "38 lat",
+    "19",
+    "14",
+    "34"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Robert Lewandowski",
+    "opis": "polski piłkarz",
+    "tekst": "Robert Lewandowski – polski piłkarz, występujący na pozycji środkowego napastnika w amerykańskim klubie Chicago Fire. Od 2008 reprezentant Polski, w latach 2014–2025 i ponownie od 2025 kapitan reprezentacji Polski.",
+    "url": "https://pl.wikipedia.org/wiki/Robert_Lewandowski",
+    "język": "pl"
+   },
+   "tagi": [
+    "Monachium",
+    "Monachium Pociąg Roberta Lewandowskiego",
+    "Jan-Christian Dreesen Robert",
+    "Złotej Piłki Harry Kane"
+   ],
+   "emotki": [
+    "⚽"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "\"Nabiera rozpędu\". Sensacyjne wieści ws. Lewandowskiego i Bayernu",
+     "url": "https://sport.interia.pl/robert-lewandowski/news-w-swieta-gruchnely-wiesci-ws-lewandowskiego-i-bayernu-dzieje,nId,23592817"
+    },
+    {
+     "nazwa": "BBC Sport",
+     "tytuł": "Arsenal back in for Vinicius Jr - Friday's gossip",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.526,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.45,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.476,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
    },
    "miejsce": 2
   },
@@ -923,91 +865,47 @@
     "emoji": "🧪",
     "opis": "AI, inżynieria, medycyna, biologia — co właśnie stało się możliwe"
    },
-   "nagłówek": "Koniec skakania po aplikacjach w poszukiwaniu filmu. Duża i ryzykowna zmiana w telewizorach LG",
-   "lead": "Telewizory stały się absurdalnie skomplikowanymi urządzeniami. I nie chodzi mi o ich możliwości techniczne, bo te akurat są fantastyczne.",
+   "nagłówek": "AI wpływa na sposób pisania ludzi",
+   "lead": "AI wpływa na sposób pisania ludzi tryton pt., 12/25/2026 - 12:20 3 minuty",
    "język_źródła": "pl",
-   "opublikowano": "2026-12-23T18:12:00+00:00",
+   "opublikowano": "2026-12-25T11:20:00+00:00",
    "źródło": {
-    "nazwa": "Spider's Web",
-    "url": "https://spidersweb.pl/2026/12/lg-webos-27-co-nowego.html",
-    "domena": "spidersweb.pl"
+    "nazwa": "Nauka w Polsce",
+    "url": "https://naukawpolsce.pl/aktualnosci/news%2C116534%2Cai-wplywa-na-sposob-pisania-ludzi.html",
+    "domena": "naukawpolsce.pl"
    },
-   "obraz": "https://cdn-sw.spidersweb.pl/2026/12/lg-webos-27-co-nowego.webp",
-   "sekcje": [
-    {
-     "tytuł": "Co się stało",
-     "rodzaj": "akapity",
-     "treść": [
-      "Współczesny OLED potrafi wyświetlić obraz, o którym jeszcze kilkanaście lat temu marzyły profesjonalne studia filmowe.",
-      "Problem zaczyna się w momencie, kiedy człowiek bierze do ręki pilota i próbuje znaleźć coś do obejrzenia.",
-      "Netflix, Disney+, HBO Max, Prime Video, Apple TV, SkyShowtime, YouTube, telewizja linearna, a do tego gry i cała reszta.",
-      "Każda usługa ma własny katalog, własną wyszukiwarkę i własny pomysł na przekonanie użytkownika, że właśnie jej powinien poświęcić wieczór.",
-      "Koreański producent zapowiedział nową wersję ekranu głównego webOS, która zadebiutuje w telewizorach na 2027 r.",
-      "LG chce, żebyśmy przestali myśleć o telewizorze jako o urządzeniu uruchamiającym aplikacje, a zaczęli traktować go jak jedną wielką bibliotekę rozrywki.",
-      "Sam pomysł bardzo mi się podoba, tyle że między wygodnym centrum domowej rozrywki a kolejną platformą walczącą o naszą uwagę przebiega wyjątkowo cienka granica.",
-      "Dotychczasowe interfejsy Smart TV, niezależnie od producenta, w dużej mierze opierają się na podobnym pomyśle.",
-      "Użytkownik widzi rząd aplikacji, wybiera jedną z nich, a następnie porusza się po jej katalogu."
-     ]
-    },
-    {
-     "tytuł": "Szczegóły i liczby",
-     "rodzaj": "punkty",
-     "treść": [
-      "O ile przy zakupie nowego telewizora skupiamy się przede wszystkim na jakości obrazu, o tyle trudno przecenić rolę zainstalowanego na nim oprogramowania.",
-      "Chyba każdy, kto regularnie korzysta z kilku serwisów VOD, doskonale wie, że żonglowanie między nimi nie jest najwygodniejsze."
-     ]
-    }
-   ],
+   "obraz": null,
+   "sekcje": [],
    "dlaczego_to_ważne": "",
    "liczby": [
-    "27",
-    "22",
-    "2 mln",
-    "26"
+    "12",
+    "25",
+    "20 3"
    ],
-   "inne_spojrzenia": [
-    {
-     "źródło": "Antyweb",
-     "ujęcie": "Koniec z przeskakiwaniem pomiędzy aplikacjami w poszukiwaniu filmu na wieczór.",
-     "url": "https://antyweb.pl/lg-szykuje-rewolucje-w-telewizorach-jest-na-co-czekac"
-    }
-   ],
+   "inne_spojrzenia": [],
    "pojęcia": [],
    "tło": null,
-   "tagi": [
-    "Spider's Web",
-    "Max Prime Video Apple",
-    "SkyShowtime YouTube",
-    "Bloomberg Originals"
-   ],
-   "emotki": [
-    "🎬",
-    "💻"
-   ],
+   "tagi": [],
+   "emotki": [],
    "wszystkie_źródła": [
     {
-     "nazwa": "Spider's Web",
-     "tytuł": "Koniec skakania po aplikacjach w poszukiwaniu filmu. Duża i ryzykowna zmiana w telewizorach LG",
-     "url": "https://spidersweb.pl/2026/12/lg-webos-27-co-nowego.html"
-    },
-    {
-     "nazwa": "Antyweb",
-     "tytuł": "LG szykuje rewolucję w telewizorach. Jest na co czekać",
-     "url": "https://antyweb.pl/lg-szykuje-rewolucje-w-telewizorach-jest-na-co-czekac"
+     "nazwa": "Nauka w Polsce",
+     "tytuł": "AI wpływa na sposób pisania ludzi",
+     "url": "https://naukawpolsce.pl/aktualnosci/news%2C116534%2Cai-wplywa-na-sposob-pisania-ludzi.html"
     }
    ],
-   "liczba_źródeł": 2,
+   "liczba_źródeł": 1,
    "czas_czytania_min": 1,
    "tryb": "extractive",
    "ranking": {
-    "wynik": 4.098,
+    "wynik": 2.44,
     "składowe": {
-     "potwierdzenia": 1.9,
-     "ranga_źródła": 1.135,
-     "eksponowanie": 0.0,
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.2,
+     "eksponowanie": 0.27,
      "słowa_kluczowe": 0.0,
-     "świeżość": 0.36,
-     "treściwość": 0.203,
+     "świeżość": 0.379,
+     "treściwość": 0.091,
      "język_działu": 0.5
     }
    },
@@ -1020,106 +918,70 @@
     "emoji": "🧪",
     "opis": "AI, inżynieria, medycyna, biologia — co właśnie stało się możliwe"
    },
-   "nagłówek": "PlayStation zapytało o gry pod choinką i pożałowało. Furia wstrząsnęła internetem",
-   "lead": "Są takie sytuacje, w których dział marketingu powinien po prostu zamknąć komputer, wyjść na spacer i przez chwilę zastanowić się nad sensem swojej pracy. Niemiecki oddział PlayStation właśnie dostarczył nam na to podręcznikowy przykład.",
+   "nagłówek": "Masz Androida? Pamiętaj o 24-godzinnej zasadzie Google",
+   "lead": "Jeżeli planujecie w najbliższych dniach wymienić smartfona na nowszy model, a dotychczasowe urządzenie sprzedać lub przekazać komuś z rodziny, koniecznie pamiętajcie o ważnym zaleceniu Google. W przeciwnym razie możecie niepotrzebnie narobić sobie problemów.",
    "język_źródła": "pl",
-   "opublikowano": "2026-12-23T20:25:00+00:00",
+   "opublikowano": "2026-12-25T05:00:29+00:00",
    "źródło": {
-    "nazwa": "Spider's Web",
-    "url": "https://spidersweb.pl/2026/12/playstation-zakpilo-z-graczy-gry-pod-choinka.html",
-    "domena": "spidersweb.pl"
+    "nazwa": "Antyweb",
+    "url": "https://antyweb.pl/masz-androida-pamietaj-o-24-godzinnej-zasadzie-google",
+    "domena": "antyweb.pl"
    },
-   "obraz": "https://cdn-sw.spidersweb.pl/2026/12/playstation-zakpilo-z-graczy-gry-pod-choinka.webp",
+   "obraz": "https://static.antyweb.pl/img/w_full/wp-content/uploads/2026/05/Google-logo.jpeg",
    "sekcje": [
     {
      "tytuł": "Co się stało",
      "rodzaj": "akapity",
      "treść": [
-      "Wystarczył jeden niewinny z pozoru wpis na platformie X, żeby przypomnieć graczom, dlaczego są wściekli na Sony.",
-      "A następnie trzeba było ten wpis usunąć, bo Internet nie zamierzał odpuścić.",
-      "Wszystko zaczęło się 16 grudnia, kiedy oficjalne konto PlayStation Deutschland postanowiło wykorzystać przedświąteczną atmosferę.",
-      "Administratorzy zapytali obserwujących, którą grę na PlayStation znalezioną w dzieciństwie pod choinką pamiętają do dziś.",
-      "Każdy, kto pamięta czasy pierwszego PlayStation, PS2 czy nawet PS3, prawdopodobnie ma w głowie przynajmniej jedno takie wspomnienie.",
-      "Problem w tym, że Sony postanowiło odwołać się do nostalgii za doświadczeniem, które samo zamierza odesłać do historii .",
-      "W lipcu Sony ogłosiło plan zakończenia produkcji fizycznych wydań nowych gier na PlayStation.",
-      "Zmiana ma wejść w życie w styczniu 2028 r.",
-      "Wydawcy otrzymali już konkretny termin: do 1 grudnia 2027 r. mają złożyć ostatnie zamówienia na tłoczenie płyt."
+      "Zapewne niejeden miłośnik technologii znajdzie w tym roku nowego smartfona pod choinką.",
+      "Przeniesienie danych pomiędzy urządzeniami jest obecnie stosunkowo prostym zadaniem, jednak odpowiednie przygotowanie starego telefonu do przekazania kolejnej osobie wymaga od nas wykonania kilku dodatkowych czynności.",
+      "Google zwraca uwagę na jedną szczególnie istotną kwestię.",
+      "Zanim przywrócicie telefon do ustawień fabrycznych, upewnijcie się, że pamiętacie hasło do powiązanego z urządzeniem konta Google.",
+      "Najprościej sprawdzić to, próbując zalogować się na swoje konto za pośrednictwem przeglądarki internetowej - na przykład na komputerze.",
+      "Co jednak w sytuacji, gdy nie pamiętamy hasła?",
+      "Google w oficjalnej dokumentacji zaleca, aby po zresetowaniu hasła do konta odczekać pełne 24 godziny przed przystąpieniem do przywracania ustawień fabrycznych smartfona.",
+      "Wszystko to ma związek z mechanizmami zabezpieczającymi urządzenia z Androidem przed nieautoryzowanym dostępem.",
+      "Jednym z nich jest Factory Reset Protection (FRP), czyli ochrona przed nieautoryzowanym przywróceniem ustawień fabrycznych."
      ]
-    },
-    {
-     "tytuł": "Szczegóły i liczby",
-     "rodzaj": "punkty",
-     "treść": [
-      "Jeżeli czujecie się zagubieni w tej ogromnej bibliotece - oto kilka produkcji obok których nie możecie przejść obojętnie!",
-      "W pierwszej kolejności jednym tchem wymienię tytuły od PlayStation Studios — czyli wewnętrznych firm tworzących na zlecenie Sony.",
-      "Wiele gier nie jest dostępnych na żadnym innym sprzęcie - są to tytuły na wyłączność, które zostały stworzone z myślą o konsolach japońskiego producenta.",
-      "Pewnie można by o tym dyskutować godzinami, faktem pozostaje jednak to, że to po prostu solidnesolidne tytuły wyciskajace z konsol PlayStation ostatnie soki w dniu swojej premiery.",
-      "God of War to przede wszystkim piękna opowieść o relacji ojca z synem, Spider-Man jest kwintesencją frajdy, Returnal potrafi dać w kość - ale kto grał ten wie, że nie da się się od tej zabawy oderwać."
-     ]
-    },
-    {
-     "tytuł": "Tło",
-     "rodzaj": "akapity",
-     "treść": [
-      "PlayStation – 32-bitowa konsola do gier wideo, opracowana i sprzedawana przez japońskie przedsiębiorstwo Sony Computer Entertainment, zaprojektowana przez Kena Kutaragiego. Należy do piątej generacji konsol. Jej głównymi rywalami były Nintendo 64 i Sega Saturn."
-     ],
-     "język": "pl",
-     "przypis": "Wikipedia: PlayStation",
-     "url": "https://pl.wikipedia.org/wiki/PlayStation"
     }
    ],
-   "dlaczego_to_ważne": "",
+   "dlaczego_to_ważne": "Samo wykasowanie zawartości smartfona nie musi bowiem oznaczać, że będzie można skonfigurować go od podstaw bez podania danych logowania do wcześniej powiązanego z nim konta Google.",
    "liczby": [
-    "16",
-    "31",
-    "78 proc.",
-    "85 proc.",
-    "69,9 mln",
-    "2,9 mln"
+    "24 godziny",
+    "70%"
    ],
    "inne_spojrzenia": [],
    "pojęcia": [],
-   "tło": {
-    "hasło": "PlayStation",
-    "opis": "konsola gier wideo piątej generacji",
-    "tekst": "PlayStation – 32-bitowa konsola do gier wideo, opracowana i sprzedawana przez japońskie przedsiębiorstwo Sony Computer Entertainment, zaprojektowana przez Kena Kutaragiego. Należy do piątej generacji konsol. Jej głównymi rywalami były Nintendo 64 i Sega Saturn.",
-    "url": "https://pl.wikipedia.org/wiki/PlayStation",
-    "język": "pl"
-   },
+   "tło": null,
    "tagi": [
-    "PlayStation",
-    "Sony",
-    "PlayStation Deutschland",
-    "PlayStation Store"
+    "Google",
+    "Factory Reset Protection",
+    "Google Jeżeli",
+    "Androidem"
    ],
    "emotki": [
-    "🎮",
-    "💻"
+    "💻",
+    "🏛️"
    ],
    "wszystkie_źródła": [
     {
-     "nazwa": "Spider's Web",
-     "tytuł": "PlayStation zapytało o gry pod choinką i pożałowało. Furia wstrząsnęła internetem",
-     "url": "https://spidersweb.pl/2026/12/playstation-zakpilo-z-graczy-gry-pod-choinka.html"
-    },
-    {
      "nazwa": "Antyweb",
-     "tytuł": "Najlepsze gry PlayStation Plus Extra i Premium. W co grać?",
-     "url": "https://antyweb.pl/najlepsze-gry-ktore-czekaja-w-playstation-plus-extra-i-premium-w-co-warto-zagrac"
+     "tytuł": "Masz Androida? Pamiętaj o 24-godzinnej zasadzie Google",
+     "url": "https://antyweb.pl/masz-androida-pamietaj-o-24-godzinnej-zasadzie-google"
     }
    ],
-   "liczba_źródeł": 2,
+   "liczba_źródeł": 1,
    "czas_czytania_min": 1,
    "tryb": "extractive",
    "ranking": {
-    "wynik": 4.082,
+    "wynik": 2.373,
     "składowe": {
-     "potwierdzenia": 1.9,
-     "ranga_źródła": 1.135,
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 0.9,
      "eksponowanie": 0.0,
-     "słowa_kluczowe": 0.0,
-     "świeżość": 0.311,
-     "treściwość": 0.236,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.3,
+     "treściwość": 0.323,
      "język_działu": 0.5
     }
    },
@@ -1133,7 +995,7 @@
     "opis": "cząstki, materia, energia, kwanty — świat na najgłębszym poziomie"
    },
    "nagłówek": "Zmiana koloru lasera przekierowuje elektrony z pojedynczej cząsteczki bez przesuwania wiązki",
-   "lead": "Zmiana długości fali lasera z 415 na 390 nm bez przesuwania wiązki spowodowała odwracalną zmianę wzorca emisji elektronów z pojedynczej cząsteczki C₆₀ z owalnego pierścienia na dwa płaty. Symulacje powiązały płaty z obszarami emisji oddalonymi od siebie o około 0,6 nm, co wskazuje, że długość fali może kontrolować, w którym miejscu elektrony uciekają przy…",
+   "lead": "Zmiana długości fali lasera z 415 na 390 nm bez przesuwania wiązki spowodowała odwracalną zmianę wzorca emisji elektronów z pojedynczej cząsteczki C₆₀ z owalu na dwa płaty. Symulacje powiązały płaty z obszarami emisji oddalonymi od siebie o około 0,6 nm, co wskazuje, że długość fali może kontrolować, w których miejscach elektrony uciekają przy…",
    "język_źródła": "en",
    "opublikowano": "2026-12-24T17:20:01+00:00",
    "źródło": {
@@ -1148,13 +1010,13 @@
      "rodzaj": "akapity",
      "treść": [
       "To podsumowanie zostało wygenerowane automatycznie przy użyciu sztucznej inteligencji.",
-      "Pełne zastrzeżenie Zespół badaczy pod kierunkiem Hirofumiego Yanagisawy z Uniwersytetu w Shizuoka odkrył sposób na kontrolowanie miejsca, z którego elektrony uciekają z pojedynczej cząsteczki, wykorzystując kolor światła.",
+      "Pełne zastrzeżenie Naukowcy pod kierunkiem Hirofumiego Yanagisawy z Uniwersytetu w Shizuoka odkryli sposób na kontrolowanie miejsca, z którego elektrony uciekają z pojedynczej cząsteczki, wykorzystując kolor światła.",
       "W skład zespołu wchodzili Hirotaka Kitoh-Nishioka z Uniwersytetu Kindai oraz Neill Lambert z Centrum Informatyki Kwantowej RIKEN.",
       "Zespół utrzymywał laser skupiony na tym samym miejscu.",
       "Jednak niewielka zmiana długości fali spowodowała zmianę wzoru elektronów docierających do detektora z owalu na dwa odrębne płaty.",
       "Badanie zostało opublikowane w czasopiśmie Nature Communications.",
-      "Ultraszybkie impulsy światła mogą wyzwolić to uwolnienie w precyzyjnie kontrolowanych momentach, otwierając możliwość działania przełączników 1000 do 1 miliona razy szybciej niż te stosowane w dzisiejszych komputerach.",
-      "Aby zmieścić wiele takich przełączników na niewielkiej przestrzeni, naukowcy muszą również kontrolować, gdzie wypływają elektrony.",
+      "Ultraszybkie impulsy światła mogą wyzwolić to uwolnienie w precyzyjnie kontrolowanych momentach, co otwiera możliwość działania przełączników od 1000 do 1 miliona razy szybciej niż przełączników stosowanych w dzisiejszych komputerach.",
+      "Aby zmieścić wiele takich przełączników na niewielkiej przestrzeni, naukowcy muszą również kontrolować, skąd wypływają elektrony.",
       "Jednym ze sposobów kontrolowania miejsca emisji elektronów jest przesuwanie punktu, w którym światło jest najbardziej intensywne."
      ]
     },
@@ -1208,13 +1070,13 @@
    "czas_czytania_min": 1,
    "tryb": "extractive",
    "ranking": {
-    "wynik": 3.574,
+    "wynik": 3.274,
     "składowe": {
      "potwierdzenia": 0.0,
      "ranga_źródła": 1.2,
      "eksponowanie": 0.72,
      "słowa_kluczowe": 0.7,
-     "świeżość": 0.454,
+     "świeżość": 0.154,
      "treściwość": 0.5,
      "język_działu": 0.0
     }
@@ -1233,92 +1095,91 @@
     "emoji": "⚛️",
     "opis": "cząstki, materia, energia, kwanty — świat na najgłębszym poziomie"
    },
-   "nagłówek": "Ultramocne pola ujawniają frakcyjny płaskowyż namagnesowania w magnecie kwantowym kagome",
-   "lead": "Pomiary namagnesowania w polach o natężeniu do 120 T ujawniły plateau 5/9 w antyferromagnetyku kagome. Pole wymagane do osiągnięcia plateau zależało od składu próbki.",
+   "nagłówek": "Jakie właściwości molekularne pozwalają nam wykrywać zapachy?",
+   "lead": "Cechy strukturalne, wibracyjne i elektroniczne najlepiej przewidywały różne kategorie zapachów, podczas gdy niektóre zapachy były lepiej przewidywane przez kombinację tych cech. Reakcje ludzkich receptorów węchowych wykazały powiązania z różnymi rodzajami cech, jednak powiązania te nie pozwalają ustalić, jakie właściwości receptory wykrywają bezpośrednio.",
    "język_źródła": "en",
-   "opublikowano": "2026-12-24T16:20:06+00:00",
+   "opublikowano": "2026-12-25T12:00:01+00:00",
    "źródło": {
     "nazwa": "Phys.org",
-    "url": "https://phys.org/news/2026-12-ultrastrong-fields-reveal-fractional-magnetization.html",
+    "url": "https://phys.org/news/2026-12-molecular-properties.html",
     "domena": "phys.org"
    },
-   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-59-magnetization-pla.jpg",
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/which-molecular-proper.jpg",
    "sekcje": [
     {
      "tytuł": "Co się stało",
      "rodzaj": "akapity",
      "treść": [
-      "Obliczenia kwantowe wielu ciał zidentyfikowały stan plateau jako kryształ magnonowy.",
       "To podsumowanie zostało wygenerowane automatycznie przy użyciu sztucznej inteligencji.",
-      "Wykorzystując ultrawysoce intensywne pola magnetyczne o natężeniu do 120 tesli (T) w Instytucie Fizyki Ciała Stałego (ISSP) Uniwersytetu Tokijskiego, naukowcy zidentyfikowali ten egzotyczny stan kwantowy, dostarczając nowych spostrzeżeń na temat zachowania kwantowego magnesów o frustracji geometrycznej.",
-      "Badanie zostało przeprowadzone przez naukowców z Instytutów Nauk Fizycznych w Hefei (HFIPS) Chińskiej Akademii Nauk (CAS) we współpracy z ISSP, Instytutem Fizyki Teoretycznej CAS, Uniwersytetem Pekińskim Jiaotong i Uniwersytetem Sungkyunkwan w Korei Południowej.",
-      "Wyniki zostały opublikowane w czasopiśmie Physical Review Letters w grudniu.",
-      "Siatka kagome składa się z trójkątów dzielących narożniki i jest znana ze swojej frustracji geometrycznej, która wraz z fluktuacjami kwantowymi może prowadzić do powstania egzotycznych stanów magnetycznych.",
-      "Jednym z takich zjawisk jest plateau magnetyzacji frakcyjnej, w którym magnetyzacja pozostaje stała na określonej części swojej wartości nasycenia w określonym zakresie pola magnetycznego.",
-      "Podczas gdy płaskowyże 1/9 i 1/3 były wcześniej obserwowane w magnesach kagome, wyższe płaskowyże ułamkowe pozostawały trudne do wykrycia, ponieważ wymagają one wyjątkowo silnych pól magnetycznych i precyzyjnych pomiarów.",
-      "Aby zbadać te stany, naukowcy użyli cewki jednowężowej do generowania pól magnetycznych o natężeniu do 120 T."
+      "Pełne oświadczenie o wyłączeniu odpowiedzialności Zapachy są rejestrowane w mózgu, gdy unoszące się w powietrzu cząsteczki aktywują receptory w nosie, a mózg interpretuje powstały w ten sposób wzór sygnałów.",
+      "Jednak naukowcy od dawna dyskutują o tym, które właściwości molekularne przekładają się na sygnały zapachowe.",
+      "Według nowego badania opublikowanego w czasopiśmie „Physical Review E” różne kategorie zapachów opierają się na różnych właściwościach w zakresie ich wykrywania, a niektóre z nich opierają się na odrębnej kombinacji właściwości.",
+      "Naukowcy nie mają pewności, czy receptory w nosie odróżniają cząsteczki zapachowe głównie ze względu na ich kształt, sposób, w jaki wibrują, właściwości elektroniczne, takie jak rozmieszczenie elektronów, czy też na podstawie kombinacji tych właściwości.",
+      "W związku z tym większość badań nad przewidywaniem zapachów koncentrowała się na strukturze molekularnej, zakładając, że cząsteczki pasują do określonych receptorów jak elementy układanki.",
+      "Jednak sama struktura nigdy nie wydawała się dawać pełnego obrazu tego, jak wykrywane są zapachy.",
+      "Badania strukturalne wykazały również, że niektóre receptory mają elastyczne kieszenie wiążące, co komplikuje pogląd, że cząsteczki zapachowe pasują jak klucze do sztywnych zamków.",
+      "Inne eksperymenty wykazały, że jedna cząsteczka zapachowa może aktywować kilka receptorów i że jeden receptor może reagować na kilka cząsteczek."
      ]
     },
     {
      "tytuł": "Tło",
      "rodzaj": "akapity",
      "treść": [
-      "Instytut to jednostka organizacyjna utworzona w określonym celu. Często są to organizacje badawcze utworzone w celu prowadzenia badań nad konkretnymi tematami, ale mogą to być również organizacje zawodowe."
+      "Tytuł magistra to podyplomowy stopień naukowy przyznawany przez uniwersytety lub uczelnie wyższe po ukończeniu studiów potwierdzających opanowanie lub posiadanie zaawansowanej wiedzy w określonej dziedzinie nauki lub obszarze praktyki zawodowej. Studia magisterskie zazwyczaj wymagają wcześniejszego ukończenia studiów licencjackich, niezależnie od tego, czy odbywały się one jako odrębny kierunek, czy też w ramach studiów zintegrowanych. Oczekuje się, że w ramach studiowanego kierunku absolwenci studiów magisterskich będą posiadać zaawansowaną wiedzę na temat specjalistycznego zbioru zagadnień teoretycznych i stosowanych; umiejętności wysokiego poziomu w zakresie analizy, oceny krytycznej lub zastosowań profesjonalnych; a także zdolność do rozwiązywania złożonych problemów oraz rygorystycznego i niezależnego myślenia."
      ],
      "język": "en",
-     "przypis": "Wikipedia: Institute",
-     "url": "https://en.wikipedia.org/wiki/Institute"
+     "przypis": "Wikipedia: Master's degree",
+     "url": "https://en.wikipedia.org/wiki/Master's_degree"
     }
    ],
-   "dlaczego_to_ważne": "Pełne zastrzeżenie Międzynarodowy zespół badawczy po raz pierwszy zaobserwował plateau magnetyzacji ułamkowej 5/9 w magnecie kwantowym kagome.",
+   "dlaczego_to_ważne": "",
    "liczby": [
-    "120",
-    "15",
-    "10.1103",
-    "2605.17995"
+    "3,445",
+    "113",
+    "10",
+    "2604.09758"
    ],
    "inne_spojrzenia": [],
    "pojęcia": [],
    "tło": {
-    "hasło": "Institute",
-    "opis": "Organisational body created for a certain purpose",
-    "tekst": "An institute is an organizational body created for a certain purpose. They are often research organisations created to do research on specific topics, or can also be a professional body.",
-    "url": "https://en.wikipedia.org/wiki/Institute",
+    "hasło": "Master's degree",
+    "opis": "Postgraduate educational qualification",
+    "tekst": "A master's degree is a postgraduate academic degree awarded by universities or colleges upon completion of a course of study demonstrating mastery or a high-order overview of a specific field of study or area of professional practice. A master's degree normally requires previous study at the bachelor's level, either as a separate degree or as part of an integrated course. Within the area studied, master's graduates are expected to possess advanced knowledge of a specialized body of theoretical and applied topics; high order skills in analysis, critical evaluation, or professional application; and the ability to solve complex problems and think rigorously and independently.",
+    "url": "https://en.wikipedia.org/wiki/Master's_degree",
     "język": "en"
    },
    "tagi": [
-    "Physical Review Letters",
-    "Institute",
-    "YCu",
-    "Beijing Jiaotong University"
+    "Physical Review",
+    "Master's",
+    "Understanding",
+    "Heterogeneous"
    ],
    "emotki": [
-    "⚛️",
     "🔬"
    ],
    "wszystkie_źródła": [
     {
      "nazwa": "Phys.org",
-     "tytuł": "Ultrastrong fields reveal a fractional magnetization plateau in a kagome quantum magnet",
-     "url": "https://phys.org/news/2026-12-ultrastrong-fields-reveal-fractional-magnetization.html"
+     "tytuł": "Which molecular properties allow us to detect smells? It depends on the smell",
+     "url": "https://phys.org/news/2026-12-molecular-properties.html"
     }
    ],
    "liczba_źródeł": 1,
    "czas_czytania_min": 1,
    "tryb": "extractive",
    "ranking": {
-    "wynik": 3.122,
+    "wynik": 2.988,
     "składowe": {
      "potwierdzenia": 0.0,
      "ranga_źródła": 1.2,
-     "eksponowanie": 0.63,
-     "słowa_kluczowe": 0.35,
-     "świeżość": 0.442,
+     "eksponowanie": 0.9,
+     "słowa_kluczowe": 0.0,
+     "świeżość": 0.388,
      "treściwość": 0.5,
      "język_działu": 0.0
     }
    },
-   "oryginalny_nagłówek": "Ultrastrong fields reveal a fractional magnetization plateau in a kagome quantum magnet",
+   "oryginalny_nagłówek": "Which molecular properties allow us to detect smells? It depends on the smell",
    "tłumaczenie": {
     "z": "en",
     "silnik": "MyMemory"
@@ -1332,16 +1193,16 @@
     "emoji": "🔭",
     "opis": "kosmos, misje, teleskopy i to, co widać nad głową"
    },
-   "nagłówek": "Niebo dziś, w czwartek 24 grudnia: Ganimedes i Io pędzą przez Jowisza",
+   "nagłówek": "Niebo w tym tygodniu od 25 grudnia do 1 stycznia: Boże Narodzenie przynosi długie, ciemne noce",
    "lead": "Prace konserwacyjne prowadzone w nocy 16 grudnia 2026 r. obejmowały aktualizację zabezpieczeń logowania. Wszyscy użytkownicy będą musieli zresetować swoje hasło, aby nadal mieć dostęp do treści na stronie, nawet jeśli są dziś nadal zalogowani.",
    "język_źródła": "en",
-   "opublikowano": "2026-12-24T09:00:00+00:00",
+   "opublikowano": "2026-12-25T06:00:00+00:00",
    "źródło": {
     "nazwa": "Astronomy Magazine",
-    "url": "https://www.astronomy.com/observing/the-sky-today-thursday-december-24-2026/",
+    "url": "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-december-25-2026-to-january-1-2027/",
     "domena": "astronomy.com"
    },
-   "obraz": "https://www.astronomy.com/wp-content/uploads/2026/12/jupiter-moons12242026.png?resize=1200,630",
+   "obraz": "https://www.astronomy.com/wp-content/uploads/2026/12/christmas-tree-cluster.jpg?resize=1200,630",
    "sekcje": [
     {
      "tytuł": "Co się stało",
@@ -1354,66 +1215,61 @@
      "tytuł": "Szczegóły i liczby",
      "rodzaj": "punkty",
      "treść": [
-      "Jego ramiona (z czerwonopomarańczową Betelgezą w roli głównej!) znajdują się w lewym górnym rogu, jego stopy (z jasnym Rygelem w roli głównej!) w prawym dolnym rogu, a jego pas złożony z trzech gwiazd znajduje się pośrodku.",
-      "W drugim kierunku Pas Oriona wskazuje miejsce, w którym wkrótce wzejdzie olśniewający Syriusz, najjaśniejsza ze wszystkich gwiazd. ■ Czy Ty, Twój znajomy lub członek rodziny otrzymaliście teleskop w prezencie świątecznym?",
+      "W drugim kierunku Pas Oriona wskazuje w dół, na miejsce, gdzie wkrótce wzejdzie lśniący Syriusz, najjaśniejsza ze wszystkich gwiazd. ■ Czy Ty, Twój znajomy lub członek rodziny otrzymaliście teleskop w prezencie świątecznym?",
+      "Gdy świt 27 dnia zaczyna przeganiać noc, układ ten przechyla się wysoko na południowy zachód, jak pokazano poniżej. ■ Późnym wieczorem i rankiem 28 czerwca Jowisz, Regulus i Mars pokonają na niebie tę samą trajektorię, co poprzedniej nocy, ale tym razem Księżyc w fazie ubywania będzie jaśniej świecił pośród nich.",
       "Jeśli mieszkasz gdziekolwiek w Ameryce Północnej lub Środkowej, skieruj dziś wieczorem swój teleskop na Jowisza między 4:10 a 5:53 rano.",
-      "Jowisz i Mars (jasności –2,4 i +0,1) wschodzą na wschodzie-północnym wschodzie odpowiednio około godziny 20:30 i 21:30 (w zależności od tego, jak daleko na wschód lub zachód od środka strefy czasowej mieszkasz).",
-      "W lutym znajdą się w opozycji: Jowisz w nocy z 9 na 10 lutego, a Mars 19 lutego."
+      "Jowisz i Mars (wielkości gwiazdowe –2,4 i +0,1) wschodzą na wschodzie-północnym wschodzie odpowiednio około godziny 20:30 i 21:30 (w zależności od tego, jak daleko na wschód lub zachód od środka strefy czasowej mieszkasz).",
+      "W lutym znajdą się w opozycji: Jowisz w nocy z 10 na 11 lutego, a Mars 19 lutego."
      ]
     }
    ],
    "dlaczego_to_ważne": "",
    "liczby": [
     "16, 2026",
+    "27",
+    "28",
     "30",
     "41",
-    "10",
-    "53",
-    "35"
+    "10"
    ],
    "inne_spojrzenia": [],
    "pojęcia": [],
    "tło": null,
    "tagi": [
-    "Thursday December",
-    "Jupiter Overnight",
-    "Sky Today",
-    "Ganymede"
+    "Christmastime",
+    "Overnight",
+    "December",
+    "Password"
    ],
    "emotki": [],
    "wszystkie_źródła": [
     {
      "nazwa": "Astronomy Magazine",
-     "tytuł": "The Sky Today on Thursday, December 24: Ganymede and Io race across Jupiter",
-     "url": "https://www.astronomy.com/observing/the-sky-today-thursday-december-24-2026/"
+     "tytuł": "The Sky This Week from December 25 to January 1: Christmastime brings long, dark nights",
+     "url": "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-december-25-2026-to-january-1-2027/"
     },
     {
      "nazwa": "Sky & Telescope News",
      "tytuł": "This Week's Sky at a Glance, December 25 – January 3",
      "url": "https://skyandtelescope.org/astronomy-news/observing-news/this-weeks-sky-at-a-glance-december-18-27-2/"
-    },
-    {
-     "nazwa": "EarthSky",
-     "tytuł": "Visible planets and December night sky guide",
-     "url": "https://earthsky.org/astronomy-essentials/visible-planets-tonight-mars-jupiter-venus-saturn-mercury/"
     }
    ],
-   "liczba_źródeł": 3,
+   "liczba_źródeł": 2,
    "czas_czytania_min": 1,
    "tryb": "extractive",
    "ranking": {
-    "wynik": 9.217,
+    "wynik": 6.321,
     "składowe": {
-     "potwierdzenia": 3.8,
-     "ranga_źródła": 1.35,
-     "eksponowanie": 1.98,
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.208,
+     "eksponowanie": 1.35,
      "słowa_kluczowe": 1.05,
-     "świeżość": 0.537,
+     "świeżość": 0.313,
      "treściwość": 0.5,
      "język_działu": 0.0
     }
    },
-   "oryginalny_nagłówek": "The Sky Today on Thursday, December 24: Ganymede and Io race across Jupiter",
+   "oryginalny_nagłówek": "The Sky This Week from December 25 to January 1: Christmastime brings long, dark nights",
    "tłumaczenie": {
     "z": "en",
     "silnik": "MyMemory"
@@ -1427,76 +1283,54 @@
     "emoji": "🔭",
     "opis": "kosmos, misje, teleskopy i to, co widać nad głową"
    },
-   "nagłówek": "Teleskop Hubble'a NASA obserwuje gwiazdę macierzystą pozbawiającą planetę atmosfery",
-   "lead": "Młode planety poza Układem Słonecznym, zwane egzoplanetami, mogą być narażone na silne naprężenia pod wpływem gwiazdy macierzystej, zwłaszcza jeśli znajdują się na bliskich orbitach. Silne wiatry i mocne promieniowanie aktywnej gwiazdy mogą pozbawić planetę atmosfery, wydmuchując ją w kosmos.",
-   "język_źródła": "en",
-   "opublikowano": "2026-12-24T10:00:00+00:00",
+   "nagłówek": "Planeta, która przez 11 lat chowała się na zdjęciach. Beta Pictoris d wreszcie znaleziona",
+   "lead": "Beta Pictoris d, trzecia planeta układu, przez 11 lat ukrywała się w archiwalnych zdjęciach VLT i Webba. To najsłabsza egzoplaneta sfotografowana bezpośrednio z Ziemi.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-25T08:00:00+00:00",
    "źródło": {
-    "nazwa": "NASA",
-    "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
-    "domena": "science.nasa.gov"
+    "nazwa": "Puls Kosmosu",
+    "url": "https://www.pulskosmosu.pl/2026/12/planeta-ktora-przez-11-lat-chowala-sie-na-zdjeciach-beta-pictoris-d-wreszcie-znaleziona/",
+    "domena": "pulskosmosu.pl"
    },
-   "obraz": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg?w=1024&h=576&fit=clip",
+   "obraz": null,
    "sekcje": [
     {
      "tytuł": "Co się stało",
      "rodzaj": "akapity",
      "treść": [
-      "Astronomowie korzystający z Kosmicznego Teleskopu Hubble'a NASA odkryli planetę, której atmosfera nie tylko jest usuwana, ale także kierowana w stronę gwiazdy przez jej pole magnetyczne.",
-      "Jest to niespotykany dotąd przykład zjawiska zwanego magnetycznym oddziaływaniem gwiazda-planeta.",
-      "Odkrycie, opublikowane w czwartek w czasopiśmie Nature Astronomy, ilustruje ekstremalne warunki, na jakie planety mogą być narażone we wczesnym okresie swojego istnienia.",
-      "Pokazuje również rolę, jaką gwiezdne pola magnetyczne mogą odgrywać w kształtowaniu wczesnej ewolucji niektórych układów planetarnych.",
-      "Planeta DS Tucanae A b to ciepły świat wielkości Neptuna, który okrąża swoją gwiazdę co osiem dni w odległości mniejszej niż 13 milionów kilometrów.",
-      "Jej gwiazda macierzysta, DS Tuc A, jest młodą gwiazdą podobną do Słońca, znajdującą się zaledwie około 140 lat świetlnych od Ziemi.",
-      "Kiedy w 2019 roku satelita NASA TESS (Transiting Exoplanet Survey Satellite) odkrył DS Tuc A b metodą tranzytową, astronomowie uznali, że będzie to idealny obiekt do poszukiwania oznak ucieczki atmosfery ze względu na jego bliską orbitę wokół aktywnej gwiazdy.",
-      "Zespół pod kierownkiem głównego autora, Leonarda dos Santosa, astronoma-adiunkta w Space Telescope Science Institute, po raz pierwszy zaobserwował DS Tuc A b za pomocą Teleskopu Hubble'a w 2020 roku.",
-      "Zdolność teleskopu Hubble'a do obserwacji światła ultrafioletowego i uzyskiwania widm o wysokiej rozdzielczości miała kluczowe znaczenie dla tego badania."
-     ]
-    },
-    {
-     "tytuł": "Szczegóły i liczby",
-     "rodzaj": "punkty",
-     "treść": [
-      "Hubble wykrył strumień wodoru płynący w kierunku młodej gwiazdy DS Tuc A z prędkością 100–400 km/s, zarówno przed jej planetą wielkości Neptuna, jak i za nią.",
-      "Obserwacje najlepiej wyjaśnia fakt, że pole magnetyczne gwiazdy kieruje uciekającą atmosferę planety w stronę gwiazdy.",
-      "Pełne zastrzeżenie Młode planety poza Układem Słonecznym, zwane egzoplanetami, mogą być narażone na silne naprężenia pod wpływem gwiazdy macierzystej, zwłaszcza jeśli znajdują się na bliskich orbitach.",
-      "Astronomowie korzystający z Kosmicznego Teleskopu Hubble'a NASA odkryli planetę, której atmosfera nie tylko jest usuwana, ale także kierowana w stronę gwiazdy przez jej pole magnetyczne."
+      "Artykuł Planeta, która przez 11 lat chowała się na zdjęciach.",
+      "Beta Pictoris d wreszcie znaleziona pochodzi z serwisu Puls Kosmosu ."
      ]
     },
     {
      "tytuł": "Tło",
      "rodzaj": "akapity",
      "treść": [
-      "Kosmiczny Teleskop Hubble'a to teleskop kosmiczny, który został wyniesiony na niską orbitę okołoziemską w 1990 roku podczas misji STS-31 i nadal działa. Uważany jest za jeden z największych i najbardziej wszechstronnych teleskopów kosmicznych, znany jako kluczowe narzędzie badawcze i jako atut w zakresie public relations dla astronomii. Kosmiczny Teleskop Hubble'a został nazwany na cześć astronoma Edwina Hubble'a i jest jednym z Wielkich Obserwatoriów NASA. Instytut Naukowy Teleskopu Kosmicznego (STScI) wybiera cele obserwacji teleskopu Hubble'a i przetwarza uzyskane dane, natomiast Centrum Lotów Kosmicznych im. Goddarda (GSFC) steruje statkiem kosmicznym."
+      "Beta Pictoris b – planeta pozasłoneczna okrążająca gwiazdę Beta Pictoris położoną w gwiazdozbiorze Malarza. Została zaobserwowana bezpośrednio przez teleskopy."
      ],
-     "język": "en",
-     "przypis": "Wikipedia: Hubble Space Telescope",
-     "url": "https://en.wikipedia.org/wiki/Hubble_Space_Telescope"
+     "język": "pl",
+     "przypis": "Wikipedia: Beta Pictoris b",
+     "url": "https://pl.wikipedia.org/wiki/Beta_Pictoris_b"
     }
    ],
    "dlaczego_to_ważne": "",
    "liczby": [
-    "8 million",
-    "13 million",
-    "140",
-    "60",
-    "250",
-    "100"
+    "11 lat"
    ],
    "inne_spojrzenia": [],
    "pojęcia": [],
    "tło": {
-    "hasło": "Hubble Space Telescope",
-    "opis": "NASA/ESA space telescope launched in 1990",
-    "tekst": "The Hubble Space Telescope is a space telescope that was launched into low Earth orbit in 1990 on STS-31 and remains in operation. It is regarded as one of the largest and most versatile space telescopes, renowned as a vital research tool and as a public relations boon for astronomy. The Hubble Space Telescope is named after astronomer Edwin Hubble and is one of NASA's Great Observatories. The Space Telescope Science Institute (STScI) selects Hubble's targets and processes the resulting data, while the Goddard Space Flight Center (GSFC) controls the spacecraft.",
-    "url": "https://en.wikipedia.org/wiki/Hubble_Space_Telescope",
-    "język": "en"
+    "hasło": "Beta Pictoris b",
+    "opis": "planeta pozasłoneczna",
+    "tekst": "Beta Pictoris b – planeta pozasłoneczna okrążająca gwiazdę Beta Pictoris położoną w gwiazdozbiorze Malarza. Została zaobserwowana bezpośrednio przez teleskopy.",
+    "url": "https://pl.wikipedia.org/wiki/Beta_Pictoris_b",
+    "język": "pl"
    },
    "tagi": [
-    "Hubble",
-    "Tuc",
-    "Santos",
-    "Earth"
+    "Pictoris",
+    "Beta Pictoris",
+    "Puls Kosmosu",
+    "Planeta"
    ],
    "emotki": [
     "🪐",
@@ -1504,35 +1338,25 @@
    ],
    "wszystkie_źródła": [
     {
-     "nazwa": "NASA",
-     "tytuł": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-     "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/"
-    },
-    {
-     "nazwa": "Phys.org Astronomy",
-     "tytuł": "Hubble spots signs of a star's magnetic field siphoning a planet's escaping atmosphere",
-     "url": "https://phys.org/news/2026-12-hubble-star-magnetic-field-siphoning.html"
+     "nazwa": "Puls Kosmosu",
+     "tytuł": "Planeta, która przez 11 lat chowała się na zdjęciach. Beta Pictoris d wreszcie znaleziona",
+     "url": "https://www.pulskosmosu.pl/2026/12/planeta-ktora-przez-11-lat-chowala-sie-na-zdjeciach-beta-pictoris-d-wreszcie-znaleziona/"
     }
    ],
-   "liczba_źródeł": 2,
-   "czas_czytania_min": 2,
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
    "tryb": "extractive",
    "ranking": {
-    "wynik": 7.245,
+    "wynik": 3.962,
     "składowe": {
-     "potwierdzenia": 1.9,
-     "ranga_źródła": 1.48,
-     "eksponowanie": 1.53,
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 0.9,
+     "eksponowanie": 0.45,
      "słowa_kluczowe": 1.4,
-     "świeżość": 0.435,
-     "treściwość": 0.5,
-     "język_działu": 0.0
+     "świeżość": 0.338,
+     "treściwość": 0.374,
+     "język_działu": 0.5
     }
-   },
-   "oryginalny_nagłówek": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-   "tłumaczenie": {
-    "z": "en",
-    "silnik": "MyMemory"
    },
    "miejsce": 2
   },
@@ -1543,91 +1367,93 @@
     "emoji": "🗺️",
     "opis": "Ziemia, klimat, oceany, wulkany, mapy i granice"
    },
-   "nagłówek": "Zdjęcia satelitarne ukazują przebieg rzek arktycznych na tle topniejącego lodu morskiego",
-   "lead": "Autor: Adam Smeltz, Uniwersytet Stanowy Pensylwanii Obrazy satelitarne z lat 2003–2023 pokazały, że wiosenne pękanie lodu morskiego rozpoczynało się przybrzeżnie lub na pełnym morzu, w zależności od ujścia rzeki arktycznej. Smugi osadów pojawiły się około dwóch tygodni wcześniej w rejonie rzeki Łeny i tydzień wcześniej w rejonie rzeki Kołymy.",
+   "nagłówek": "Pływające drony wykorzystują światło UV do oczyszczania amerykańskich jezior z niebezpiecznych glonów",
+   "lead": "Zjawisko zakwitu glonów, nasilone przez zmiany klimatyczne i intensywne rolnictwo, zwykle wymaga stosowania toksycznych substancji chemicznych w celu jego zwalczania. W małym biurze na zachód od centrum Columbus trzech badaczy obserwuje ekran, na którym wyświetlane są tysiące punktów danych przesyłanych z pływającego drona, który oczyszcza wodę w jeziorze w północnym Ohio.",
    "język_źródła": "en",
-   "opublikowano": "2026-12-23T22:20:01+00:00",
+   "opublikowano": "2026-12-25T12:00:53+00:00",
    "źródło": {
-    "nazwa": "Phys.org Earth Sciences",
-    "url": "https://phys.org/news/2026-12-satellite-images-arctic-river-patterns.html",
-    "domena": "phys.org"
+    "nazwa": "The Guardian Environment",
+    "url": "https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones",
+    "domena": "theguardian.com"
    },
-   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/satellite-images-illus-2.jpg",
+   "obraz": "https://i.guim.co.uk/img/media/dc6698bc7f7668e0fc7da2b5ffdfdd936161d275/0_0_1784_1428/master/1784.jpg?width=140&quality=85&auto=format&fit=max&s=6e2b370b25bdb4ce967cecd43aba3c5b",
    "sekcje": [
     {
      "tytuł": "Co się stało",
      "rodzaj": "akapity",
      "treść": [
-      "Na rzece Mackenzie wcześniejsze pękanie lodu prawdopodobnie spowodowało, że istniejące smugi stały się widoczne wcześniej, a nie zmieniło sposób dostarczania osadów.",
-      "Pełne zastrzeżenie Gdy naukowcy zajmujący się klimatem prognozują przyszłość w szybko ocieplającej się Arktyce, często oceniają stan lodu morskiego.",
-      "Uważa się, że jego topnienie podnosi temperaturę oceanów i przyczynia się do ocieplenia klimatu na świecie oraz do długotrwałego topnienia lodu w Arktyce. Jednak zmiany w naturalnym krajobrazie wokół tego lodu pozostają w dużej mierze nieznane – tak twierdzi zespół badawczy z Penn State College of Earth and Mineral Sciences, który badał rzeki arktyczne.",
-      "W nowym badaniu, opublikowanym w czasopiśmie Journal of Geophysical Research: Oceans, grupa zidentyfikowała zmieniające się warunki w głównych rzekach Arktyki, które mają wpływ na niedostatecznie obserwowane zjawiska sezonowe związane z rozpadem przybrzeżnego lodu morskiego i pióropuszami osadów.",
-      "W szczególności badacze stwierdzili, że rzeki, które wiosną niosą wody słodkie, dostarczają osady do niektórych obszarów przybrzeżnych znacznie wcześniej w sezonie.",
-      "Naukowcy stwierdzili również, że czas topnienia lodu morskiego skrócił się w pobliżu kilku ujść rzek w Rosji.",
-      "Odkrycia te były zgodne z federalnym priorytetem, jakim jest zrozumienie i przewidywanie zmieniających się warunków naturalnych i zagrożeń na Arktyce, która według naukowców nagrzewa się nawet cztery razy szybciej niż reszta Ziemi.",
-      "Ich zdaniem w szczególności trendy dotyczące rzek mogą zapowiadać, w jaki sposób drogi wodne wpłyną na temperatury w Arktyce i na resztę planety.",
-      "Im więcej informacji i zestawów danych możemy dostarczyć na temat zachodzących zmian, tym bardziej możemy udoskonalić modele, aby przewidzieć, co nas czeka” – powiedziała Elizabeth Tofte, główna autorka artykułu."
+      "Technologia ta pojawia się w krytycznym momencie dla jakości wody na Środkowym Zachodzie USA i w regionie Wielkich Jezior.",
+      "Wysoki poziom intensywnego rolnictwa, spuścizna działalności przemysłowej i rozrastające się ośrodki miejskie sprawiają, że Środkowy Zachód należy do regionów USA najbardziej dotkniętych zjawiskiem zakwitów szkodliwych glonów, które pojawiają się w gorące letnie miesiące.",
+      "Piętnaście cieków wodnych w obszarze zlewiska Wielkich Jezior jest obecnie objętych działaniami Agencji Ochrony Środowiska ze względu na degradację środowiska.",
+      "Szkodliwe zakwity glonów w zachodniej części jeziora Erie stały się tak dużym problemem, że Narodowa Służba Pogodowa (National Weather Service) wprowadziła system prognozowania.",
+      "Jeziora śródlądowe, które są źródłem wody pitnej dla setek tysięcy ludzi, takie jak Grand Lake St Marys w północno-zachodnim Ohio, należą do najbardziej dotkniętych szkodliwym zakwitem glonów.",
+      "W dużej mierze z powodu spływu nawozów rolniczych w zachodniej części jeziora Erie występują jedne z największych i najbardziej niebezpiecznych zakwitów glonów w Stanach Zjednoczonych. Dziesięć lat temu miasto Toledo zostało zmuszone do wydania około 500 milionów dolarów na nowy system oczyszczania wody z powodu toksycznego poziomu glonów w miejskim ujęciu wody pitnej.",
+      "Badanie opublikowane w 2017 roku wykazało, że straty w wartości nieruchomości położonych wokół trzech jezior w Ohio, dotkniętych silnym zakwitem glonów, wyniosły dziesiątki milionów dolarów. Inne badanie wykazało, że spadek liczby wydanych zezwoleń na połowy spowodowany zanieczyszczeniem wody w zachodniej części jeziora Erie w latach 2011–2014 kosztował stan ponad 5,5 mln USD.",
+      "Latem ubiegłego roku zarząd Cleveland MetroParks, który nadzoruje dziesiątki stawów, jezior i dróg wodnych na 18 terenach, zlecił firmie Caddis oczyszczenie wody w jednym ze swoich stawów publicznych. „To nowo odtworzony staw o powierzchni dwóch akrów, specjalnie zaprojektowany jako miejsce, w którym ludzie mogą poznać takie formy rekreacji, jak kajakarstwo, pływanie na desce SUP i wędkarstwo, a w szczególności jako miejsce szkolenia nowych wiosłarzy” – mówi Jenn Grieser, dyrektor ds. zasobów naturalnych w Cleveland MetroParks. „[Dlatego] Chcemy zapewnić jak najwyższą jakość wody”. Dron spełnił swoje zadanie: organizacja odnotowała 80% zmniejszenie zużycia chemicznych środków czyszczących na obszarach, na których był używany dron.",
+      "Pracownicy MetroParks używali siarczanu miedzi do zwalczania rozrostu glonów, ale był on stosowany tylko od strony brzegu, a pracownicy musieli używać środków ochrony indywidualnej."
      ]
     },
     {
      "tytuł": "Tło",
      "rodzaj": "akapity",
      "treść": [
-      "Arktyka to obszar polarny Ziemi otaczający biegun północny, położony na północ od koła podbiegunowego północnego. Region Arktyki, licząc od południka odniesienia IERS w kierunku wschodnim, obejmuje części północnej Norwegii, najbardziej wysuniętej na północ Szwecji, północnej Finlandii, Rosji, Stanów Zjednoczonych (Alaski), Kanady, Królestwa Danii (Grenlandii) i północnej Islandii, a także Ocean Arktyczny i przyległe morza."
+      "Wielkie Jeziora, zwane także Wielkimi Jeziorami Ameryki Północnej, to szereg dużych, połączonych ze sobą jezior słodkowodnych rozciągających się wzdłuż granicy kanadyjsko-amerykańskiej. Pięć jezior to Górne, Michigan, Huron, Erie i Ontario. Szlak wodny Wielkich Jezior umożliwia współczesne podróżowanie i żeglugę po wodach jezior. Jeziora łączą się ostatecznie z Oceanem Atlantyckim za pośrednictwem rzeki Świętego Wawrzyńca, która stanowi ich główny odpływ. Jeziora są również połączone z dorzeczem rzeki Missisipi poprzez Drogę Wodną stanu Illinois."
      ],
      "język": "en",
-     "przypis": "Wikipedia: Arctic",
-     "url": "https://en.wikipedia.org/wiki/Arctic"
+     "przypis": "Wikipedia: Great Lakes",
+     "url": "https://en.wikipedia.org/wiki/Great_Lakes"
     }
    ],
    "dlaczego_to_ważne": "",
    "liczby": [
-    "1%",
-    "11%",
-    "100,000",
-    "10.1029"
+    "6,800",
+    "1,800",
+    "500",
+    "5.5",
+    "18",
+    "80%"
    ],
    "inne_spojrzenia": [],
    "pojęcia": [],
    "tło": {
-    "hasło": "Arctic",
-    "opis": "Polar region of the Earth's northern hemisphere",
-    "tekst": "The Arctic is the polar region of Earth that surrounds the North Pole, lying north of the Arctic Circle. The Arctic region, from the IERS Reference Meridian travelling east, consists of parts of northern Norway, northernmost Sweden, northern Finland, Russia, the United States (Alaska), Canada, Danish Realm (Greenland), and northern Iceland, along with the Arctic Ocean and adjacent seas.",
-    "url": "https://en.wikipedia.org/wiki/Arctic",
+    "hasło": "Great Lakes",
+    "opis": "Group of lakes in North America",
+    "tekst": "The Great Lakes, also called the Great Lakes of North America, are a series of large interconnected freshwater lakes spanning the Canada–United States border. The five lakes are Superior, Michigan, Huron, Erie, and Ontario. The Great Lakes Waterway enables modern travel and shipping by water among the lakes. The lakes connect ultimately to the Atlantic Ocean via the Saint Lawrence River as their primary drainage outflow. The lakes are also connected to the Mississippi River basin through the Illinois Waterway.",
+    "url": "https://en.wikipedia.org/wiki/Great_Lakes",
     "język": "en"
    },
    "tagi": [
-    "Arctic",
-    "Mackenzie",
-    "Kolyma",
-    "Lena"
+    "Byrd",
+    "Great Lakes",
+    "Caddis",
+    "Ohio"
    ],
    "emotki": [
     "🔬"
    ],
    "wszystkie_źródła": [
     {
-     "nazwa": "Phys.org Earth Sciences",
-     "tytuł": "Satellite images illustrate Arctic river patterns amid melting sea ice",
-     "url": "https://phys.org/news/2026-12-satellite-images-arctic-river-patterns.html"
+     "nazwa": "The Guardian Environment",
+     "tytuł": "Floating drones use UV light to clear US lakes of dangerous algae",
+     "url": "https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones"
     }
    ],
    "liczba_źródeł": 1,
    "czas_czytania_min": 2,
    "tryb": "extractive",
    "ranking": {
-    "wynik": 3.797,
+    "wynik": 3.098,
     "składowe": {
      "potwierdzenia": 0.0,
      "ranga_źródła": 1.05,
-     "eksponowanie": 0.63,
-     "słowa_kluczowe": 1.4,
-     "świeżość": 0.217,
+     "eksponowanie": 0.81,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.388,
      "treściwość": 0.5,
      "język_działu": 0.0
     }
    },
-   "oryginalny_nagłówek": "Satellite images illustrate Arctic river patterns amid melting sea ice",
+   "oryginalny_nagłówek": "Floating drones use UV light to clear US lakes of dangerous algae",
    "tłumaczenie": {
     "z": "en",
     "silnik": "MyMemory"
@@ -1641,105 +1467,93 @@
     "emoji": "🗺️",
     "opis": "Ziemia, klimat, oceany, wulkany, mapy i granice"
    },
-   "nagłówek": "Pięć ekstremalnych zjawisk pogodowych w 2026 roku, w których kluczową rolę odegrały zmiany klimatyczne",
-   "lead": "W ciągu 2026 roku naukowcy z zespołu World Weather Attribution stwierdzili, że spowodowane przez człowieka zmiany klimatu przyczyniły się do nasilenia ekstremalnych zjawisk pogodowych na całym świecie. Oto przegląd pięciu poważnych ekstremalnych zjawisk pogodowych, o których Mongabay informował w tym roku i w których zmiany klimatu odegrały decydującą rolę, oraz jednego…",
+   "nagłówek": "Według ekspertów w wyniku podwójnego trzęsienia ziemi w Wenezueli mogło zginąć prawie 35 tysięcy osób",
+   "lead": "Model oparty na ocenach szkód w około 1000 budynków i 5000 symulacji oszacował liczbę ofiar śmiertelnych podwójnego trzęsienia ziemi w Wenezueli na 34 800, podczas gdy oficjalna liczba ofiar wynosi 6509. Szacunki wahały się od 27 000 do 40 000, przy czym około dwie trzecie zgonów przypisano co najmniej zawaleniu się budynków mieszkalnych…",
    "język_źródła": "en",
-   "opublikowano": "2026-12-24T15:14:29+00:00",
+   "opublikowano": "2026-12-25T11:40:02+00:00",
    "źródło": {
-    "nazwa": "Mongabay",
-    "url": "https://news.mongabay.com/short-article/2026/12/five-extreme-weather-events-in-2026-where-climate-change-played-a-central-role/",
-    "domena": "news.mongabay.com"
+    "nazwa": "Phys.org Earth Sciences",
+    "url": "https://phys.org/news/2026-12-expert-venezuela-twin-quakes.html",
+    "domena": "phys.org"
    },
-   "obraz": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24050509/Indonesia_Wildfires_2026-08-29_optimized_4000-768x512.png",
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-twin-earthquakes-t.jpg",
    "sekcje": [
     {
      "tytuł": "Co się stało",
      "rodzaj": "akapity",
      "treść": [
-      "W kwietniu i maju 2026 roku śmiercionośne fale upałów przed monsunem nawiedziły Indie i Pakistan, powodując wzrost temperatury powyżej 46°C (115°F).",
-      "Badanie WWA wykazało, że zmiana klimatu sprawiła, iż 15-dniowa fala upałów stała się trzykrotnie bardziej prawdopodobna i o 1°C (1,8°F) gorętsza.",
-      "Zjawisko to spowodowało suszę rolniczą na obszarze 1 miliona kilometrów kwadratowych (prawie 400 000 mil kw.), jednak fale upałów nie są objęte oficjalnym finansowaniem pomocy w przypadku klęsk żywiołowych w żadnym z tych krajów.",
-      "Pożary, które miały miejsce w okresie od sierpnia do października 2026 r., strawiły 1,9 miliona hektarów (4,7 miliona akrów) torfowisk i lasów deszczowych w Indonezji oraz naraziły 12,5 miliona ludzi na niebezpieczne zanieczyszczenie powietrza.",
-      "Chociaż El Niño spowodowało zmniejszenie opadów o 50%, badacze WWA stwierdzili, że zmiany klimatyczne spowodowały wzrost temperatury w porze suchej o 1,6°C (2,9°F), co trzykrotnie zwiększyło prawdopodobieństwo wystąpienia tygodniowych ekstremalnych warunków atmosferycznych charakteryzujących się wysoką temperaturą i suchością.",
-      "Zdegradowane, osuszone torfowiska tliły się przez tygodnie, co – zdaniem naukowców – podkreśla pilną potrzebę ich renaturalizacji.",
-      "W maju 2026 roku miliony muzułmanów zebrały się na pielgrzymce hadżdż w Mekce w Arabii Saudyjskiej podczas fali upałów.",
-      "W raporcie WWA stwierdzono, że majowe temperatury w Mekce odpowiadały letnim upałom z lat 80. XX wieku i były o 3,5°C (6,3°F) wyższe od poziomów sprzed epoki przemysłowej.",
-      "Naukowcy przewidują, że 97% pielgrzymów udających się na hadżdż będzie narażonych na niebezpieczne upały, jeśli do 2100 roku globalne ocieplenie osiągnie 3°C (5,4°F)."
-     ]
-    },
-    {
-     "tytuł": "Szczegóły i liczby",
-     "rodzaj": "punkty",
-     "treść": [
-      "2023 r. pięciu Inuitów-myśliwych z Kugluktuku, społeczności w Nunavut na północy Kanady, w której mieszka około 1300 osób, w panice zapukało do drzwi lokalnego urzędu ochrony przyrody."
+      "To podsumowanie zostało wygenerowane automatycznie przy użyciu sztucznej inteligencji.",
+      "Pełne oświadczenie o wyłączeniu odpowiedzialności Według informacji przekazanych w czwartek agencji AFP przez firmę konsultingową Anova, która zbadała 1 000 uszkodzonych budynków, dwa trzęsienia ziemi, które nawiedziły Wenezuelę w czerwcu, mogły zabić blisko 35 000 osób, czyli około pięciokrotnie więcej niż wynosi oficjalna liczba ofiar.",
+      "Kolejne po sobie trzęsienia ziemi o sile 7,2 i 7,5 stopnia w skali Richtera spowodowały 24 czerwca spustoszenie w nadmorskim stanie La Guaira, zamieniając setki budynków w gruz.",
+      "Ostatni oficjalny bilans ofiar śmiertelnych podany przez rząd tymczasowej prezydent Delcy Rodriguez 8 sierpnia",
+      "Rząd nigdy nie podał liczby osób zaginionych, ale władze lokalne w La Guaira oszacowały, że zaginęło jeszcze kilka tysięcy osób.",
+      "Firma Anova, która przeprowadza badania ilościowe oparte na modelach statystycznych, wykonała 5000 symulacji trzęsień ziemi, aby określić najbardziej prawdopodobny scenariusz.",
+      "Przeprowadzono badania terenowe w około 1000 uszkodzonych budynków, aby stworzyć model prawdopodobieństwa uwzględniający liczbę mieszkańców La Guairy, dane satelitarne dotyczące liczby osób obecnych w momencie trzęsień ziemi oraz szacunkową śmiertelność w każdym budynku na podstawie jego wielkości i stanu technicznego.",
+      "„Kiedy mówię, że liczba 34 800 to wynik końcowy, nie oznacza to, że jest to jedyny możliwy wynik, ale że jest to szacunkowa wartość centralna uzyskana na podstawie 5000 symulacji” – powiedział agencji AFP sześć miesięcy po katastrofie Omar Zambrano, główny ekonomista Anovy, ceniony autorytet w Wenezueli.",
+      "Najniższa liczba, jaka wynikała z badania, to 27 000, a najwyższa – 40 000."
      ]
     },
     {
      "tytuł": "Tło",
      "rodzaj": "akapity",
      "treść": [
-      "Indonezja, oficjalnie Republika Indonezji, to kraj w Azji Południowo-Wschodniej i Oceanii, położony między Oceanem Indyjskim a Pacyfikiem. Składająca się z ponad 17 000 wysp – w tym Sumatry, Jawy, Celebesu oraz części Borneo i Nowej Gwinei – jest największym na świecie państwem archipelagowym i 14. co do wielkości krajem pod względem powierzchni. Indonezja posiada rozległe lasy tropikalne i ekosystemy morskie, które zapewniają jedne z najwyższych na świecie poziomów bioróżnorodności."
+      "Wenezuela, oficjalnie Boliwariańska Republika Wenezueli, to kraj położony na północnym wybrzeżu Ameryki Południowej, składający się z kontynentalnego lądu oraz licznych wysp i wysepek na Morzu Karaibskim. Zajmuje powierzchnię 912 050 km² (352 140 mil kw.), a jej populację w 2025 r. szacuje się na 31,8 miliona. Stolicą i największym skupiskiem miejskim jest Caracas. Terytorium kontynentalne graniczy od północy z Morzem Karaibskim i Oceanem Atlantyckim, od zachodu z Kolumbią, od południa z Brazylią, od wschodu z Gujaną, a od północnego wschodu z Trynidadem i Tobago. Wenezuela składa się z 23 stanów, Dystryktu Stołecznego oraz Terytoriów Federalnych obejmujących wyspy przybrzeżne Wenezueli. Wenezuela należy do najbardziej zurbanizowanych krajów Ameryki Łacińskiej, a szacunkowy wskaźnik urbanizacji w 2022 roku wynosił 88,4%. Zdecydowana większość Wenezuelczyków mieszka na obszarach miejskich na północy kraju, w tym w…"
      ],
      "język": "en",
-     "przypis": "Wikipedia: Indonesia",
-     "url": "https://en.wikipedia.org/wiki/Indonesia"
+     "przypis": "Wikipedia: Venezuela",
+     "url": "https://en.wikipedia.org/wiki/Venezuela"
     }
    ],
    "dlaczego_to_ważne": "",
    "liczby": [
-    "46",
-    "115",
-    "15",
-    "1°C",
-    "1.8",
-    "1 million"
+    "1,000",
+    "5,000",
+    "34,800",
+    "6,509",
+    "27,000",
+    "40,000"
    ],
    "inne_spojrzenia": [],
    "pojęcia": [],
    "tło": {
-    "hasło": "Indonesia",
-    "opis": "Country in Southeast Asia and Oceania",
-    "tekst": "Indonesia, officially the Republic of Indonesia, is a country in Southeast Asia and Oceania, between the Indian and Pacific oceans. Comprising more than 17,000 islands—including Sumatra, Java, Sulawesi, and parts of Borneo and New Guinea—it is the world's largest archipelagic state and the 14th-largest country by area. Indonesia has extensive tropical forests and marine ecosystems that support some of the world's highest levels of biodiversity.",
-    "url": "https://en.wikipedia.org/wiki/Indonesia",
+    "hasło": "Venezuela",
+    "opis": "Country in South America",
+    "tekst": "Venezuela, officially the Bolivarian Republic of Venezuela, is a country on the northern coast of South America, consisting of a continental landmass and various islands and islets in the Caribbean Sea. It comprises an area of 912,050 km2 (352,140 sq mi), with a population estimated at 31.8 million in 2025. The capital and largest urban agglomeration is Caracas. The continental territory is bordered on the north by the Caribbean Sea and the Atlantic Ocean, on the west by Colombia, on the south by Brazil, on the east by Guyana, and on the northeast by Trinidad and Tobago. Venezuela consists of 23 states, the Capital District, and the Federal Dependencies covering Venezuela's offshore islands. Venezuela is among the most urbanized countries in Latin America, with an estimated urbanization rate of 88.4% in 2022. The vast majority of Venezuelans live in urban areas in the north, including in…",
+    "url": "https://en.wikipedia.org/wiki/Venezuela",
     "język": "en"
    },
    "tagi": [
-    "Indonesia",
-    "August",
-    "Spain",
-    "Hajj"
+    "La Guaira",
+    "Venezuela",
+    "Venezuela's",
+    "June"
    ],
    "emotki": [
     "🔬"
    ],
    "wszystkie_źródła": [
     {
-     "nazwa": "Mongabay",
-     "tytuł": "Five extreme weather events in 2026 where climate change played a central role",
-     "url": "https://news.mongabay.com/short-article/2026/12/five-extreme-weather-events-in-2026-where-climate-change-played-a-central-role/"
-    },
-    {
-     "nazwa": "Mongabay",
-     "tytuł": "Indigenous hunters in Canada help scientists detect caribou disease, likely worsened by climate change",
-     "url": "https://news.mongabay.com/2026/12/indigenous-hunters-in-canada-help-scientists-detect-caribou-disease-likely-worsened-by-climate-change/"
+     "nazwa": "Phys.org Earth Sciences",
+     "tytuł": "Expert study says Venezuela's twin quakes may have killed almost 35,000",
+     "url": "https://phys.org/news/2026-12-expert-venezuela-twin-quakes.html"
     }
    ],
    "liczba_źródeł": 1,
    "czas_czytania_min": 2,
    "tryb": "extractive",
    "ranking": {
-    "wynik": 3.334,
+    "wynik": 2.946,
     "składowe": {
      "potwierdzenia": 0.0,
-     "ranga_źródła": 1.208,
-     "eksponowanie": 0.72,
+     "ranga_źródła": 1.05,
+     "eksponowanie": 0.9,
      "słowa_kluczowe": 0.35,
-     "świeżość": 0.595,
-     "treściwość": 0.461,
+     "świeżość": 0.383,
+     "treściwość": 0.263,
      "język_działu": 0.0
     }
    },
-   "oryginalny_nagłówek": "Five extreme weather events in 2026 where climate change played a central role",
+   "oryginalny_nagłówek": "Expert study says Venezuela's twin quakes may have killed almost 35,000",
    "tłumaczenie": {
     "z": "en",
     "silnik": "MyMemory"
@@ -1753,100 +1567,98 @@
     "emoji": "🎬",
     "opis": "film, seriale, muzyka, gry i to, o czym mówi internet"
    },
-   "nagłówek": "Bracia Russo o \"Avengers: Doomsday\": \"Pamiętajcie, że to filmy dla dzieciaków\"",
-   "lead": "Choć \" Avengers: Doomsday \" bez wątpienia jest jednym z największych kasowych przebojów tego roku, raczej nie może mówić o sukcesie artystycznym. Bracia Russo odnieśli się do zarzutów krytyków i części fanów.",
+   "nagłówek": "Jaki George Michael był prywatnie? \"Całe życie opierało się na strachu\"",
+   "lead": "25 grudnia 2026 r. mija 10 lat od śmierci George'a Michaela, która wstrząsnęła światem show-biznesu. Brytyjski wokalista odszedł w wieku 53 lat, pozostawiając po sobie przeboje, takie jak \"Careless Whisper\" czy szczególnie uwielbiane w grudniu \"Last Christmas\" (nagrane w Wham!).",
    "język_źródła": "pl",
-   "opublikowano": "2026-12-24T10:40:00+00:00",
+   "opublikowano": "2026-12-25T04:55:05+00:00",
    "źródło": {
-    "nazwa": "Filmweb",
-    "url": "https://www.filmweb.pl/news/Bracia+Russo+o+%22Avengers%3A+Doomsday%22%3A+%22Pami%C4%99tajcie%2C+%C5%BCe+to+filmy+dla+dzieciak%C3%B3w%22-170313",
-    "domena": "filmweb.pl"
+    "nazwa": "Interia Muzyka",
+    "url": "https://muzyka.interia.pl/pop/news-mija-10-lat-od-smierci-george-a-michaela-od-sukcesu-last-chr,nId,23591874",
+    "domena": "muzyka.interia.pl"
    },
-   "obraz": "https://fwcdn.pl/nph/2025458/2026/80635_1.16.jpg",
+   "obraz": "https://i.iplsc.com/-/000NO2Y71AGDHEIF-C321.webp",
    "sekcje": [
     {
      "tytuł": "Co się stało",
      "rodzaj": "akapity",
      "treść": [
-      "Bracia Russo o \"Avengers: Doomsday\" W rozmowie z"
+      "Choć gwiazdor zdobył międzynarodową popularność i odnosił sukces za sukcesem, prywatnie mierzył się z samotnością i walką o prawo do bycia w pełni sobą.",
+      "George Michael uznawany był za jedną z największych gwiazd muzyki pop, którą wymieniano obok nazwisk, takich jak Michael Jackson czy Madonna .",
+      "Karierę rozpoczął w duecie Wham!, który stworzył wraz z Andrewem Ridgeleyem w latach 80.",
+      "Muzycy wylansowali wspólnie przeboje, takie jak \"Wake Me Up Before You Go-Go\", \"Everything She Wants\" czy \"Last Christmas\", czyli hit będący nieodłącznym elementem każdych świąt.",
+      "Nie wszyscy wiedzą natomiast, że piosenka ma niewiele wspólnego z Bożym Narodzeniem - wokalista napisał ją w lutym 1984 r., w mieszkaniu swoich rodziców, gdzie starał się pozbierać po złamanym sercu , ani myśląc o świątecznych szlagierach.",
+      "Sukces Wham! był bezsprzeczny - grupa w zaledwie pięć lat zyskała ogromną popularność, sprzedając 20 mln albumów i 15 mln singli na całym świecie.",
+      "Jego debiutancki solowy album \"Faith\", wydany w 1987 r., uczynił z piosenkarza światową supergwiazdę.",
+      "Wówczas krytycy docenili nie tylko wokal artysty, ale także zdolności kompozytorskie i producenckie.",
+      "Płyta utrzymywała się na szczycie amerykańskiej listy Billboard 200 aż przez 12 tygodni i przyniosła wokaliście nagrodę Grammy w kategorii Album Roku."
      ]
     },
     {
-     "tytuł": "Szczegóły i liczby",
-     "rodzaj": "punkty",
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
      "treść": [
-      "Australijski aktor, który od prawie dwudziestu lat wciela się w postać Thora, wyraził również wdzięczność, za to, że mógł tę rolę zagrać aż dziesięciokrotnie.",
-      "Po tym, jak najnowsza odsłona superbohaterskiego uniwersum film \"Avengers: Doomsday\" pobił wszelkie rekordy i zanotował najlepsze otwarcie w historii w amerykańskich kinach (366 milionów dolarów) aktor postanowił podziękować fanom za te wszystkie lata i odniesiony sukces.",
-      "Pamiętam jak zaczynałem i myślałem, że uda zagrać się tę rolę raz czy dwa, zanim ktoś się zorientuje, że nie wiem, co robię."
-     ]
+      "George Michael, właśc. Georgios Kyriacos Panayiotou – brytyjski piosenkarz, producent muzyczny i kompozytor muzyki pop i soul pochodzenia grecko-cypryjskiego i angielskiego. W 2023 wprowadzony pośmiertnie do Rock and Roll Hall of Fame."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: George Michael",
+     "url": "https://pl.wikipedia.org/wiki/George_Michael"
     }
    ],
    "dlaczego_to_ważne": "",
    "liczby": [
-    "366 milionów",
-    "365",
-    "977.2",
-    "81%",
-    "39%",
-    "70%"
+    "25",
+    "10 lat",
+    "53 lat",
+    "80",
+    "20 mln",
+    "15 mln"
    ],
-   "inne_spojrzenia": [
-    {
-     "źródło": "Filmweb",
-     "ujęcie": "Najnowsze widowisko Marvela i braci Russo \" Avengers: Doomsday \" jest hitem kinowym nie tylko na świecie.",
-     "url": "https://www.filmweb.pl/news/Milion+widz%C3%B3w+w+Polsce+zobaczy%C5%82o+%22Avengers%3A+Doomsday%22-170308"
-    },
-    {
-     "źródło": "Interia Film",
-     "ujęcie": "Chris Hemsworth w postać Thora w widowiskach Marvela wciela się od prawie dwóch dekady.",
-     "url": "https://film.interia.pl/wiadomosci/news-avengers-doomsday-bije-rekordy-ze-wzruszeniem-podziekowal-wi,nId,23592617"
-    }
-   ],
+   "inne_spojrzenia": [],
    "pojęcia": [],
-   "tło": null,
+   "tło": {
+    "hasło": "George Michael",
+    "opis": "brytyjski piosenkarz (1963–2016)",
+    "tekst": "George Michael, właśc. Georgios Kyriacos Panayiotou – brytyjski piosenkarz, producent muzyczny i kompozytor muzyki pop i soul pochodzenia grecko-cypryjskiego i angielskiego. W 2023 wprowadzony pośmiertnie do Rock and Roll Hall of Fame.",
+    "url": "https://pl.wikipedia.org/wiki/George_Michael",
+    "język": "pl"
+   },
    "tagi": [
-    "Russo",
-    "Avengers Doomsday Pamiętajcie",
-    "Choć Avengers Doomsday",
-    "Avengers Doomsday"
+    "George Michael",
+    "Wham",
+    "George'a Michaela",
+    "Last Christmas"
    ],
    "emotki": [
-    "⚖️",
-    "🎬"
+    "🎵"
    ],
    "wszystkie_źródła": [
     {
-     "nazwa": "Filmweb",
-     "tytuł": "Bracia Russo o \"Avengers: Doomsday\": \"Pamiętajcie, że to filmy dla dzieciaków\"",
-     "url": "https://www.filmweb.pl/news/Bracia+Russo+o+%22Avengers%3A+Doomsday%22%3A+%22Pami%C4%99tajcie%2C+%C5%BCe+to+filmy+dla+dzieciak%C3%B3w%22-170313"
+     "nazwa": "Interia Muzyka",
+     "tytuł": "Jaki George Michael był prywatnie? \"Całe życie opierało się na strachu\"",
+     "url": "https://muzyka.interia.pl/pop/news-mija-10-lat-od-smierci-george-a-michaela-od-sukcesu-last-chr,nId,23591874"
     },
     {
-     "nazwa": "Filmweb",
-     "tytuł": "Milion widzów w Polsce zobaczyło \"Avengers: Doomsday\"",
-     "url": "https://www.filmweb.pl/news/Milion+widz%C3%B3w+w+Polsce+zobaczy%C5%82o+%22Avengers%3A+Doomsday%22-170308"
+     "nazwa": "BBC Kultura",
+     "tytuł": "Wham's Last Christmas makes history as the 75th Christmas number one",
+     "url": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "nazwa": "Interia Film",
-     "tytuł": "\"Avengers: Doomsday\" bije rekordy. Ze wzruszeniem podziękował wiernym fanom",
-     "url": "https://film.interia.pl/wiadomosci/news-avengers-doomsday-bije-rekordy-ze-wzruszeniem-podziekowal-wi,nId,23592617"
-    },
-    {
-     "nazwa": "The Guardian Film",
-     "tytuł": "The Avengers: Doomsday post-credits farrago shows that Marvel is taking its fans for granted. Bad idea",
-     "url": "https://www.theguardian.com/film/2026/dec/24/avengers-doomsday-post-credits-marvel-taking-fans-granted"
+     "nazwa": "The Guardian Music",
+     "tytuł": "The 10 best experimental albums of 2026",
+     "url": "https://www.theguardian.com/music/2026/dec/25/the-10-best-experimental-albums-of-2026"
     }
    ],
    "liczba_źródeł": 3,
    "czas_czytania_min": 1,
    "tryb": "extractive",
    "ranking": {
-    "wynik": 8.755,
+    "wynik": 8.871,
     "składowe": {
      "potwierdzenia": 3.8,
-     "ranga_źródła": 1.622,
-     "eksponowanie": 1.17,
-     "słowa_kluczowe": 0.7,
-     "świeżość": 0.463,
+     "ranga_źródła": 1.492,
+     "eksponowanie": 1.8,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.429,
      "treściwość": 0.5,
      "język_działu": 0.5
     }
@@ -1860,80 +1672,90 @@
     "emoji": "🎬",
     "opis": "film, seriale, muzyka, gry i to, o czym mówi internet"
    },
-   "nagłówek": "Meryl Streep, Leonardo DiCaprio i Hilary Swank żegnają Clinta Eastwooda",
-   "lead": "Wczoraj świat obiegła smutna informacja o śmierci Clinta Eastwooda . Legendarny aktor i reżyser zmarł w wieku 96 lat.",
+   "nagłówek": "Abrakadabra to czary i magia? \"Harry Potter\" – pierwsze wrażenia",
+   "lead": "Czy perypetie Harry’ego Pottera wciąż mają w sobie pierwiastek magii? Młody czarodziej wraca – tym razem na małym ekranie – i możemy to sprawdzić na własną rękę.",
    "język_źródła": "pl",
-   "opublikowano": "2026-12-24T09:34:00+00:00",
+   "opublikowano": "2026-12-25T10:02:00+00:00",
    "źródło": {
     "nazwa": "Filmweb",
-    "url": "https://www.filmweb.pl/news/Meryl+Streep%2C+Leonardo+DiCaprio+i+Hilary+Swank+%C5%BCegnaj%C4%85+Clinta+Eastwooda-170310",
+    "url": "https://www.filmweb.pl/news/Abrakadabra+to+czary+i+magia+%22Harry+Potter%22+%E2%80%93+pierwsze+wra%C5%BCenia-170270",
     "domena": "filmweb.pl"
    },
-   "obraz": "https://fwcdn.pl/nph/2025458/2026/80630_1.16.jpg",
+   "obraz": "https://fwcdn.pl/nph/1985708/2026/80488_1.16.jpg",
    "sekcje": [
     {
      "tytuł": "Co się stało",
      "rodzaj": "akapity",
      "treść": [
-      "Żegnają go gwiazdy Hollywood, z którym przez lata miał okazję współpracować.",
-      "Meryl Streep żegna Clint Eastwooda <a class='internal'"
+      "Na HBO zadebiutowały już dwa pierwsze odcinki pierwszego sezonu serialu, w którym w tytułowego bohater wciela się <a class='internal'"
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Produkcja \" Harry Potter i Kamień Filozoficzny \" debiutuje dwoma odcinkami dziś, w pierwszy dzień świąt, 25 grudnia 2026 roku .",
+      "W Polsce, na antenie HBO oraz w serwisie <a href='https://www3.smartadserver.com/h/cc?imgid=42768633' class='external'",
+      "— Nie ma czegoś takiego jak magia — powiedział wujek Vernon Harry’emu Potterowi w pierwszym filmie o młodym czarodzieju stworzonym przez J.K.",
+      "Siła brytyjskiego aktorstwa w filmach o Harrym Potterze była imponująca — tutaj nie ma nikogo, kto dorównałby powadze Maggie Smith, Richarda Harrisa czy Michaela Gambona, a w obsadzie brakuje też nazwisk tej klasy co Julie Walters, Fiona Shaw, Richard Griffiths czy John Cleese."
      ]
     }
    ],
    "dlaczego_to_ważne": "",
    "liczby": [
-    "96 lat",
-    "31",
-    "5,000",
-    "11"
+    "25",
+    "42768633"
    ],
-   "inne_spojrzenia": [],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Onet Kultura",
+     "ujęcie": "Film ją miał, Nowy serial HBO już nie.",
+     "url": "https://kultura.onet.pl/wiadomosci/nowy-harry-potter-nie-ma-tej-magii-jaka-mialy-filmy-opinia/w230y0j"
+    }
+   ],
    "pojęcia": [],
    "tło": null,
    "tagi": [
-    "Streep Leonardo DiCaprio",
-    "Clinta Eastwooda Wczoraj",
-    "Clinta Eastwooda",
-    "Clint Eastwooda"
+    "Harry’ego Pottera",
+    "Potter"
    ],
    "emotki": [
-    "🎬",
-    "🎭"
+    "🎬"
    ],
    "wszystkie_źródła": [
     {
      "nazwa": "Filmweb",
-     "tytuł": "Meryl Streep, Leonardo DiCaprio i Hilary Swank żegnają Clinta Eastwooda",
-     "url": "https://www.filmweb.pl/news/Meryl+Streep%2C+Leonardo+DiCaprio+i+Hilary+Swank+%C5%BCegnaj%C4%85+Clinta+Eastwooda-170310"
+     "tytuł": "Abrakadabra to czary i magia? \"Harry Potter\" – pierwsze wrażenia",
+     "url": "https://www.filmweb.pl/news/Abrakadabra+to+czary+i+magia+%22Harry+Potter%22+%E2%80%93+pierwsze+wra%C5%BCenia-170270"
+    },
+    {
+     "nazwa": "Filmweb",
+     "tytuł": "Już dziś premiera dwóch odcinków serialu HBO Original \"Harry Potter i Kamień Filozoficzny\"",
+     "url": "https://www.filmweb.pl/news/Ju%C5%BC+dzi%C5%9B+premiera+dw%C3%B3ch+odcink%C3%B3w+serialu+HBO+Original+%22Harry+Potter+i+Kamie%C5%84+Filozoficzny%22-170298"
+    },
+    {
+     "nazwa": "Onet Kultura",
+     "tytuł": "\"Nowy Harry Potter nie ma tej magii, jaką miały filmy\" [OPINIA]",
+     "url": "https://kultura.onet.pl/wiadomosci/nowy-harry-potter-nie-ma-tej-magii-jaka-mialy-filmy-opinia/w230y0j"
     },
     {
      "nazwa": "BBC Kultura",
-     "tytuł": "Clint Eastwood: The Man with No Name who became a giant of American cinema",
-     "url": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "nazwa": "BBC Kultura",
-     "tytuł": "Five of Clint Eastwood's essential films and how to watch them",
-     "url": "https://www.bbc.co.uk/news/articles/c64ggdnn21peo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "nazwa": "The Guardian Film",
-     "tytuł": "Most people thought Clint Eastwood was a Republican. The truth was complicated | David Smith",
-     "url": "https://www.theguardian.com/global/2026/dec/23/clint-eastwood-politics"
+     "tytuł": "Harry Potter fans and critics give their verdicts on new TV show",
+     "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss"
     }
    ],
    "liczba_źródeł": 3,
    "czas_czytania_min": 1,
    "tryb": "extractive",
    "ranking": {
-    "wynik": 7.584,
+    "wynik": 8.848,
     "składowe": {
      "potwierdzenia": 3.8,
-     "ranga_źródła": 1.717,
-     "eksponowanie": 0.36,
-     "słowa_kluczowe": 0.35,
-     "świeżość": 0.357,
-     "treściwość": 0.5,
+     "ranga_źródła": 1.68,
+     "eksponowanie": 0.99,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.459,
+     "treściwość": 0.369,
      "język_działu": 0.5
     }
    },
@@ -1944,7 +1766,7 @@
  "statystyki": {
   "kanały_ok": 71,
   "kanały_błędne": 2,
-  "znaki_tłumaczone": 17620,
+  "znaki_tłumaczone": 12682,
   "niedziałające_kanały": [
    {
     "url": "https://www.nature.com/nature.rss",
@@ -1956,6 +1778,6 @@
    }
   ],
   "działy": 18,
-  "artykuły_w_oknie": 54
+  "artykuły_w_oknie": 41
  }
 }
