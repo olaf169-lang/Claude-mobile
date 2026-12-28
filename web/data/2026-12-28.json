@@ -1,0 +1,1495 @@
+{
+ "wersja": "1.0.0",
+ "wydanie": "2026-12-28",
+ "dotyczy_dnia": "2026-12-27",
+ "wygenerowano": "2026-12-28T15:23:25+00:00",
+ "strefa": "Europe/Warsaw",
+ "tryb": "ekstrakcyjny",
+ "demo": false,
+ "pozycje": [
+  {
+   "dział": {
+    "id": "polska",
+    "nazwa": "Polska",
+    "emoji": "🇵🇱",
+    "opis": "polityka, gospodarka, handel, sprawy krajowe"
+   },
+   "nagłówek": "Ujawniają tajny raport po ataku na Iran. Miażdżące dane dla USA",
+   "lead": "Tajny raport sporządzony na zlecenie Sił Powietrznych USA na temat wojny z Iranem ujawnił miażdżące dla Amerykanów braki i problemy. Mowa o błędnych ocenach i decyzjach, braku przygotowań czy słabościach - ujawnia \"New York Times\" i pisze, jaki kraj mógłby je wykorzystać.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-27T19:59:07+00:00",
+   "źródło": {
+    "nazwa": "Interia Fakty",
+    "url": "https://wydarzenia.interia.pl/kraj/news-nie-jestesmy-w-stanie-media-ujawniaja-miazdzacy-raport-po-at,nId,23593310",
+    "domena": "wydarzenia.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000NODIXE1XOKTGQ-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Wskazuje też, ile czasu zajmie USA uzupełnienie zużytej amunicji.",
+      "Dokument, o którym pisze dziennik, to tajny raport stworzony przez ekspertów think tanku RAND Corporation na zlecenie Sił Powietrznych USA dotyczący wniosków wyciągniętych z pierwszych 40 dni wojny z Iranem.",
+      "Autorzy stwierdzili, że dowódcy wojskowi nie doszacowali ilości amunicji niezbędnej do przeprowadzenia zakrojonej na szeroką skalę kampanii bombardowań Iranu.",
+      "W raporcie oceniono, że uzupełnienie amunicji zużytej w pierwszych tygodniach kampanii bombardowań do poziomu pozwalającego wojsku na skuteczne prowadzenie wojny z Chinami zajmie od pięciu do 10 lat.",
+      "Pocisków zużyto dwukrotnie więcej, niż zakładali planiści Dowództwa Centralnego USA (CENTCOM).",
+      "Nie wymieniono, o które typy amunicji chodzi, lecz autorzy skoncentrowali się na trudnościach związanych z szybką wymianą pocisków takich jak rakiety manewrujące JASSM, a także niektórych pocisków powietrze-powietrze.",
+      "Wśród innych problemów wymieniono kłopoty Sił Powietrznych z wystarczająco szybkim działaniem, aby identyfikować i atakować cele , oraz brak odpowiednich planów awaryjnych, aby poradzić sobie z nieoczekiwanymi problemami.",
+      "Według \"NYT\" raport zdawkowo mówi też o problemach, które zostały uwypuklone przez \"mikrozarządzanie\" walką przez najwyższych urzędników państwa, co zdaniem dziennika jest aluzją do prezydenta USA Donalda Trumpa lub szefa Pentagonu Pete'a Hegsetha.",
+      "\"Obecne procesy prowadzenia wojny pokazały, że nie jesteśmy w stanie sprostać poważnym operacjom bojowym\" - napisali autorzy."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Dokument, o którym pisze dziennik \"The New York Times\", to raport napisany przez ekspertów think tanku RAND Corporation na zlecenie Sił Powietrznych USA.",
+      "Dotyczy on wniosków wyciągniętych z pierwszych 40 dni wojny z Iranem.",
+      "Autorzy raportu stwierdzili, że dowódcy wojskowi znacznie niedoszacowali ilość amunicji niezbędnej do przeprowadzenia zakrojonej na szeroką skalę kampanii bombardowań Iranu.",
+      "W raporcie oceniono, że uzupełnienie amunicji zużytej w pierwszych tygodniach kampanii bombardowań do poziomu pozwalającego wojsku na skuteczne prowadzenie wojny z Chinami zajmie od 5 do 10 lat.",
+      "Wśród innych problemów wymieniono kłopoty Sił Powietrznych z wystarczająco szybkim działaniem, aby identyfikować i atakować cele, oraz brak odpowiednich planów awaryjnych, aby poradzić sobie z nieoczekiwanymi problemami."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "40 dni",
+    "10 lat",
+    "175",
+    "3,3 tys.",
+    "30",
+    "25"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Iranem",
+    "Sił Powietrznych USA",
+    "Chinami",
+    "Iran"
+   ],
+   "emotki": [
+    "⚔️",
+    "🚀"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Fakty",
+     "tytuł": "Ujawniają tajny raport po ataku na Iran. Miażdżące dane dla USA",
+     "url": "https://wydarzenia.interia.pl/kraj/news-nie-jestesmy-w-stanie-media-ujawniaja-miazdzacy-raport-po-at,nId,23593310"
+    },
+    {
+     "nazwa": "Gazeta.pl",
+     "tytuł": "\"NYT\" ujawnia tajny raport ws. wojny z Iranem. \"Seria poważnych błędów\"",
+     "url": "https://wiadomosci.gazeta.pl/swiat/7,198075,33195134,nyt-ujawnia-tajny-raport-ws-wojny-z-iranem-seria-powaznych.html"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 4.809,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.15,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.487,
+     "treściwość": 0.422,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "polska",
+    "nazwa": "Polska",
+    "emoji": "🇵🇱",
+    "opis": "polityka, gospodarka, handel, sprawy krajowe"
+   },
+   "nagłówek": "Trump ostrzega przed III wojną światową. Wskazuje na jedną ustawę",
+   "lead": "Biały Dom ostrzegł republikańskich kongresmenów, że przegłosowana niedawno ustawa o kontroli eksportu chipów może doprowadzić do III wojny światowej - przekazał Axios. Tego typu informacja miała zostać zawarta we wiadomości rozesłanej w imieniu prezydenta USA Donalda Trumpa.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-27T22:32:09+00:00",
+   "źródło": {
+    "nazwa": "Interia Fakty",
+    "url": "https://wydarzenia.interia.pl/zagranica/news-atak-jest-nieunikniony-trump-straszy-iii-wojna-swiatowa-powo,nId,23593333",
+    "domena": "wydarzenia.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000NODRPWITLHNT6-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Stwierdził on, że te przepisy czynią chiński atak na Tajwan \"nieuniknionym\".",
+      "Axios twierdzi, że dotarł do pełnej treści wiadomości wysłanej republikańskim kongresmenom w imieniu prezydenta Stanów Zjednoczonych Donalda Trumpa .",
+      "We wiadomości miała znaleźć się informacja na temat tego, że przepisy ograniczające eksport chipów mogą doprowadzić do III wojny światowej.",
+      "Ostrzeżono także, że ustawa czyni chiński atak na Tajwan \"nieuniknionym\" . \" Dlaczego chcemy wszczynać konflikt z Chinami - konflikt, który może skończyć się, dosłownie, III wojną światową?\" - pytał Trump we wiadomości.",
+      "Amerykański przywódca argumentował, że o dcinanie Pekinu od dostaw chipów nie ma większego sensu , skoro są one produkowane na Tajwanie.",
+      "Jak twierdzi Axios, Trump miał wprost stwierdzić, że wyspa jest częścią Chin .",
+      "\"Pamiętajcie, że Tajwan - gdzie powstają niemal wszystkie chipy na świecie - to Chiny\" - napisał polityk.",
+      "Trump stwierdził także, że Tajwan \"przez wszystkich uważany jest za część Chin, czy się to komuś podoba, czy nie\".",
+      "Odnosząc się do potencjalnej agresji Chin wymierzonej w wyspę, Trump napisał: \" Dopóki jestem prezydentem, nie było mowy, by rozważali atak na Tajwan - teraz taki atak jest nieunikniony\"."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Tajwan",
+    "Chin",
+    "Chinami",
+    "Axios"
+   ],
+   "emotki": [
+    "🏛️",
+    "⚔️",
+    "💻"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Fakty",
+     "tytuł": "Trump ostrzega przed III wojną światową. Wskazuje na jedną ustawę",
+     "url": "https://wydarzenia.interia.pl/zagranica/news-atak-jest-nieunikniony-trump-straszy-iii-wojna-swiatowa-powo,nId,23593333"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.509,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.0,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.519,
+     "treściwość": 0.44,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "swiat",
+    "nazwa": "Świat",
+    "emoji": "🌍",
+    "opis": "polityka międzynarodowa, dyplomacja, handel globalny"
+   },
+   "nagłówek": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+   "lead": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration O n a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa. The police officer was seeking a free ride from the security checkpoint to a…",
+   "język_źródła": "en",
+   "opublikowano": "2026-12-27T11:27:19+00:00",
+   "źródło": {
+    "nazwa": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+    "domena": "theguardian.com"
+   },
+   "obraz": "https://i.guim.co.uk/img/media/b59acf677fc0f7e02a1449c4653401aaf3b9d18f/688_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=52e4c83fd22e4c4d2f7c216a7e1c1855",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "It was only three days to Christmas and Sunday, who asked that only his first name be used, was worried about providing for his family amid a cost of living crisis in Africa’s third-largest economy. “Look at the price of fuel and look at my salary,” he said. “Today is 22 December and we have not been paid salary, even though Christmas is near.” Earlier this year, the government increased the salaries of security personnel nationwide by 30%-80% depending on rank.",
+      "But the rising cost of everyday household essentials has drained any benefits for Sunday and his family.",
+      "He is now looking for a job in the private sector and has asked his older brother, an army captain, to help him secure a loan to buy a minibus and begin an interstate transport business.",
+      "Sunday shares the same sense of frustration that is driving many across Nigeria to clamour for a new direction as economic policies initiated by the administration of the president, Bola Tinubu, continue to bite and as the country prepares to go to the polls in January.",
+      "At the presidential inauguration in May 2023, Tinubu announced the end of fuel subsidies.",
+      "Within weeks, the naira was officially devalued.",
+      "Within 18 months Tinubu had earned the moniker T-Pain, not for alluring vocals like the American singer’s but for the pain being inflicted on household finances.",
+      "The cost-of-living crisis has been thrown into the spotlight by the deaths of dozens of people in crowd crushes at two Christmas charity food distribution events.",
+      "At least 19 died on Friday at an event in Calabar, the capital of Cross River state."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Chemistry professor wins almost 85% of vote with nearly all polling stations counted in race boycotted by main ⁠opposition Radomir Saičić, a chemistry professor and political newcomer, has declared victory in Serbia’s presidential election, cementing the student-led movement’s historic October triumph over the long-ruling nationalists.",
+      "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+      "\"We want Serbia to be a country that others look up to for how its citizens freely choose and change their government,\" Saicic said after the Student List claimed victory.",
+      "\"As president, I will devote the same attention to those who placed their trust in me today and to those whose trust I have yet to earn,\" he added.",
+      "Polls closed at 8 p.m. on Sunday in Serbia's presidential election, following a quiet day of voting and a presidential campaign overshadowed by deadly blasts at a munitions factory that US intelligence has reportedly linked to Russia .",
+      "The Balkan nation has been rocked by a mass student movement that toppled former President Aleksandar Vucic's party in October's parliamentary election and is now seeking to secure the head of state position."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Nigeria, officially the Federal Republic of Nigeria, is a country in West Africa between the Sahel to the north and the Gulf of Guinea in the Atlantic Ocean to the south. It covers an area of 923,769 square kilometres (356,669 mi2). With a population of more than 242 million, it is the most populous country in Africa, and the world's sixth-most populous country. Nigeria borders Niger in the north, Chad in the northeast, Cameroon in the east, and Benin in the west. Nigeria is a federal republic comprising 36 states and the Federal Capital Territory, where its capital, Abuja, is located. The largest city in Nigeria by population is Lagos, one of the largest metropolitan areas in the world and the second largest in Africa."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Nigeria",
+     "url": "https://en.wikipedia.org/wiki/Nigeria"
+    }
+   ],
+   "dlaczego_to_ważne": "Investors say the measures have stabilised the economy but many ordinary Nigerians believe the impact has been negative.",
+   "liczby": [
+    "22",
+    "30%",
+    "-80%",
+    "18",
+    "19",
+    "21"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Deutsche Welle",
+     "ujęcie": "Serbia's Student List candidate Radomir Saicic was set to win Sunday night's presidential election, the movement said.",
+     "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf"
+    }
+   ],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Nigeria",
+    "opis": "Country in West Africa",
+    "tekst": "Nigeria, officially the Federal Republic of Nigeria, is a country in West Africa between the Sahel to the north and the Gulf of Guinea in the Atlantic Ocean to the south. It covers an area of 923,769 square kilometres (356,669 mi2). With a population of more than 242 million, it is the most populous country in Africa, and the world's sixth-most populous country. Nigeria borders Niger in the north, Chad in the northeast, Cameroon in the east, and Benin in the west. Nigeria is a federal republic comprising 36 states and the Federal Capital Territory, where its capital, Abuja, is located. The largest city in Nigeria by population is Lagos, one of the largest metropolitan areas in the world and the second largest in Africa.",
+    "url": "https://en.wikipedia.org/wiki/Nigeria",
+    "język": "en"
+   },
+   "tagi": [
+    "Christmas",
+    "Tinubu",
+    "Nigerians",
+    "Nigeria"
+   ],
+   "emotki": [],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "The Guardian",
+     "tytuł": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+     "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu"
+    },
+    {
+     "nazwa": "The Guardian",
+     "tytuł": "Political newcomer Saičić declares victory in Serbia’s presidential election",
+     "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest"
+    },
+    {
+     "nazwa": "BBC Europe",
+     "tytuł": "Serbia's student-led movement declares victory in presidential election",
+     "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "Deutsche Welle",
+     "tytuł": "Serbia's student movement declares victory in presidential election",
+     "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 3,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 9.617,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 1.71,
+     "eksponowanie": 1.98,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.577,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "swiat",
+    "nazwa": "Świat",
+    "emoji": "🌍",
+    "opis": "polityka międzynarodowa, dyplomacja, handel globalny"
+   },
+   "nagłówek": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+   "lead": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+   "język_źródła": "en",
+   "opublikowano": "2026-12-27T09:13:58+00:00",
+   "źródło": {
+    "nazwa": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+    "domena": "bbc.co.uk"
+   },
+   "obraz": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Demonstrators clashed with police after ex-leader told them to keep protesting till new Israeli government falls Israel’s new prime minister, Gadi Eisenkot, has pledged “firm action against those who resort to violence, injure people and engage in dangerous incitement” after a new night of violent demonstrations in Tel Aviv by supporters of Benjamin Netanyahu .",
+      "Netanyahu, who lost power after an inconclusive election in October , has called for a campaign of protests to oust Israel’s new government.",
+      "In the latest unrest, a large crowd of the former prime minister’s supporters in Tel Aviv clashed with police and blocked a ​major highway after ⁠he told a rally in the city on Saturday evening that protests must continue until the country’s new government fell.",
+      "Police said 31 officers had been wounded in the unrest and about 100 people were arrested before order was restored.",
+      "According to Kan, Israel’s national broadcaster, 51 protesters were taken to hospital.",
+      "Yair Golan, the new national security minister, said a meeting on Sunday would “address the escalation in violent incidents and attempted lynchings across the country” since Eisenkot formed his coalition government.",
+      "Netanyahu, who was removed from office this month after October elections, has denounced the governing coalition as illegitimate because it relies on Israel's Arab parties, which he has described as supporting terrorism."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "31",
+    "100",
+    "51",
+    "43",
+    "45",
+    "2,000"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Deutsche Welle",
+     "ujęcie": "Demonstrators opposed to the new Israeli government under Prime Minister Gadi Eisenkot have clashed with police, lit bonfires, and blocked a major highway in Tel Aviv in protests called by his predecessor, Benjamin Netanyahu.",
+     "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-world-4025-rdf"
+    }
+   ],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Tel Aviv's",
+    "Israeli",
+    "Riot"
+   ],
+   "emotki": [],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "BBC News",
+     "tytuł": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+     "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian",
+     "tytuł": "Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters",
+     "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
+    },
+    {
+     "nazwa": "Deutsche Welle",
+     "tytuł": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+     "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-world-4025-rdf"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 7.501,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 1.688,
+     "eksponowanie": 0.36,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.453,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "sport-pl",
+    "nazwa": "Sport w Polsce",
+    "emoji": "🏅",
+    "opis": "badminton, tenis, piłka nożna, siatkówka, lekkoatletyka i reszta"
+   },
+   "nagłówek": "Fornal najlepszy na świecie, a tu takie słowa z Bułgarii. Mają jedno \"ale\"",
+   "lead": "W niedzielę potwierdziły się znakomite wieści w sprawie Tomasza Fornala . 29-letni przyjmujący został pierwszym polskim siatkarzem, który sięgnął po tytuł najlepszego zawodnika roku w plebiscycie Volleyball World, serwisu działającego pod egidą Międzynarodowej Federacji Piłki Siatkowej (FIVB).",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-27T18:34:50+00:00",
+   "źródło": {
+    "nazwa": "Interia Sport",
+    "url": "https://sport.interia.pl/siatkowka/news-fornal-wyprzedzil-ich-gwiazdora-bulgarzy-wyliczyli-sukcesy-p,nId,23593306",
+    "domena": "sport.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000NODF18MHLGLK1-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Oprócz Fornala w czołowej dziesiątce zestawienia znalazło się jeszcze dwóch reprezentantów Polski.",
+      "Ósmą lokatę zajął Kamil Semeniuk, który niedawno do swojego imponującego dorobku dołożył kolejny triumf w klubowych mistrzostwach świata.",
+      "Na najniższym stopniu podium uplasował się natomiast Wilfredo Leon.",
+      "Już w sobotę ogłoszono, że drugie miejsce w plebiscycie przypadło Bułgarowi Aleksandarowi Nikołowowi.",
+      "Jeszcze przed oficjalnym ogłoszeniem zwycięzcy bułgarskie media postanowiły przyjrzeć się statystykom zawodników, siejąc ziarno wątpliwości co do słuszności takiego rozstrzygnięcia.",
+      "Bułgarski portal \"Volleyweek\" opublikował artykuł, w którym przeanalizował osiągnięcia najlepszych siatkarzy w mijającym roku.",
+      "Dziennikarze zwrócili uwagę na rozbieżności pomiędzy dwoma rankingami.",
+      "Podczas gdy redakcja Volleyball World umieściła ich reprezentanta na drugim miejscu, w zestawieniu platformy Volleybox to właśnie Nikołow jest zdecydowanym liderem.",
+      "\"Ta zbieżność rodzi fundamentalne pytanie - jaką wagę powinny mieć indywidualne osiągnięcia w określeniu najlepszego siatkarza świata?\" - zastanawiają się już na wstępie."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Polak uznany najlepszym siatkarzem świata w 2026 roku"
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Desisława Nikołowa – bułgarska siatkarka, reprezentantka kraju, grająca na pozycji przyjmującej. Od sezonu 2020/2021 występuje w drużynie Marica Płowdiw."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Desisława Nikołowa",
+     "url": "https://pl.wikipedia.org/wiki/Desis%C5%82awa_Niko%C5%82owa"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "29",
+    "878,60 pkt",
+    "768 pkt"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "TVP Sport",
+     "ujęcie": "Tomasz Fornal triumfował w prestiżowym plebiscycie.",
+     "url": "https://sport.tvp.pl/97245666/tomasz-fornal-triumfowal-w-prestizowym-plebiscycie-reprezentant-polski-uznany-najlepszym-siatkarzem-swiata-w-2026-roku"
+    }
+   ],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Desisława Nikołowa",
+    "opis": "",
+    "tekst": "Desisława Nikołowa – bułgarska siatkarka, reprezentantka kraju, grająca na pozycji przyjmującej. Od sezonu 2020/2021 występuje w drużynie Marica Płowdiw.",
+    "url": "https://pl.wikipedia.org/wiki/Desis%C5%82awa_Niko%C5%82owa",
+    "język": "pl"
+   },
+   "tagi": [
+    "Volleyball World",
+    "Nikołowa",
+    "Tomasza Fornala",
+    "Volleybox"
+   ],
+   "emotki": [
+    "🏐"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Fornal najlepszy na świecie, a tu takie słowa z Bułgarii. Mają jedno \"ale\"",
+     "url": "https://sport.interia.pl/siatkowka/news-fornal-wyprzedzil-ich-gwiazdora-bulgarzy-wyliczyli-sukcesy-p,nId,23593306"
+    },
+    {
+     "nazwa": "TVP Sport",
+     "tytuł": "Tomasz Fornal triumfował w prestiżowym plebiscycie. Polak uznany najlepszym siatkarzem świata w 2026 roku",
+     "url": "https://sport.tvp.pl/97245666/tomasz-fornal-triumfowal-w-prestizowym-plebiscycie-reprezentant-polski-uznany-najlepszym-siatkarzem-swiata-w-2026-roku"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 4.92,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.2,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.47,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "sport-pl",
+    "nazwa": "Sport w Polsce",
+    "emoji": "🏅",
+    "opis": "badminton, tenis, piłka nożna, siatkówka, lekkoatletyka i reszta"
+   },
+   "nagłówek": "Ewa Pajor w wielkim finale. Może powtórzyć wyczyn Roberta Lewandowskiego",
+   "lead": "Best Women's Player - o statuetkę z takim napisem walczy Ewa Pajor . Uroczysta gala Globe Soccer Awards odbędzie się 28 grudnia (poniedziałek) w Dubaju.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-27T17:03:21+00:00",
+   "źródło": {
+    "nazwa": "Interia Sport",
+    "url": "https://sport.interia.pl/pilka-nozna/news-pajor-opuszcza-europe-przed-nia-historyczna-szansa-zdecydowa,nId,23593296",
+    "domena": "sport.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000NODBUBCQPESTR-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "To już 17. edycja prestiżowego plebiscytu.",
+      "Polka znalazła się na szerokiej liście nominowanych, którą ogłoszono jeszcze w listopadzie.",
+      "Teraz trafiła do 12-osobowego finału w najważniejszej kategorii.",
+      "Już wiadomo, że sukcesu sprzed roku nie powtórzy Hiszpanka Aitana Bonmati, ponieważ z powodu kontuzji rok 2026 rozpoczęła dopiero w maju.",
+      "U schyłku roku Pajor dwukrotnie przegrywała wyścig ze swą niedawną partnerką klubową - Alexią Putellas .",
+      "Za każdym razem była druga.",
+      "Najpierw w rywalizacji o Złotą Piłkę, potem w plebiscycie Międzynarodowej Federacji Historyków i Statystyków Futbolu (IFFHS).",
+      "Zestaw atutów polskiej snajperki pozostaje niezmienny.",
+      "Została uznana MVP finału."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "W barwach Barcelony sięgnęła po potrójną koronę na gruncie krajowym i po raz pierwszy w karierze wygrała Ligę Mistrzyń.",
+   "liczby": [
+    "28",
+    "17",
+    "12",
+    "11"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Pajor",
+    "Globe Soccer Awards",
+    "Roberta Lewandowskiego Best Women's Player",
+    "Międzynarodowej Federacji Historyków"
+   ],
+   "emotki": [
+    "⚽"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Ewa Pajor w wielkim finale. Może powtórzyć wyczyn Roberta Lewandowskiego",
+     "url": "https://sport.interia.pl/pilka-nozna/news-pajor-opuszcza-europe-przed-nia-historyczna-szansa-zdecydowa,nId,23593296"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.551,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.05,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.451,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "sport-swiat",
+    "nazwa": "Sport na świecie",
+    "emoji": "🌐",
+    "opis": "wielkie ligi, turnieje i rekordy poza Polską"
+   },
+   "nagłówek": "Cztery minuty wstrząsnęły Manchesterem. \"Czerwone Diabły\" uciekają z piekła",
+   "lead": "Ekipa MU przywykła do terminu \"kryzys\" . Z kolejki na kolejkę to słowo wypowiadane było jednak coraz rzadziej.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-27T18:24:58+00:00",
+   "źródło": {
+    "nazwa": "Interia Sport",
+    "url": "https://sport.interia.pl/pilka-nozna/premier-league/news-cztery-minuty-wstrzasnely-manchesterem-czerwone-diably-uciek,nId,23593305",
+    "domena": "sport.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000NODF2N3ESUURA-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Z prostej przyczyny - realia lepiej oddawała \"katastrofa\".",
+      "\"Czerwone Diabły\" osiadły w strefie spadkowej na siedem długich tygodni.",
+      "A ostanie siedem dni spędziły na samym dnie tabeli.",
+      "Dzisiaj można się było od niego odbić tylko w jeden sposób - po zwycięstwie nad Nottingham Forest. - Zespół nie może wybiegać myślami za daleko w przyszłość - mówił na przedmeczowej konferencji prasowej menedżer gospodarzy, Mauricio Pochettino. - Trzeba się skupić na tych 90 minutach.",
+      "Będziemy chcieli zdominować posiadanie piłki i grać na połowie rywala, unikając jednocześnie groźnych kontrataków.",
+      "To jest mecz z gatunku \"must-win\" .",
+      "Goście przystępowali do tej konfrontacji z serią pięciu potyczek bez porażki.",
+      "Ich opiekun, Oliver Glasner, przestrzegał jednak przed lekceważeniem rywala.",
+      "Zaznaczył, że gra United wygląda znacznie lepiej niż wyniki."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "90",
+    "36",
+    "756 dni",
+    "160",
+    "47",
+    "11"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Diabły",
+    "Mauricio Pochettino Trzeba",
+    "Nottingham Forest Zespół",
+    "Youriego Tielemansa"
+   ],
+   "emotki": [
+    "⚽",
+    "🏛️",
+    "📉"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Cztery minuty wstrząsnęły Manchesterem. \"Czerwone Diabły\" uciekają z piekła",
+     "url": "https://sport.interia.pl/pilka-nozna/premier-league/news-cztery-minuty-wstrzasnely-manchesterem-czerwone-diably-uciek,nId,23593305"
+    },
+    {
+     "nazwa": "BBC Sport",
+     "tytuł": "Who has made Troy's Premier League team of the week?",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian Football",
+     "tytuł": "Premier League is tighter than ever but Guardiola’s perpetual revolution is missed | Jonathan Wilson",
+     "url": "https://www.theguardian.com/football/2026/dec/26/premier-league-tighter-than-ever-pep-guardiola-football"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 7.914,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 1.607,
+     "eksponowanie": 0.27,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.537,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "sport-swiat",
+    "nazwa": "Sport na świecie",
+    "emoji": "🌐",
+    "opis": "wielkie ligi, turnieje i rekordy poza Polską"
+   },
+   "nagłówek": "Greaves makes history with win to reach last 16",
+   "lead": "Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.",
+   "język_źródła": "en",
+   "opublikowano": "2026-12-27T23:45:03+00:00",
+   "źródło": {
+    "nazwa": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
+    "domena": "bbc.co.uk"
+   },
+   "obraz": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f72/live/2d03b9f0-0243-11f2-857b-116d6e26972c.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Greaves defeats Jack Drayton 4-2 at Alexandra Palace Luke Littler beats Scott Williams 4-2 in round three This grandest of darting stages has seen it all but every once in a while a player arrives who redefines the boundaries of our expectations.",
+      "As Beau Greaves’s dart landed double four at 9.57pm on Sunday evening, it was hard not to wonder how significant a slice of history we were witnessing.",
+      "Greaves, the greatest women’s player of all time, is now officially the first woman to win three games at the PDC World Darts Championship after coming through another titanic tussle, this time with Jack Drayton.",
+      "She is already £60,000 richer for this historic run to the last 16, the furthest any woman has ever got.",
+      "It has catapulted her into the world’s top 64 after just one year of a two-year tour card.",
+      "The smart money is on Greaves being well inside the top 32, maybe even the exclusive top 16, in a year’s time.",
+      "The defending champion Luke Littler defeated Scott Williams after Beau Greaves’ historic victory over Jack Drayton Schindler lands a punishing early blow , taking out a 164 finish to break the Ratajski throw."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "16",
+    "9.57",
+    "60,000",
+    "64",
+    "32",
+    "22"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "The Guardian Sport",
+     "ujęcie": "Schindler leads 2-1 and is throwing for the first set.",
+     "url": "https://www.theguardian.com/sport/live/2026/dec/27/pdc-world-championship-darts-luke-littler-beau-greaves-scott-williams-jack-drayton"
+    },
+    {
+     "źródło": "Sky Sports",
+     "ujęcie": "The 22-year-old was already the first woman in seven years to win a match at Alexandra Palace, with victories over James Wade and Gabriel Clemens seeing her match the run Fallon Sherrock made during the 2020 edition.",
+     "url": "https://www.skysports.com/darts/news/12040/13627845/world-darts-championship-beau-greaves-continues-historic-run-and-becomes-first-woman-to-reach-fourth-round-at-alexandra-palace"
+    }
+   ],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "World Championship",
+    "Beau Greaves",
+    "Jack Drayton"
+   ],
+   "emotki": [],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "BBC Sport",
+     "tytuł": "Greaves makes history with win to reach last 16",
+     "url": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian Sport",
+     "tytuł": "Beau Greaves makes history as first woman to reach PDC World Championship last 16",
+     "url": "https://www.theguardian.com/sport/2026/dec/27/beau-graves-jack-drayton-luke-littler-pdc-world-championship-darts-history"
+    },
+    {
+     "nazwa": "The Guardian Sport",
+     "tytuł": "PDC world darts: Beau Greaves becomes first-ever woman to reach last 16, Luke Littler advances – as it happened",
+     "url": "https://www.theguardian.com/sport/live/2026/dec/27/pdc-world-championship-darts-luke-littler-beau-greaves-scott-williams-jack-drayton"
+    },
+    {
+     "nazwa": "Sky Sports",
+     "tytuł": "History for Greaves! Beau savours 'mind-blowing' win to extend Ally Pally run",
+     "url": "https://www.skysports.com/darts/news/12040/13627845/world-darts-championship-beau-greaves-continues-historic-run-and-becomes-first-woman-to-reach-fourth-round-at-alexandra-palace"
+    },
+    {
+     "nazwa": "Sky Sports",
+     "tytuł": "Littler continues title charge after Greaves makes Ally Pally history",
+     "url": "https://www.skysports.com/darts/news/12040/13627847/world-darts-championship-luke-littler-reaches-fourth-round-after-beau-greaves-historic-win-and-martin-schindlers-nine-darter"
+    },
+    {
+     "nazwa": "Sky Sports",
+     "tytuł": "Highlights: Greaves makes history with sensational win over Drayton",
+     "url": "https://www.skysports.com/watch/video/13627973/highlights-beau-greaves-makes-history-with-sensational-win-over-jack-drayton"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 8.187,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 2.11,
+     "eksponowanie": 0.54,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.537,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "technologia",
+    "nazwa": "Technologia i nauka",
+    "emoji": "🧪",
+    "opis": "AI, inżynieria, medycyna, biologia — co właśnie stało się możliwe"
+   },
+   "nagłówek": "Masz saturator? Ten jeden dodatek sprawi, że woda będzie jeszcze lepsza",
+   "lead": "Saturator i dzbanek filtrujący to duet, który może poprawić smak kranówki, ograniczyć zużycie plastikowych butelek i zapewnić stały dostęp do świeżej gazowanej wody. Sprawdzamy, dlaczego warto połączyć oba urządzenia, na co zwrócić uwagę przy zakupie oraz które modele saturatorów i dzbanków filtrujących mogą sprawdzić…",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-27T19:00:34+00:00",
+   "źródło": {
+    "nazwa": "Antyweb",
+    "url": "https://antyweb.pl/saturator-i-dzbanek-filtrujacy-duet-ktory-naprawde-ma-sens",
+    "domena": "antyweb.pl"
+   },
+   "obraz": "https://static.antyweb.pl/img/w_full/wp-content/uploads/2026/07/saturator-i-dzbanek-filtrujacy-duet-ktory-naprawde-ma-sens-3.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Równie ważna jest jakość wody, którą wlewamy do butelki.",
+      "Taki zestaw może poprawić smak kranówki i ograniczyć kupowanie wody butelkowanej.",
+      "A to dopiero początek pozytywów.",
+      "Jeżeli kranówka ma wyczuwalny zapach chloru lub charakterystyczny posmak, po nagazowaniu te mankamenty magicznie nie znikną.",
+      "W zależności od zastosowanego wkładu filtr może ograniczać zawartość chloru oraz substancji wpływających na smak i zapach.",
+      "Niektóre modele pomagają również zmniejszyć twardość wody, co ma szczególne znaczenie w miejscach, gdzie szybko odkłada się kamień.",
+      "Połączenie dzbanka filtrującego z saturatorem może sprawić, że zapomnisz o dźwiganiu zgrzewek z wodą i staniu w kolejkach do butelkomatów.",
+      "Dwa urządzenia niewymagające zasilania wystarczą, aby przefiltrować kranówkę, schłodzić ją i nagazować bezpośrednio przed wypiciem.",
+      "Dodatkową zaletą jest możliwość samodzielnego regulowania poziomu nagazowania i przygotowania dokładnie takiej ilości napoju, jaka jest w danym momencie potrzebna."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "Domowy saturator pozwala przygotować gazowany napój w kilkanaście sekund, ale na jego smak wpływa nie tylko samo urządzenie.",
+   "liczby": [],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Twojej",
+    "Saturator",
+    "Każde"
+   ],
+   "emotki": [
+    "🌡️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Antyweb",
+     "tytuł": "Masz saturator? Ten jeden dodatek sprawi, że woda będzie jeszcze lepsza",
+     "url": "https://antyweb.pl/saturator-i-dzbanek-filtrujacy-duet-ktory-naprawde-ma-sens"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.0,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 0.9,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.475,
+     "treściwość": 0.425,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "technologia",
+    "nazwa": "Technologia i nauka",
+    "emoji": "🧪",
+    "opis": "AI, inżynieria, medycyna, biologia — co właśnie stało się możliwe"
+   },
+   "nagłówek": "Mamy Game Boya w domu, czyli chiński tetris z targu. Kto jeszcze pamięta te gry?",
+   "lead": "Świat znał to urządzenie pod nazwą Brick Game, ale w Polsce większość z nas nazywała je po prostu „tetrisem”. Konsolka doczekała się setek najróżniejszych wariantów masowo sprzedawanych na bazarach.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-28T04:45:14+00:00",
+   "źródło": {
+    "nazwa": "Antyweb",
+    "url": "https://antyweb.pl/konsolka-z-targu-kto-jej-nie-mial",
+    "domena": "antyweb.pl"
+   },
+   "obraz": "https://static.antyweb.pl/img/w_full/wp-content/uploads/2026/12/tetris-z-targu-2.jpeg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Kiedy dzieciaki na Zachodzie wymieniały kartridże w swoich Game Boyach, my po prostu zmienialiśmy w menu głównym grę nr 9998 na prawie niczym nie różniącą się od niej grę nr 9999.",
+      "Na obudowie Brick Game często mogliśmy znaleźć napis XYZ gier w 1.",
+      "Często była to fikcja, ale nie było też tak, że były to jedynie najróżniejsze odmiany gry „Tetris”.",
+      "Mimo że to zawsze była jedna prostokątna plansza z siatką 10 x 20, można tam było zagrać zarówno w układanie klocków, jak i w wyścigi.",
+      "Takie urządzenia kupowało się często z łóżek polowych rozłożonych na bazarach, gdzie można je było znaleźć obok takich skarbów jak jo-jo, pistolety na kulki, kartridże do Pegasusa i strzelające diabełki.",
+      "Wersja, którą posiadałem była dość dziwna, bo otwierała się jak puderniczka i miała wbudowany kalkulator, ale zazwyczaj konsolka była prostokątna i miała wypukłość pod ekranem, tam, gdzie z tyłu znajdowały się palce wskazujące w trakcie grania.",
+      "Nie udało mi się co prawda znaleźć jej na żadnym zdjęciu, ale pisząc ten tekst mogłem przynajmniej prześledzić fenomen Brick Game i dowiedzieć się, że symbol lat 90... najprawdopodobniej nie ma oficjalnie udokumentowanego rodowodu.",
+      "Aleksiej Pażytnow stworzył „Tetris” w 1984 roku.",
+      "Aby zdobywać kolejne punkty, przesuwasz i obracasz spadające figury, by wypełnić rząd od krawędzi do krawędzi."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Brick Game znany także jako Tetris oraz 9999 in 1 – przenośna konsola do gier stworzona w Chinach w 1989 roku przez Shenzhen Xinfeilong Electronic Factory a później produkowana bez licencji przez wiele innych przedsiębiorstw."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Brick Game",
+     "url": "https://pl.wikipedia.org/wiki/Brick_Game"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "9998",
+    "9999",
+    "10",
+    "20",
+    "90",
+    "96, 256"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Brick Game",
+    "opis": "",
+    "tekst": "Brick Game znany także jako Tetris oraz 9999 in 1 – przenośna konsola do gier stworzona w Chinach w 1989 roku przez Shenzhen Xinfeilong Electronic Factory a później produkowana bez licencji przez wiele innych przedsiębiorstw.",
+    "url": "https://pl.wikipedia.org/wiki/Brick_Game",
+    "język": "pl"
+   },
+   "tagi": [
+    "Brick Game",
+    "Game Boya",
+    "Nintendo",
+    "Tetrisa"
+   ],
+   "emotki": [
+    "🎮"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Antyweb",
+     "tytuł": "Mamy Game Boya w domu, czyli chiński tetris z targu. Kto jeszcze pamięta te gry?",
+     "url": "https://antyweb.pl/konsolka-z-targu-kto-jej-nie-mial"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 2.469,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 0.9,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.0,
+     "świeżość": 0.597,
+     "treściwość": 0.472,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "fizyka",
+    "nazwa": "Fizyka",
+    "emoji": "⚛️",
+    "opis": "cząstki, materia, energia, kwanty — świat na najgłębszym poziomie"
+   },
+   "nagłówek": "Particle and nuclear physics: highlights of 2026",
+   "lead": "New type of radioactive decay and antimatter spectroscopy are amongst our favourites The post Particle and nuclear physics: highlights of 2026 appeared first on Physics World .",
+   "język_źródła": "en",
+   "opublikowano": "2026-12-27T10:00:33+00:00",
+   "źródło": {
+    "nazwa": "Physics World",
+    "url": "https://physicsworld.com/a/particle-and-nuclear-physics-highlights-of-2026/",
+    "domena": "physicsworld.com"
+   },
+   "obraz": null,
+   "sekcje": [],
+   "dlaczego_to_ważne": "",
+   "liczby": [],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Physics World",
+    "Particle"
+   ],
+   "emotki": [
+    "⚛️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Physics World",
+     "tytuł": "Particle and nuclear physics: highlights of 2026",
+     "url": "https://physicsworld.com/a/particle-and-nuclear-physics-highlights-of-2026/"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 2.943,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.2,
+     "eksponowanie": 0.81,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.363,
+     "treściwość": 0.22,
+     "język_działu": 0.0
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "astronomia",
+    "nazwa": "Astronomia",
+    "emoji": "🔭",
+    "opis": "kosmos, misje, teleskopy i to, co widać nad głową"
+   },
+   "nagłówek": "Gejzery Enceladusa nie działają tak, jak myśleliśmy. Para wodna nie chce podążać za lodem",
+   "lead": "Gejzery Enceladusa nie działają tak, jak myśleliśmy. Nowe obserwacje teleskopu Webba pokazują, że para wodna tryskająca z księżyca Saturna prawie w ogóle nie zmienia się w rytm jego orbity – choć cząstki lodu robią to bardzo wyraźnie.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-27T18:00:00+00:00",
+   "źródło": {
+    "nazwa": "Puls Kosmosu",
+    "url": "https://www.pulskosmosu.pl/2026/12/gejzery-enceladusa-nie-dzialaja-tak-jak-myslelismy-para-wodna-nie-chce-podazac-za-lodem/",
+    "domena": "pulskosmosu.pl"
+   },
+   "obraz": null,
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "To sugeruje, że para i lód mogą pochodzić z różnych miejsc.",
+      "Ta sama historia w 46 sekund Enceladus,…",
+      "Para wodna nie chce podążać za lodem pochodzi z serwisu Puls Kosmosu ."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "46"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Gejzery Enceladusa",
+    "Puls Kosmosu",
+    "Enceladus,…",
+    "Enceladusa"
+   ],
+   "emotki": [
+    "🔭",
+    "⚛️",
+    "🪐"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Puls Kosmosu",
+     "tytuł": "Gejzery Enceladusa nie działają tak, jak myśleliśmy. Para wodna nie chce podążać za lodem",
+     "url": "https://www.pulskosmosu.pl/2026/12/gejzery-enceladusa-nie-dzialaja-tak-jak-myslelismy-para-wodna-nie-chce-podazac-za-lodem/"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 4.123,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 0.9,
+     "eksponowanie": 0.36,
+     "słowa_kluczowe": 1.4,
+     "świeżość": 0.463,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "astronomia",
+    "nazwa": "Astronomia",
+    "emoji": "🔭",
+    "opis": "kosmos, misje, teleskopy i to, co widać nad głową"
+   },
+   "nagłówek": "Benzonitryl w otoczeniu powstającej gwiazdy. Węgiel do planet już jest",
+   "lead": "W jądrze przedgwiazdowym L1544, 550 lat świetlnych od Ziemi, wykryto benzonitryl – wskaźnik benzenu i prekursorów PAH. Złożona chemia węgla jest gotowa jeszcze przed narodzinami gwiazdy i może trafić do jej planet.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-27T14:00:00+00:00",
+   "źródło": {
+    "nazwa": "Puls Kosmosu",
+    "url": "https://www.pulskosmosu.pl/2026/12/benzonitryl-w-otoczeniu-powstajacej-gwiazdy-wegiel-do-planet-juz-jest/",
+    "domena": "pulskosmosu.pl"
+   },
+   "obraz": null,
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Artykuł Benzonitryl w otoczeniu powstającej gwiazdy.",
+      "Węgiel do planet już jest pochodzi z serwisu Puls Kosmosu ."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "550 lat"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Puls Kosmosu",
+    "Benzonitryl",
+    "Ziemi"
+   ],
+   "emotki": [
+    "🪐"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Puls Kosmosu",
+     "tytuł": "Benzonitryl w otoczeniu powstającej gwiazdy. Węgiel do planet już jest",
+     "url": "https://www.pulskosmosu.pl/2026/12/benzonitryl-w-otoczeniu-powstajacej-gwiazdy-wegiel-do-planet-juz-jest/"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.192,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 0.9,
+     "eksponowanie": 0.27,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.413,
+     "treściwość": 0.409,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "geografia",
+    "nazwa": "Geografia",
+    "emoji": "🗺️",
+    "opis": "Ziemia, klimat, oceany, wulkany, mapy i granice"
+   },
+   "nagłówek": "GML dla geodetów - porady praktyczne 07 . Czy mapa porównania z terenem to dawna mapa z wywiadu",
+   "lead": "W siódmym odcinku cyklu GML dla geodetów porady praktyczne Waldemar Izdebski odpowiada na pytanie czytelnika: Czy obecna mapa porównania z terenem jest tym samym co dawna mapa z wywiadu terenowego Nie. Wywiad terenowy z rozporządzenia z 2011 r. poprzedzał każdy pomiar sytuacyjno-wysokościowy i obejmował także…",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-28T00:00:00+00:00",
+   "źródło": {
+    "nazwa": "Geoforum",
+    "url": "https://geoforum.pl/news/37655/gml-dla-geodetow-porady-praktyczne-07-czy-mapa-porownania-z-terenem-to-dawna-mapa-z",
+    "domena": "geoforum.pl"
+   },
+   "obraz": null,
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Mapa porównania z terenem z rozporządzenia z 2020 r. jest obowiązkowa tylko przy sporządzaniu mapy..."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Waldemar Izdebski"
+   ],
+   "emotki": [
+    "🗺️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Geoforum",
+     "tytuł": "GML dla geodetów - porady praktyczne 07 . Czy mapa porównania z terenem to dawna mapa z wywiadu",
+     "url": "https://geoforum.pl/news/37655/gml-dla-geodetow-porady-praktyczne-07-czy-mapa-porownania-z-terenem-to-dawna-mapa-z"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 4.308,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.0,
+     "eksponowanie": 0.72,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.538,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "geografia",
+    "nazwa": "Geografia",
+    "emoji": "🗺️",
+    "opis": "Ziemia, klimat, oceany, wulkany, mapy i granice"
+   },
+   "nagłówek": "Vanishing beavers may have helped spread the ancestral language of Finnish and Hungarian",
+   "lead": "Cooling and drying around 4,200 years ago may have reduced beaver wetlands in the Irtysh basin, prompting ancestral Uralic speakers to move west. Loanwords suggest contact with herders and farmers, while archaeological evidence points to bronze trade as another possible route for language spread.",
+   "język_źródła": "en",
+   "opublikowano": "2026-12-27T15:00:01+00:00",
+   "źródło": {
+    "nazwa": "Phys.org Earth",
+    "url": "https://phys.org/news/2026-12-beavers-ancestral-language-finnish-hungarian.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/ancient-climate-shock.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "This summary was automatically generated using AI.",
+      "Full disclaimer Around 4,200 years ago, a climate event known as the 4.2 ka event reshaped landscapes and cultures across Eurasia.",
+      "It may also help explain the early spread of the ancestral Uralic languages that would give rise to Finnish, Hungarian and dozens of other languages.",
+      "A new study published in the journal Quaternary Environments and Humans has proposed a link between the 4.2 ka event and the early spread of the Uralic languages through three threads: habitat change, animal husbandry and trade.",
+      "\"It is surprising that there indeed are several interconnected issues in the results of different fields of research (climate data, archaeology and linguistics) that can be used to present an explanation for the spread of Uralic,\" study co-author Sampsa Holopainen, a linguist at the University of Helsinki, said.",
+      "Proto-Uralic, the ancestor of all Uralic languages, emerged somewhere east of the Ural Mountains before it began spreading westward and splitting into various branches around 4,000 years ago, the study authors wrote.",
+      "The timing coincides with the 4.2 ka event, which caused widespread droughts from Mesopotamia to China and cold spells farther north.",
+      "People responded to these changes differently depending on where they lived, the study authors wrote.",
+      "Some researchers had suggested that the climate event and the spread of the Uralic languages were connected, but why the languages started to spread and how that spread might be connected to the climate shock remained unclear."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "The Uralic languages, sometimes called the Uralian languages, are a language family native to northern Eurasia. The largest Uralic languages by number of native speakers are Hungarian, Finnish, and Estonian. Other Uralic languages with over 100,000 speakers are Erzya, Moksha, Mari, Udmurt, and Komi, all of which are spoken in European Russia. Still smaller minority languages are the Sámi languages of northern Fennoscandia; other members of the Finnic languages, ranging from Livonian in northern Latvia to Karelian in northwesternmost Russia; the Samoyedic languages; and Mansi and Khanty of Western Siberia, which are members of the Ugric branch along with Hungarian."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Uralic languages",
+     "url": "https://en.wikipedia.org/wiki/Uralic_languages"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "4,200",
+    "4.2",
+    "4,000",
+    "3,900",
+    "10.1016"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Uralic languages",
+    "opis": "Language family of northern Eurasia",
+    "tekst": "The Uralic languages, sometimes called the Uralian languages, are a language family native to northern Eurasia. The largest Uralic languages by number of native speakers are Hungarian, Finnish, and Estonian. Other Uralic languages with over 100,000 speakers are Erzya, Moksha, Mari, Udmurt, and Komi, all of which are spoken in European Russia. Still smaller minority languages are the Sámi languages of northern Fennoscandia; other members of the Finnic languages, ranging from Livonian in northern Latvia to Karelian in northwesternmost Russia; the Samoyedic languages; and Mansi and Khanty of Western Siberia, which are members of the Ugric branch along with Hungarian.",
+    "url": "https://en.wikipedia.org/wiki/Uralic_languages",
+    "język": "en"
+   },
+   "tagi": [
+    "Uralic",
+    "Holopainen",
+    "Quaternary Environments",
+    "University"
+   ],
+   "emotki": [
+    "🔬"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org Earth",
+     "tytuł": "Vanishing beavers may have helped spread the ancestral language of Finnish and Hungarian",
+     "url": "https://phys.org/news/2026-12-beavers-ancestral-language-finnish-hungarian.html"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 2.885,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.15,
+     "eksponowanie": 0.63,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.425,
+     "treściwość": 0.33,
+     "język_działu": 0.0
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "popkultura",
+    "nazwa": "Popkultura",
+    "emoji": "🎬",
+    "opis": "film, seriale, muzyka, gry i to, o czym mówi internet"
+   },
+   "nagłówek": "Gwiazdor przez lata nie dawał znaków życia. \"Myślałam, że zniknął na dobre\"",
+   "lead": "\"Chyba to odliczanie już dobiegło końca\" - piszą w sieci fani Franka Oceana, którzy - jak się okazuje - mogą od dziś spać spokojnie. Po cichych latach muzyk podzielił się ze swoimi obserwatorami nowym utworem.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-27T15:01:04+00:00",
+   "źródło": {
+    "nazwa": "Interia Muzyka",
+    "url": "https://muzyka.interia.pl/pop/news-frank-ocean-przerwal-lata-milczenia-to-najpiekniejszy-swiate,nId,23593272",
+    "domena": "muzyka.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000NOD5HB3JECM3I-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Słuchacze zastanawiają się teraz, czy niespodzianka jest zapowiedzią większego projektu.",
+      "Frank Ocean , otwiera się w nowym oknie opublikował na swoim Instagramie pięciominutowy utwór.",
+      "Przypomnijmy, iż to pierwsza piosenka artysty od sześciu lat.",
+      "Fani zastanawiają się teraz, czy poświąteczny prezent muzyka to zapowiedź jego nowego albumu, który byłby pierwszym wydawnictwem studyjnym Oceana od czasu kultowego albumu \" Blonde \" z 2016 roku.",
+      "Christopher Edwin Breaux, przyszedł na świat 28 października 1987 roku.",
+      "Pierwsze kroki w branży muzycznej stawiał jako autor tekstów, współpracując z popularnymi wykonawcami.",
+      "Wśród artystów, dla których tworzył, znaleźli się między innymi Beyoncé , John Legend oraz Justin Bieber .",
+      "Przełomowym momentem w jego karierze okazał się 2012 rok, kiedy wydał album \"Channel Orange\" (\" Pyramids , otwiera się w nowym oknie \").",
+      "Krążek spotkał się z entuzjastycznym przyjęciem krytyków i przyniósł mu nagrodę Grammy."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Instagram – fotograficzny serwis społecznościowy hostingu zdjęć, połączony z aplikacją o tej samej nazwie, który umożliwia użytkownikom edycję zdjęć i filmów czy stosowanie do nich filtrów cyfrowych. Choć we wczesnej fazie istnienia serwisu można było publikować zdjęcia także na konkurencyjnych serwisach, tę funkcjonalność ograniczono do serwisów należących wyłącznie do Facebooka po zakupie przez tę korporację Instagrama."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Instagram",
+     "url": "https://pl.wikipedia.org/wiki/Instagram"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "28",
+    "27",
+    "25"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Instagram",
+    "opis": "serwis społecznościowy",
+    "tekst": "Instagram – fotograficzny serwis społecznościowy hostingu zdjęć, połączony z aplikacją o tej samej nazwie, który umożliwia użytkownikom edycję zdjęć i filmów czy stosowanie do nich filtrów cyfrowych. Choć we wczesnej fazie istnienia serwisu można było publikować zdjęcia także na konkurencyjnych serwisach, tę funkcjonalność ograniczono do serwisów należących wyłącznie do Facebooka po zakupie przez tę korporację Instagrama.",
+    "url": "https://pl.wikipedia.org/wiki/Instagram",
+    "język": "pl"
+   },
+   "tagi": [
+    "Instagramie",
+    "Ocean",
+    "Franka Oceana",
+    "Channel Orange Pyramids"
+   ],
+   "emotki": [
+    "🎵",
+    "🌊"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Muzyka",
+     "tytuł": "Gwiazdor przez lata nie dawał znaków życia. \"Myślałam, że zniknął na dobre\"",
+     "url": "https://muzyka.interia.pl/pop/news-frank-ocean-przerwal-lata-milczenia-to-najpiekniejszy-swiate,nId,23593272"
+    },
+    {
+     "nazwa": "Pitchfork",
+     "tytuł": "Frank Ocean Debuts New Song",
+     "url": "https://pitchfork.com/story/frank-ocean-debuts-new-song/"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.542,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.185,
+     "eksponowanie": 0.81,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.425,
+     "treściwość": 0.372,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "popkultura",
+    "nazwa": "Popkultura",
+    "emoji": "🎬",
+    "opis": "film, seriale, muzyka, gry i to, o czym mówi internet"
+   },
+   "nagłówek": "Dominic McLaughlin: Kim jest nowy Harry Potter?",
+   "lead": "Od kilku dni Dominic McLaughlin znajduje się na ustach całego świata za sprawą tytułowej roli w serialu HBO \" Harry Potter \". Publiczność chce wiedzieć, jak trafił do magicznego świata <a class='internal'",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-27T09:03:00+00:00",
+   "źródło": {
+    "nazwa": "Filmweb",
+    "url": "https://www.filmweb.pl/news/Dominic+McLaughlin%3A+kim+jest+nowy+Harry+Potter+Wiek%2C+pochodzenie+i+wcze%C5%9Bniejsze+role+m%C5%82odego+aktora-170328",
+    "domena": "filmweb.pl"
+   },
+   "obraz": "https://fwcdn.pl/nph/49468/2026/80659_1.16.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Nowa produkcja spotkała się z pozytywnym odbiorem widzów i krytyków, jednak dyskusje w sieci nie są pozbawione porównań z filmową adaptacją z 2001 roku.",
+      "Jak dzieło Chrisa Columbusa wypada 25 lat po premierze?",
+      "26 czerwca 1997 roku niewielkie brytyjskie wydawnictwo Bloomsbury opublikowało debiutancką powieść J.K.",
+      "Pomysł na opowieść o osieroconym chłopcu, który odkrywa, że jest czarodziejem, miał narodzić się w głowie Rowling podczas podróży pociągiem z Manchesteru do Londynu."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "25 lat",
+    "26",
+    "125 mln",
+    "15 lat"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Interia Film",
+     "ujęcie": "Na HBO Max można już oglądać dwa pierwsze odcinki wyczekiwanego serialu \"Harry Potter i Kamień Filozoficzny\".",
+     "url": "https://film.interia.pl/wiadomosci/news-harry-potter-i-kamien-filozoficzny-po-25-latach-czy-film-wci,nId,23592957"
+    }
+   ],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Harry Potter",
+    "Dominic McLaughlin",
+    "McLaughlin Kim"
+   ],
+   "emotki": [
+    "🎬",
+    "📺"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Filmweb",
+     "tytuł": "Dominic McLaughlin: Kim jest nowy Harry Potter?",
+     "url": "https://www.filmweb.pl/news/Dominic+McLaughlin%3A+kim+jest+nowy+Harry+Potter+Wiek%2C+pochodzenie+i+wcze%C5%9Bniejsze+role+m%C5%82odego+aktora-170328"
+    },
+    {
+     "nazwa": "Interia Film",
+     "tytuł": "\"Harry Potter i Kamień Filozoficzny\" po 25 latach. Czy film wciąż zachwyca?",
+     "url": "https://film.interia.pl/wiadomosci/news-harry-potter-i-kamien-filozoficzny-po-25-latach-czy-film-wci,nId,23592957"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.128,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.243,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.351,
+     "treściwość": 0.434,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  }
+ ],
+ "braki": [],
+ "statystyki": {
+  "kanały_ok": 71,
+  "kanały_błędne": 2,
+  "znaki_tłumaczone": 0,
+  "niedziałające_kanały": [
+   {
+    "url": "https://www.nature.com/nature.rss",
+    "powód": "HTTP 503"
+   },
+   {
+    "url": "https://www.politico.eu/feed/",
+    "powód": "HTTP 403"
+   }
+  ],
+  "działy": 17,
+  "artykuły_w_oknie": 33
+ }
+}
