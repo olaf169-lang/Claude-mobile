@@ -381,6 +381,26 @@ ekipy. Jeśli ruszasz reguły, przypomnij mu o tym wprost.
   coś wpisuje albo ma otwarty arkusz, czeka do wyjścia z apki. `sw.js`: instalacja
   z `cache: 'reload'`, zwykłe pliki z `cache: 'no-cache'` (nawigacji nie ruszamy).
   Dalej obowiązuje: każda zmiana plików = podbij `POLKA`.
+- **Statystyki z zegarka** (od 2026-12-30, na razie zegarek Honor ma tylko
+  Piąteczka). Zegarek daje raport z JEDNEJ gry, trendów nie łączy, więc robi to
+  apka. Moduły: `js/zegarek.js` (pola, pięciokąt, rekordy, pierwszy raport),
+  `js/zegarek-odczyt.js` (odczyt zrzutu: Tesseract.js z CDN, ładowany dopiero
+  przy użyciu, plus czysta funkcja `czytajTekst`), `js/zegarek-widok.js`
+  (sekcja „Z zegarka” w panelu, okno dodawania, ikona). Dane w kolekcji
+  `piateczkaZegarek`, id `gracz_RRRR-MM-DD_GGMM`; bez nowej reguły Firestore
+  raport zostaje na telefonie (`_lokalne`) i wysyła się sam, gdy reguła wejdzie.
+  **Nazwy po polsku, nie kalki Honora** (użytkownik uczulał dwa razy):
+  Podbicia = **lifty**, Przycisk zasilania = **Moc**, Przechwycenie = **Tempo**,
+  Przedłużone wymiany = **długie wymiany**, Czas aktywności = **czas w grze**,
+  Inne = **płaskie i slajsy**. Dropy (znad głowy − cleary − smecze) i gra przy
+  siatce z obroną z dołu (od dołu − lifty) to SZACUNEK i zawsze tak podpisane.
+  Pięciokąt liczy apka jawnym wzorem (`OSIE`), stałe skalibrowane do wykresu
+  zegarka z 29.12 (zmierzone: Moc 20, Obrona 40, Wytrzymałość 21, Tempo 61,
+  Atak 60); kolejność osi jak w zegarku. Pola `hMoc`... w raporcie to pomiar
+  z wykresu Honora: po kilku grach dopasuj stałe. Ikona zegarka przy KAŻDYM
+  graczu na Starcie, wyszarzona bez raportów; dotknięcie otwiera sekcję, która
+  wtedy proponuje „Dodaj swój pierwszy raport z zegarka”. Regresja odczytu:
+  `node piateczka/narzedzia/test-zegarek.mjs` (teksty z prawdziwych zrzutów).
 - **„Lista Obecności”**: brązowy przydomek za samą frekwencję, dla kogoś, kto
   bywa na min. 80% wieczorów (min. 5) przy skuteczności poniżej 35% i min. 15
   meczach. Hasło to dosłowny cytat użytkownika: „Fajnie że jesteś. Szkoda że
@@ -428,6 +448,7 @@ ekipy. Jeśli ruszasz reguły, przypomnij mu o tym wprost.
 | `js/sedzia.js` | katalog zdarzeń, bilanse zagrań, parser polskiej transkrypcji |
 | `js/ekran-sedzia.js` | ekran sędziego: klikanie, dyktowanie, podgląd parsera |
 | `js/podsumowanie-gracza.js` | 3 mocne strony i 1-2 uwagi do panelu statystyk, rotacja z wieczorami |
+| `js/zegarek*.js` | statystyki z zegarka: dane i pięciokąt, odczyt zrzutu, widok |
 | `js/staty-gracza.js` | Jeden panel statystyk gracza dla całej apki: jedna strona, skróty sekcji, kafle |
 | `js/tytuly.js` | Gracz Miesiąca, przydomki (3 poziomy, per-gracz), godła SVG z gradientem |
 | `js/wybor-przydomka.js` | wspólny wybór noszonego przydomka (lista + podpięcie) |

@@ -13,6 +13,7 @@ import { kolorGracza } from './wykresy.js';
 import { zapros } from './pochwal.js';
 import { pokazStatystyki } from './staty-gracza.js';
 import { ranking, przelicz } from './elo.js';
+import { ikonaZegarka, maRaporty } from './zegarek-widok.js';
 
 const KAFELKI = [
   { href: '#/tabela',    ikona: '📊', nazwa: 'Tabela',    opis: 'Debel i singiel osobno' },
@@ -107,6 +108,9 @@ export function render(kontener, ctx) {
 
   kontener.querySelectorAll('[data-staty-tryb]').forEach((el) =>
     el.addEventListener('click', () => staty(ctx.ja, el.dataset.statyTryb)));
+
+  kontener.querySelectorAll('[data-zegarek-gracz]').forEach((el) =>
+    el.addEventListener('click', () => pokazStatystyki(el.dataset.zegarekGracz, ctx.wieczory, { zakladka: 'zegarek' })));
 
   kontener.querySelectorAll('[data-gracz-staty]').forEach((el) =>
     el.addEventListener('click', () => staty(el.dataset.graczStaty)));
@@ -244,7 +248,10 @@ function kartaTwojeStaty(wieczory, ja, wybory) {
         <h2 class="ty-imie">${bez(gracz(ja).imie)}</h2>
         <em class="ty-przydomek">${p ? `„${bez(p.nazwa)}”` : 'bez przydomka'}</em>
       </div>
-      <button class="naglowek-link ty-zmien" type="button" data-zmien-ja>zmień</button>
+      <div class="ty-prawa">
+        <button class="naglowek-link ty-zmien" type="button" data-zmien-ja>zmień</button>
+        ${przyciskZegarka(ja)}
+      </div>
     </div>
     <div class="ty-tryby">
       ${tryby.map(({ id, nazwa, moj, forma }) => `
@@ -293,6 +300,15 @@ function paskOstatniego(sezonowe, ja) {
   </a>`;
 }
 
+/** Ikona zegarka przy graczu. Wyszarzona, dopóki ktoś nie ma raportu;
+    dotknięcie i tak otwiera sekcję „Z zegarka”, gdzie można dodać pierwszy. */
+function przyciskZegarka(id, klasa = 'ty-zegarek') {
+  const ma = maRaporty(id);
+  return `<button class="btn-zegarek ${klasa}${ma ? ' ma-dane' : ''}" type="button" data-zegarek-gracz="${id}"
+    aria-label="${ma ? 'Statystyki z zegarka' : 'Dodaj raport z zegarka'}: ${bez(gracz(id).imie)}"
+    title="${ma ? 'Statystyki z zegarka' : 'Brak raportów z zegarka'}">${ikonaZegarka(ma ? 18 : 16)}</button>`;
+}
+
 /** „Statystyki graczy”: pozostała trójka jako kafle. Dotknięcie otwiera ten
     sam panel co własne statystyki, z podsumowaniem tej osoby (prośba
     użytkownika 2026-11-29: „ja jako Piąteczka sprawdzam staty Jacka”). */
@@ -308,13 +324,13 @@ function kartaGracze(wieczory, ja, wybory) {
         const skut = r?.mecze ? Math.round((r.meczeW / r.mecze) * 100) : null;
         const p = przydomekGracza(g.id, sezonowe, wybory);
         const m = TRYBY.map((t) => ({ t, m: miejsceGracza(sezonowe, t.id, g.id) }));
-        return `<button class="gr-kafel" type="button" data-gracz-staty="${g.id}" style="--kolor-gracza:${kolorGracza(g.id)}">
+        return `<div class="gr-otoczka">${przyciskZegarka(g.id, 'gr-zegarek')}<button class="gr-kafel" type="button" data-gracz-staty="${g.id}" style="--kolor-gracza:${kolorGracza(g.id)}">
           <span class="gr-godlo">${godlo(p?.id ?? null, { rozmiar: 42 })}</span>
           <b class="gr-imie">${bez(g.imie)}</b>
           <span class="gr-miejsca">${m.map(({ t, m: x }) => `<span class="gr-m gr-m-${t.id}"><i>${t.nazwa[0]}</i>${x ? `${x.miejsce}.` : '·'}</span>`).join('')}</span>
           ${skut !== null ? `<span class="gr-skut"><span class="gr-pasek" aria-hidden="true"><i style="width:${skut}%"></i></span><b>${skut}%</b><span>wygranych<br>meczów</span></span>`
             : '<span class="gr-skut cichy">jeszcze nie grał</span>'}
-        </button>`;
+        </button></div>`;
       }).join('')}
     </div>
   </section>`;

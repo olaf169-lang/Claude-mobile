@@ -14,6 +14,8 @@
       Firestore kolejkuje i wyśle, gdy łącze wróci.
    ========================================================================== */
 
+import { PIERWSZY_RAPORT, idGry } from './zegarek.js';
+
 const KONFIGURACJA = {
   apiKey: 'AIzaSyAi5qeqVfRlNhEzgGAxS5bQ5T5T55cViGY',
   authDomain: 'jaka-to-piosenka-8ca81.firebaseapp.com',
@@ -28,6 +30,8 @@ const USTAWIENIA = 'piateczkaUstawienia';   // wspólne ustawienia, jeden dokume
 const DOK_PRZYDOMKI = 'przydomki';          // { jacek: 'wilk', tomek: null, ... }
 const KOPIA = 'pp:wieczory';
 const KOPIA_WYB = 'pp:wybory-przydomkow';
+const ZEGAREK = 'piateczkaZegarek';         // raporty z zegarka, dokument na grę
+const KOPIA_ZEG = 'pp:zegarek';
 
 let bazaPromise = null;
 const sluchacze = new Set();
@@ -38,12 +42,15 @@ const sluchacze = new Set();
 const brudne = new Map();
 let ostatnie = wczytajKopie();
 let wyboryMapa = wczytajWybory();
+let gryZeg = wczytajZegarek();
 let stanLacza = 'laczenie';   // laczenie | online | lokalnie
 
 export function wieczory() { return ostatnie; }
 export function stan() { return stanLacza; }
 /** Wspólny wybór noszonego przydomka: mapa id gracza -> id przydomka. */
 export function wybory() { return wyboryMapa; }
+/** Raporty z zegarka (wszystkich graczy). Te jeszcze niewysłane mają `_lokalne`. */
+export function gryZegarka() { return gryZeg; }
 
 function wczytajKopie() {
   try {
@@ -61,6 +68,20 @@ function wczytajWybory() {
     const s = localStorage.getItem(KOPIA_WYB);
     return s ? JSON.parse(s) : {};
   } catch { return {}; }
+}
+
+/* Raporty z zegarka: kopia lokalna + pierwszy raport wpisany w kodzie.
+   Pierwszy raport (z czatu, 2026-12-30) dokładamy, jeśli go jeszcze nie ma,
+   i próbujemy wysłać do bazy przy każdym starcie, aż przejdzie. */
+function wczytajZegarek() {
+  let lista = [];
+  try { lista = JSON.parse(localStorage.getItem(KOPIA_ZEG) ?? '[]'); } catch { lista = []; }
+  const id = idGry(PIERWSZY_RAPORT);
+  if (!lista.some((g) => g.id === id)) lista.push({ ...PIERWSZY_RAPORT, id, _lokalne: true });
+  return lista;
+}
+function zapiszKopieZegarka() {
+  try { localStorage.setItem(KOPIA_ZEG, JSON.stringify(gryZeg)); } catch { /* prywatne okno */ }
 }
 
 function zapiszWyboryKopie() {
@@ -125,6 +146,26 @@ async function start() {
         rozeslij();
       },
       (blad) => console.warn('Wybory przydomków offline, jedziemy z kopii.', blad),
+    );
+
+    // Raporty z zegarka. Do wymiany reguły Firestore ta kolekcja jest
+    // zamknięta: wtedy zostaje kopia lokalna, bez straszenia kropką łącza.
+    f.onSnapshot(
+      f.collection(db, ZEGAREK),
+      (migawka) => {
+        const serwer = migawka.docs.map((d) => ({ ...d.data(), id: d.id }));
+        const znane = new Set(serwer.map((g) => g.id));
+        const lokalne = gryZeg.filter((g) => g._lokalne && !znane.has(g.id));
+        serwer.forEach((g) => delete g.zaktualizowano);
+        gryZeg = [...serwer, ...lokalne];
+        zapiszKopieZegarka();
+        rozeslij();
+        lokalne.forEach((g) => wyslijGre(g));
+      },
+      (blad) => {
+        console.warn('Raporty z zegarka: brak dostępu do bazy (reguła?), zostaje kopia lokalna.', blad);
+        gryZeg.filter((g) => g._lokalne).forEach((g) => wyslijGre(g, { cicho: true }));
+      },
     );
   } catch (blad) {
     console.warn('Nie udało się wczytać Firebase, tryb lokalny.', blad);
@@ -311,6 +352,45 @@ export async function usunWieczor(data) {
     const { db, f } = await baza();
     await f.deleteDoc(f.doc(db, KOLEKCJA, data));
   } catch (blad) { zapisPadl(blad, 'Kasowanie wieczoru'); }
+}
+
+/* ------------------------------------------------ raporty z zegarka */
+
+async function wyslijGre(g, { cicho = false } = {}) {
+  try {
+    const { db, f } = await baza();
+    const { id, _lokalne, ...dane } = g;
+    await f.setDoc(f.doc(db, ZEGAREK, id), { ...dane, zaktualizowano: f.serverTimestamp() });
+    gryZeg = gryZeg.map((x) => (x.id === id ? { ...x, _lokalne: false } : x));
+    zapiszKopieZegarka();
+    return true;
+  } catch (blad) {
+    if (!cicho) console.warn('Raport z zegarka czeka na wysłanie:', blad);
+    return false;
+  }
+}
+
+/** Zapis raportu: od razu lokalnie, potem do bazy. Zwraca true, gdy baza
+    przyjęła; false znaczy „zapisane na tym telefonie, wyśle się później”. */
+export async function zapiszGreZegarka(gra) {
+  const id = gra.id ?? idGry(gra);
+  const g = { ...gra, id, _lokalne: true };
+  gryZeg = [...gryZeg.filter((x) => x.id !== id), g];
+  zapiszKopieZegarka();
+  rozeslij();
+  const ok = await wyslijGre(g);
+  rozeslij();
+  return ok;
+}
+
+export async function usunGreZegarka(id) {
+  gryZeg = gryZeg.filter((x) => x.id !== id);
+  zapiszKopieZegarka();
+  rozeslij();
+  try {
+    const { db, f } = await baza();
+    await f.deleteDoc(f.doc(db, ZEGAREK, id));
+  } catch (blad) { console.warn('Kasowanie raportu z zegarka nie przeszło:', blad); }
 }
 
 /** Wspólny wybór noszonego przydomka. `przydomekId === null` czyści wybór

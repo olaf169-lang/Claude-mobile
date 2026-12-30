@@ -23,6 +23,7 @@ import { mojePrzydomki, godlo, historiaMvp, okresy } from './tytuly.js';
 import { wybory as wyboryPrzydomkow } from './baza.js';
 import { listaWyboru, podepnijWybor } from './wybor-przydomka.js';
 import { podsumowanieGracza } from './podsumowanie-gracza.js';
+import { sekcjaZegarka, podepnijZegarek } from './zegarek-widok.js';
 import { ZDARZENIA, statystykiSezonu, ileSedziowanych, skutecznosc, wskazniki,
   sedziowaneGracza } from './sedzia.js';
 
@@ -293,6 +294,7 @@ function kartaPodsumowania(id, wieczory) {
    skrótów, który przewija do sekcji i podświetla tę, na której jesteś. */
 const SEKCJE = [
   { id: 'liczby', nazwa: 'Liczby' },
+  { id: 'zegarek', nazwa: 'Zegarek', tytul: 'Z zegarka' },
   { id: 'forma', nazwa: 'Forma' },
   { id: 'rywale', nazwa: 'Rywale' },
   { id: 'przydomki', nazwa: 'Przydomki' },
@@ -307,6 +309,7 @@ export function pokazStatystyki(id, wieczory, { zakladka = 'liczby', tryb = 'raz
   const p = trafione.find((x) => x.id === noszonyId) ?? null;
   const tresci = {
     liczby: () => sekcjaLiczby(id, d, wieczory, TRYBY_STATY.some((t) => t.id === tryb) ? tryb : 'razem'),
+    zegarek: () => sekcjaZegarka(id, wieczory),
     forma: () => zakladkaForma(id, d),
     rywale: () => zakladkaRywale(id, d),
     przydomki: () => zakladkaPrzydomki(id, trafione, noszonyId, reczny),
@@ -326,7 +329,7 @@ export function pokazStatystyki(id, wieczory, { zakladka = 'liczby', tryb = 'raz
           z.id === 'przydomki' && trafione.length > 1 ? ` <i>${trafione.length}</i>` : ''}</button>`).join('')}
       </nav>
       ${SEKCJE.map((z) => `<section class="st-sekcja" data-sekcja="${z.id}">
-        <h3 class="st-sekcja-tytul">${z.nazwa}</h3>${tresci[z.id]()}</section>`).join('')}`,
+        <h3 class="st-sekcja-tytul">${z.tytul ?? z.nazwa}</h3>${tresci[z.id]()}</section>`).join('')}`,
   });
   const zamknij = a.el.querySelector('[data-zamknij]');
   if (zamknij) zamknij.textContent = 'Zamknij';
@@ -363,4 +366,5 @@ export function pokazStatystyki(id, wieczory, { zakladka = 'liczby', tryb = 'raz
   if (zakladka !== 'liczby' && tresci[zakladka]) requestAnimationFrame(() => skocz(zakladka, false));
   // Po wyborze przydomka arkusz rysuje się od nowa i wraca do przydomków.
   podepnijWybor(a.el, () => pokazStatystyki(id, wieczory, { zakladka: 'przydomki' }));
+  podepnijZegarek(a.el, id, wieczory, () => pokazStatystyki(id, wieczory, { zakladka: 'zegarek' }));
 }
