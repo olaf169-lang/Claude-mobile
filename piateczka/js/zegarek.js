@@ -9,7 +9,8 @@
    użytkownika 2026-12-30, „uczulam raz jeszcze”):
    • „Podbicia” to LIFTY (wybicie lotki od dołu wysoko i głęboko),
    • „Przycisk zasilania” to kalka z angielskiego „Power”: u nas MOC,
-   • „Przechwycenie” opisuje częstotliwość zamachów: u nas TEMPO,
+   • „Przechwycenie” to PRZECHWYTY (ang. interceptions): szybkie przejęcie
+     lotki; zegarek ocenia to po częstotliwości zamachów (prośba 2026-12-30),
    • „Przedłużone wymiany … units” to po prostu DŁUGIE WYMIANY,
    • „Czas aktywności” to CZAS W GRZE (czas faktycznych wymian),
    • „Inne” to uderzenia płaskie i slajsy na wysokości barków.
@@ -48,7 +49,7 @@ export const GRUPY = [
     { k: 'predkoscMax', n: 'Prędkość maks. zamachu', u: 'km/h' },
     { k: 'predkoscSr', n: 'Średnia prędkość zamachu', u: 'km/h' },
     { k: 'mocMax', n: 'Maks. siła uderzenia', u: 'm/s²' },
-    { k: 'tempo', n: 'Tempo', u: 'zamachów/min', h: 'u Honora „Częstotliwość zamachu”' },
+    { k: 'tempo', n: 'Częstotliwość zamachów', u: 'na min' },
     { k: 'v0_50', n: 'Zamachy 0-50 km/h' },
     { k: 'v50_100', n: 'Zamachy 50-100 km/h' },
     { k: 'v100_150', n: 'Zamachy 100-150 km/h' },
@@ -76,7 +77,7 @@ export const WYMAGANE = ['zamachy', 'smecze', 'cleary', 'lifty', 'predkoscMax', 
    Osie jak u Honora, z polskimi nazwami. Wzór jest NASZ i jawny: Honor go
    nie podaje, a na jego wykresie nie ma liczb. Stałe skalibrowane do
    pierwszej gry (29.12.2026), zmierzonej z wykresu zegarka: Moc 20, Atak 60,
-   Obrona 40, Tempo 61, Wytrzymałość 21. Po kilku kolejnych grach
+   Obrona 40, Przechwyty 61, Wytrzymałość 21. Po kilku kolejnych grach
    (pola h* w raporcie) dopasujemy stałe tak, żeby kształt dalej się zgadzał.
    Każda oś to 0-100. */
 const lin = (x, od, doo) => Math.max(0, Math.min(1, (x - od) / (doo - od)));
@@ -84,7 +85,7 @@ const cap = (x) => Math.max(0, Math.min(1, x));
 const sr = (...l) => l.reduce((s, x) => s + x, 0) / l.length;
 
 /* Kolejność osi jak na wykresie zegarka, zgodnie z ruchem wskazówek od góry:
-   Moc, Obrona, Wytrzymałość, Tempo, Atak. Dzięki temu kształt da się
+   Moc, Obrona, Wytrzymałość, Przechwyty, Atak. Dzięki temu kształt da się
    porównać z zegarkowym na oko. */
 export const OSIE = [
   { id: 'moc', nazwa: 'Moc', honor: 'Przycisk zasilania', h: 'hMoc',
@@ -96,8 +97,8 @@ export const OSIE = [
   { id: 'wytrzymalosc', nazwa: 'Wytrzymałość', honor: 'Wytrzymałość', h: 'hWytrz',
     opis: 'Czas w grze i liczba długich wymian.',
     licz: (g) => sr(lin(minuty(g), 15, 75), cap((g.dlugieWymiany ?? 0) / 500)) },
-  { id: 'tempo', nazwa: 'Tempo', honor: 'Przechwycenie', h: 'hTempo',
-    opis: 'Ile zamachów na minutę: im więcej, tym szybsza gra.',
+  { id: 'tempo', nazwa: 'Przechwyty', honor: 'Przechwycenie', h: 'hTempo',
+    opis: 'Szybkie przejęcie lotki, przy siatce i wcześnie w locie. Zegarek liczy to z częstotliwości zamachów.',
     licz: (g) => cap((g.tempo || g.zamachy / minuty(g)) / 26) },
   { id: 'atak', nazwa: 'Atak', honor: 'Atak', h: 'hAtak',
     opis: 'Smecze na minutę gry i udział uderzeń znad głowy.',

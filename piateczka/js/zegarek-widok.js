@@ -71,7 +71,7 @@ const MIARY = {
   zamachy: ['zamachy', 1], smecze: ['smecze', 1], cleary: ['cleary', 0], lifty: ['lifty', 0],
   dropy: ['dropy (szac.)', 0], siatka: ['gra przy siatce (szac.)', 0], inne: ['płaskie i slajsy', 0],
   predkoscMax: ['prędkość maks.', 1], predkoscSr: ['średnia prędkość', 1], mocMax: ['siła uderzenia', 1],
-  tempo: ['tempo', 1], czasGry: ['czas w grze', 1], tetnoSr: ['średnie tętno', 0],
+  tempo: ['częstotliwość zamachów', 1], czasGry: ['czas w grze', 1], tetnoSr: ['średnie tętno', 0],
   najdluzszaWymiana: ['najdłuższa wymiana', 1], dlugieWymiany: ['długie wymiany', 1],
   kcal: ['kalorie', 1], kroki: ['kroki', 1],
 };
@@ -191,7 +191,7 @@ export function sekcjaZegarka(id, wieczory, { gra: wybranaId = null } = {}) {
       ${kafelZ(g, poprzednie, 'predkoscMax', { n: 'prędkość maks. zamachu', u: 'km/h' })}
       ${kafelZ(g, poprzednie, 'predkoscSr', { n: 'średnia prędkość', u: 'km/h' })}
       ${kafelZ(g, poprzednie, 'mocMax', { n: 'maks. siła uderzenia', u: 'm/s²' })}
-      ${kafelZ(g, poprzednie, 'tempo', { n: 'tempo', u: '/min', h: 'zamachów na minutę' })}
+      ${kafelZ(g, poprzednie, 'tempo', { n: 'częstotliwość zamachów', u: '/min', h: 'zamachów na minutę' })}
     </div>${rozklad}`);
 
   const cialo = grupaZ('❤️', 'Gra i ciało', `
@@ -232,7 +232,7 @@ export function sekcjaZegarka(id, wieczory, { gra: wybranaId = null } = {}) {
     <summary>Skąd te liczby i co znaczą osie</summary>
     <p>Liczby pochodzą z raportu po grze w Honor Zdrowie. Zegarek pokazuje każdą grę osobno,
     apka łączy je w średnie, trendy i rekordy. Nazwy po polsku: „Podbicia” u Honora to lifty,
-    „Przycisk zasilania” to Moc, „Przechwycenie” to Tempo, „Przedłużone wymiany” to długie wymiany.
+    „Przycisk zasilania” to Moc, „Przechwycenie” to Przechwyty (szybkie przejęcie lotki), „Przedłużone wymiany” to długie wymiany.
     Dropów i gry przy siatce zegarek nie liczy osobno, więc to szacunek z różnicy.</p>
     <ul class="lista-prosta">${OSIE.map((o) => `<li><span><b>${o.nazwa}</b> ${o.honor !== o.nazwa ? `<small class="cichy">(u Honora „${o.honor}”)</small>` : ''}<br><small>${o.opis}</small></span><b>${obecny[o.id] ?? '·'}</b></li>`).join('')}</ul>
     <p>Pięciokąt liczy apka według stałego wzoru, skalibrowanego do wykresu z zegarka, więc kolejne
