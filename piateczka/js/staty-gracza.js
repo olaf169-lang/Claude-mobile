@@ -302,14 +302,14 @@ const SEKCJE = [
 
 /** Otwiera panel. `zakladka`: sekcja, do której przewinąć (liczby / forma /
     rywale / przydomki). `tryb`: który tryb pokazać w Liczbach. */
-export function pokazStatystyki(id, wieczory, { zakladka = 'liczby', tryb = 'razem' } = {}) {
+export function pokazStatystyki(id, wieczory, { zakladka = 'liczby', tryb = 'razem', gra = null } = {}) {
   if (!id || !gracz(id)) return;
   const d = policz(id, wieczory);
   const { trafione, noszonyId, reczny } = mojePrzydomki(id, wieczory, wyboryPrzydomkow());
   const p = trafione.find((x) => x.id === noszonyId) ?? null;
   const tresci = {
     liczby: () => sekcjaLiczby(id, d, wieczory, TRYBY_STATY.some((t) => t.id === tryb) ? tryb : 'razem'),
-    zegarek: () => sekcjaZegarka(id, wieczory),
+    zegarek: () => sekcjaZegarka(id, wieczory, { gra }),
     forma: () => zakladkaForma(id, d),
     rywale: () => zakladkaRywale(id, d),
     przydomki: () => zakladkaPrzydomki(id, trafione, noszonyId, reczny),
@@ -366,5 +366,5 @@ export function pokazStatystyki(id, wieczory, { zakladka = 'liczby', tryb = 'raz
   if (zakladka !== 'liczby' && tresci[zakladka]) requestAnimationFrame(() => skocz(zakladka, false));
   // Po wyborze przydomka arkusz rysuje się od nowa i wraca do przydomków.
   podepnijWybor(a.el, () => pokazStatystyki(id, wieczory, { zakladka: 'przydomki' }));
-  podepnijZegarek(a.el, id, wieczory, () => pokazStatystyki(id, wieczory, { zakladka: 'zegarek' }));
+  podepnijZegarek(a.el, id, wieczory, (gid = gra) => pokazStatystyki(id, wieczory, { zakladka: 'zegarek', gra: gid }));
 }

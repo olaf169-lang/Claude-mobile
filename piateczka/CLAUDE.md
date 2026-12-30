@@ -401,6 +401,13 @@ ekipy. Jeśli ruszasz reguły, przypomnij mu o tym wprost.
   graczu na Starcie, wyszarzona bez raportów; dotknięcie otwiera sekcję, która
   wtedy proponuje „Dodaj swój pierwszy raport z zegarka”. Regresja odczytu:
   `node piateczka/narzedzia/test-zegarek.mjs` (teksty z prawdziwych zrzutów).
+  Każdą grę da się otworzyć osobno: chipy dni w sekcji, lista raportów (✎ to
+  poprawianie) i karta „Z zegarka tego dnia” w podsumowaniu wieczoru
+  (`pokazStatystyki(..., { zakladka: 'zegarek', gra })`). Porównanie zawsze do
+  średniej z POZOSTAŁYCH gier, w kaflu znaczek ▲/▼ w trzech siłach (3-10%,
+  10-25%, od 25%: pełne tło); `MIARY` mówią, co jest „lepiej” (zieleń/czerwień),
+  a co tylko stylem gry (szare). Nad pięciokątem lista 3 największych zmian;
+  użytkownik nie był jej pewny (2026-12-30), łatwo usunąć (`coSieZmienilo`).
 - **„Lista Obecności”**: brązowy przydomek za samą frekwencję, dla kogoś, kto
   bywa na min. 80% wieczorów (min. 5) przy skuteczności poniżej 35% i min. 15
   meczach. Hasło to dosłowny cytat użytkownika: „Fajnie że jesteś. Szkoda że

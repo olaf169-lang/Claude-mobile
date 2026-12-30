@@ -11,6 +11,10 @@ import { rekordyWieczoru, mvpWieczoru, wynikMeczu, wieczorRozegrany, mecze,
 import { graczMiesiaca } from './tytuly.js';
 import { bez } from './ui.js';
 import { pochwalSie } from './pochwal.js';
+import { gryZegarka } from './baza.js';
+import { pokazStatystyki } from './staty-gracza.js';
+import { ikonaZegarka } from './zegarek-widok.js';
+import { piecokat } from './zegarek.js';
 
 const imie = (wieczor, id) => bez(imieW(wieczor, id));
 
@@ -66,6 +70,8 @@ export function render(kontener, ctx) {
         <b>${imie(wieczor, boss.zwyciezca.id)}</b>${boss.przydomek ? ` „${bez(boss.przydomek.nazwa)}”` : ''}</p>` : ''}
     </section>
 
+    ${kartaZegarka(wieczor)}
+
     <button class="btn btn-glowny szeroki" type="button" id="pochwal">📣 Pochwal się na grupie</button>
     <div class="kafelki-dol">
       <a class="btn btn-obrys" href="#/tabela">Cała tabela</a>
@@ -73,6 +79,8 @@ export function render(kontener, ctx) {
     </div>`;
 
   kontener.querySelector('#pochwal')?.addEventListener('click', () => pochwalSie(wieczor));
+  kontener.querySelectorAll('[data-zegarek-gra]').forEach((b) => b.addEventListener('click', () =>
+    pokazStatystyki(b.dataset.gracz, ctx.wieczory, { zakladka: 'zegarek', gra: b.dataset.zegarekGra })));
 }
 
 function wierszMeczu(mecz, wieczor) {
@@ -86,4 +94,29 @@ function wierszMeczu(mecz, wieczor) {
     <b>${r.setyA}:${r.setyB}<i class="laurka-tryb">${trybMeczu(mecz) === 'singiel' ? 'S' : 'D'}</i></b>
     <span class="${r.werdykt === 'b' ? 'wygrany' : ''}">${paraB}</span>
   </div>`;
+}
+
+/** Raporty z zegarka z tego dnia. Dotknięcie otwiera sekcję „Z zegarka”
+    w panelu gracza ustawioną na tę jedną grę (prośba użytkownika
+    2026-12-30: „wejść w wieczór i zobaczyć prędkość, uderzenia z tego dnia”). */
+function kartaZegarka(wieczor) {
+  const gry = gryZegarka().filter((g) => g.data === wieczor.data);
+  if (!gry.length) return '';
+  return `<section class="karta">
+    <h2 class="karta-tytul"><span class="zk-ikona">${ikonaZegarka(18)}</span> Z zegarka tego dnia</h2>
+    <div class="zp-gry">${gry.map((g) => {
+      const p = piecokat(g);
+      return `<button type="button" class="zp-gra" data-zegarek-gra="${g.id}" data-gracz="${g.gracz}">
+        <b>${imie(wieczor, g.gracz)}${g.godzina ? ` <small class="cichy">${g.godzina}</small>` : ''}</b>
+        <span class="zp-liczby">
+          <span><b>${g.zamachy ?? '·'}</b> zamachów</span>
+          <span><b>${g.smecze ?? '·'}</b> smeczy</span>
+          <span><b>${g.predkoscMax ?? '·'}</b> km/h maks.</span>
+          <span><b>${g.tetnoSr ?? '·'}</b> tętno śr.</span>
+        </span>
+        <span class="zp-piec">Moc ${p.moc ?? '·'} · Obrona ${p.obrona ?? '·'} · Wytrzymałość ${p.wytrzymalosc ?? '·'} · Tempo ${p.tempo ?? '·'} · Atak ${p.atak ?? '·'}</span>
+        <span class="zp-wiecej">wszystkie liczby z tej gry ›</span>
+      </button>`;
+    }).join('')}</div>
+  </section>`;
 }

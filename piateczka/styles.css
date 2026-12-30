@@ -2662,3 +2662,50 @@ button.naglowek-link {
 .zk-pole em { font-style: normal; font-size: 11px; color: var(--tekst-ledwie); }
 .zk-pole small { font-weight: 500; color: var(--tekst-ledwie); }
 .zk-brak input { border-color: var(--czerwien); box-shadow: 0 0 0 1px var(--czerwien); }
+
+/* Zegarek: wybór dnia, siła zmian, „Co się zmieniło”, karta w podsumowaniu. */
+.zk-dni { display: flex; gap: 6px; overflow-x: auto; padding: 2px 0 8px; margin-bottom: 4px; scrollbar-width: none; }
+.zk-dzien { appearance: none; flex: none; padding: 7px 12px; border-radius: 999px; border: 1px solid var(--kreska-mocna);
+  background: var(--plyta); color: var(--tekst-cichy); font: 700 13px/1 var(--naglowkowy); cursor: pointer; }
+.zk-dzien[aria-selected="true"] { background: var(--akcent); border-color: var(--akcent); color: var(--na-akcencie); }
+.zk-gra.wybrana { border: 2px solid var(--akcent); padding: 8px 11px; }
+
+/* Trzy siły zmiany: 1 lekka (jasny kolor), 2 wyraźna, 3 duża (pełne tło). */
+.zk-delta { display: inline-block; padding: 2px 5px; border-radius: 6px; }
+.zk-delta.plus.s1 { color: color-mix(in srgb, var(--zielen) 75%, var(--tekst-cichy)); }
+.zk-delta.plus.s2 { color: var(--zielen); background: color-mix(in srgb, var(--zielen) 14%, transparent); }
+.zk-delta.plus.s3 { color: #fff; background: var(--zielen); }
+.zk-delta.minus.s1 { color: color-mix(in srgb, var(--czerwien) 70%, var(--tekst-cichy)); }
+.zk-delta.minus.s2 { color: var(--czerwien); background: color-mix(in srgb, var(--czerwien) 14%, transparent); }
+.zk-delta.minus.s3 { color: #fff; background: var(--czerwien); }
+.zk-delta.neutral { color: var(--tekst-cichy); background: var(--kreska); }
+.zk-mocno-plus { border-color: color-mix(in srgb, var(--zielen) 60%, transparent); background: color-mix(in srgb, var(--zielen) 9%, var(--plyta)); }
+.zk-mocno-minus { border-color: color-mix(in srgb, var(--czerwien) 55%, transparent); background: color-mix(in srgb, var(--czerwien) 8%, var(--plyta)); }
+
+.zk-co-tytul { margin: 6px 0 6px !important; font: 700 12px/1.2 var(--naglowkowy) !important; color: var(--tekst-cichy); }
+.zk-zmiany { list-style: none; margin: 0 0 6px; padding: 0; display: grid; gap: 5px; }
+.zk-zmiany li { display: grid; grid-template-columns: 22px 1fr auto; align-items: center; gap: 8px;
+  padding: 8px 10px; border-radius: 12px; font-size: 13.5px; border: 1px solid var(--kreska); background: var(--plyta); }
+.zk-zmiany li > span { display: grid; place-items: center; width: 22px; height: 22px; border-radius: 7px; font-size: 11px; }
+.zk-zmiany em { font: 800 15px/1 var(--naglowkowy); font-style: normal; }
+.zk-zmiany .plus em { color: var(--zielen); }
+.zk-zmiany .minus em { color: var(--czerwien); }
+.zk-zmiany .plus > span { background: color-mix(in srgb, var(--zielen) 18%, transparent); color: var(--zielen); }
+.zk-zmiany .minus > span { background: color-mix(in srgb, var(--czerwien) 16%, transparent); color: var(--czerwien); }
+.zk-zmiany .plus.s3 { border-color: color-mix(in srgb, var(--zielen) 55%, transparent); background: color-mix(in srgb, var(--zielen) 10%, var(--plyta)); }
+.zk-zmiany .minus.s3 { border-color: color-mix(in srgb, var(--czerwien) 50%, transparent); background: color-mix(in srgb, var(--czerwien) 9%, var(--plyta)); }
+.zk-zmiany .plus.s3 > span { background: var(--zielen); color: #fff; }
+.zk-zmiany .minus.s3 > span { background: var(--czerwien); color: #fff; }
+.zk-legenda-zmian .plus { color: var(--zielen); font-weight: 700; }
+.zk-legenda-zmian .minus { color: var(--czerwien); font-weight: 700; }
+
+.zp-gry { display: grid; gap: 8px; }
+.zp-gra { appearance: none; display: grid; gap: 6px; text-align: left; padding: 12px; border-radius: 14px; cursor: pointer;
+  border: 1px solid color-mix(in srgb, var(--zielen) 40%, transparent); background: color-mix(in srgb, var(--zielen) 7%, var(--plyta));
+  color: inherit; font: inherit; }
+.zp-gra > b { font: 700 15px/1.2 var(--naglowkowy); }
+.zp-liczby { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 10px; font-size: 12.5px; color: var(--tekst-cichy); }
+.zp-liczby b { font: 800 16px/1 var(--naglowkowy); color: var(--tekst); }
+.zp-piec { font-size: 11.5px; color: var(--tekst-cichy); }
+.zp-wiecej { font-size: 12.5px; font-weight: 700; color: var(--akcent); }
+.karta-tytul .zk-ikona { vertical-align: -3px; }
