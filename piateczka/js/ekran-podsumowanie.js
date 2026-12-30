@@ -114,7 +114,7 @@ function kartaZegarka(wieczor) {
           <span><b>${g.predkoscMax ?? '·'}</b> km/h maks.</span>
           <span><b>${g.tetnoSr ?? '·'}</b> tętno śr.</span>
         </span>
-        <span class="zp-piec">Moc ${p.moc ?? '·'} · Obrona ${p.obrona ?? '·'} · Wytrzymałość ${p.wytrzymalosc ?? '·'} · Tempo ${p.tempo ?? '·'} · Atak ${p.atak ?? '·'}</span>
+        <span class="zp-piec">Moc ${p.moc ?? '·'} · Obrona ${p.obrona ?? '·'} · Wytrzymałość ${p.wytrzymalosc ?? '·'} · Przechwyty ${p.tempo ?? '·'} · Atak ${p.atak ?? '·'}</span>
         <span class="zp-wiecej">wszystkie liczby z tej gry ›</span>
       </button>`;
     }).join('')}</div>

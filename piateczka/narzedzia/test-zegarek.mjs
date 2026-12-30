@@ -17,6 +17,6 @@ const brak = ['czas', 'czasGry', 'tetnoSr', 'cleary', 'lifty', 'smecze', 'predko
   'najdluzszaWymiana', 'dlugieWymiany', 'tempo', 'kcal', 'kcalAktywne', 'kroki', 'dystans', 'zamachy',
   'forhend', 'bekhend', 'znadGlowy', 'odDolu', 'inne'].filter((k) => w.pola[k] === undefined);
 console.log('nieodczytane:', brak.length ? brak.join(', ') : 'brak');
-console.log('pięciokąt:', piecokat(PIERWSZY_RAPORT), 'z zegarka: moc 20, obrona 40, wytrzymałość 21, tempo 61, atak 60');
+console.log('pięciokąt:', piecokat(PIERWSZY_RAPORT), 'z zegarka: moc 20, obrona 40, wytrzymałość 21, przechwyty 61, atak 60');
 console.log('dropy ok.', dropy(PIERWSZY_RAPORT), '| siatka/obrona z dołu ok.', siatka(PIERWSZY_RAPORT));
 console.log(zle || brak.length ? 'WYNIK: BŁĘDY' : 'WYNIK: WSZYSTKO OK');

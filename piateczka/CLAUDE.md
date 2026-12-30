@@ -390,12 +390,14 @@ ekipy. Jeśli ruszasz reguły, przypomnij mu o tym wprost.
   `piateczkaZegarek`, id `gracz_RRRR-MM-DD_GGMM`; bez nowej reguły Firestore
   raport zostaje na telefonie (`_lokalne`) i wysyła się sam, gdy reguła wejdzie.
   **Nazwy po polsku, nie kalki Honora** (użytkownik uczulał dwa razy):
-  Podbicia = **lifty**, Przycisk zasilania = **Moc**, Przechwycenie = **Tempo**,
+  Podbicia = **lifty**, Przycisk zasilania = **Moc**, Przechwycenie = **Przechwyty**
+  (ang. interceptions, NIE „Tempo”: poprawka użytkownika 2026-12-30), Częstotliwość
+  zamachu = **częstotliwość zamachów** (to jest dobrze przetłumaczone),
   Przedłużone wymiany = **długie wymiany**, Czas aktywności = **czas w grze**,
   Inne = **płaskie i slajsy**. Dropy (znad głowy − cleary − smecze) i gra przy
   siatce z obroną z dołu (od dołu − lifty) to SZACUNEK i zawsze tak podpisane.
   Pięciokąt liczy apka jawnym wzorem (`OSIE`), stałe skalibrowane do wykresu
-  zegarka z 29.12 (zmierzone: Moc 20, Obrona 40, Wytrzymałość 21, Tempo 61,
+  zegarka z 29.12 (zmierzone: Moc 20, Obrona 40, Wytrzymałość 21, Przechwyty 61,
   Atak 60); kolejność osi jak w zegarku. Pola `hMoc`... w raporcie to pomiar
   z wykresu Honora: po kilku grach dopasuj stałe. Ikona zegarka przy KAŻDYM
   graczu na Starcie, wyszarzona bez raportów; dotknięcie otwiera sekcję, która
