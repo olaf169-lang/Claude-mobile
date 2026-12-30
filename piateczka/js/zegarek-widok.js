@@ -64,26 +64,54 @@ function radar(obecny, sredni) {
 
 /* ----------------------------------------------------------- kafle i paski */
 
-/** Kafel z porównaniem do średniej z poprzednich gier. `lepiejWiecej` mówi,
-    w którą stronę zmiana jest dobra (kolor strzałki). */
-function kafelZ(g, poprzednie, k, { n, h = '', u = '', szac = false, czas = false, lepiejWiecej = true, szeroki = false } = {}) {
+/* Miary z kierunkiem: 1 = więcej znaczy lepiej (zieleń przy wzroście),
+   0 = neutralne, bo to styl gry, a nie jakość (np. więcej liftów to nie
+   lepiej ani gorzej), więc zmiana jest szara. */
+const MIARY = {
+  zamachy: ['zamachy', 1], smecze: ['smecze', 1], cleary: ['cleary', 0], lifty: ['lifty', 0],
+  dropy: ['dropy (szac.)', 0], siatka: ['gra przy siatce (szac.)', 0], inne: ['płaskie i slajsy', 0],
+  predkoscMax: ['prędkość maks.', 1], predkoscSr: ['średnia prędkość', 1], mocMax: ['siła uderzenia', 1],
+  tempo: ['tempo', 1], czasGry: ['czas w grze', 1], tetnoSr: ['średnie tętno', 0],
+  najdluzszaWymiana: ['najdłuższa wymiana', 1], dlugieWymiany: ['długie wymiany', 1],
+  kcal: ['kalorie', 1], kroki: ['kroki', 1],
+};
+
+/** Zmiana względem średniej z pozostałych gier: procent, kierunek i siła.
+    Siła 1 (3-10%) to lekka zmiana, 2 (10-25%) wyraźna, 3 (od 25%) duża.
+    Prośba użytkownika 2026-12-30: jasny kolor przy małej zmianie, mocny przy dużej. */
+function zmiana(g, inne, k) {
   const v = miara(g, k);
-  const avg = poprzednie.length ? srednia(poprzednie, k) : null;
-  let delta = '';
-  if (v != null && avg != null && avg !== 0) {
-    const roznica = v - avg;
-    const proc = Math.round((roznica / avg) * 100);
-    if (Math.abs(proc) >= 3) {
-      const dobra = (roznica > 0) === lepiejWiecej;
-      delta = `<span class="zk-delta ${dobra ? 'plus' : 'minus'}">${roznica > 0 ? '▲' : '▼'} ${Math.abs(proc)}%</span>`;
-    }
-  }
+  const avg = inne.length ? srednia(inne, k) : null;
+  if (v == null || avg == null || avg === 0) return null;
+  const proc = Math.round(((v - avg) / avg) * 100);
+  const a = Math.abs(proc);
+  if (a < 3) return null;
+  const kierunek = MIARY[k]?.[1] ? (proc > 0 ? 'plus' : 'minus') : 'neutral';
+  return { proc, kierunek, sila: a >= 25 ? 3 : a >= 10 ? 2 : 1 };
+}
+
+function kafelZ(g, inne, k, { n, h = '', u = '', szac = false, czas = false, szeroki = false } = {}) {
+  const v = miara(g, k);
+  const z = zmiana(g, inne, k);
+  const delta = z ? `<span class="zk-delta ${z.kierunek} s${z.sila}" title="względem średniej z pozostałych gier">${z.proc > 0 ? '▲' : '▼'} ${Math.abs(z.proc)}%</span>` : '';
+  const mocno = z && z.sila === 3 && z.kierunek !== 'neutral' ? ` zk-mocno-${z.kierunek}` : '';
   const wart = v == null ? '<span class="cichy">·</span>' : czas ? mmss(v) : (Number.isInteger(v) ? v : z1(v));
-  return `<div class="kafel-st${szeroki ? ' kafel-st-szeroki' : ''}${szac ? ' kafel-szac' : ''}">
+  return `<div class="kafel-st${szeroki ? ' kafel-st-szeroki' : ''}${szac ? ' kafel-szac' : ''}${mocno}">
     <b class="kafel-st-v">${szac && v != null ? '≈' : ''}${wart}${u && v != null ? `<small> ${u}</small>` : ''}${delta}</b>
     <span class="kafel-st-l">${n}</span>
     ${h ? `<em class="kafel-st-h">${h}</em>` : ''}
   </div>`;
+}
+
+/** „Co się zmieniło”: największe zmiany tej gry względem pozostałych. */
+function coSieZmienilo(g, inne) {
+  if (!inne.length) return '';
+  const l = Object.keys(MIARY).map((k) => ({ k, z: zmiana(g, inne, k) }))
+    .filter((x) => x.z && x.z.sila >= 2 && x.z.kierunek !== 'neutral')
+    .sort((a, b) => Math.abs(b.z.proc) - Math.abs(a.z.proc)).slice(0, 3);
+  if (!l.length) return '<p class="staty-nota">Ta gra wyszła równo ze średnią, bez wyraźnych zmian.</p>';
+  return `<ul class="zk-zmiany">${l.map(({ k, z }) => `<li class="${z.kierunek} s${z.sila}">
+      <span>${z.proc > 0 ? '▲' : '▼'}</span><b>${MIARY[k][0]}</b><em>${z.proc > 0 ? '+' : ''}${z.proc}%</em></li>`).join('')}</ul>`;
 }
 
 function pasekUdzialow(czesci) {
@@ -101,7 +129,7 @@ const grupaZ = (ikona, tytul, wnetrze) => `<section class="grupa-st">
 /* --------------------------------------------------------------- sekcja */
 
 /** Sekcja „Zegarek” w panelu statystyk. `wieczory` do podpięcia gry pod wieczór. */
-export function sekcjaZegarka(id, wieczory) {
+export function sekcjaZegarka(id, wieczory, { gra: wybranaId = null } = {}) {
   const gry = gryGracza(baza.gryZegarka(), id);
   if (!gry.length) {
     return `<div class="zk-pusto">
@@ -111,25 +139,32 @@ export function sekcjaZegarka(id, wieczory) {
       <button class="btn btn-glowny szeroki" type="button" data-zegarek-dodaj>Dodaj swój pierwszy raport z zegarka</button>
     </div>`;
   }
-  const g = gry[0];
-  const poprzednie = gry.slice(1);
-  const ostatnie5 = gry.slice(0, 5);
+  // Wybrana gra (z listy albo z podsumowania wieczoru), domyślnie najnowsza.
+  // Porównanie zawsze do średniej z POZOSTAŁYCH gier.
+  const g = gry.find((x) => x.id === wybranaId) ?? gry[0];
+  const poprzednie = gry.filter((x) => x.id !== g.id);
   const obecny = piecokat(g);
-  const sredni = gry.length >= 2 ? piecokatSredni(ostatnie5) : null;
+  const sredni = poprzednie.length ? piecokatSredni(poprzednie) : null;
   const wieczor = wieczory.find((w) => w.data === g.data);
   const czekaja = gry.filter((x) => x._lokalne).length;
 
   const naglowek = `<p class="zk-naglowek">
       <span class="zk-ikona">${ikonaZegarka(16)}</span>
-      Ostatnia gra: <b>${krotkaData(g.data)}${g.godzina ? `, ${g.godzina}` : ''}</b>${g.zrodlo ? ` · ${bez(g.zrodlo)}` : ''}
+      ${g === gry[0] ? 'Ostatnia gra' : 'Gra'}: <b>${krotkaData(g.data)}${g.godzina ? `, ${g.godzina}` : ''}</b>${g.zrodlo ? ` · ${bez(g.zrodlo)}` : ''}
       ${wieczor ? `<a href="#/podsumowanie/${g.data}">wieczór ›</a>` : ''}
     </p>
+    ${gry.length > 1 ? `<div class="zk-dni" role="tablist" aria-label="Wybierz grę">${gry.map((x) =>
+      `<button type="button" role="tab" class="zk-dzien" data-zegarek-wybierz="${x.id}" aria-selected="${x.id === g.id}">${krotkaData(x.data)}</button>`).join('')}</div>
+    <p class="zk-co-tytul">Co się zmieniło względem pozostałych gier</p>
+    ${coSieZmienilo(g, poprzednie)}
+    <p class="staty-nota zk-legenda-zmian"><span class="plus">▲ zielony</span> lepiej, <span class="minus">▼ czerwony</span> gorzej,
+      szary to zmiana stylu gry. Im mocniejszy kolor, tym większa zmiana.</p>` : ''}
     ${czekaja ? `<p class="staty-nota">Na tym telefonie: ${czekaja} ${czekaja === 1 ? 'raport czeka' : 'raporty czekają'} na wysłanie do bazy.</p>` : ''}`;
 
   const piec = `<div class="zk-piec">
       ${radar(obecny, sredni)}
       <p class="zk-legenda-radar"><span class="zk-l-obecny"></span>ta gra
-        ${sredni ? `<span class="zk-l-sredni"></span>średnia z ${ostatnie5.length} ostatnich` : ''}</p>
+        ${sredni ? `<span class="zk-l-sredni"></span>średnia z pozostałych (${poprzednie.length})` : ''}</p>
     </div>`;
 
   const uderzenia = grupaZ('🏸', 'Uderzenia', `
@@ -184,10 +219,11 @@ export function sekcjaZegarka(id, wieczory) {
     `<li><span>${r.n}</span><b>${r.v}${r.u ? ` ${r.u}` : ''} <small class="cichy">${krotkaData(r.data)}</small></b></li>`).join('')}</ul>`);
 
   const lista = grupaZ('🗂', `Raporty (${gry.length})`, `<ul class="zk-lista">${gry.map((x) => `<li>
-      <button type="button" class="zk-gra" data-zegarek-edytuj="${x.id}">
+      <button type="button" class="zk-gra${x.id === g.id ? ' wybrana' : ''}" data-zegarek-wybierz="${x.id}">
         <b>${krotkaData(x.data)}${x.godzina ? ` ${x.godzina}` : ''}</b>
         <span>${x.zamachy ?? '·'} zamachów · ${x.smecze ?? '·'} smeczy · ${x.predkoscMax ?? '·'} km/h</span>
       </button>
+      <button type="button" class="btn-ikona zk-usun" data-zegarek-edytuj="${x.id}" aria-label="Popraw raport z ${krotkaData(x.data)}">✎</button>
       <button type="button" class="btn-ikona zk-usun" data-zegarek-usun="${x.id}" aria-label="Usuń raport z ${krotkaData(x.data)}">✕</button>
     </li>`).join('')}</ul>
     <button class="btn btn-obrys szeroki" type="button" data-zegarek-dodaj>+ Dodaj raport z zegarka</button>`);
@@ -208,11 +244,13 @@ export function sekcjaZegarka(id, wieczory) {
 
 /** Podpina przyciski sekcji. `odswiez()` rysuje panel od nowa. */
 export function podepnijZegarek(el, id, wieczory, odswiez) {
+  el.querySelectorAll('[data-zegarek-wybierz]').forEach((b) =>
+    b.addEventListener('click', () => odswiez(b.dataset.zegarekWybierz)));
   el.querySelectorAll('[data-zegarek-dodaj]').forEach((b) =>
-    b.addEventListener('click', () => dodajRaport(id, { poZapisie: odswiez, wieczory })));
+    b.addEventListener('click', () => dodajRaport(id, { poZapisie: () => odswiez(), wieczory })));
   el.querySelectorAll('[data-zegarek-edytuj]').forEach((b) => b.addEventListener('click', () => {
     const gra = baza.gryZegarka().find((x) => x.id === b.dataset.zegarekEdytuj);
-    if (gra) dodajRaport(id, { gra, poZapisie: odswiez, wieczory });
+    if (gra) dodajRaport(id, { gra, poZapisie: () => odswiez(gra.id), wieczory });
   }));
   el.querySelectorAll('[data-zegarek-usun]').forEach((b) => b.addEventListener('click', async () => {
     const tak = await potwierdz('Usunąć raport?', 'Raport z zegarka zniknie z apki u wszystkich.', 'Tak, usuń');
