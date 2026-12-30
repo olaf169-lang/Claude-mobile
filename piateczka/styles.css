@@ -2339,8 +2339,9 @@ button.naglowek-link {
   top: -10px;
   z-index: 3;
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 4px;
+  grid-template-columns: repeat(5, auto);
+  justify-content: space-between;
+  gap: 2px;
   margin: 0 -18px;
   padding: 8px 18px;
   background: color-mix(in srgb, var(--plyta-pelna) 92%, transparent);
@@ -2556,3 +2557,108 @@ button.naglowek-link {
 :root[data-motyw="jasny"] .ty-ostatnio-mvp { color: var(--zloto); }
 .ty-ostatnio > i { grid-column: 2; grid-row: 1 / 3; font-style: normal; font-size: 22px; color: var(--tekst-cichy); }
 .teraz-pasek-tekst em { font-style: normal; font-size: 12.5px; color: var(--tekst-cichy); }
+
+/* ==========================================================================
+   Statystyki z zegarka (2026-12-30).
+   ========================================================================== */
+.st-skroty button { padding: 9px 7px; font-size: 12.5px; }
+
+/* Ikona zegarka przy graczu: wyszarzona bez raportów, pełna z raportami. */
+.btn-zegarek {
+  appearance: none;
+  display: grid;
+  place-items: center;
+  width: 34px; height: 34px;
+  border-radius: 10px;
+  border: 1px dashed var(--kreska-mocna);
+  background: transparent;
+  color: var(--tekst-ledwie);
+  opacity: .7;
+  cursor: pointer;
+}
+.btn-zegarek.ma-dane {
+  opacity: 1;
+  border: 1px solid color-mix(in srgb, var(--zielen) 55%, transparent);
+  background: color-mix(in srgb, var(--zielen) 14%, var(--plyta-pelna));
+  color: var(--zielen);
+}
+.ty-prawa { align-self: flex-start; display: grid; justify-items: end; gap: 8px; }
+.ty-prawa .ty-zmien { align-self: auto; }
+.gr-otoczka { position: relative; min-width: 0; display: grid; }
+.gr-zegarek { position: absolute; top: 8px; right: 6px; z-index: 1; width: 28px; height: 28px; border-radius: 8px; }
+
+/* Nagłówek sekcji i pusty stan. */
+.zk-naglowek { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; margin: 0 0 6px; font-size: 13px; color: var(--tekst-cichy); }
+.zk-naglowek b { color: var(--tekst); }
+.zk-naglowek a { margin-left: auto; font-weight: 700; color: var(--akcent); }
+.zk-ikona { display: inline-grid; color: var(--zielen); }
+.zk-pusto { display: grid; justify-items: center; gap: 10px; text-align: center; padding: 16px 12px; border-radius: 16px;
+  border: 1px dashed var(--kreska-mocna); background: var(--plyta); }
+.zk-pusto-ikona { color: var(--tekst-ledwie); }
+.zk-pusto p { margin: 0; font-size: 13.5px; line-height: 1.5; color: var(--tekst-cichy); }
+
+/* Pięciokąt. */
+.zk-piec { margin: 6px 0 14px; padding: 8px 6px 10px; border-radius: 16px; background: var(--plyta); border: 1px solid var(--kreska); }
+.zr-radar { display: block; width: 100%; max-width: 330px; height: auto; margin: 0 auto; overflow: visible; }
+.zr-siatka { fill: none; stroke: var(--kreska); stroke-width: 1; }
+.zr-os { stroke: var(--kreska); stroke-width: 1; stroke-dasharray: 3 3; }
+.zr-obecny { fill: color-mix(in srgb, var(--zielen) 30%, transparent); stroke: var(--zielen); stroke-width: 2.2; stroke-linejoin: round; }
+.zr-sredni { fill: none; stroke: var(--tekst-cichy); stroke-width: 1.6; stroke-dasharray: 5 4; }
+.zr-kropka { fill: var(--plyta-pelna); stroke: var(--zielen); stroke-width: 2; }
+.zr-podpis { font: 600 10.5px var(--zwykly); fill: var(--tekst-cichy); }
+.zr-liczba { font: 800 12px var(--naglowkowy); fill: var(--tekst); }
+.zk-legenda-radar { display: flex; justify-content: center; align-items: center; gap: 6px 14px; flex-wrap: wrap;
+  margin: 4px 0 0 !important; font-size: 11.5px !important; color: var(--tekst-cichy); }
+.zk-l-obecny, .zk-l-sredni { display: inline-block; width: 18px; height: 0; margin-right: -8px; vertical-align: middle; }
+.zk-l-obecny { border-top: 3px solid var(--zielen); }
+.zk-l-sredni { border-top: 2px dashed var(--tekst-cichy); }
+
+/* Kafle z porównaniem do średniej. */
+.zk-delta { margin-left: 6px; font: 700 11px/1 var(--zwykly); vertical-align: middle; }
+.zk-delta.plus { color: var(--zielen); }
+.zk-delta.minus { color: var(--czerwien); }
+.kafel-szac { border-style: dashed; }
+.zk-podtytul { margin: 12px 0 6px !important; font: 700 12px/1.2 var(--naglowkowy) !important; color: var(--tekst-cichy); }
+
+/* Paski udziałów: forhend/bekhend, wysokość uderzenia. */
+.zk-pasek { display: flex; gap: 2px; height: 12px; border-radius: 99px; overflow: hidden; }
+.zk-pasek i { display: block; height: 100%; }
+.zk-c1 { background: var(--tryb-singiel); }
+.zk-c2 { background: var(--tryb-debel); }
+.zk-c3 { background: var(--tekst-ledwie); }
+.zk-legenda { list-style: none; margin: 6px 0 0; padding: 0; display: grid; gap: 4px; }
+.zk-legenda li { display: grid; grid-template-columns: 12px 1fr auto 44px; align-items: center; gap: 8px; font-size: 13px; }
+.zk-legenda li > i { width: 10px; height: 10px; border-radius: 3px; }
+.zk-legenda b { font-variant-numeric: tabular-nums; }
+.zk-legenda span { text-align: right; color: var(--tekst-cichy); font-size: 12px; }
+
+/* Rozkład prędkości. */
+.zk-rozklad { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.zk-rozklad li { display: grid; grid-template-columns: 62px 1fr 34px; align-items: center; gap: 8px; font-size: 12px; color: var(--tekst-cichy); }
+.zk-rozklad i { display: block; height: 8px; border-radius: 99px; background: var(--kreska); overflow: hidden; }
+.zk-rozklad b { display: block; height: 100%; background: color-mix(in srgb, var(--czerwien) 75%, var(--zloto)); border-radius: inherit; }
+.zk-rozklad em { font-style: normal; text-align: right; font-weight: 700; color: var(--tekst); font-variant-numeric: tabular-nums; }
+
+/* Trendy i lista raportów. */
+.zk-trendy { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.zk-trendy li { display: grid; grid-template-columns: 1fr auto 44px; align-items: center; gap: 10px; padding: 8px 10px;
+  border-radius: 12px; background: var(--plyta); font-size: 13px; }
+.zk-trendy b { text-align: right; font: 800 15px/1 var(--naglowkowy); }
+.zk-lista { list-style: none; margin: 0 0 10px; padding: 0; display: grid; gap: 6px; }
+.zk-lista li { display: flex; gap: 6px; }
+.zk-gra { appearance: none; flex: 1; display: grid; gap: 2px; text-align: left; padding: 9px 12px; border-radius: 12px;
+  border: 1px solid var(--kreska); background: var(--plyta); color: inherit; font: inherit; cursor: pointer; }
+.zk-gra span { font-size: 12px; color: var(--tekst-cichy); }
+
+/* Okno dodawania raportu. */
+.zk-wgraj { display: grid; gap: 10px; margin-bottom: 8px; }
+.zk-wgraj p { margin: 0 !important; font-size: 13.5px !important; }
+.zk-plik { display: inline-flex; align-items: center; justify-content: center; gap: 8px; cursor: pointer; }
+.zk-wgraj .naglowek-link { justify-self: center; font-size: 13px; color: var(--tekst-cichy); }
+.zk-postep { position: relative; height: 34px; border-radius: 10px; background: var(--plyta); overflow: hidden; }
+.zk-postep i { position: absolute; inset: 0 auto 0 0; width: 0; background: color-mix(in srgb, var(--zielen) 30%, transparent); transition: width .3s; }
+.zk-postep span { position: relative; display: grid; place-items: center; height: 100%; font-size: 12.5px; font-weight: 600; }
+.zk-pola { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.zk-pole em { font-style: normal; font-size: 11px; color: var(--tekst-ledwie); }
+.zk-pole small { font-weight: 500; color: var(--tekst-ledwie); }
+.zk-brak input { border-color: var(--czerwien); box-shadow: 0 0 0 1px var(--czerwien); }

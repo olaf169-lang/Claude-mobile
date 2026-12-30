@@ -220,5 +220,26 @@ service cloud.firestore {
       allow write: if request.resource.data.keys().hasOnly(
                         ['jacek', 'tomek', 'kafaar', 'piateczka', 'zaktualizowano']);
     }
+
+    /* Raporty z zegarka (od 2026-12-30). Jeden dokument na grę, id =
+       gracz_RRRR-MM-DD_GGMM, więc ten sam raport wrzucony drugi raz nadpisuje
+       się, a nie dubluje. Liczby przepisane z raportu Honor Zdrowie (piateczka/
+       js/zegarek.js). Pilnujemy kształtu: znany gracz, data RRRR-MM-DD i tylko
+       znane pola. Poprawianie i kasowanie dozwolone, jak przy wynikach. */
+    match /piateczkaZegarek/{gra} {
+      allow read: if true;
+      allow create, update: if request.resource.data.gracz in ['jacek', 'tomek', 'kafaar', 'piateczka']
+                            && request.resource.data.data is string
+                            && request.resource.data.data.size() == 10
+                            && request.resource.data.keys().hasOnly([
+                   'gracz', 'data', 'godzina', 'zrodlo', 'zaktualizowano', 'czas',
+                   'czasGry', 'tetnoSr', 'tetnoMax', 'najdluzszaWymiana', 'dlugieWymiany', 'zamachy',
+                   'smecze', 'cleary', 'lifty', 'forhend', 'bekhend', 'znadGlowy',
+                   'odDolu', 'inne', 'predkoscMax', 'predkoscSr', 'mocMax', 'tempo',
+                   'v0_50', 'v50_100', 'v100_150', 'v150_200', 'v200_250', 'v250',
+                   'kcal', 'kcalAktywne', 'kroki', 'dystans', 'obciazenie', 'regeneracja',
+                   'hMoc', 'hAtak', 'hObrona', 'hTempo', 'hWytrz']);
+      allow delete: if true;
+    }
   }
 }
