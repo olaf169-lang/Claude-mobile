@@ -1,0 +1,1769 @@
+{
+ "wersja": "1.0.0",
+ "wydanie": "2026-12-31",
+ "dotyczy_dnia": "2026-12-30",
+ "wygenerowano": "2026-12-31T13:49:28+00:00",
+ "strefa": "Europe/Warsaw",
+ "tryb": "ekstrakcyjny",
+ "demo": false,
+ "pozycje": [
+  {
+   "dział": {
+    "id": "polska",
+    "nazwa": "Polska",
+    "emoji": "🇵🇱",
+    "opis": "polityka, gospodarka, handel, sprawy krajowe"
+   },
+   "nagłówek": "Trump ma rozważać kolejny atak na Iran. Teheran: Jesteśmy gotowi do wojny jak nigdy dotąd",
+   "lead": "Iran ostrzegł Stany Zjednoczone przed kolejnym atakiem po doniesieniach „New York Timesa”, że Donald Trump rozważa wznowienie zmasowanych uderzeń na ten kraj. Szef irańskiej dyplomacji Abbas Aragczi oświadczył, że jego siły są gotowe do wojny bardziej niż kiedykolwiek.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-31T04:32:00+00:00",
+   "źródło": {
+    "nazwa": "Rzeczpospolita",
+    "url": "https://www.rp.pl/konflikty-zbrojne/art45703011-trump-ma-rozwazac-kolejny-atak-na-iran-teheran-jestesmy-gotowi-do-wojny-jak-nigdy-dotad",
+    "domena": "rp.pl"
+   },
+   "obraz": "https://i.gremicdn.pl/image/free/93863d808291706ae08e69fa6f5a796b/donald-trump-powaznie-rozwaza-wznowienie-atakow-na-iran?t=crop:3840:1679:nowe:0:176.05821474774,resize:fill:600:300,enlarge:1",
+   "sekcje": [],
+   "dlaczego_to_ważne": "",
+   "liczby": [],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Interia Fakty",
+     "ujęcie": "Donald Trump ma spotkać się ze swoim zespołem ds. bezpieczeństwa narodowego w sprawie Iranu - poinformował portal Axios.",
+     "url": "https://wydarzenia.interia.pl/bliski-wschod/news-media-trump-rozwaza-ponowne-ataki-na-iran-w-ciagu-kilku-dni,nId,23594702"
+    }
+   ],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Iran",
+    "Stany Zjednoczone",
+    "Abbas Aragczi",
+    "Donald Trump"
+   ],
+   "emotki": [
+    "⚔️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Rzeczpospolita",
+     "tytuł": "Trump ma rozważać kolejny atak na Iran. Teheran: Jesteśmy gotowi do wojny jak nigdy dotąd",
+     "url": "https://www.rp.pl/konflikty-zbrojne/art45703011-trump-ma-rozwazac-kolejny-atak-na-iran-teheran-jestesmy-gotowi-do-wojny-jak-nigdy-dotad"
+    },
+    {
+     "nazwa": "Interia Fakty",
+     "tytuł": "Media: Trump rozważa ponowne ataki na Iran. \"W ciągu kilku dni\"",
+     "url": "https://wydarzenia.interia.pl/bliski-wschod/news-media-trump-rozwaza-ponowne-ataki-na-iran-w-ciagu-kilku-dni,nId,23594702"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.904,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.25,
+     "eksponowanie": 0.81,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.594,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "polska",
+    "nazwa": "Polska",
+    "emoji": "🇵🇱",
+    "opis": "polityka, gospodarka, handel, sprawy krajowe"
+   },
+   "nagłówek": "Sylwester z Nawrockim czy Tuskiem? Polacy wskazali swojego faworyta",
+   "lead": "W związku ze zbliżającym się sylwestrem Centrum Badania Opinii Społecznej (CBOS) zapytało Polaków, z kim spośród powszechnie znanych osób – ze świata kultury, polityki, nauki, sportu czy mediów – chcieliby spędzić sylwestrowy wieczór. Pytanie miało charakter otwarty, co oznacza, że respondenci mogli samodzielnie…",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-30T19:05:00+00:00",
+   "źródło": {
+    "nazwa": "RMF24",
+    "url": "https://www.rmf24.pl/fakty/polityka/news-sylwester-z-nawrockim-czy-tuskiem-polacy-wskazali-swojego-fa,nIdn,1032311",
+    "domena": "rmf24.pl"
+   },
+   "obraz": "https://rmf.rmffm.pl/news/attachments/24/d8/karol-nawrocki-donald-tusk-fot-636x421-24d89909.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Jak wynika z badania, 29,2 proc. ankietowanych wskazało polityków lub inne osoby pełniące funkcje publiczne .",
+      "To niemal trzykrotnie więcej niż w przypadku dwóch kolejnych kategorii.",
+      "Na drugim miejscu znaleźli się dziennikarze, publicyści i komentatorzy (11 proc.), a na trzecim – zespoły muzyczne (10,9 proc.).",
+      "CBOS sprawdził również, które konkretne osoby publiczne cieszą się największym zainteresowaniem jako potencjalni sylwestrowi goście.",
+      "Wśród najczęściej wymienianych nazwisk znaleźli się: To właśnie te trzy osoby pojawiały się najczęściej w odpowiedziach respondentów dotyczących polityków i osób pełniących funkcje publiczne.",
+      "W badaniu CBOS pojawiły się również inne kategorie znanych osób, które Polacy chętnie widzieliby przy sylwestrowym stole.",
+      "Stosunkowo dużym zainteresowaniem cieszą się sportowcy i trenerzy.",
+      "Mniejszą popularnością mogą pochwalić się przedstawiciele świata filmu – aktorzy i reżyserzy uzyskali łącznie 5,3 proc. wskazań.",
+      "Zwraca uwagę także wynik kabareciarzy, komików i satyryków."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Prawie 30 proc. respondentów twierdzi, że chciałoby spędzić sylwestra w towarzystwie polityka - wynika z badania CBOS.",
+      "Osoby pełniące funkcje publiczne były wskazywane częściej niż przedstawiciele innych kategorii, jak choćby zespoły muzyczne.",
+      "Liderem rankingu został prezydent Karol Nawrocki, na drugim miejscu znalazł się premier Donald Tusk, a podium zamyka szef MSZ Radosław Sikorski.",
+      "W związku ze zbliżającym się sylwestrem CBOS przeprowadził badanie, w którym zapytano obywateli: Z kim spośród osób powszechnie znanych - ze świata kultury, polityki, nauki, sportu czy mediów - chcieliby spędzić sylwestrowy wieczór ?",
+      "Pytanie miało charakter otwarty. \" Niemal trzech na dziesięciu badanych (29,2 proc.) wskazało towarzystwo polityka lub innej osoby pełniącej funkcje publiczne.",
+      "Osoby te wymieniano prawie trzykrotnie częściej niż przedstawicieli każdej z dwóch kolejnych najpopularniejszych kategorii - dziennikarzy, publicystów i komentatorów (11 proc. ) oraz zespołów muzycznych (10,9 proc.)\" - wynika z badania."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Karol Tadeusz Nawrocki – polski historyk, polityk, działacz społeczny i samorządowy, doktor nauk humanistycznych. Prezydent Rzeczypospolitej Polskiej od 6 sierpnia 2025."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Karol Nawrocki",
+     "url": "https://pl.wikipedia.org/wiki/Karol_Nawrocki"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "29,2 proc.",
+    "11 proc.",
+    "10,9 proc.",
+    "8,9 proc.",
+    "5,3 proc.",
+    "3,2 proc."
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Karol Nawrocki",
+    "opis": "polski historyk i polityk, 7. prezydent III RP (od 2025)",
+    "tekst": "Karol Tadeusz Nawrocki – polski historyk, polityk, działacz społeczny i samorządowy, doktor nauk humanistycznych. Prezydent Rzeczypospolitej Polskiej od 6 sierpnia 2025.",
+    "url": "https://pl.wikipedia.org/wiki/Karol_Nawrocki",
+    "język": "pl"
+   },
+   "tagi": [
+    "Polaków",
+    "Centrum Badania Opinii Społecznej",
+    "Nawrockim",
+    "Tuskiem"
+   ],
+   "emotki": [
+    "🎬"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "RMF24",
+     "tytuł": "Sylwester z Nawrockim czy Tuskiem? Polacy wskazali swojego faworyta",
+     "url": "https://www.rmf24.pl/fakty/polityka/news-sylwester-z-nawrockim-czy-tuskiem-polacy-wskazali-swojego-fa,nIdn,1032311"
+    },
+    {
+     "nazwa": "Interia Fakty",
+     "tytuł": "Z kim Polacy chcieliby spędzić sylwestra? W czołówce Nawrocki i Tusk",
+     "url": "https://wydarzenia.interia.pl/kraj/news-z-kim-polacy-chcieliby-spedzic-sylwestra-w-czolowce-nawrocki,nId,23594679"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.384,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.3,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.499,
+     "treściwość": 0.485,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "swiat",
+    "nazwa": "Świat",
+    "emoji": "🌍",
+    "opis": "polityka międzynarodowa, dyplomacja, handel globalny"
+   },
+   "nagłówek": "Drugi etap zawieszenia broni na Ukrainie. „To taka szczególna rosyjska taktyka”",
+   "lead": "Wojna w Ukrainie trwa już niemal pięć lat. W tym czasie mieszkańcy kraju wielokrotnie doświadczali dramatycznych skutków walk, a każda próba zawieszenia broni budzi nadzieję na choćby chwilowy oddech od przemocy.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-30T06:12:00+00:00",
+   "źródło": {
+    "nazwa": "RMF24 Świat",
+    "url": "https://www.rmf24.pl/fakty/swiat/news-drugi-etap-zawieszenia-broni-na-ukrainie-to-taka-szczegolna-,nIdn,1032202",
+    "domena": "rmf24.pl"
+   },
+   "obraz": "https://rmf.rmffm.pl/news/attachments/2f/db/slowiansk-fot-636x421-2fdb36a3.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Tegoroczne święta Bożego Narodzenia przyniosły pierwszy etap rozejmu, który obowiązywał od nocy z 23 na 24 grudnia do nocy z 25 na 26 grudnia.",
+      "Mimo doniesień o licznych naruszeniach, zawieszenie broni doprowadziło do wyraźnego osłabienia ataków.",
+      "Europejskie Dowództwo Sił Zbrojnych USA (EUCOM) informowało, że przez 24 godziny rozejm był przestrzegany, a żadna ze stron nie zgłosiła istotnych ataków dalekiego zasięgu.",
+      "Obie strony konfliktu wzajemnie oskarżają się o naruszanie rozejmu.",
+      "Rosyjskie Ministerstwo Obrony twierdzi, że Ukraina naruszyła zawieszenie broni ponad 3 tysiące razy, podczas gdy rosyjskie wojska miały go rzekomo ściśle przestrzegać.",
+      "Z kolei Sztab Generalny Ukrainy odnotował aż 101 starć na froncie, 4 tysiące użytych dronów i setki ostrzałów miejscowości.",
+      "Prezydent Ukrainy Wołodymyr Zełenski ostrzegł też, że R osja przygotowuje się do kolejnego zmasowanego ataku na jego kraj, gromadząc rakiety na ostatnie dni roku.",
+      "Funkcjonariusze wywiadu wojskowego zdobyli konkretne informacje o przygotowaniach Rosji do kolejnych ataków.",
+      "Na kilka dni przed Nowym Rokiem może dojść do zmasowanego uderzenia – mówił Zełenski w swoim przemówieniu."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "22.01 czasu polskiego (23.01 w Kijowie) rozpoczęło się wynegocjowane przy udziale USA noworoczne zawieszenie broni w Ukrainie."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Wołodymyr Ołeksandrowycz Zełenski – ukraiński polityk, satyryk, aktor, scenarzysta, prezenter telewizyjny, producent filmowy i przedsiębiorca, z wykształcenia prawnik. Od 2019 prezydent Ukrainy."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Wołodymyr Zełenski",
+     "url": "https://pl.wikipedia.org/wiki/Wo%C5%82odymyr_Ze%C5%82enski"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "23",
+    "24",
+    "25",
+    "26",
+    "3 tysiące",
+    "101"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Onet Świat",
+     "ujęcie": "Ukraińskie wojsko alarmuje jednak, by obywatele nie lekceważyli ostrzeżeń o możliwych nalotach.",
+     "url": "https://wiadomosci.onet.pl/swiat/rozpoczyna-sie-noworoczne-zawieszenie-broni-w-ukrainie/krzrep4"
+    }
+   ],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Wołodymyr Zełenski",
+    "opis": "ukraiński polityk, prezydent Ukrainy od 2019 roku, wcześniej aktor i satyryk",
+    "tekst": "Wołodymyr Ołeksandrowycz Zełenski – ukraiński polityk, satyryk, aktor, scenarzysta, prezenter telewizyjny, producent filmowy i przedsiębiorca, z wykształcenia prawnik. Od 2019 prezydent Ukrainy.",
+    "url": "https://pl.wikipedia.org/wiki/Wo%C5%82odymyr_Ze%C5%82enski",
+    "język": "pl"
+   },
+   "tagi": [
+    "Zełenski",
+    "Bożego Narodzenia",
+    "Ukrainie",
+    "Kijowie"
+   ],
+   "emotki": [
+    "⚔️",
+    "🕊️",
+    "🏛️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "RMF24 Świat",
+     "tytuł": "Drugi etap zawieszenia broni na Ukrainie. „To taka szczególna rosyjska taktyka”",
+     "url": "https://www.rmf24.pl/fakty/swiat/news-drugi-etap-zawieszenia-broni-na-ukrainie-to-taka-szczegolna-,nIdn,1032202"
+    },
+    {
+     "nazwa": "Onet Świat",
+     "tytuł": "Rozpoczyna się noworoczne zawieszenie broni w Ukrainie",
+     "url": "https://wiadomosci.onet.pl/swiat/rozpoczyna-sie-noworoczne-zawieszenie-broni-w-ukrainie/krzrep4"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 4.872,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.2,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.506,
+     "treściwość": 0.416,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "swiat",
+    "nazwa": "Świat",
+    "emoji": "🌍",
+    "opis": "polityka międzynarodowa, dyplomacja, handel globalny"
+   },
+   "nagłówek": "Nieoficjalnie: Trump rozważa, czy w najbliższych dniach wznowić ataki na Iran",
+   "lead": "Według źródeł portalu Axios Donald Trump rozważa, czy w najbliższych dniach wznowić zakrojone na szeroką skalę działania zbrojne przeciwko Iranowi. Prezydent USA w najbliższych godzinach ma spotkać się ze swoim zespołem do spraw bezpieczeństwa narodowego.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-31T00:42:58+00:00",
+   "źródło": {
+    "nazwa": "Onet Świat",
+    "url": "https://wiadomosci.onet.pl/swiat/nieoficjalnie-donald-trump-rozwaza-atak-na-iran-spotkanie-w-mar-a-lago/w0vc1d8",
+    "domena": "wiadomosci.onet.pl"
+   },
+   "obraz": "https://cdn.wiadomosci.onet.pl/1/F4ek9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9hY2QxM2Q3ZDY5NGIyZjY5MTU4NjVmOWJjZTdlZmNkNy5qcGeSlQMAzKLNFFDNC22TBc0JYM0GQN4AAqEwB6ExBA",
+   "sekcje": [],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "29, 2026"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Axios Donald Trump",
+    "Iranowi",
+    "Trump",
+    "Iran"
+   ],
+   "emotki": [
+    "🏛️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Onet Świat",
+     "tytuł": "Nieoficjalnie: Trump rozważa, czy w najbliższych dniach wznowić ataki na Iran",
+     "url": "https://wiadomosci.onet.pl/swiat/nieoficjalnie-donald-trump-rozwaza-atak-na-iran-spotkanie-w-mar-a-lago/w0vc1d8"
+    },
+    {
+     "nazwa": "Deutsche Welle",
+     "tytuł": "By attacking Cuba, what is Trump trying to achieve?",
+     "url": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-world-4025-rdf"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 4.735,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.2,
+     "eksponowanie": 0.27,
+     "słowa_kluczowe": 0.0,
+     "świeżość": 0.546,
+     "treściwość": 0.319,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "sport-pl",
+    "nazwa": "Sport w Polsce",
+    "emoji": "🏅",
+    "opis": "badminton, tenis, piłka nożna, siatkówka, lekkoatletyka i reszta"
+   },
+   "nagłówek": "Maja Chwalińska - Tamara Korpatsch w United Cup. Relacja na żywo",
+   "lead": "W kolejnym meczu fazy grupowej w ramach turnieju United Cup reprezentacja Polski zmierzy się z Niemcami. To już kolejny rozdział zawodów w Australii.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-31T01:42:46+00:00",
+   "źródło": {
+    "nazwa": "Interia Sport",
+    "url": "https://sport.interia.pl/tenis/na-zywo-maja-chwalinska-tamara-korpatsch-w-united-cup-relacja-na-zyw,nzId,9585",
+    "domena": "sport.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000NOAAQJD7Y9FA7-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Tym razem Polacy powalczą o zwycięstwo z Niemcami.",
+      "Maja Chwalińska zmierzy się z Tamarą Korpatsch.",
+      "To będzie kolejna szansa na punkty w ligowej tabeli.",
+      "Jak poradzi sobie Polka i czy potwierdzi znakomitą formę z poprzedniego sezonu?",
+      "Zapraszamy na relację na żywo."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "3 stycznia o 15:00 czasu polskiego rozpocznie się seria próbna, natomiast na 16:30 zaplanowano konkurs.",
+      "W premierowym konkursie 75."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "United Cup – międzynarodowy turniej tenisowy rozgrywany na przełomie roku w dwóch australijskich miastach, w ramach przygotowań do Australian Open. Jest to pierwszy turniej drużynowy dla obu płci, który przyznaje graczom zarówno punkty rankingowe ATP, jak i rankingowe WTA."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: United Cup",
+     "url": "https://pl.wikipedia.org/wiki/United_Cup"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "15",
+    "00",
+    "16",
+    "30",
+    "75"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Interia Sport",
+     "ujęcie": "To już kolejna odsłona Turnieju Czterech Skoczni.",
+     "url": "https://sport.interia.pl/skoki-narciarskie/na-zywo-turniej-czterech-skoczni-innsbruck-seria-probna-i-konkurs-re,nzId,9586"
+    }
+   ],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "United Cup",
+    "opis": "międzynarodowy turniej tenisowy",
+    "tekst": "United Cup – międzynarodowy turniej tenisowy rozgrywany na przełomie roku w dwóch australijskich miastach, w ramach przygotowań do Australian Open. Jest to pierwszy turniej drużynowy dla obu płci, który przyznaje graczom zarówno punkty rankingowe ATP, jak i rankingowe WTA.",
+    "url": "https://pl.wikipedia.org/wiki/United_Cup",
+    "język": "pl"
+   },
+   "tagi": [
+    "United Cup",
+    "Niemcami",
+    "Chwalińska Tamara Korpatsch",
+    "Tamarą Korpatsch"
+   ],
+   "emotki": [],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Maja Chwalińska - Tamara Korpatsch w United Cup. Relacja na żywo",
+     "url": "https://sport.interia.pl/tenis/na-zywo-maja-chwalinska-tamara-korpatsch-w-united-cup-relacja-na-zyw,nzId,9585"
+    },
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Turniej Czterech Skoczni: Innsbruck. Seria próbna i konkurs. Relacja na żywo",
+     "url": "https://sport.interia.pl/skoki-narciarskie/na-zywo-turniej-czterech-skoczni-innsbruck-seria-probna-i-konkurs-re,nzId,9586"
+    },
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Tomasiak wygrywa podczas Turnieju Czterech Skoczni. 4 pkt w teście wiedzy",
+     "url": "https://sport.interia.pl/skoki-narciarskie/news-a-jednak-tomasiak-juz-wygrywa-podczas-turnieju-czterech-skoc,nId,23594385"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 4.011,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.365,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.596,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "sport-pl",
+    "nazwa": "Sport w Polsce",
+    "emoji": "🏅",
+    "opis": "badminton, tenis, piłka nożna, siatkówka, lekkoatletyka i reszta"
+   },
+   "nagłówek": "Trzy sety w finale Djokovicia. Stawką czek na 6 mln dolarów",
+   "lead": "Zawody w Rijadzie miały się odbyć w październiku - zostały jednak przełożone na końcówkę grudnia. Dla Carlosa Alcaraza to jedyny sprawdzian przed Wielkim Szlemem w Melbourne - podobnie jak rok temu nie zgłosił się do poprzedzających go imprez rangi 250.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-30T21:18:23+00:00",
+   "źródło": {
+    "nazwa": "Interia Sport",
+    "url": "https://sport.interia.pl/tenis/news-trzy-sety-w-finale-djokovicia-z-wlochem-scenariusz-w-ktory-n,nId,23594672",
+    "domena": "sport.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000NOTVJNMAGI8LB-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Alexander Zverev, Daniił Miedwiediew czy Novak Djoković, oni jeszcze zagrają o punkty w Brisbane czy Adelajdzie.",
+      "Dwie poprzednie edycje tego turnieju wygrał Jannik Sinner - dwukrotnie w finałach ogrywał właśnie Alcaraza.",
+      "Włoch jest kontuzjowany, w Melbourne też nie wystąpi.",
+      "I to nie Flavio Cobolliego, ale Lorenzo Musettiego, który najpierw 2:0 ograł Daniiła Miedwiediewa, a później, też bez straty seta, Alcaraza , otwiera się w nowym oknie .",
+      "Mało tego, sprawił, że genialny Hiszpan nie miał ani jednej okazji do przełamania.",
+      "I to on dziś walczył w finale z Novakiem Djokoviciem, który w poniedziałek też bez większych problemów uporał się ze Zverevem , otwiera się w nowym oknie .",
+      "Obaj mieli zagwarantowane po 1,5 miliona brutto wypłaty, teraz walczyli o trzykrotność tej kwoty.",
+      "W ich dotychczasowych potyczkach było 10:1 dla Djokovicia, choć ten bilans nie mówi wszystkiego.",
+      "Gdy się spotkali ostatnim razem, w 1/4 finału Australian Open na początku tego roku, Włoch wygrał dwa pierwsze sety - 6:4 i 6:3."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Lorenzo Musetti – włoski tenisista, brązowy medalista igrzysk olimpijskich z Paryża (2024) w grze pojedynczej, zdobywca Pucharu Davisa 2023, zwycięzca juniorskiego turnieju wielkoszlemowego Australian Open 2019 w grze pojedynczej, finalista juniorskiego US Open 2018 w grze pojedynczej."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Lorenzo Musetti",
+     "url": "https://pl.wikipedia.org/wiki/Lorenzo_Musetti"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "250",
+    "1,5 miliona",
+    "6 milionów",
+    "10",
+    "24",
+    "39"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Lorenzo Musetti",
+    "opis": "włoski tenisista",
+    "tekst": "Lorenzo Musetti – włoski tenisista, brązowy medalista igrzysk olimpijskich z Paryża (2024) w grze pojedynczej, zdobywca Pucharu Davisa 2023, zwycięzca juniorskiego turnieju wielkoszlemowego Australian Open 2019 w grze pojedynczej, finalista juniorskiego US Open 2018 w grze pojedynczej.",
+    "url": "https://pl.wikipedia.org/wiki/Lorenzo_Musetti",
+    "język": "pl"
+   },
+   "tagi": [
+    "Djoković",
+    "Musetti",
+    "Djokovicia",
+    "Melbourne"
+   ],
+   "emotki": [],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Trzy sety w finale Djokovicia. Stawką czek na 6 mln dolarów",
+     "url": "https://sport.interia.pl/tenis/news-trzy-sety-w-finale-djokovicia-z-wlochem-scenariusz-w-ktory-n,nId,23594672"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.604,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.05,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 1.05,
+     "świeżość": 0.504,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "sport-swiat",
+    "nazwa": "Sport na świecie",
+    "emoji": "🌐",
+    "opis": "wielkie ligi, turnieje i rekordy poza Polską"
+   },
+   "nagłówek": "Szalona kanonada w Anglii. Ekipa Casha rozbita. Koniec cudownej passy",
+   "lead": "Liverpool meldował się na Villa Park z uzasadnionym respektem . Stawał do boju z rywalem, który miał na koncie serię 13 ligowych meczów bez porażki.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-30T22:18:51+00:00",
+   "źródło": {
+    "nazwa": "Interia Sport",
+    "url": "https://sport.interia.pl/pilka-nozna/premier-league/news-szalona-kanonada-w-anglii-ekipa-casha-rozbita-koniec-cudowne,nId,23594700",
+    "domena": "sport.interia.pl"
+   },
+   "obraz": "https://i.iplsc.com/-/000NOTY2B5TMRV7B-C321.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "A tylko w trzech poprzednich potyczkach zaliczył bramkowy bilans 10:0.",
+      "Stawką tego spotkania był awans na 4. pozycję.",
+      "To już strefa gwarantująca grę w fazie ligowej Champions League.",
+      "To był taki mecz, na jaki wszyscy liczyliśmy.",
+      "Otwarty futbol, bez cienia kalkulacji.",
+      "Komplet punktów miał zgarnąć zespół lepszy, a nie bardziej wyrachowany.",
+      "Pierwsze ciosy zadali gospodarze.",
+      "To było podwójne uderzenie - w 21. i 26. minucie .",
+      "Wydawało się, że goście po takim nokdaunie już się nie podniosą."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Puchar Anglii w piłce nożnej – najstarsze klubowe rozgrywki piłkarskie na świecie o charakterze pucharu krajowego w Anglii. Organizowane co sezon przez Angielską Federację Piłkarską i przeznaczone są dla klubów piłkarskich z Anglii oraz Walii, zrzeszonych w związku. Najważniejsze po Premier League piłkarskie rozgrywki w kraju. Zwycięzca otrzymuje prawo do grania w fazie ligowej Ligi Europy."
+     ],
+     "język": "pl",
+     "przypis": "Wikipedia: Puchar Anglii w piłce nożnej",
+     "url": "https://pl.wikipedia.org/wiki/Puchar_Anglii_w_pi%C5%82ce_no%C5%BCnej"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "13",
+    "10",
+    "21",
+    "26",
+    "40",
+    "19"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Puchar Anglii w piłce nożnej",
+    "opis": "",
+    "tekst": "Puchar Anglii w piłce nożnej – najstarsze klubowe rozgrywki piłkarskie na świecie o charakterze pucharu krajowego w Anglii. Organizowane co sezon przez Angielską Federację Piłkarską i przeznaczone są dla klubów piłkarskich z Anglii oraz Walii, zrzeszonych w związku. Najważniejsze po Premier League piłkarskie rozgrywki w kraju. Zwycięzca otrzymuje prawo do grania w fazie ligowej Ligi Europy.",
+    "url": "https://pl.wikipedia.org/wiki/Puchar_Anglii_w_pi%C5%82ce_no%C5%BCnej",
+    "język": "pl"
+   },
+   "tagi": [
+    "Liverpool",
+    "Alexis Mac Allister",
+    "Johana Manzambiego",
+    "Dominik Szoboszlai"
+   ],
+   "emotki": [
+    "⚽"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Interia Sport",
+     "tytuł": "Szalona kanonada w Anglii. Ekipa Casha rozbita. Koniec cudownej passy",
+     "url": "https://sport.interia.pl/pilka-nozna/premier-league/news-szalona-kanonada-w-anglii-ekipa-casha-rozbita-koniec-cudowne,nId,23594700"
+    },
+    {
+     "nazwa": "BBC Sport",
+     "tytuł": "A sliding-doors moment - so will the real Liverpool now stand up?",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 6.14,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.45,
+     "eksponowanie": 0.54,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.55,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "sport-swiat",
+    "nazwa": "Sport na świecie",
+    "emoji": "🌐",
+    "opis": "wielkie ligi, turnieje i rekordy poza Polską"
+   },
+   "nagłówek": "Błąd bramkarza czy niejasne decyzje sędziego – analizujemy dziwną czerwoną kartkę Dundee na Ibrox",
+   "lead": "Bramkarz Dundee, Owen Goodman, został w środę odesłany z boiska na Ibrox w dziwnych okolicznościach. Czy był ofiarą nieporozumienia?",
+   "język_źródła": "en",
+   "opublikowano": "2026-12-31T00:06:24+00:00",
+   "źródło": {
+    "nazwa": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c8dxxnqx9d0xo?at_medium=RSS&at_campaign=rss",
+    "domena": "bbc.co.uk"
+   },
+   "obraz": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f06/live/37d01850-04ab-11f2-a639-f138f1fbb03c.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Lider wygrywa 3:0 na Ibrox po czerwonej kartce dla Owena Goodmana. Dublet Durána pomaga Celticowi pokonać Dundee United. Niezłomni zawodnicy Rangersów rozgrzali się przed niedzielnym meczem z liderem tabeli, Celtikiem, pokonując na Ibrox grające w dziesiątkę Dundee 3:0.",
+      "Owen Goodman, bramkarz Dundee, został odesłany z boiska w dziwnych okolicznościach przez sędziego Caluma Scotta w 11. minucie po tym, jak złapał piłkę poza swoim polem karnym.",
+      "Po rzucie wolnym, który był tego wynikiem, 20-letni napastnik z Korei Południowej, Kim Min-su, oddał strzał, który minął bramkarza rezerwowego Kierana O’Harę, choć odbił się od zawodnika.",
+      "Kim w 28. minucie zdobył drugą bramkę uderzeniem z krawędzi pola karnego, co dało mu sześć goli w sześciu meczach. W drugiej połowie James Penrice podwyższył wynik na 3:0, a liderzy ligi prowadzeni przez Dereka McInnesa przedłużyli serię meczów bez porażki we wszystkich rozgrywkach do 21 spotkań przed wizytą Celticu.",
+      "Camilo Durán zdobył dwie bramki w meczu z Dundee United, dzięki czemu Celtic wygrał 2:1 i nie stracił więcej punktów do Rangersów.",
+      "Durán strzelił gole po obu stronach wyrównującego trafienia Berta Esselinka na Tannadice, a Celtic przed derbami tracił cztery punkty do lidera.",
+      "Trener Aston Villi Unai Emery narzeka na rolę systemu VAR po tym, jak Tyrone Mings został odesłany z boiska w pierwszej połowie meczu z Liverpoolem w Premier League, który zakończył się porażką jego zespołu 2:5."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "10",
+    "11",
+    "20",
+    "28",
+    "21",
+    "23"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Ibrox",
+    "Owen Goodman",
+    "Wednesday",
+    "Dundee's"
+   ],
+   "emotki": [],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "BBC Sport",
+     "tytuł": "Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre Ibrox red card",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c8dxxnqx9d0xo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "The Guardian Sport",
+     "tytuł": "Scottish Premiership: Rangers ease to victory after Dundee keeper’s bizarre red card",
+     "url": "https://www.theguardian.com/football/2026/dec/30/scottish-premiership-rangers-dundee-camilo-duran-celtic-aberdeen-motherwell-hibernian-st-mirren"
+    },
+    {
+     "nazwa": "BBC Football",
+     "tytuł": "'I don't agree' - VAR frustrates Emery after Mings red card",
+     "url": "https://www.bbc.co.uk/sport/football/videos/c3x225gggg2ro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nazwa": "Sky Sports",
+     "tytuł": "Motherwell hold off Aberdeen after Fadinger red card to earn a point",
+     "url": "https://www.skysports.com/football/aberdeen-vs-motherwell/report/558453"
+    },
+    {
+     "nazwa": "Sky Sports",
+     "tytuł": "Confusion at Ibrox! Dundee goalkeeper dismissed after drop-ball incident!",
+     "url": "https://www.skysports.com/watch/video/13628796/rangers-vs-dundee-confusion-at-ibrox-dundee-goalkeeper-owen-goodman-dismissed-after-drop-ball-incident"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 7.844,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 1.945,
+     "eksponowanie": 0.36,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.539,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre Ibrox red card",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "technologia",
+    "nazwa": "Technologia i nauka",
+    "emoji": "🧪",
+    "opis": "AI, inżynieria, medycyna, biologia — co właśnie stało się możliwe"
+   },
+   "nagłówek": "Ktoś włamał się do Google'a. Ukradł kod Gemini 4",
+   "lead": "Ktoś właśnie pokazał Google'owi, że nawet najbardziej zaawansowana technologia świata może mieć bardzo przyziemny problem z bezpieczeństwem. 24 i 25 grudnia, kiedy znaczna część świata zajmowała się świętowaniem Bożego Narodzenia, nieznany napastnik uzyskał nieautoryzowany dostęp do środowiska testowego Google'a.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-29T17:16:00+00:00",
+   "źródło": {
+    "nazwa": "Spider's Web",
+    "url": "https://spidersweb.pl/2026/12/ukradl-kod-gemini-4-google.html",
+    "domena": "spidersweb.pl"
+   },
+   "obraz": "https://cdn-sw.spidersweb.pl/2026/12/ukradl-kod-gemini-4-google.webp",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "W środowisku tym znajdowały się zasoby związane z modelami Gemini, a intruz zdołał wykraść kopie kodu dwóch z nich.",
+      "Google zapewnia o opanowaniu sytuacji i podkreśla, że dane użytkowników pozostały bezpieczne.",
+      "Z oficjalnych informacji wynika, że napastnik wykorzystał podatność związaną z poświadczeniami jednego z pracowników Google'a.",
+      "Firma zapewnia, że nie wykryto oznak ingerencji w same modele, udziału osób działających wewnątrz organizacji ani nieautoryzowanego dostępu do danych klientów, użytkowników czy zbiorów treningowych.",
+      "Google twierdzi również, że nie ma przesłanek wskazujących na przejęcie innych modeli.",
+      "Komunikat pozostawia bez odpowiedzi kilka fundamentalnych pytań.",
+      "Nie wiadomo, kto przeprowadził atak, jak długo utrzymywał dostęp do infrastruktury ani jaka dokładnie część technologii została skopiowana.",
+      "A przede wszystkim nie wiadomo, co dokładnie Google rozumie przez skradziony kod modeli.",
+      "Możliwości dużych modeli językowych wynikają nie tylko z architektury i oprogramowania odpowiedzialnego za wykonywanie obliczeń, lecz także z parametrów wypracowanych podczas treningu."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Amerykański gigant poinformował 29 grudnia, że w dniach 24 i 25 grudnia doszło do włamania do środowiska testowego, w którym przechowywano kod dwóch modeli sztucznej inteligencji z rodziny Gemini 4.",
+      "Celem cyberataku padły Gemini 4 Hydrogen i Gemini 4 Carbon – dwa modele sztucznej inteligencji, które zostały już udostępnione użytkownikom.",
+      "Z opublikowanego przez Google komunikatu wynika, że haker wykorzystał lukę związaną z danymi uwierzytelniającymi jednego z pracowników firmy."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "Pozwoliło mu to przedostać się do odizolowanego środowiska testowego w chmurze, w którym znajdowały się modele Gemini 4 Hydrogen oraz Gemini 4 Carbon.",
+   "liczby": [
+    "24",
+    "25",
+    "29"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Antyweb",
+     "ujęcie": "Google potwierdza cyberatak, w wyniku którego haker uzyskał dostęp do kodu modeli Gemini 4 Hydrogen i Carbon.",
+     "url": "https://antyweb.pl/haker-wykradl-kod-modeli-gemini"
+    }
+   ],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Google'a",
+    "Gemini",
+    "Bożego Narodzenia",
+    "Spider's Web"
+   ],
+   "emotki": [
+    "⚽"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Spider's Web",
+     "tytuł": "Ktoś włamał się do Google'a. Ukradł kod Gemini 4",
+     "url": "https://spidersweb.pl/2026/12/ukradl-kod-gemini-4-google.html"
+    },
+    {
+     "nazwa": "Antyweb",
+     "tytuł": "Ktoś postanowił sprawić sobie nietypowy prezent na święta. Google potwierdza włamanie",
+     "url": "https://antyweb.pl/haker-wykradl-kod-modeli-gemini"
+    },
+    {
+     "nazwa": "The Verge",
+     "tytuł": "Google’s Gemini AI code breach is being investigated by the FBI",
+     "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+    },
+    {
+     "nazwa": "TechCrunch",
+     "tytuł": "How to get the AI pop-ups in your Google Docs to go away",
+     "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
+    }
+   ],
+   "liczba_źródeł": 4,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 9.792,
+    "składowe": {
+     "potwierdzenia": 5.7,
+     "ranga_źródła": 1.485,
+     "eksponowanie": 0.9,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.431,
+     "treściwość": 0.426,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "technologia",
+    "nazwa": "Technologia i nauka",
+    "emoji": "🧪",
+    "opis": "AI, inżynieria, medycyna, biologia — co właśnie stało się możliwe"
+   },
+   "nagłówek": "Zaskakująca prawda o tym, ile białka naprawdę potrzebujesz",
+   "lead": "Gdyby w sklepie spożywczym odbywał się konkurs popularności, wygrałoby białko. Produkty wysokobiałkowe pojawiły się niemal w każdym dziale.",
+   "język_źródła": "en",
+   "opublikowano": "2026-12-30T12:15:00+00:00",
+   "źródło": {
+    "nazwa": "New Scientist",
+    "url": "https://www.newscientist.com/article/2606140-the-surprising-truth-about-how-much-protein-you-really-need/",
+    "domena": "newscientist.com"
+   },
+   "obraz": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_325375225.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Od chleba i krakersów po ciastka i lody – wygląda na to, że niemal każda potrawa może teraz zawierać sporą dawkę białka, nie mówiąc już o mięsie i serach.",
+      "Sklepy z pewnością dają ludziom to, czego chcą: w 2024 roku, czyli w ostatnim roku, dla którego dostępne są dane, ponad 60 procent mieszkańców Ameryki Północnej zwiększyło spożycie białka. „Białko to składnik odżywczy dnia.",
+      "Jest wszędzie” – mówi Stephen Simpson, badacz zajmujący się żywieniem na Uniwersytecie w Sydney. „Kieruje się zasadą, że trochę jest dobrze, więc więcej musi być jeszcze lepiej”. Leki wspomagające odchudzanie oparte na hormonach sytości, takich jak GLP-1, są niezwykle skuteczne, ale badania ujawniają wiele sposobów stymulowania ich naturalnego poziomu. Prawda jest jednak taka, że większość z nas spożywa już wystarczającą ilość białka, a jeśli chodzi o ten składnik odżywczy, więcej nie zawsze znaczy lepiej.",
+      "Wbrew temu, co mogłeś usłyszeć, bombardowanie organizmu białkiem może w rzeczywistości szkodzić zdrowiu, a nie mu pomagać.",
+      "Jeszcze bardziej zaskakujące jest to, że postępowanie dokładnie odwrotnie – spożywanie mniejszej ilości białka – może przynieść własny zestaw korzyści zdrowotnych. „Są osoby, które twierdzą, że większa ilość białka jest dobra, a są też takie, które twierdzą, że większa ilość białka jest zła.",
+      "Obie strony mają rację i obie się mylą” – mówi Simpson.",
+      "W 2003 roku on i jego kolega David Raubenheimer, również z Uniwersytetu w Sydney, opracowali hipotezę dźwigni białkowej, która zakłada, że to białko, a nie kalorie, jest głównym czynnikiem wywołującym uczucie głodu.",
+      "Na przykład w Stanach Zjednoczonych mężczyźni spożywają średnio 1 g/kg, a kobiety 0,9 g/kg.",
+      "Chociaż kobiety spożywają mniej białka, to ogólnie spożywają też mniej kalorii. „Wykształciliśmy bardzo specyficzny zestaw mechanizmów regulacyjnych, które zapewniają, że nie spożywamy zbyt mało ani zbyt dużo białka” – mówi Simpson."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Niezależnie od tego, czy Twoim celem jest więcej ćwiczeń, oszczędzanie pieniędzy, czy spędzanie mniejszej ilości czasu na przeglądaniu telefonu, kluczem do dotrzymania noworocznego postanowienia może być to, jak zareagujesz, gdy Twoja motywacja zacznie słabnąć.",
+      "Prawie 60 procent osób, które wzięły udział w ankiecie rok po podjęciu postanowień, stwierdziło, że w dużej mierze nadal się ich trzyma.",
+      "W naszym badaniu stwierdziliśmy, że aż sześciu na dziesięciu respondentów po roku nadal w dużej mierze trzymało się swoich postanowień” – mówi Per Carlbring, profesor z Wydziału Psychologii Uniwersytetu Sztokholmskiego.",
+      "Badanie, opublikowane w czasopiśmie naukowym PLOS One, opiera się na wcześniejszym badaniu dotyczącym postanowień noworocznych, przeprowadzonym przez ten sam zespół w 2020 roku.",
+      "Spośród 554 osób, które wypełniły kwestionariusz początkowy, 453 odpowiedziały na pytania w ramach ankiety końcowej rok później.",
+      "Przez rok badacze co miesiąc przeprowadzali ankiety wśród uczestników, śledząc postanowienia podjęte na lata 2024 i 2025."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "W przypadku ludzi oznacza to spożywanie około 0,8 grama białka na kilogram masy ciała dziennie – takiej samej ilości, jaką zaleca się w większości wytycznych żywieniowych dla dorosłych.",
+   "liczby": [
+    "60",
+    "0.8",
+    "0.9",
+    "21",
+    "25",
+    "30"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Simpson",
+    "Campbell",
+    "Morrison",
+    "University"
+   ],
+   "emotki": [],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "New Scientist",
+     "tytuł": "The surprising truth about how much protein you really need",
+     "url": "https://www.newscientist.com/article/2606140-the-surprising-truth-about-how-much-protein-you-really-need/"
+    },
+    {
+     "nazwa": "ScienceDaily",
+     "tytuł": "Do New Year’s resolutions really work? Scientists have a surprising answer",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.881,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.2,
+     "eksponowanie": 1.62,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.415,
+     "treściwość": 0.396,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "The surprising truth about how much protein you really need",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "fizyka",
+    "nazwa": "Fizyka",
+    "emoji": "⚛️",
+    "opis": "cząstki, materia, energia, kwanty — świat na najgłębszym poziomie"
+   },
+   "nagłówek": "Nowa rodzina egzotycznych cząstek złożonych wyłącznie z kwarków uroku",
+   "lead": "Kai Yi i Muhammad Ansar Iqbal, CERN Trzech kandydatów na tetrakwarki złożone wyłącznie z kwarków uroku, X(6600), X(6900) i X(7100), zaobserwowano w parach J/ψ o znaczeniu statystycznym przekraczającym pięć odchyleń standardowych. Ich interferencja, kąty rozpadu i wzorce masowe wskazują na rodzinę powiązanych stanów o spinie 2.",
+   "język_źródła": "en",
+   "opublikowano": "2026-12-30T15:10:01+00:00",
+   "źródło": {
+    "nazwa": "Phys.org",
+    "url": "https://phys.org/news/2026-12-family-exotic-particles-charm-quarks.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-new-family-of-exotic.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Wewnętrzny układ ich kwarków pozostaje nierozpoznany.",
+      "To podsumowanie zostało wygenerowane automatycznie przy użyciu sztucznej inteligencji.",
+      "Pełne zastrzeżenie Współpraca CMS dostarczyła przekonujących dowodów na istnienie rodziny egzotycznych cząstek zawierających dwa kwarki uroku i dwa antykwarki uroku.",
+      "Wyniki dają jaśniejszy obraz tych stanów i zapewniają nowe spostrzeżenia na temat tego, w jaki sposób silne oddziaływanie wiąże kwarki w cząstki złożone.",
+      "Konwencjonalne hadrony składają się albo z trzech kwarków (jak w przypadku protonów i neutronów), albo z pary kwark–antykwark (jak w przypadku J/ψ, cząstki złożonej z kwarku uroku i jego odpowiednika z antymaterii, antykwarku uroku).",
+      "Egzotyczne hadrony mogą mieć bardziej złożone konfiguracje kwarków, takie jak tetrakwarki, które zawierają dwa kwarki i dwa antykwarki.",
+      "Najnowsze odkrycia opierają się na badaniu CMS z 2024 r., w którym odnotowano trzy struktury w widmie masowym par J/ψ.",
+      "Struktury te sugerowały istnienie nowych cząstek złożonych zawierających dwa kwarki uroku i dwa antykwarki uroku, znane jako tetrakwarki „całkowitego uroku”.",
+      "Dostępne dane były jednak niewystarczające, aby jednoznacznie określić ich właściwości."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Science Advances to recenzowane, multidyscyplinarne czasopismo naukowe o otwartym dostępie, założone na początku 2015 roku i wydawane przez Amerykańskie Towarzystwo na rzecz Postępu Nauki. Tematyka czasopisma obejmuje wszystkie dziedziny nauki."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Science Advances",
+     "url": "https://en.wikipedia.org/wiki/Science_Advances"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "6600",
+    "6900",
+    "7100",
+    "2024 CM",
+    "10.1126"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Science Advances",
+    "opis": "American academic journal",
+    "tekst": "Science Advances is a peer-reviewed multidisciplinary open-access scientific journal established in early 2015 and published by the American Association for the Advancement of Science. The journal's scope includes all areas of science.",
+    "url": "https://en.wikipedia.org/wiki/Science_Advances",
+    "język": "en"
+   },
+   "tagi": [
+    "J/ψ",
+    "Science Advances",
+    "Muhammad Ansar Iqbal CERN Three",
+    "BSc Life Sciences"
+   ],
+   "emotki": [
+    "⚛️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org",
+     "tytuł": "A new family of exotic particles made entirely of charm quarks",
+     "url": "https://phys.org/news/2026-12-family-exotic-particles-charm-quarks.html"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.494,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.2,
+     "eksponowanie": 0.81,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.427,
+     "treściwość": 0.357,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "A new family of exotic particles made entirely of charm quarks",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "fizyka",
+    "nazwa": "Fizyka",
+    "emoji": "⚛️",
+    "opis": "cząstki, materia, energia, kwanty — świat na najgłębszym poziomie"
+   },
+   "nagłówek": "Nietypowy odrzut jądrowy o wysokiej energii prowadzi do teorii proponującej nową siłę fundamentalną",
+   "lead": "Pojedynczy odrzut jądrowy ksenonu o energii 248 keV miał globalne znaczenie wynoszące 2,6 sigma, czyli poniżej progu wykrywalności. Model, w którym ciemna materia rozprasza się do cięższego stanu za pośrednictwem nowej siły sprzęgającej się z kwarkami, może wyjaśnić odrzut, jednocześnie tłumiąc zdarzenia o niższej energii.",
+   "język_źródła": "en",
+   "opublikowano": "2026-12-30T17:00:01+00:00",
+   "źródło": {
+    "nazwa": "Phys.org",
+    "url": "https://phys.org/news/2026-12-unusual-high-energy-nuclear-recoil.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2024/dark-matter-1.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Niektóre parametry modelu odtwarzają również obfitość ciemnej materii w kosmosie i spełniają ograniczenia zderzaczy.",
+      "Pełne zastrzeżenie Ciemna materia była głównie wyjaśnieniem nadmiaru grawitacji we Wszechświecie, którego nie da się wytłumaczyć za pomocą obserwowanej materii zwykłej.",
+      "Do tej pory żadne eksperymenty nie doprowadziły do odkrycia cząstek ciemnej materii.",
+      "Jednak niedawne wykrycie anomalii przez podziemny detektor ciemnej materii skłoniło naukowców do poszukiwania wyjaśnienia.",
+      "Jedna z teorii, opisana w nowym badaniu opublikowanym w czasopiśmie „Physical Review D”, sugeruje, że do wykrycia mogła doprowadzić cząstka ciemnej materii po wejściu w interakcję z jądrem ksenonu za pośrednictwem wcześniej nieznanej siły.",
+      "Na początku tego roku w ramach podziemnego eksperymentu dotyczącego ciemnej materii w Dakocie Południowej, o nazwie LUX-ZEPLIN (LZ), w detektorze ksenonowym zarejestrowano pojedynczy odrzut jądrowy o energii 248 keV.",
+      "Oczekiwano jednak, że odrzuty jądrowe wywołane przez cząstki ciemnej materii będą miały znacznie niższą energię.",
+      "Podczas gdy większość badań nad ciemną materią koncentrowała się na słabo oddziałujących cząstkach o dużej masie (WIMP), które słabo oddziałują ze zwykłą materią, niektóre prace sugerowały, że ciemna materia może wytwarzać odrzut o wysokiej energii, przechodząc w nieco cięższy stan, gdy uderza w jądro.",
+      "Mattia Di Mauro, autor nowego badania, twierdzi, że nieelastyczna ciemna materia może pomóc wyjaśnić wykrywanie cząstek o wysokiej energii i brak wykrywania cząstek o niskiej energii."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Tytuł magistra to akademicki tytuł naukowy przyznawany przez uniwersytety lub uczelnie wyższe po ukończeniu studiów potwierdzających opanowanie lub dogłębne zrozumienie określonej dziedziny nauki lub obszaru praktyki zawodowej. Studia magisterskie zazwyczaj wymagają wcześniejszego ukończenia studiów licencjackich, niezależnie od tego, czy odbywały się one w ramach odrębnego kierunku, czy też w ramach studiów zintegrowanych. Oczekuje się, że w ramach studiowanego kierunku absolwenci studiów magisterskich będą posiadać zaawansowaną wiedzę na temat specjalistycznego zbioru zagadnień teoretycznych i stosowanych; umiejętności wysokiego poziomu w zakresie analizy, oceny krytycznej lub zastosowań zawodowych; a także zdolność do rozwiązywania złożonych problemów oraz rygorystycznego i niezależnego myślenia."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Master's degree",
+     "url": "https://en.wikipedia.org/wiki/Master's_degree"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "248",
+    "2.6",
+    "0.19",
+    "4.5",
+    "100,000",
+    "300"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Master's degree",
+    "opis": "Postgraduate educational qualification",
+    "tekst": "A master's degree is a postgraduate academic degree awarded by universities or colleges upon completion of a course of study demonstrating mastery or a high-order overview of a specific field of study or area of professional practice. A master's degree normally requires previous study at the bachelor's level, either as a separate degree or as part of an integrated course. Within the area studied, master's graduates are expected to possess advanced knowledge of a specialized body of theoretical and applied topics; high order skills in analysis, critical evaluation, or professional application; and the ability to solve complex problems and think rigorously and independently.",
+    "url": "https://en.wikipedia.org/wiki/Master's_degree",
+    "język": "en"
+   },
+   "tagi": [
+    "Di Mauro",
+    "Mauro",
+    "Physical Review",
+    "Master's"
+   ],
+   "emotki": [
+    "⚛️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org",
+     "tytuł": "Unusual high-energy nuclear recoil leads to a theory that proposes a new fundamental force",
+     "url": "https://phys.org/news/2026-12-unusual-high-energy-nuclear-recoil.html"
+    }
+   ],
+   "liczba_źródeł": 1,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 3.153,
+    "składowe": {
+     "potwierdzenia": 0.0,
+     "ranga_źródła": 1.2,
+     "eksponowanie": 0.9,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.45,
+     "treściwość": 0.253,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Unusual high-energy nuclear recoil leads to a theory that proposes a new fundamental force",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "astronomia",
+    "nazwa": "Astronomia",
+    "emoji": "🔭",
+    "opis": "kosmos, misje, teleskopy i to, co widać nad głową"
+   },
+   "nagłówek": "SpaceX chce umieścić 605 satelitów wokół Księżyca. Lunarlink zapewni łączność i nawigację dla załóg Artemis",
+   "lead": "SpaceX chce otoczyć Księżyc własną siecią łączności. Lunarlink, czyli konstelacja nawet 605 satelitów oparta na technologii Starlink, ma zapewnić szybką łączność powierzchni Księżyca i załogom w drodze między Ziemią a Księżycem, a przy okazji usługi nawigacji podobne do GPS i zdjęcia powierzchni w niemal rzeczywistym…",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-30T11:00:00+00:00",
+   "źródło": {
+    "nazwa": "Puls Kosmosu",
+    "url": "https://www.pulskosmosu.pl/2026/12/spacex-chce-umiescic-605-satelitow-wokol-ksiezyca-lunarlink-zapewni-lacznosc-i-nawigacje-dla-zalog-artemis/",
+    "domena": "pulskosmosu.pl"
+   },
+   "obraz": null,
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "SpaceX ogłosiło Lunarlink 29 grudnia 2026 roku, dzień po…",
+      "Artykuł SpaceX chce umieścić 605 satelitów wokół Księżyca.",
+      "Lunarlink zapewni łączność i nawigację dla załóg Artemis pochodzi z serwisu Puls Kosmosu ."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "605",
+    "29",
+    "28",
+    "39",
+    "30",
+    "10"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Księżyca",
+    "Artemis SpaceX",
+    "Puls Kosmosu",
+    "Księżycem"
+   ],
+   "emotki": [
+    "🚀"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Puls Kosmosu",
+     "tytuł": "SpaceX chce umieścić 605 satelitów wokół Księżyca. Lunarlink zapewni łączność i nawigację dla załóg Artemis",
+     "url": "https://www.pulskosmosu.pl/2026/12/spacex-chce-umiescic-605-satelitow-wokol-ksiezyca-lunarlink-zapewni-lacznosc-i-nawigacje-dla-zalog-artemis/"
+    },
+    {
+     "nazwa": "NASA",
+     "tytuł": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+     "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 6.415,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.435,
+     "eksponowanie": 0.9,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.48,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "astronomia",
+    "nazwa": "Astronomia",
+    "emoji": "🔭",
+    "opis": "kosmos, misje, teleskopy i to, co widać nad głową"
+   },
+   "nagłówek": "Fajerwerk sprzed 850 lat okazał się łańcuchem pereł. Gemini North pokazał węzły w pozostałości po supernowej Pa 30",
+   "lead": "To nie pokaz fajerwerków, tylko najdokładniejszy dotąd obraz Pa 30 – mgławicy będącej najpewniej pozostałością po supernowej, którą astronomowie widzieli na niebie w 1181 roku. Nowe obserwacje teleskopu Gemini North pokazały, że słynne włókna materii wyrzuconej w wybuchu nie są gładkimi smugami, lecz łańcuchami…",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-30T13:00:00+00:00",
+   "źródło": {
+    "nazwa": "Puls Kosmosu",
+    "url": "https://www.pulskosmosu.pl/2026/12/fajerwerk-sprzed-850-lat-okazal-sie-lancuchem-perel-gemini-north-pokazal-wezly-w-pozostalosci-po-supernowej-pa-30/",
+    "domena": "pulskosmosu.pl"
+   },
+   "obraz": null,
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Artykuł Fajerwerk sprzed 850 lat okazał się łańcuchem pereł.",
+      "Gemini North pokazał węzły w pozostałości po supernowej Pa 30 pochodzi z serwisu Puls Kosmosu ."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "30",
+    "1181",
+    "850 lat",
+    "40",
+    "15",
+    "3200"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "North",
+    "Gemini North",
+    "Puls Kosmosu",
+    "Fajerwerk"
+   ],
+   "emotki": [
+    "🌌",
+    "🔭"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Puls Kosmosu",
+     "tytuł": "Fajerwerk sprzed 850 lat okazał się łańcuchem pereł. Gemini North pokazał węzły w pozostałości po supernowej Pa 30",
+     "url": "https://www.pulskosmosu.pl/2026/12/fajerwerk-sprzed-850-lat-okazal-sie-lancuchem-perel-gemini-north-pokazal-wezly-w-pozostalosci-po-supernowej-pa-30/"
+    },
+    {
+     "nazwa": "NASA",
+     "tytuł": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 6.245,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.435,
+     "eksponowanie": 0.81,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.4,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "geografia",
+    "nazwa": "Geografia",
+    "emoji": "🗺️",
+    "opis": "Ziemia, klimat, oceany, wulkany, mapy i granice"
+   },
+   "nagłówek": "W jaki sposób zmiany klimatyczne utrudniają udzielanie pożyczek niektórym z najbiedniejszych ludzi na świecie",
+   "lead": "Chen Zheng, Junru Zhang, The Conversation Zmiany klimatyczne utrudniają spłatę mikropożyczek, zwiększając ryzyko dla pożyczkodawców. Wyższe ryzyko związane ze zmianami klimatycznymi wiązało się z nieco niższą efektywnością finansową, ale za to z większym wzrostem efektywności w dotarciu do kobiet i najbiedniejszych kredytobiorców.",
+   "język_źródła": "en",
+   "opublikowano": "2026-12-30T14:40:04+00:00",
+   "źródło": {
+    "nazwa": "Phys.org Earth",
+    "url": "https://phys.org/news/2026-12-climate-complicating-world-poorest.html",
+    "domena": "phys.org"
+   },
+   "obraz": "https://scx1.b-cdn.net/csz/news/tmb/2024/flood.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Kredyty udzielane w sytuacjach nadzwyczajnych, ubezpieczenia i finansowanie zewnętrzne mogą pomóc w utrzymaniu dostępu do finansowania bez nadmiernego obciążania kredytobiorców.",
+      "Pełne oświadczenie o wyłączeniu odpowiedzialności Od coraz poważniejszych powodzi i pożarów lasów po nasilające się fale upałów i dłuższe susze – zmiany klimatu utrudniają ludziom ochronę ich domów i zarabianie na życie.",
+      "Według Międzyrządowego Zespołu ds. Zmian Klimatu nawet 3,6 miliarda ludzi mieszka w miejscach, które są wysoce narażone na zmiany klimatu.",
+      "Mieszkańcy tych krajów są często bardziej narażeni na zagrożenia związane z klimatem, zwłaszcza jeśli ich praca jest uzależniona od warunków klimatycznych, na przykład w przypadku drobnego rolnictwa.",
+      "Jednocześnie mają one mniej środków finansowych, które mogłyby im pomóc w radzeniu sobie z tą sytuacją.",
+      "W społecznościach o niskich dochodach pożyczanie pieniędzy jest niezbędnym elementem zarabiania na życie i podnoszenia się po katastrofach.",
+      "Jednak uzyskanie pożyczki często nie jest tak proste, jak wizyta w tradycyjnym banku.",
+      "Podczas gdy jedni pożyczają pieniądze nieformalnie od rodziny i znajomych, inni zwracają się do instytucji mikrofinansowych, które specjalizują się w udzielaniu niewielkich, celowych pożyczek.",
+      "Jednak zmiany klimatyczne wywierają presję na samych kredytodawców mikrofinansowych, ograniczając ich zdolność do kontynuowania działalności w czasie, gdy ich klienci najbardziej ich potrzebują."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Kiedy w 1986 roku u wybrzeży Kolumbii Brytyjskiej odkryto rafy gąbek szklanych, było to jak „znalezienie tyranozaura podczas spaceru po okolicy” – mówi Angela Stevenson, profesor nadzwyczajna z Uniwersytetu w Plymouth w Wielkiej Brytanii.",
+      "Około 200 milionów lat temu rafy gąbek szklanych otaczały Morze Tetydy, tworząc to, co według naukowców jest największą znaną biokonstrukcją, jaka kiedykolwiek istniała.",
+      "Następnie, w latach 80. XX wieku, badacze z Kanadyjskiego Urzędu Geologicznego zauważyli anomalne wybrzuszenia podczas mapowania dna morskiego w Cieśninie Hecate i Zatoce Królowej Charlotty.",
+      "Dalsze badania ujawniły rozległą, żywą rafę zbudowaną z gąbek szklanych, znajdującą się na głębokości około 200 metrów, o wysokości prawie 30 metrów i szerokości kilku kilometrów.",
+      "Od tego czasu naukowcy odkryli kolejne rafy, w tym w 2000 roku w Howe Sound, tuż pod Vancouver, a także w rozproszonych skupiskach sięgających aż na północno-wschodni kraniec Alaski."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Harvard International Review (HIR) to ukazujące się co kwartał czasopismo poświęcone stosunkom międzynarodowym, wydawane przez Harvard International Relations Council na Uniwersytecie Harvarda. HIR publikuje komentarze dotyczące globalnych wydarzeń w dziedzinie polityki, gospodarki, biznesu, nauki, technologii i kultury, a także wywiady ze światowymi przywódcami."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Harvard International Review",
+     "url": "https://en.wikipedia.org/wiki/Harvard_International_Review"
+    }
+   ],
+   "dlaczego_to_ważne": "Skutki są szczególnie dotkliwe w krajach rozwijających się, które stoją przed podwójnym wyzwaniem.",
+   "liczby": [
+    "3.6 billion",
+    "1.3 billion",
+    "14%",
+    "100,000",
+    "2,000",
+    "104"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Harvard International Review",
+    "opis": "American newsmagazine",
+    "tekst": "The Harvard International Review (HIR) is a quarterly international relations journal published by the Harvard International Relations Council at Harvard University. The HIR offers commentary on global developments in politics, economics, business, science, technology, and culture, as well as interviews with global leaders.",
+    "url": "https://en.wikipedia.org/wiki/Harvard_International_Review",
+    "język": "en"
+   },
+   "tagi": [
+    "International Review",
+    "Economics",
+    "Finance",
+    "Germanwatch's Global Climate Risk Index"
+   ],
+   "emotki": [],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Phys.org Earth",
+     "tytuł": "How climate change is complicating lending to some of the world's poorest",
+     "url": "https://phys.org/news/2026-12-climate-complicating-world-poorest.html"
+    },
+    {
+     "nazwa": "Mongabay",
+     "tytuł": "Unique, ancient reef off Canada’s coast threatened by fishing, climate change",
+     "url": "https://news.mongabay.com/2026/12/ancient-reef-off-canadas-coast-threatened-by-fishing-climate-change/"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 2,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 5.203,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.307,
+     "eksponowanie": 0.81,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.421,
+     "treściwość": 0.415,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "How climate change is complicating lending to some of the world's poorest",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "geografia",
+    "nazwa": "Geografia",
+    "emoji": "🗺️",
+    "opis": "Ziemia, klimat, oceany, wulkany, mapy i granice"
+   },
+   "nagłówek": "Zarejestrowane obserwacje, śmiertelne ataki, brutalne odstrzały: dlaczego rok 2026 był rokiem niedźwiedzia",
+   "lead": "Znaczny wzrost liczby spotkań z niedźwiedziami spowodowany niedoborem pożywienia w środowisku naturalnym i załamaniem klimatu wyraźnie uwidacznia walkę o przetrwanie toczoną przez drapieżniki wierzchołkowe. Oficjalnie rok 2026 był rokiem konia, ale w rzeczywistości wydawał się raczej rokiem niedźwiedzia. Od rekordowej liczby przypadków zaobserwowania niedźwiedzi czarnych w Kolorado po śmiertelne spotkanie z grizzly…",
+   "język_źródła": "en",
+   "opublikowano": "2026-12-30T13:00:21+00:00",
+   "źródło": {
+    "nazwa": "The Guardian Environment",
+    "url": "https://www.theguardian.com/environment/2026/dec/30/attacks-culls-sightings-2026-year-of-the-bear-aoe",
+    "domena": "theguardian.com"
+   },
+   "obraz": "https://i.guim.co.uk/img/media/ba7256a95bdb350fa4cc3e29946e6c61296ae4dd/878_404_3548_2838/master/3548.jpg?width=140&quality=85&auto=format&fit=max&s=ad0428a43ad2780e759c94c4a47c285b",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Weźmy na przykład dwa młode niedźwiedzie, które weszły do domu pewnego mężczyzny z Kolorado, gdy ten korzystał z toalety.",
+      "(Na szczęście niedźwiedzie szybko wyszły przez drzwi wejściowe). Jednak zdarzało się też, że niedźwiedzie poważnie raniły ludzi – a nawet gorzej.",
+      "W kanadyjskiej prowincji Kolumbia Brytyjska w ubiegłym miesiącu matka i córka zostały zabite przez samicę niedźwiedzia grizzly i jej trzy młode – zaledwie rok po tym, jak grizzly zaatakował grupę uczniów w tej samej społeczności.",
+      "W krajach spustoszonych przez suszę, która spowodowała niepowodzenia w uprawach dzikich roślin jadalnych, takich jak orzechy i jagody, a sytuację pogorszyło ekstremalne zjawisko El Niño napędzane przez kryzys klimatyczny, rok 2026 dał jasny obraz tego, co się dzieje, gdy duże drapieżniki mają trudności ze znalezieniem wystarczającej ilości pożywienia w świecie zmienionym przez człowieka.",
+      "Według danych rządowych w Japonii w ostatnim roku obrotowym miało miejsce 13 ataków ze skutkiem śmiertelnym i 238 osób zostało rannych, a tej wiosny i lata niedźwiedzie zabiły kolejne sześć osób. W tym roku obrotowym doszło do ataków na kolejne 80 osób.",
+      "W odpowiedzi na to zjawisko Japonia w ubiegłym roku zabiła rekordową liczbę 14 000 zwierząt, z czego 12 000 stanowiły niedźwiedzie himalajskie, uważane za gatunek zagrożony wyginięciem.",
+      "Rząd wezwał myśliwych do odstrzału kolejnych 8800 niedźwiedzi w tym roku budżetowym. Do połowy października zabito ponad 4000 zwierząt, choć sprzeciw społeczny narasta.",
+      "Według naukowców niezwykle pochmurna wiosna w 2025 roku spowodowała nieurodzaj buczyny i żołędzi, co wywołało falę ataków.",
+      "W badaniu z października 2026 r. ustalono, że takie spowodowane konfliktami wzrosty liczby przypadków zabijania zwierząt wystarczają, aby wywołać zmiany demograficzne ze względu na utratę dojrzałych samic i zmniejszenie liczby młodych."
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "W obliczu dodatkowego zagrożenia związanego ze zmianami klimatycznymi ryzyko globalnego kryzysu finansowego jest jak najbardziej realne. Analiza: Pięć wykresów ilustrujących sytuację gospodarczą w Wielkiej Brytanii w 2027 roku Sygnały ostrzegawcze wskazujące na recesję zaczęły się pojawiać, gdy pod koniec lutego Stany Zjednoczone i Izrael zaatakowały Iran.",
+      "Każdy, kto choć trochę znał historię Bliskiego Wschodu, zdawał sobie sprawę z potencjalnych konsekwencji gospodarczych szoku naftowego – i miał wszelkie powody do obaw.",
+      "Zamknięcie Cieśniny Ormuzkiej spowodowało gwałtowny wzrost ceny ropy naftowej powyżej 100 USD za baryłkę.",
+      "Połączenie wyższych temperatur oceanu i super El Niño spowodowało, że sezon tajfunów obfitował w potężne burze.",
+      "Trzydzieści dwa tajfuny spowodowały spustoszenie w Azji, wyrządzając szkody o wartości ponad 10 miliardów dolarów i pozostawiając po sobie ponad 340 ofiar śmiertelnych.",
+      "Demokratyczna Republika Konga (DRK) znajduje się w centrum globalnego wyścigu o surowce krytyczne potrzebne do produkcji zaawansowanych technologii, od sprzętu medycznego i sprzętu wojskowego po samochody elektryczne i akumulatory przemysłowe."
+     ]
+    },
+    {
+     "tytuł": "Tło",
+     "rodzaj": "akapity",
+     "treść": [
+      "Rosja, czyli Federacja Rosyjska, to kraj położony w Europie Wschodniej i Azji Północnej. Jest to największy kraj na świecie, obejmujący jedenaście stref czasowych i mający granice lądowe z czternastoma krajami. Rosja, licząca ponad 140 milionów mieszkańców, jest najbardziej zaludnionym krajem w Europie i dziewiątym najbardziej zaludnionym krajem na świecie. Jest to kraj silnie zurbanizowany, w którym trzy czwarte ludności mieszka na obszarach miejskich. Moskwa, najbardziej zaludniony obszar metropolitalny w Europie, jest stolicą i największym miastem Rosji, natomiast Sankt Petersburg jest drugim co do wielkości miastem i ważnym ośrodkiem kulturalnym."
+     ],
+     "język": "en",
+     "przypis": "Wikipedia: Russia",
+     "url": "https://en.wikipedia.org/wiki/Russia"
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "13",
+    "238",
+    "80",
+    "14,000",
+    "12,000",
+    "8,800"
+   ],
+   "inne_spojrzenia": [],
+   "pojęcia": [],
+   "tło": {
+    "hasło": "Russia",
+    "opis": "Country in Eastern Europe and North Asia",
+    "tekst": "Russia, or the Russian Federation, is a country in Eastern Europe and North Asia. It is the largest country in the world, spanning eleven time zones and sharing land borders with fourteen countries. With a population of over 140 million, Russia is the most populous country in Europe and the ninth-most populous in the world. It is a highly urbanised country, with three-quarters of its population living in urban areas. Moscow, the most populous metropolitan area in Europe, is the capital and largest city of Russia, while Saint Petersburg is its second-largest city and a major cultural centre.",
+    "url": "https://en.wikipedia.org/wiki/Russia",
+    "język": "en"
+   },
+   "tagi": [
+    "Russia",
+    "Churchill",
+    "Japan",
+    "Nuisance Bear"
+   ],
+   "emotki": [
+    "⚔️"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "The Guardian Environment",
+     "tytuł": "Record sightings, fatal attacks, brutal culls: why 2026 was the year of the bear",
+     "url": "https://www.theguardian.com/environment/2026/dec/30/attacks-culls-sightings-2026-year-of-the-bear-aoe"
+    },
+    {
+     "nazwa": "The Guardian Environment",
+     "tytuł": "If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis"
+    },
+    {
+     "nazwa": "Mongabay",
+     "tytuł": "Why ‘storm’ is Japan’s kanji of the year",
+     "url": "https://news.mongabay.com/short-article/2026/12/why-storm-is-japans-kanji-of-the-year/"
+    }
+   ],
+   "liczba_źródeł": 2,
+   "czas_czytania_min": 3,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 4.515,
+    "składowe": {
+     "potwierdzenia": 1.9,
+     "ranga_źródła": 1.365,
+     "eksponowanie": 0.0,
+     "słowa_kluczowe": 0.35,
+     "świeżość": 0.4,
+     "treściwość": 0.5,
+     "język_działu": 0.0
+    }
+   },
+   "oryginalny_nagłówek": "Record sightings, fatal attacks, brutal culls: why 2026 was the year of the bear",
+   "tłumaczenie": {
+    "z": "en",
+    "silnik": "MyMemory"
+   },
+   "miejsce": 2
+  },
+  {
+   "dział": {
+    "id": "popkultura",
+    "nazwa": "Popkultura",
+    "emoji": "🎬",
+    "opis": "film, seriale, muzyka, gry i to, o czym mówi internet"
+   },
+   "nagłówek": "\"Avengers: Doomsday\". Nowa wersja w amerykańskich kinach. Co dodano?",
+   "lead": "Wygląda na to, że Marvel Studios zrobi wszystko, by przyciągnąć widzów, którzy już widzieli widowisko \" Avengers: Doomsday \", ponownie do kin. Dlatego od piątku w wybranych amerykańskich kinach pojawi się \"nowa\" wersja filmu.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-30T08:06:22+00:00",
+   "źródło": {
+    "nazwa": "Filmweb",
+    "url": "https://www.filmweb.pl/news/%22Avengers%3A+Doomsday%22.+Nowa+wersja+w+ameryka%C5%84skich+kinach.+Co+dodano-170364",
+    "domena": "filmweb.pl"
+   },
+   "obraz": "https://fwcdn.pl/nph/1433332/2026/79341_1.16.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Co się stało",
+     "rodzaj": "akapity",
+     "treść": [
+      "Komentarz reżyserów w kinie?"
+     ]
+    },
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Film jest obecnie wyświetlany w kinach, a amerykańscy widzowie będą mogli odsłuchać objaśnień reżyserów w czasie seansu dzięki aplikacji TheaterEars.",
+      "Gdy idziesz obejrzeć film o Avengers po raz drugi, chcesz złapać wszystko, na co nie zwróciłeś uwagi poprzednim razem\" - stwierdził Dan Mangru, szef TheaterEars.",
+      "Nie podano, czy reżyserski komentarz znajdzie się także na wydaniu \"Avengers: Doomsday\" na nośnikach fizycznych, czy też zostanie zrealizowany od początku na ich potrzeby."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "",
+   "liczby": [
+    "18",
+    "1,592 miliarda",
+    "2,052 miliarda",
+    "2,541 miliarda",
+    "17",
+    "25"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Interia Film",
+     "ujęcie": "Jak podał portal The Hollywood Reporter, Anthony i Joe Russo przygotowali komentarz reżyserski do \"Avengers: Doomsday\".",
+     "url": "https://film.interia.pl/wiadomosci/news-podziekowanie-dla-fanow-czy-gaszenie-pozaru-decyzja-marvela,nId,23594360"
+    }
+   ],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Avengers Doomsday",
+    "Marvel Studios"
+   ],
+   "emotki": [
+    "🎬"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Filmweb",
+     "tytuł": "\"Avengers: Doomsday\". Nowa wersja w amerykańskich kinach. Co dodano?",
+     "url": "https://www.filmweb.pl/news/%22Avengers%3A+Doomsday%22.+Nowa+wersja+w+ameryka%C5%84skich+kinach.+Co+dodano-170364"
+    },
+    {
+     "nazwa": "Interia Film",
+     "tytuł": "\"Avengers: Doomsday\" z komentarzem reżyserskim. Dziennikarze są sceptyczni",
+     "url": "https://film.interia.pl/wiadomosci/news-podziekowanie-dla-fanow-czy-gaszenie-pozaru-decyzja-marvela,nId,23594360"
+    },
+    {
+     "nazwa": "The Guardian Film",
+     "tytuł": "UK cinema is set to top £1bn at the box office – but has it really bounced back?",
+     "url": "https://www.theguardian.com/film/2026/dec/30/uk-cinema-box-office-boom-revenue"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 7.988,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 1.458,
+     "eksponowanie": 0.63,
+     "słowa_kluczowe": 0.7,
+     "świeżość": 0.4,
+     "treściwość": 0.5,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 1
+  },
+  {
+   "dział": {
+    "id": "popkultura",
+    "nazwa": "Popkultura",
+    "emoji": "🎬",
+    "opis": "film, seriale, muzyka, gry i to, o czym mówi internet"
+   },
+   "nagłówek": "Nagroda im. Zbyszka Cybulskiego 2026: Znamy nominacje",
+   "lead": "Poznaliśmy nominacje do tegorocznej Nagrody im. Kapituła wyłoniła grupę składającą się z pięciorga młodych aktorów i aktorek, którzy wyróżnili się swoimi ekranowymi kreacjami.",
+   "język_źródła": "pl",
+   "opublikowano": "2026-12-30T11:46:14+00:00",
+   "źródło": {
+    "nazwa": "Filmweb",
+    "url": "https://www.filmweb.pl/news/Nagroda+im.+Zbyszka+Cybulskiego+2026%3A+Znamy+nominacje-170367",
+    "domena": "filmweb.pl"
+   },
+   "obraz": "https://fwcdn.pl/nph/49468/2026/80721.16.jpg",
+   "sekcje": [
+    {
+     "tytuł": "Szczegóły i liczby",
+     "rodzaj": "punkty",
+     "treść": [
+      "Zbyszka Cybulskiego za 2026 r.",
+      "Zwycięzcę poznamy 27 stycznia 2027 r. podczas uroczystej gali w warszawskim kinie Iluzjon.",
+      "Konferencja prasowa oraz spotkanie z nominowanymi odbędzie się 11 stycznia 2027 roku w Warszawie."
+     ]
+    }
+   ],
+   "dlaczego_to_ważne": "Nagroda ma na celu promowanie wschodzących gwiazd polskiego kina, stając się często pierwszym poważnym wyróżnieniem dla najważniejszych aktorów i aktorek rodzimego przemysłu.",
+   "liczby": [
+    "27",
+    "35",
+    "11",
+    "10"
+   ],
+   "inne_spojrzenia": [
+    {
+     "źródło": "Onet Kultura",
+     "ujęcie": "Sandra Drzymalska, Maria Dębska, Izabella Dudziak, Jan Sałasiński i Julia Totoszko powalczą o Nagrodę im.",
+     "url": "https://kultura.onet.pl/film/wiadomosci/znamy-nominowanych-do-nagrody-im-zbyszka-cybulskiego-za-2026-r-piec-nazwisk/fljxt47"
+    },
+    {
+     "źródło": "Interia Film",
+     "ujęcie": "Zbyszka Cybulskiego 2026 dla młodych aktorów odznaczających się wybitną indywidualnością.",
+     "url": "https://film.interia.pl/nagroda-cybulskiego/news-sa-mlodzi-i-zdolni-ale-kto-okaze-sie-najlepszy-oto-nominacje,nId,23593801"
+    }
+   ],
+   "pojęcia": [],
+   "tło": null,
+   "tagi": [
+    "Cybulskiego",
+    "Poznaliśmy",
+    "Nagrody",
+    "Znamy"
+   ],
+   "emotki": [
+    "🎭"
+   ],
+   "wszystkie_źródła": [
+    {
+     "nazwa": "Filmweb",
+     "tytuł": "Nagroda im. Zbyszka Cybulskiego 2026: Znamy nominacje",
+     "url": "https://www.filmweb.pl/news/Nagroda+im.+Zbyszka+Cybulskiego+2026%3A+Znamy+nominacje-170367"
+    },
+    {
+     "nazwa": "Onet Kultura",
+     "tytuł": "Znamy nominowanych do Nagrody im. Zbyszka Cybulskiego za 2026 r. Pięć nazwisk",
+     "url": "https://kultura.onet.pl/film/wiadomosci/znamy-nominowanych-do-nagrody-im-zbyszka-cybulskiego-za-2026-r-piec-nazwisk/fljxt47"
+    },
+    {
+     "nazwa": "Interia Film",
+     "tytuł": "Najlepsi w Polsce? Oto nominacje do Nagrody im. Zbyszka Cybulskiego",
+     "url": "https://film.interia.pl/nagroda-cybulskiego/news-sa-mlodzi-i-zdolni-ale-kto-okaze-sie-najlepszy-oto-nominacje,nId,23593801"
+    }
+   ],
+   "liczba_źródeł": 3,
+   "czas_czytania_min": 1,
+   "tryb": "extractive",
+   "ranking": {
+    "wynik": 6.674,
+    "składowe": {
+     "potwierdzenia": 3.8,
+     "ranga_źródła": 1.393,
+     "eksponowanie": 0.09,
+     "słowa_kluczowe": 0.0,
+     "świeżość": 0.41,
+     "treściwość": 0.481,
+     "język_działu": 0.5
+    }
+   },
+   "miejsce": 2
+  }
+ ],
+ "braki": [],
+ "statystyki": {
+  "kanały_ok": 72,
+  "kanały_błędne": 1,
+  "znaki_tłumaczone": 14912,
+  "niedziałające_kanały": [
+   {
+    "url": "https://www.politico.eu/feed/",
+    "powód": "HTTP 403"
+   }
+  ],
+  "działy": 18,
+  "artykuły_w_oknie": 42
+ }
+}
