@@ -125,7 +125,6 @@ poziom(1, [
   ['gry', 'k', 'Zawstydź <go|ją> jednym zdaniem. Jeśli się zarumieni albo zaśmieje, wygrywasz pocałunek w dowolne miejsce.'],
   ['gry', 'raz', 'Kamień, papier, nożyce do dwóch wygranych. Kto przegra, już teraz zdejmuje jedną rzecz. Skarpetka się liczy, obie nie.'],
   ['rozmowa', 'k', 'Wyjdź za drzwi i przez szparę zamów sobie coś na dziś wieczór. <On|Ona> przyjmuje zamówienie i dopytuje o szczegóły.'],
-  ['rozmowa', 'k', 'Napisz <mu|jej> SMS-a, którego nie [chciałbyś|chciałabyś] nikomu pokazać. <On|Ona> czyta go na głos.'],
   ['zmysly', 'k', 'Ustaw <go|ją> jak do zdjęcia, które chowa się przed ludźmi. Poprawiaj rękami, powoli. Zdjęcia nie robisz.'],
   ['zmysly', 'raz', 'Stańcie plecami do siebie. Bez odwracania się znajdźcie rękami biodra drugiego i przyciągnijcie.'],
   ['dotyk', 'k', 'Popraw <mu|jej> kołnierz, zapnij guzik, strzepnij pyłek, którego nie ma. Jak przed wyjściem, tylko że nigdzie nie idziecie.'],
@@ -135,7 +134,6 @@ poziom(1, [
   ['zmysly', 'raz', 'Zgaście wszystko i zostawcie jedną świeczkę albo latarkę w telefonie. Do końca poziomu gracie przy tym świetle.', { wow: 1 }],
   ['fantazje', 'k', 'Wyjdź i wróć jako ktoś, kogo <on|ona> dopiero pozna. Imię, zawód i powód wizyty wymyśl po drodze.', { wow: 1 }],
   ['gry', 'raz', 'Każde pisze na kartce jedną rzecz, na którą ma dziś ochotę, i chowa ją drugiemu w ubraniu. Otworzycie, gdy kartka sama wypadnie.', { wow: 1 }],
-  ['rozmowa', 'k', 'Zaplanuj <mu|jej> najbliższą randkę: gdzie, o której i czego ma pod ubraniem nie być.', { wow: 1 }],
 ]);
 
 poziom(2, [
@@ -246,7 +244,6 @@ poziom(3, [
   ['klapsy', 'on', 'Przełóż ją przez kolano. Pięć klapsów, ona liczy na głos.', { g: ['klaps', 'dom'] }],
   ['dominacja', 'ona', 'Każ mu uklęknąć. Przez {cz} wolno mu całować tylko Twoje stopy i łydki, powoli w górę.', { cz: 60, g: 'dom' }],
   ['pocalunki', 'k', 'Ugryź lekko wnętrze uda, potem pocałuj. Jedno udo, drugie udo, coraz wyżej, aż do bielizny.', { id: 'z04vro' }],
-  ['rozmowa', 'k', 'Powiedz, w jakiej bieliźnie chcesz <go|ją> zobaczyć następnym razem. Kolor i krój.'],
   ['klapsy', 'ona', 'W pończochach, z pejczykiem w ręku: każ mu się rozebrać. Za każde ociąganie lekkie smagnięcie.', { z: ['ponczochy', 'pejcz'], g: ['klaps', 'dom'] }],
   ['dominacja', 'on', 'Skuj jej ręce z przodu. Przez {cz} całujesz ją i rozbierasz, a ona nie może pomóc.', { cz: 90, z: ['kajdanki'], g: ['wiazanie', 'dom'] }],
   // nowsze karty
@@ -354,7 +351,6 @@ poziom(4, [
   ['zmysly', 'k', 'Mięta, łyk ciepłej herbaty albo lód, a potem usta prosto na <niego|nią>. Niech zgadnie, co miał[eś|aś] w buzi.', { g: 'oral' }],
   // karty „wow”
   ['gry', 'k', '<On|Ona> stawia na swoim ciele trzy kropki szminką i mówi kolejność. Idziesz od pierwszej do trzeciej, samymi ustami.', { wow: 1 }],
-  ['fantazje', 'k', 'Nagraj <mu|jej> minutę szeptu o tym, co się zaraz stanie. Odtwórzcie od razu, a Ty rób to, co na nagraniu. Potem skasujcie.', { wow: 1 }],
   ['zmysly', 'raz', 'Przed lustro. Jedno prowadzi ręce drugiego po swoim ciele, a oboje patrzycie tylko w odbicie.', { wow: 1 }],
   ['gry', 'raz', 'Zamiana: kto u was zwykle zaczyna, do końca poziomu tylko czeka. Kto zwykle czeka, prowadzi.', { wow: 1 }],
 ]);
@@ -396,7 +392,6 @@ poziom(5, [
   ['dotyk', 'on', 'Jedną ręką łechtaczka, drugą, z lubrykantem, jej tyłek. Delikatnie, przez {cz}. Ona mówi, ile chce.', { cz: 90, z: ['lubrykant'], g: 'anal' }],
   ['zmysly', 'raz', 'Dotykacie się wyłącznie ustami. Kto pierwszy użyje rąk, kładzie się i przez chwilę nie ma nic do gadania.', { id: '1ds2iyk' }],
   ['dotyk', 'k', 'Wybierz: przez {cz} <on|ona> leży bez ruchu, a Ty robisz swoje, albo odwrotnie.', { cz: 90 }],
-  ['fantazje', 'ona', 'Idź do drugiego pokoju i zadzwoń do niego. Przez {cz} opowiadaj, co sobie robisz. Potem niech przyjdzie.', { cz: 60 }],
   ['zabawki', 'on', 'Jajeczko w niej, pilot u Ciebie. Wyślij ją do kuchni po coś do picia i baw się pilotem przez całą drogę.', { z: ['jajko'], g: 'dom' }],
   ['klapsy', 'k', 'Zadajesz <mu|jej> pięć pytań o to, co lubi. Każde „tak” to klaps, każde „nie” to pocałunek.', { id: 'io1dt5', g: 'klaps' }],
   ['dominacja', 'ona', 'Przez {cz} on trzyma ręce za głową, a Ty robisz z nim, co chcesz. Ruszy rękami, zaczynasz od nowa.', { cz: 120, g: 'dom' }],
@@ -434,7 +429,6 @@ poziom(5, [
   // karty „wow”
   ['gry', 'raz', 'Każde z was ma do końca poziomu trzy „proszę”. Każde trzeba spełnić od ręki, więc wydawajcie je mądrze.', { wow: 1 }],
   ['fantazje', 'k', 'Wybierz <mu|jej> strój z szafy i nowe imię na dziś. Do końca poziomu zwracasz się do <niego|niej> tylko tak.', { wow: 1 }],
-  ['zmysly', 'k', 'Zostaw <go|ją> za drzwiami. Masz {cz}, żeby urządzić pokój od nowa: światło, muzyka, rekwizyty na widoku. Potem zaproś do środka.', { cz: 180, wow: 1 }],
   ['rozmowa', 'raz', 'Spiszcie umowę na dziś: co wolno, czego nie wolno i co jest obowiązkowe. Podpisujecie pocałunkiem w wybrane miejsce.', { wow: 1 }],
 ]);
 
