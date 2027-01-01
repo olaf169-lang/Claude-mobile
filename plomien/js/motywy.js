@@ -74,7 +74,7 @@ export const MOTYW_POZIOMU = [null, 'serce', 'usta', 'szpilka', 'okulary', 'mask
 export const MOTYW_KATEGORII = {
   rozmowa: 'usta', zmysly: 'piorko', pocalunki: 'usta', dotyk: 'serce', rozbieranie: 'szpilka',
   masaz: 'sylwetka', oral: 'usta', zabawki: 'kajdanki', dominacja: 'szpilka', klapsy: 'pejczyk',
-  fantazje: 'maska', seks: 'plomien',
+  fantazje: 'maska', seks: 'plomien', gry: 'maska',
 };
 
 /** Rzeczy, które dostają własny rysunek zamiast emotki. */

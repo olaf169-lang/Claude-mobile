@@ -8,7 +8,7 @@
 import {
   POZIOMY, KATEGORIE, RZECZY, KLIMATY, KARTY, KARTA, FINAL, tekst, blokada, wykonawcy,
 } from './karty.js';
-import { nowyStan, wykonaj, liczby, ileDoWyboru, dostepna } from './gra.js';
+import { nowyStan, wykonaj, liczby, ileDoWyboru, dostepna, doPoziomu } from './gra.js';
 import { Pokoj, losowyPokoj, losowyKlucz, adresDolaczenia, czytajZaproszenie } from './siec.js';
 import { kodQr } from './qr.js';
 import { motyw, para, wzor, MOTYW_POZIOMU, MOTYW_KATEGORII, MOTYW_RZECZY } from './motywy.js';
@@ -31,8 +31,10 @@ const domyslne = () => ({
   imiona: ['On', 'Ona'],
   tryb: 'jeden',
   telefonHosta: 0,
-  dlugosc: 'wieczor',
+  naPoziom: 6,
+  ulubNaPoziom: 0,          // 0 to wszystkie z serduszkiem
   odPoziomu: 1,
+  doPoziomu: 6,
   rzeczy: ['jajko', 'pierscien', 'wibrator', 'dildo', 'kajdanki', 'pejcz', 'ponczochy', 'okulary', 'lubrykant'],
   klimaty: Object.fromEntries(KLIMATY.map((k) => [k.id, k.domyslnie])),
   klasyki: true,
@@ -224,9 +226,9 @@ function ekranMenu() {
 /* --- kreator --- */
 
 const KROKI = {
-  los: ['imiona', 'telefony', 'dlugosc', 'start', 'rzeczy', 'klimaty', 'gotowe'],
-  wybor: ['imiona', 'telefony', 'dlugosc', 'start', 'rzeczy', 'klimaty', 'gotowe'],
-  ulubione: ['imiona', 'telefony', 'rzeczy', 'klimaty', 'gotowe'],
+  los: ['imiona', 'telefony', 'rzeczy', 'klimaty', 'start', 'dlugosc', 'gotowe'],
+  wybor: ['imiona', 'telefony', 'rzeczy', 'klimaty', 'start', 'dlugosc', 'gotowe'],
+  ulubione: ['imiona', 'telefony', 'rzeczy', 'klimaty', 'start', 'dlugosc', 'gotowe'],
 };
 
 function wybor(pole, opcje, wartosc) {
@@ -243,13 +245,45 @@ function przelaczniki(klimaty, nazwaAkcji) {
     </button>`).join('')}</div>`;
 }
 
+/** Ustawienia kreatora w postaci, którą rozumie gra. */
+function ustawieniaNowejGry() {
+  const u = L.ust;
+  return {
+    ...u,
+    telefonHosta: Number(u.telefonHosta),
+    naPoziom: L.styl === 'ulubione' ? u.ulubNaPoziom : u.naPoziom,
+    styl: L.styl,
+    widziane: czytaj(K.widziane),
+    ulubione: [...L.ulubione],
+  };
+}
+
+/** Karty z serduszkiem na danym poziomie, które pasują do ustawień. */
+const ulubionychNa = (p) => KARTY.filter((k) => k.p === p && L.ulubione.has(k.id)
+  && wykonawcy(k).some((a) => !blokada(k, a, { rzeczy: L.ust.rzeczy, klimaty: [L.ust.klimaty] }))).length;
+
+/** Poziomy jako schodki: które gracie, a które zostają na inny raz. */
+function schodki(od, doP) {
+  return `<ol class="schodki" aria-label="Gracie od poziomu ${POZIOMY[od].nazwa} do ${POZIOMY[doP].nazwa}">${POZIOMY.slice(1).map((p) => `
+    <li class="${p.nr >= od && p.nr <= doP ? 'gramy' : ''}">${motyw('plomien')}<span>${p.nr}</span></li>`).join('')}</ol>`;
+}
+
+/** Szacunek: około stu sekund na kartę, zaokrąglony do pięciu minut. */
+function ileCzasu(kart) {
+  const m = Math.max(5, Math.round((kart * 100) / 60 / 5) * 5);
+  if (m < 60) return `około ${m} minut`;
+  const h = Math.floor(m / 60);
+  return `około ${h} ${ile(h, 'godziny', 'godzin', 'godzin')}${m % 60 ? ` i ${m % 60} minut` : ''}`;
+}
+
 function ekranKreatora() {
   const u = L.ust;
   const kroki = KROKI[L.styl];
   const krok = kroki[L.krok];
   const ostatni = L.krok === kroki.length - 1;
-  const n = { krotko: 4, wieczor: 6, noc: 8 };
-  const poziomy = 7 - Number(u.odPoziomu);
+  const ulub = L.styl === 'ulubione';
+  const plan = () => liczby(nowyStan(ustawieniaNowejGry()));
+  let pusto = false;
   let tresc = '';
 
   if (krok === 'imiona') {
@@ -263,23 +297,39 @@ function ekranKreatora() {
       <h2>Na ilu telefonach?</h2>
       ${wybor('tryb', [['jeden', 'Na jednym', 'Podajecie go sobie albo leży między wami.'], ['dwa', 'Na dwóch', 'Drugie z was skanuje kod QR. Każde ustawia granice u siebie, a sekrety widzi tylko właściciel.']], u.tryb)}
       ${u.tryb === 'dwa' ? `<p class="pomoc">Ten telefon należy do:</p>${wybor('telefonHosta', [[0, esc(u.imiona[0])], [1, esc(u.imiona[1])]], u.telefonHosta)}` : ''}`;
-  } else if (krok === 'dlugosc') {
-    tresc = `
-      <h2>Ile macie czasu?</h2>
-      ${wybor('dlugosc', [
-        ['krotko', 'Szybki numerek', `${n.krotko} karty na poziom, mniej więcej pół godziny`],
-        ['wieczor', 'Cały wieczór', `${n.wieczor} kart na poziom, około godziny`],
-        ['noc', 'Cała noc', `${n.noc} kart na poziom, bez pośpiechu`],
-      ], u.dlugosc)}`;
   } else if (krok === 'start') {
     tresc = `
-      <h2>Od czego zaczynacie?</h2>
-      ${wybor('odPoziomu', [
-        [1, 'Od rozmowy', 'Iskra: spojrzenia, flirt, ubrani.'],
-        [2, 'Od pocałunków', 'Rozgrzewka: dotyk przez ubranie.'],
-        [3, 'Już jest gorąco', 'Żar: bielizna i dłonie pod nią.'],
-      ], u.odPoziomu)}
-      <p class="pomoc">Zagracie ${poziomy} ${ile(poziomy, 'poziom', 'poziomy', 'poziomów')} aż do finału.</p>`;
+      <h2>Od którego poziomu?</h2>
+      <p class="pomoc">${ulub ? 'Przy każdym poziomie widać, ile macie na nim kart z serduszkiem.' : 'Możecie wejść od razu tam, gdzie macie ochotę.'}</p>
+      <div class="opcje poziomy">${POZIOMY.slice(1).map((p) => {
+        const wl = u.odPoziomu === p.nr;
+        const kart = ulub ? ulubionychNa(p.nr) : 0;
+        return `
+        <button class="opcja opcja-poziom ${wl ? 'wl' : ''}" data-a="ustaw" data-pole="odPoziomu" data-v="${p.nr}" aria-pressed="${wl}">
+          <span class="w-poziom p${p.nr}">${p.nr}</span>
+          <span class="opcja-t">${p.nazwa}</span>
+          <span class="opcja-o">${ulub ? (kart ? `${kart} ${ile(kart, 'karta', 'karty', 'kart')} z serduszkiem` : 'brak serduszek') : p.opis}</span>
+        </button>`;
+      }).join('')}</div>`;
+  } else if (krok === 'dlugosc') {
+    const pole = ulub ? 'ulubNaPoziom' : 'naPoziom';
+    const ileOpcji = ulub ? [0, 2, 3, 4, 6, 8] : L.styl === 'wybor' ? [4, 6, 8, 10] : [3, 4, 5, 6, 8, 10];
+    const etykieta = (v) => (v === 0 ? 'Wszystkie' : L.styl === 'wybor' ? `po ${v / 2} dla każdego` : v);
+    const wyborLiczb = (nazwa, wartosci, teraz, opis) => `
+      <div class="liczby-wybor">${wartosci.map((v) => `
+        <button class="chip ${v === teraz ? 'wl' : ''}" data-a="ustaw" data-pole="${nazwa}" data-v="${v}" aria-pressed="${v === teraz}">${opis(v)}</button>`).join('')}</div>`;
+    const l = plan();
+    pusto = !l.doZagrania;
+    tresc = `
+      <h2>Ile gracie?</h2>
+      <h3>Do którego poziomu</h3>
+      ${wyborLiczb('doPoziomu', [1, 2, 3, 4, 5, 6].filter((v) => v >= u.odPoziomu), u.doPoziomu, (v) => POZIOMY[v].nazwa)}
+      <h3>Kart na jednym poziomie</h3>
+      ${wyborLiczb(pole, ileOpcji, u[pole], etykieta)}
+      <div class="plan">
+        ${schodki(u.odPoziomu, u.doPoziomu)}
+        <p>${pusto ? 'Na tych poziomach nie macie kart z serduszkiem. Zmieńcie zakres.' : `<b>${l.doZagrania} ${ile(l.doZagrania, 'karta', 'karty', 'kart')}</b>, ${ileCzasu(l.doZagrania)}. ${u.odPoziomu === u.doPoziomu ? `Tylko ${POZIOMY[u.odPoziomu].nazwa}.` : `Od: ${POZIOMY[u.odPoziomu].nazwa}, do: ${POZIOMY[u.doPoziomu].nazwa}.`}`}</p>
+      </div>`;
   } else if (krok === 'rzeczy') {
     tresc = `
       <h2>Co macie pod ręką?</h2>
@@ -296,14 +346,16 @@ function ekranKreatora() {
         : 'Wyłączone klimaty nie pojawią się wcale. Zawsze możecie to zmienić przed następną grą.'}</p>
       ${przelaczniki(u.klimaty, 'klimat')}`;
   } else if (krok === 'gotowe') {
-    const probny = nowyStan({ ...u, styl: L.styl, widziane: czytaj(K.widziane), ulubione: [...L.ulubione] });
-    const l = liczby(probny);
+    const l = plan();
+    pusto = !l.doZagrania;
     tresc = `
       <h2>Gotowi?</h2>
+      <p class="start-info">${u.odPoziomu === u.doPoziomu ? `Gracie jeden poziom: <b>${POZIOMY[u.odPoziomu].nazwa}</b>.` : `Zaczynacie od: <b>${POZIOMY[u.odPoziomu].nazwa}</b>. Kończycie na: <b>${POZIOMY[u.doPoziomu].nazwa}</b>.`}</p>
+      ${schodki(u.odPoziomu, u.doPoziomu)}
       <div class="liczby">
-        <div><b>${l.doZagrania}</b><span>${ile(l.doZagrania, 'karta', 'karty', 'kart')} ${L.styl === 'ulubione' ? 'z serduszkiem do zagrania' : 'w tej grze'}</span></div>
-        <div><b>${l.pula}</b><span>${ile(l.pula, 'pasuje', 'pasują', 'pasuje')} do ustawień</span></div>
-        <div><b>${l.niewidziane}</b><span>${ile(l.niewidziane, 'nowa', 'nowe', 'nowych')} dla was</span></div>
+        <div><b>${l.doZagrania}</b><span>${ile(l.doZagrania, 'karta', 'karty', 'kart')} ${ulub ? 'z serduszkiem' : 'w tej grze'}</span></div>
+        ${ulub ? '' : `<div><b>${l.pula}</b><span>${ile(l.pula, 'pasuje', 'pasują', 'pasuje')} do ustawień</span></div>
+        <div><b>${l.niewidziane}</b><span>${ile(l.niewidziane, 'nowa', 'nowe', 'nowych')} dla was</span></div>`}
       </div>
       ${L.styl === 'los' ? `
         <button class="przelacznik ${u.klasyki ? 'wl' : ''}" data-a="klasyki" aria-pressed="${u.klasyki}">
@@ -329,7 +381,7 @@ function ekranKreatora() {
     </header>
     <div class="kreator-tresc przewijane">${tresc}</div>
     <footer class="dol">
-      <button class="btn glowny szeroki" data-a="${ostatni ? 'utworz' : 'krokDalej'}">${ostatni ? (u.tryb === 'dwa' ? 'Połącz telefony' : 'Zaczynamy') : 'Dalej'}</button>
+      <button class="btn glowny szeroki" data-a="${ostatni ? 'utworz' : 'krokDalej'}" ${pusto ? 'disabled' : ''}>${ostatni ? (u.tryb === 'dwa' ? 'Połącz telefony' : 'Zaczynamy') : 'Dalej'}</button>
     </footer>
   </section>`;
 }
@@ -362,8 +414,8 @@ function pasek() {
   const zrobione = naKarcie ? Math.min(stan.tura, ileK) : 0;
   // Duży płomień napełnia się od dołu, małe płomyki liczą karty do następnego poziomu.
   const pelny = naKarcie ? 0.18 + 0.82 * ((zrobione + (stan.faza === 'odkryta' ? 0.5 : 0)) / ileK) : 0.12;
-  const dalej = stan.poziom >= 6 || (stan.styl === 'ulubione' && !stan.kolejka.some((x) => KARTA[x.id].p > stan.poziom))
-    ? 'finał' : POZIOMY[stan.poziom + 1].nazwa;
+  const dalej = stan.poziom >= doPoziomu(stan) || (stan.styl === 'ulubione' && !stan.kolejka.some((x) => KARTA[x.id].p > stan.poziom))
+    ? 'koniec' : POZIOMY[stan.poziom + 1].nazwa;
   const gracz = (i) => `<span class="kto k${i} ${naKarcie && stan.aktor === i ? 'teraz' : ''}">${imie(i)}${L.rola === i ? '<small> (ty)</small>' : ''}</span>`;
   const plomyki = ileK <= 12 && naKarcie ? `
     <div class="plomyki" aria-label="Karta ${zrobione + 1} z ${ileK}, potem ${dalej}">
@@ -434,7 +486,7 @@ function ekranIntro() {
   <div class="intro">
     <div class="medalion duzy">${motyw(MOTYW_POZIOMU[stan.poziom], 'm-medalion')}</div>
     <div class="droga" aria-label="Poziom ${p.nr} z 6">${POZIOMY.slice(1).map((x) => `<i class="${x.nr < p.nr ? 'pelny' : x.nr === p.nr ? 'teraz' : ''}">${motyw('plomien')}</i>`).join('')}</div>
-    <p class="intro-nr">Poziom ${p.nr} z 6</p>
+    <p class="intro-nr">Poziom ${p.nr} z 6${p.nr === doPoziomu(stan) ? ', dziś ostatni' : `, dziś gracie do: ${POZIOMY[doPoziomu(stan)].nazwa}`}</p>
     <h2 class="intro-nazwa">${p.nazwa}</h2>
     <p class="intro-opis">${p.opis}</p>
     <p class="pomoc">${dlugosc}</p>
@@ -535,9 +587,9 @@ function ekranKarty() {
       : `<p class="czekam">${imie(a)} odkrywa kartę.</p>`;
   } else {
     karta = `
-      <article class="karta przod kat-${k.kat} ${obrot ? 'obraca' : nowa ? 'wchodzi' : ''}">
+      <article class="karta przod kat-${k.kat} ${k.wow ? 'wow' : ''} ${obrot ? 'obraca' : nowa ? 'wchodzi' : ''}">
         <header class="karta-gora">
-          <span class="karta-kat">${KATEGORIE[k.kat].ikona} ${KATEGORIE[k.kat].nazwa}</span>
+          <span class="karta-kat">${k.wow ? '✨ Coś innego' : `${KATEGORIE[k.kat].ikona} ${KATEGORIE[k.kat].nazwa}`}</span>
           ${serce(k.id)}
         </header>
         <p class="karta-kto">${kto}${odWybierajacego}</p>
@@ -628,7 +680,10 @@ function ekranKonca() {
     ${goraco[0] + goraco[1] ? `<p class="goraco-bilans">🥵 ${imie(0)}: ${goraco[0]}×, ${imie(1)}: ${goraco[1]}×</p>` : ''}
     ${hity.length ? `<div class="lista-konca"><h3>Przy tych było gorąco</h3><p class="pomoc">Daj serduszko, a wrócą w grze z ulubionych.</p><ul>${hity.map(wiersz).join('')}</ul></div>` : ''}
     ${serca.length ? `<div class="lista-konca"><h3>Serduszka z tej gry</h3><ul>${serca.map(wiersz).join('')}</ul></div>` : ''}
-    <div class="dol"><button class="btn szeroki" data-a="doMenu">Wróć do menu</button></div>
+    <div class="dol">
+      ${stan.styl !== 'ulubione' ? `<button class="btn glowny szeroki" data-a="g:dogrywka">${stan.poziom < 6 ? `Gramy dalej: ${POZIOMY[stan.poziom + 1].nazwa}` : 'Jeszcze jedna runda Finału'}</button>` : ''}
+      <button class="btn szeroki" data-a="doMenu">Wróć do menu</button>
+    </div>
   </div>`;
 }
 
@@ -939,7 +994,7 @@ function tykaj() {
 async function utworzGre() {
   const u = L.ust;
   zapisz(K.ust, u);
-  stan = nowyStan({ ...u, telefonHosta: Number(u.telefonHosta), styl: L.styl, widziane: czytaj(K.widziane), ulubione: [...L.ulubione] });
+  stan = nowyStan(ustawieniaNowejGry());
   poprzedni = null;
   ostatnieZdarzenie = stan.zdarzenie.n;
   L.sercaGry = new Set();
@@ -999,6 +1054,7 @@ async function dolacz(zaproszenie) {
     if (!stan) ostatnieZdarzenie = w.stan.zdarzenie.n;
     const zmianaFazy = stan?.faza !== w.stan.faza || stan?.poziom !== w.stan.poziom;
     stan = w.stan;
+    if (stan.gosc.gotowy) zapisz(K.widziane, stan.widziane);
     L.rola = 1 - stan.telefonHosta;
     if (stan.faza === 'lobby' && !stan.gosc.gotowy) L.klimatyWyslane = false;
     if (zmianaFazy && stan.faza === 'wybor') L.zaznaczone = new Set();
@@ -1042,7 +1098,13 @@ app.addEventListener('click', async (e) => {
   switch (a) {
     case 'wiek': localStorage.setItem(K.wiek, '1'); L.ekran = 'menu'; break;
     case 'menu': L.ekran = 'menu'; break;
-    case 'tryb': L.styl = el.dataset.styl; L.krok = 0; L.ekran = 'kreator'; break;
+    case 'tryb':
+      L.styl = el.dataset.styl;
+      L.krok = 0;
+      L.ekran = 'kreator';
+      // Wybieranka dzieli karty po równo, więc liczba musi być parzysta.
+      if (L.styl === 'wybor') u.naPoziom = Math.max(4, u.naPoziom + (u.naPoziom % 2));
+      break;
     case 'talia': L.ekran = 'talia'; break;
     case 'instalacja': L.ekran = 'instalacja'; break;
     case 'krokWstecz':
@@ -1051,7 +1113,9 @@ app.addEventListener('click', async (e) => {
     case 'krokDalej': L.krok += 1; zapisz(K.ust, u); break;
     case 'ustaw': {
       const pole = el.dataset.pole;
-      u[pole] = ['telefonHosta', 'odPoziomu'].includes(pole) ? Number(el.dataset.v) : el.dataset.v;
+      u[pole] = ['telefonHosta', 'odPoziomu', 'doPoziomu', 'naPoziom', 'ulubNaPoziom'].includes(pole) ? Number(el.dataset.v) : el.dataset.v;
+      if (u.doPoziomu < u.odPoziomu) u.doPoziomu = 6;
+      L.zachowajPrzewiniecie = true;
       break;
     }
     case 'rzecz': {
@@ -1066,7 +1130,7 @@ app.addEventListener('click', async (e) => {
     case 'utworz': await utworzGre(); return;
     case 'wyslijKlimaty':
       L.klimatyWyslane = true;
-      akcja({ typ: 'gosc', klimaty: { ...L.klimatyGoscia } });
+      akcja({ typ: 'gosc', klimaty: { ...L.klimatyGoscia }, widziane: czytaj(K.widziane) || {} });
       break;
     case 'wznow': {
       const z = czytaj(K.gra);

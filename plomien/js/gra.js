@@ -11,7 +11,7 @@
    Stan trzyma jeden telefon (gospodarz). Drugi telefon tylko wysyła akcje.
    ========================================================================== */
 
-import { KARTY, KARTA, FINAL, blokada, wykonawcy } from './karty.js';
+import { KARTY, KARTA, FINAL, blokada, wykonawcy, podobienstwo } from './karty.js';
 
 export const DLUGOSCI = { krotko: 4, wieczor: 6, noc: 8 };
 
@@ -23,7 +23,8 @@ export function ustawieniaGry(stan) {
 }
 
 export function nowyStan(u) {
-  const { imiona, rzeczy, klimaty, dlugosc, odPoziomu, tryb, telefonHosta, styl, klasyki, widziane, ulubione } = u;
+  const { imiona, rzeczy, klimaty, dlugosc, naPoziom, odPoziomu, doPoziomu, tryb, telefonHosta, styl, klasyki, widziane, ulubione } = u;
+  const od = Math.min(Math.max(Number(odPoziomu) || 1, 1), 6);
   const stan = {
     wersja: 2,
     styl,                                   // los | wybor | ulubione
@@ -33,9 +34,12 @@ export function nowyStan(u) {
     gracze: imiona.map((imie) => ({ imie, zrobione: 0 })),
     rzeczy: [...rzeczy],
     klimaty: [0, 1].map((i) => (tryb === 'jeden' || i === telefonHosta ? { ...klimaty } : null)),
-    naPoziom: DLUGOSCI[dlugosc] || DLUGOSCI.wieczor,
+    // 0 znaczy „wszystkie” i ma sens tylko w grze z ulubionych
+    naPoziom: naPoziom ?? (DLUGOSCI[dlugosc] || DLUGOSCI.wieczor),
+    odPoziomu: od,
+    doPoziomu: Math.min(Math.max(Number(doPoziomu) || 6, od), 6),
     klasyki: Boolean(klasyki),
-    poziom: styl === 'ulubione' ? 1 : Math.min(Math.max(Number(odPoziomu) || 1, 1), 6),
+    poziom: od,
     tura: 0,
     ileNaPoziomie: 0,
     zaczyna: Math.random() < 0.5 ? 0 : 1,
@@ -72,8 +76,11 @@ export function pulaPoziomu(stan, p, aktor) {
 }
 
 /**
- * Losowanie z preferencją nowości: najpierw karty, których jeszcze nie
- * widzieliście, a klasyki (jeśli włączone) zawsze mają szansę.
+ * Losowanie bez nudy. Najpierw karty najrzadziej widziane. Klasyk, który już
+ * znacie, może wrócić najwyżej raz na poziom i tylko czasami. Na każdym
+ * poziomie trafia się jedna karta „wow”. Z tego, co zostaje, wygrywa karta
+ * najmniej podobna do już zagranych, więc po „on jej” nie przychodzi zaraz
+ * to samo jako „ona jemu”.
  */
 function dobierz(stan, aktor) {
   const wszystkie = pulaPoziomu(stan, stan.poziom, aktor);
@@ -81,15 +88,54 @@ function dobierz(stan, aktor) {
   if (!pula.length) pula = wszystkie;
   if (!pula.length) return null;
 
-  const ile = (k) => (stan.klasyki && k.kl ? 0 : stan.widziane[k.id] || 0);
-  const min = Math.min(...pula.map(ile));
-  let kandydaci = pula.filter((k) => ile(k) === min);
+  const ile = (k) => stan.widziane[k.id] || 0;
+  const najnowsze = (t) => {
+    const min = Math.min(...t.map(ile));
+    return t.filter((k) => ile(k) === min);
+  };
+  const zagrane = stan.uzyte.map((id) => KARTA[id]).filter(Boolean);
+  const naPoziomie = zagrane.filter((k) => k.p === stan.poziom);
+  const klasyki = pula.filter((k) => k.kl);
+  const wow = pula.filter((k) => k.wow);
+  const zostalo = Math.max(1, stan.ileNaPoziomie - stan.tura);
 
-  // Ta sama kategoria dwa razy pod rząd nudzi, więc jej unikamy, jeśli się da.
-  const inne = kandydaci.filter((k) => k.kat !== KARTA[stan.karta?.id]?.kat);
-  if (inne.length) kandydaci = inne;
-  return losuj(kandydaci);
+  let kandydaci;
+  // Nowa karta „wow” trafia się na pewno, znana już tylko czasami.
+  const szansaWow = wow.some((k) => !ile(k)) ? 1 : 0.35;
+  if (wow.length && !naPoziomie.some((k) => k.wow) && Math.random() < szansaWow / zostalo) {
+    kandydaci = najnowsze(wow);
+  } else if (stan.klasyki && klasyki.length && !naPoziomie.some((k) => k.kl) && Math.random() < 0.15) {
+    kandydaci = klasyki;
+  } else {
+    const zwykle = pula.filter((k) => !k.wow);
+    kandydaci = najnowsze(zwykle.length ? zwykle : pula);
+  }
+
+  const ostatnie = zagrane.slice(-3).reverse();
+  const kara = (k) => {
+    let suma = 0;
+    ostatnie.forEach((o, i) => {
+      if (o.kat === k.kat) suma += 6 - 2 * i;
+      if ((k.z || []).some((z) => o.z?.includes(z))) suma += 3;
+      if (k.cz && o.cz) suma += 1;
+    });
+    // Na szóstym poziomie prawie wszystko jest jednej kategorii, więc tam jej nie liczymy.
+    if (k.kat !== 'seks') suma += 2 * naPoziomie.filter((o) => o.kat === k.kat).length;
+    // Odwzajemnienie bywa przyjemne, byle nie od razu: świeży bliźniak mocno
+    // przeszkadza, taki sprzed ośmiu kart już tylko trochę.
+    zagrane.forEach((o, i) => {
+      const b = podobienstwo(k, o);
+      if (b >= 0.4) suma += (zagrane.length - i <= 8 ? 20 : 3) * b;
+    });
+    return suma;
+  };
+  const kary = new Map(kandydaci.map((k) => [k, kara(k)]));
+  const najmniej = Math.min(...kary.values());
+  return losuj(kandydaci.filter((k) => kary.get(k) <= najmniej + 1));
 }
+
+/** Ostatni poziom tej gry. Starsze zapisy grały zawsze do szóstego. */
+export const doPoziomu = (stan) => stan.doPoziomu || 6;
 
 const kolej = (stan) => (stan.zaczyna + stan.tura) % 2;
 
@@ -144,7 +190,7 @@ function nastepnyPoziom(stan) {
     if (!stan.kolejka.length) return koniec(stan);
     return wejdzNaPoziom(stan, KARTA[stan.kolejka[0].id].p);
   }
-  if (stan.poziom >= 6) return koniec(stan);
+  if (stan.poziom >= doPoziomu(stan)) return koniec(stan);
   return wejdzNaPoziom(stan, stan.poziom + 1);
 }
 
@@ -161,7 +207,12 @@ function dalej(stan) {
 
 /** Ulubione układamy od najłagodniejszych i dzielimy na zmianę między was. */
 function kolejkaUlubionych(stan) {
-  const karty = stan.ulubione.map((id) => KARTA[id]).filter(Boolean).sort((a, b) => a.p - b.p);
+  const grane = (k) => wykonawcy(k).some((a) => dostepna(stan, k, a));
+  const karty = [];
+  for (let p = stan.odPoziomu || 1; p <= doPoziomu(stan); p += 1) {
+    const zPoziomu = tasuj(stan.ulubione.map((id) => KARTA[id]).filter((k) => k?.p === p && grane(k)));
+    karty.push(...(stan.naPoziom ? zPoziomu.slice(0, stan.naPoziom) : zPoziomu));
+  }
   const kolejka = [];
   let nastepny = stan.zaczyna;
   for (const k of karty) {
@@ -201,7 +252,10 @@ export function wykonaj(stan, akcja) {
     case 'gosc': {
       const klimaty = [...stan.klimaty];
       if (akcja.klimaty) klimaty[1 - stan.telefonHosta] = akcja.klimaty;
-      const s = { ...stan, klimaty, gosc: { polaczony: true, gotowy: Boolean(akcja.klimaty) } };
+      // Historia kart z obu telefonów, żeby powtórek nie było także po zamianie gospodarza.
+      const widziane = { ...stan.widziane };
+      for (const [id, n] of Object.entries(akcja.widziane || {})) widziane[id] = Math.max(widziane[id] || 0, Number(n) || 0);
+      const s = { ...stan, klimaty, widziane, gosc: { polaczony: true, gotowy: Boolean(akcja.klimaty) } };
       return s.styl === 'ulubione' ? { ...s, kolejka: kolejkaUlubionych(s) } : s;
     }
 
@@ -290,6 +344,13 @@ export function wykonaj(stan, akcja) {
     case 'final':
       return koniec(stan);
 
+    case 'dogrywka': {
+      // Po końcu można dołożyć kolejny poziom, a z szóstego jeszcze jedną rundę.
+      if (stan.faza !== 'koniec' || stan.styl === 'ulubione') return stan;
+      const poziom = Math.min(6, stan.poziom + 1);
+      return wejdzNaPoziom({ ...stan, doPoziomu: poziom }, poziom);
+    }
+
     case 'pauza':
       return { ...stan, pauza: Boolean(akcja.wl) };
 
@@ -302,8 +363,8 @@ export function wykonaj(stan, akcja) {
 export function liczby(stan) {
   const doZagrania = stan.styl === 'ulubione'
     ? kolejkaUlubionych(stan).length
-    : (7 - stan.poziom) * stan.naPoziom;
-  const pula = KARTY.filter((k) => k.p >= stan.poziom && wykonawcy(k).some((a) => dostepna(stan, k, a)));
+    : (doPoziomu(stan) + 1 - stan.poziom) * (stan.styl === 'wybor' ? 2 * ileDoWyboru(stan) : stan.naPoziom);
+  const pula = KARTY.filter((k) => k.p >= stan.poziom && k.p <= doPoziomu(stan) && wykonawcy(k).some((a) => dostepna(stan, k, a)));
   const niewidziane = pula.filter((k) => !stan.widziane[k.id]).length;
   return { doZagrania, pula: pula.length, niewidziane };
 }
