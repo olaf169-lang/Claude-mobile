@@ -229,6 +229,7 @@ body[data-poziom="5"] .znak-paska, body[data-poziom="6"] .znak-paska { --blask: 
 .karta-kto { margin: 0; font-family: var(--szeryf); font-style: italic; color: #8a7a86; font-size: 1.02rem; display: flex; justify-content: space-between; gap: 8px; }
 .karta-kto .od { font-style: normal; font-family: var(--bezszeryf); font-size: 0.8rem; }
 .karta-tekst { margin: 4px 0 0; flex: 1; font-family: var(--szeryf); font-size: clamp(1.25rem, 5.4vw, 1.55rem); line-height: 1.42; font-weight: 450; letter-spacing: -0.005em; text-wrap: pretty; }
+.karta-link { align-self: flex-start; padding: 8px 0; font-size: 0.88rem; color: #b3123f; text-underline-offset: 3px; }
 .karta-dol { display: flex; justify-content: space-between; align-items: flex-end; min-height: 20px; }
 .karta-rzeczy { display: flex; gap: 6px; align-items: center; font-size: 1.3rem; color: #b3123f; }
 .karta-rzeczy .m-rzecz { width: 26px; height: 26px; }

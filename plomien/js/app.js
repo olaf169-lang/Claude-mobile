@@ -13,6 +13,9 @@ import { Pokoj, losowyPokoj, losowyKlucz, adresDolaczenia, czytajZaproszenie } f
 import { kodQr } from './qr.js';
 import { motyw, para, wzor, MOTYW_POZIOMU, MOTYW_KATEGORII, MOTYW_RZECZY } from './motywy.js';
 
+/* Opisy i obrazki pozycji, otwierane w osobnej karcie. Gra zostaje, gdzie była. */
+const OPIS_POZYCJI = 'https://pl.wikipedia.org/wiki/Pozycja_seksualna';
+
 const app = document.getElementById('app');
 document.documentElement.style.setProperty('--wzor', wzor());
 const efekty = document.getElementById('efekty');
@@ -595,6 +598,7 @@ function ekranKarty() {
         <p class="karta-kto">${kto}${odWybierajacego}</p>
         <p class="karta-tekst">${esc(tekst(k, a))}</p>
         ${motyw(MOTYW_KATEGORII[k.kat], 'znak-wodny')}
+        ${k.kat === 'seks' ? `<a class="karta-link" href="${OPIS_POZYCJI}" target="_blank" rel="noopener noreferrer">Nie wiecie, jak to ułożyć? Obrazki na Wikipedii</a>` : ''}
         <footer class="karta-dol">
           ${k.z?.length ? `<span class="karta-rzeczy">${k.z.map(ikonaRzeczy).join('')}</span>` : '<span></span>'}
           ${k.cz ? licznik(klucz, k.cz) : ''}
