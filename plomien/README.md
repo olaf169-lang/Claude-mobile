@@ -46,6 +46,17 @@ Noc w kolorze wina, złota kreska i karmazyn. Motywy rysowane kreską
 sylwetka, a na starcie para patyczaków za rękę. Każdy poziom ma swój medalion, każda kategoria znak wodny na
 karcie, a karty władzy i klapsów są czarno-złote. Tło rozgrzewa się z poziomem.
 
+## Jak losują się karty
+
+- Najpierw karty najrzadziej widziane. Historię znają oba telefony.
+- Podobne zadania, także „on jej” i „ona jemu”, nie trafiają blisko siebie.
+- Na każdym poziomie jest miejsce na jedną kartę „Coś innego” (`wow: 1`),
+  która zmienia scenę, zasady albo role. Znane wracają tylko czasami.
+- Klasyk, który już znacie, wraca najwyżej raz na poziom.
+
+Przed grą wybieracie poziom startowy, końcowy i liczbę kart, także w grze
+z ulubionych. Po końcu można dograć kolejny poziom.
+
 ## Dwa telefony
 
 Kod QR, publiczny broker MQTT, bez własnego serwera (jak w Jaka to Melodia).
@@ -55,7 +66,7 @@ działa z GitHub Pages, a nie z pliku otwartego lokalnie.
 
 ## Pliki
 
-- `js/karty.js` talia (266 kart), poziomy, rzeczy, klimaty, odmiana tekstu
+- `js/karty.js` talia (409 kart), poziomy, rzeczy, klimaty, odmiana tekstu
 - `js/gra.js` zasady jako czysta funkcja (stan, akcja) daje nowy stan
 - `js/siec.js` pokój na dwa telefony z szyfrowaniem
 - `js/app.js` ekrany, kreator, talia, wybieranka, animacje, dźwięki
@@ -65,4 +76,5 @@ działa z GitHub Pages, a nie z pliku otwartego lokalnie.
 
 Dopisując karty, pisz do osoby wykonującej („ty”), partnera zaimkami
 w znacznikach `<on|ona>`, a czas przez `{cz}`. Identyfikator karty to skrót
-z treści, więc poprawka tekstu zdejmuje z karty serduszka.
+z treści. Przy poprawce tekstu wpisz karcie stary identyfikator w polu `id`,
+wtedy serduszka zostaną.
