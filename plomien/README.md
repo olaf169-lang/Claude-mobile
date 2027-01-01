@@ -66,7 +66,7 @@ działa z GitHub Pages, a nie z pliku otwartego lokalnie.
 
 ## Pliki
 
-- `js/karty.js` talia (409 kart), poziomy, rzeczy, klimaty, odmiana tekstu
+- `js/karty.js` talia (403 kart), poziomy, rzeczy, klimaty, odmiana tekstu
 - `js/gra.js` zasady jako czysta funkcja (stan, akcja) daje nowy stan
 - `js/siec.js` pokój na dwa telefony z szyfrowaniem
 - `js/app.js` ekrany, kreator, talia, wybieranka, animacje, dźwięki

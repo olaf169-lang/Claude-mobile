@@ -55,7 +55,7 @@ const L = {
   lacze: 'lacze',
   klimatyGoscia: Object.fromEntries(KLIMATY.map((k) => [k.id, k.domyslnie])),
   klimatyWyslane: false,
-  ulubione: new Set(czytaj(K.ulubione) || []),
+  ulubione: new Set((czytaj(K.ulubione) || []).filter((id) => KARTA[id])),
   sercaGry: new Set(),
   zaznaczone: new Set(),
   filtrKat: null,
@@ -195,9 +195,15 @@ function ekranStart() {
 
 /* --- menu --- */
 
+/** Zapisana gra nie wróci, jeśli czeka w niej karta wyjęta już z talii. */
+function graAktualna(s) {
+  const id = (x) => (typeof x === 'string' ? x : x?.id);
+  return [s.karta, ...s.kolejka, ...s.wybory.flat()].map(id).filter(Boolean).every((x) => KARTA[x]);
+}
+
 function ekranMenu() {
   const zapis = czytaj(K.gra);
-  const wroc = zapis?.stan?.wersja === 2 && !['koniec', 'lobby'].includes(zapis.stan.faza);
+  const wroc = zapis?.stan?.wersja === 2 && !['koniec', 'lobby'].includes(zapis.stan.faza) && graAktualna(zapis.stan);
   const ulub = L.ulubione.size;
   const tryb = (styl, ikona, tytul, opis, wylaczony = false) => `
     <button class="tryb" data-a="tryb" data-styl="${styl}" ${wylaczony ? 'disabled' : ''}>

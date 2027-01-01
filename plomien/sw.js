@@ -1,6 +1,6 @@
 /* Najpierw sieć, żeby poprawki docierały od razu, a bez zasięgu półka.
    Po zmianie plików podbij POLKA. */
-const POLKA = 'plomien-v4';
+const POLKA = 'plomien-v5';
 const PLIKI = [
   './', './index.html', './styles.css', './manifest.webmanifest',
   './icons/ikona.svg', './icons/ikona-192.png', './icons/ikona-512.png', './icons/ikona-180.png',
